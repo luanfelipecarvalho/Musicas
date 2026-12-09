@@ -1,0 +1,532 @@
+{
+ "id": "raspao",
+ "title": "Raspão",
+ "artist": "Henrique & Diego",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "F#",
+ "chorusFirstLine": "Poxa, como ela tava linda",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/henrique-diego/raspao/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:49:12.062Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Poxa, como ela tava linda",
+    "O tempo não passou mesmo pra ela",
+    "Mudou, o corte do cabelo",
+    "Mas às covinhas do sorriso continua o charme dela",
+    "",
+    "Só aquele cara estranho, no lugar que era meu",
+    "Beijando a boca que era minha, foi aí que aconteceu",
+    "Minha mão congelou, coração disparou",
+    "Quando com um beijo de amigo me cumprimentou",
+    "",
+    "Foi de raspão, mas valeu",
+    "Ôh, se valeu, sentir um beijo seu",
+    "Foi de raspão, mas valeu",
+    "Foi no canto da boca",
+    "Eu voltei no tempo em que eu era seu",
+    "",
+    "Foi de raspão, mas valeu",
+    "Ôh, se valeu, sentir um beijo seu",
+    "Foi de raspão, mas valeu",
+    "Foi no canto da boca",
+    "Eu voltei no tempo em que eu era seu",
+    "",
+    "Poxa, como ela tava linda",
+    "O tempo não passou mesmo pra ela",
+    "Mudou, o corte do cabelo",
+    "Mas às covinhas do sorriso continua o charme dela",
+    "",
+    "Só aquele cara estranho, no lugar que era meu",
+    "Beijando a boca que era minha, foi aí que aconteceu",
+    "Minha mão congelou, coração disparou",
+    "Quando com um beijo de amigo me cumprimentou",
+    "",
+    "Foi de raspão, mas valeu",
+    "Ôh, se valeu, sentir um beijo seu",
+    "Foi de raspão, mas valeu",
+    "Foi no canto da boca",
+    "Eu voltei no tempo em que eu era seu",
+    "",
+    "Foi de raspão, mas valeu",
+    "Ôh, se valeu, sentir um beijo seu",
+    "Foi de raspão, mas valeu",
+    "Foi no canto da boca",
+    "Eu voltei no tempo em que eu era seu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am7",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Poxa, como ela tava linda",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 16
+      }
+     ],
+     "lyric": "O tempo não passou mesmo pra ela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Mudou, o corte do cabelo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 23
+      }
+     ],
+     "lyric": "Mas às covinhas do sorriso continua o charme dela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "Am7",
+       "col": 43
+      }
+     ],
+     "lyric": "Só aquele cara estranho, no lugar que era meu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Beijando a boca que era minha, foi aí que aconteceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Minha mão congelou, coração disparou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 41
+      }
+     ],
+     "lyric": "Quando com um beijo de amigo me cumprimentou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "Foi de raspão, mas valeu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "Am7",
+       "col": 31
+      }
+     ],
+     "lyric": "Ôh, se valeu, sentir um beijo seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "Foi de raspão, mas valeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Foi no canto da boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu voltei no tempo em que eu era seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "Foi de raspão, mas valeu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "Am7",
+       "col": 31
+      }
+     ],
+     "lyric": "Ôh, se valeu, sentir um beijo seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "Foi de raspão, mas valeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Foi no canto da boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 34
+      },
+      {
+       "chord": "A#m7",
+       "col": 38
+      }
+     ],
+     "lyric": "Eu voltei no tempo em que eu era seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am7",
+       "col": 6
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Poxa, como ela tava linda",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 16
+      }
+     ],
+     "lyric": "O tempo não passou mesmo pra ela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Mudou, o corte do cabelo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 23
+      }
+     ],
+     "lyric": "Mas às covinhas do sorriso continua o charme dela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "Am7",
+       "col": 43
+      }
+     ],
+     "lyric": "Só aquele cara estranho, no lugar que era meu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Beijando a boca que era minha, foi aí que aconteceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Minha mão congelou, coração disparou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 41
+      }
+     ],
+     "lyric": "Quando com um beijo de amigo me cumprimentou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "Foi de raspão, mas valeu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "Am7",
+       "col": 31
+      }
+     ],
+     "lyric": "Ôh, se valeu, sentir um beijo seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "Foi de raspão, mas valeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Foi no canto da boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu voltei no tempo em que eu era seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "Foi de raspão, mas valeu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "Am7",
+       "col": 31
+      }
+     ],
+     "lyric": "Ôh, se valeu, sentir um beijo seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "Foi de raspão, mas valeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Foi no canto da boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 34
+      },
+      {
+       "chord": "A#m7",
+       "col": 39
+      }
+     ],
+     "lyric": "Eu voltei no tempo em que eu era seu"
+    }
+   ]
+  }
+ ]
+}

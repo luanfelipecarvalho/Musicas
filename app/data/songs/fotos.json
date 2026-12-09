@@ -1,0 +1,604 @@
+{
+ "id": "fotos",
+ "title": "Fotos",
+ "artist": "Victor & Leo",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Uma vida pra tirar você da minha",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/victor-leo/fotos/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:50:45.633Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am/E",
+       "col": 6
+      },
+      {
+       "chord": "F/C",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am/E",
+       "col": 6
+      },
+      {
+       "chord": "F/C",
+       "col": 12
+      },
+      {
+       "chord": "F7M/C",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Joguei fora fotos de nós dois",
+    "Reviver você não me faz bem",
+    "Nem vai me trazer o que já foi",
+    "Você mudou muito e eu também",
+    "",
+    "Finjo que o tempo não passou",
+    "Busco em outros olhos ver você",
+    "Fotos do que foi o nosso amor",
+    "Não revelam outra pessoa pra ser"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "  Joguei fora fotos de nós dois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 25
+      }
+     ],
+     "lyric": "Reviver você não me faz bem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 28
+      }
+     ],
+     "lyric": "Nem vai me trazer o que já foi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Você mudou muito e eu também"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "Finjo que o tempo não passou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 29
+      }
+     ],
+     "lyric": "Busco em outros olhos ver você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 27
+      }
+     ],
+     "lyric": "Fotos do que foi o nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 30
+      }
+     ],
+     "lyric": "Não revelam outra pessoa pra ser"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Uma vida pra tirar você da minha",
+    "Só seus flashs disparam meu coração",
+    "Já rasguei as fotos, mas em pensamento",
+    "Guardo cópias do seu beijo e solidão",
+    "",
+    "Uma vida pra tirar você da minha",
+    "Só seus flashs disparam meu coração",
+    "Já rasguei as fotos, mas em pensamento",
+    "Guardo cópias do seu beijo e solidão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "  Uma vida pra tirar você da minha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "   Só seus flashs disparam meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Já rasguei as fotos, mas em pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 25
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "   Guardo cópias do seu beijo e solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "Uma vida pra tirar você da minha",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "   Só seus flashs disparam meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "  Já rasguei as fotos, mas em pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 25
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "   Guardo cópias do seu beijo e solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "F7M",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Joguei fora fotos de nós dois",
+    "Reviver você não me faz bem",
+    "Nem vai me trazer o que já foi",
+    "Você mudou muito e eu também",
+    "",
+    "Finjo que o tempo não passou",
+    "Busco em outros olhos ver você",
+    "Fotos do que foi o nosso amor",
+    "Não revelam outra pessoa pra ser"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "  Joguei fora fotos de nós dois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 25
+      }
+     ],
+     "lyric": "Reviver você não me faz bem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 28
+      }
+     ],
+     "lyric": "Nem vai me trazer o que já foi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Você mudou muito e eu também"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "Finjo que o tempo não passou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 29
+      }
+     ],
+     "lyric": "Busco em outros olhos ver você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 27
+      }
+     ],
+     "lyric": "Fotos do que foi o nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 30
+      }
+     ],
+     "lyric": "Não revelam outra pessoa pra ser"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Uma vida pra tirar você da minha",
+    "Só seus flashs disparam meu coração",
+    "Já rasguei as fotos, mas em pensamento",
+    "Guardo cópias do seu beijo e solidão",
+    "",
+    "Uma vida pra tirar você da minha",
+    "Só seus flashs disparam meu coração",
+    "Já rasguei as fotos, mas em pensamento",
+    "Guardo cópias do seu beijo e solidão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "  Uma vida pra tirar você da minha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "   Só seus flashs disparam meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Já rasguei as fotos, mas em pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 25
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "   Guardo cópias do seu beijo e solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "Uma vida pra tirar você da minha",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "   Só seus flashs disparam meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "  Já rasguei as fotos, mas em pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "   Guardo cópias do seu beijo e solidão"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "F7M",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

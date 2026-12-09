@@ -1,0 +1,746 @@
+{
+ "id": "borboletas",
+ "title": "Borboletas",
+ "artist": "Victor & Leo",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Não sei dizer o que mudou",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/victor-leo/borboletas/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:50:15.625Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "Bm",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "A4",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Percebo que o tempo já não passa",
+    "Você diz que não tem graça amar assim",
+    "Foi tudo tão bonito, mas voou pro infinito",
+    "Parecido com borboletas de um jardim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 28
+      }
+     ],
+     "lyric": "Percebo que o tempo já não passa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 23
+      },
+      {
+       "chord": "Bm",
+       "col": 29
+      }
+     ],
+     "lyric": "Você diz que não tem graça amar assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Foi tudo tão bonito, mas voou pro infinito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Parecido com borboletas de um jardim"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Agora você volta",
+    "E balança o que eu sentia por outro alguém",
+    "Dividido entre dois mundos",
+    "Sei que estou amando",
+    "Mas ainda não sei quem"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "   Agora você volta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "E balança o que eu sentia por outro alguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "   Dividido entre dois mundos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Sei que estou amando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 15
+      }
+     ],
+     "lyric": "Mas ainda não sei quem"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Não sei dizer o que mudou",
+    "Mas nada está igual",
+    "Numa noite estranha",
+    "A gente se estranha e fica mal",
+    "Você tenta provar que tudo em nós morreu",
+    "Borboletas sempre voltam",
+    "E o seu jardim sou eu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Não sei dizer o que mudou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "Bm",
+       "col": 17
+      }
+     ],
+     "lyric": "Mas nada está igual"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Numa noite estranha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 15
+      },
+      {
+       "chord": "Bm",
+       "col": 28
+      }
+     ],
+     "lyric": "A gente se estranha e fica mal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 23
+      },
+      {
+       "chord": "Bm",
+       "col": 38
+      }
+     ],
+     "lyric": "Você tenta provar que tudo em nós morreu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Borboletas sempre voltam"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      }
+     ],
+     "lyric": "E o seu jardim sou eu"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "F#",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "A4",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Percebo que o tempo já não passa",
+    "Você diz que não tem graça amar assim",
+    "Foi tudo tão bonito, mas voou pro infinito",
+    "Parecido com borboletas de um jardim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 28
+      }
+     ],
+     "lyric": "Percebo que o tempo já não passa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 23
+      },
+      {
+       "chord": "Bm",
+       "col": 29
+      }
+     ],
+     "lyric": "Você diz que não tem graça amar assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Foi tudo tão bonito, mas voou pro infinito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Parecido com borboletas de um jardim"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Agora você volta",
+    "E balança o que eu sentia por outro alguém",
+    "Dividido entre dois mundos",
+    "Sei que estou amando",
+    "Mas ainda não sei quem"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "   Agora você volta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "E balança o que eu sentia por outro alguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "   Dividido entre dois mundos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Sei que estou amando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 15
+      }
+     ],
+     "lyric": "Mas ainda não sei quem"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Não sei dizer o que mudou",
+    "Mas nada está igual",
+    "Numa noite estranha",
+    "A gente se estranha e fica mal",
+    "Você tenta provar que tudo em nós morreu",
+    "Borboletas sempre voltam",
+    "E o seu jardim sou eu",
+    "",
+    "Não sei dizer o que mudou",
+    "Mas nada está igual",
+    "Numa noite estranha",
+    "A gente se estranha e fica mal",
+    "Você tenta provar que tudo em nós morreu",
+    "Borboletas sempre voltam",
+    "E o seu jardim sou eu",
+    "",
+    "Sempre voltam",
+    "E o seu jardim sou eu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Não sei dizer o que mudou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "Bm",
+       "col": 17
+      }
+     ],
+     "lyric": "Mas nada está igual"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Numa noite estranha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 15
+      },
+      {
+       "chord": "Bm",
+       "col": 28
+      }
+     ],
+     "lyric": "A gente se estranha e fica mal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 23
+      },
+      {
+       "chord": "Bm",
+       "col": 38
+      }
+     ],
+     "lyric": "Você tenta provar que tudo em nós morreu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Borboletas sempre voltam"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      }
+     ],
+     "lyric": "E o seu jardim sou eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Não sei dizer o que mudou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "Bm",
+       "col": 17
+      }
+     ],
+     "lyric": "Mas nada está igual"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Numa noite estranha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 15
+      },
+      {
+       "chord": "Bm",
+       "col": 28
+      }
+     ],
+     "lyric": "A gente se estranha e fica mal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 23
+      },
+      {
+       "chord": "Bm",
+       "col": 38
+      }
+     ],
+     "lyric": "Você tenta provar que tudo em nós morreu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Borboletas sempre voltam"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "E o seu jardim sou eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": "  Sempre voltam",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "E o seu jardim sou eu"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

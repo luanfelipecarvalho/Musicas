@@ -1,0 +1,1236 @@
+{
+ "id": "agora-sonho-louco-nao-posso-ter-medo-de-amar-part-fred-fabricio-e-icaro-gilmar",
+ "title": "Agora / Sonho Louco / Não Posso Ter Medo de Amar (part. Fred & Fabrício e Ícaro & Gilmar)",
+ "artist": "Panda",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Agora, agora fala que me ama",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/panda-cantor/agora-sonho-louco-nao-posso-ter-medo-de-amar-part-fred-fabricio-e-icaro-gilmar/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:47:58.777Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Agora fala que me ama",
+    "Agora que não tem mais nada",
+    "Diz que morre de amor por mim",
+    "Agora Depois de ter chorado rios",
+    "Depois de tanto ter sofrido",
+    "Agora por fim",
+    "Vai saber o que um dia eu vivi",
+    "",
+    "Como dizer que não",
+    "Que nunca me fez nada?",
+    "Depois de tanta dor, que causou pro meu coração",
+    "Eu quis até morrer depois que foi embora",
+    "E volta tão tranquila, depois que ja não tem mais amor",
+    "",
+    "Sem você ficou mais frio o meu inverno",
+    "Parecia frio eterno",
+    "Você é minha dor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "D5",
+       "col": 3
+      },
+      {
+       "chord": "D9",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Agora fala que me ama",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 31
+      },
+      {
+       "chord": "Em",
+       "col": 37
+      },
+      {
+       "chord": "D/F#",
+       "col": 41
+      }
+     ],
+     "lyric": "       Agora que não tem mais nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "D5/B",
+       "col": 32
+      },
+      {
+       "chord": "Bm9/C#",
+       "col": 38
+      }
+     ],
+     "lyric": "Diz que morre de amor por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A6/C#",
+       "col": 22
+      },
+      {
+       "chord": "Bm",
+       "col": 29
+      }
+     ],
+     "lyric": "Agora Depois de ter chorado rios"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "       Depois de tanto ter sofrido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 2
+      }
+     ],
+     "lyric": "Agora por fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      }
+     ],
+     "lyric": "Vai saber o que um dia eu vivi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      }
+     ],
+     "lyric": "Como dizer que não",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 18
+      }
+     ],
+     "lyric": "Que nunca me fez nada?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 41
+      },
+      {
+       "chord": "D5/B",
+       "col": 45
+      },
+      {
+       "chord": "Bm9/C#",
+       "col": 51
+      }
+     ],
+     "lyric": "Depois de tanta dor, que causou pro meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu quis até morrer depois que foi embora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 38
+      }
+     ],
+     "lyric": "E volta tão tranquila, depois que ja não tem mais amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "Bm",
+       "col": 28
+      }
+     ],
+     "lyric": "Sem você ficou mais frio o meu inverno",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Parecia frio eterno"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 14
+      }
+     ],
+     "lyric": "Você é minha dor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Agora, agora fala que me ama",
+    "Agora que não tem mais nada",
+    "Diz que morre de amor por mim",
+    "Agora Depois de ter chorado rios",
+    "Depois de tanto ter sofrido",
+    "Agora por fim",
+    "Vai saber o que um dia eu vivi"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "A6/C#",
+       "col": 16
+      },
+      {
+       "chord": "Bm",
+       "col": 24
+      }
+     ],
+     "lyric": "Agora, agora fala que me ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      },
+      {
+       "chord": "D/F#",
+       "col": 36
+      }
+     ],
+     "lyric": "  Agora que não tem mais nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "D5/B",
+       "col": 32
+      },
+      {
+       "chord": "Bm9/C#",
+       "col": 38
+      }
+     ],
+     "lyric": "Diz que morre de amor por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A6/C#",
+       "col": 22
+      },
+      {
+       "chord": "Bm",
+       "col": 29
+      }
+     ],
+     "lyric": "Agora Depois de ter chorado rios"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "   Depois de tanto ter sofrido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 2
+      }
+     ],
+     "lyric": "Agora por fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Vai saber o que um dia eu vivi"
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "E quando a chuva, batia na minha janela",
+    "Não podia dormir, te esperava, buscava, teu corpo, teu cheiro",
+    "",
+    "Sumiu em um mar de dor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": "E quando a chuva, batia na minha janela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 41
+      }
+     ],
+     "lyric": "Não podia dormir, te esperava, buscava, teu corpo, teu cheiro"
+    },
+    {
+     "chords": [],
+     "lyric": "Sumiu em um mar de dor",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Agora, agora fala que me ama",
+    "Agora que não tem mais nada",
+    "Diz que morre de amor por mim",
+    "Agora Depois de ter chorado rios",
+    "Depois de tanto ter sofrido",
+    "Agora por fim",
+    "Vai saber o que um dia eu vivi"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "A6/C#",
+       "col": 16
+      },
+      {
+       "chord": "Bm",
+       "col": 24
+      }
+     ],
+     "lyric": "Agora, agora fala que me ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      },
+      {
+       "chord": "D/F#",
+       "col": 36
+      }
+     ],
+     "lyric": "  Agora que não tem mais nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "D5/B",
+       "col": 32
+      },
+      {
+       "chord": "Bm9/C#",
+       "col": 38
+      }
+     ],
+     "lyric": "Diz que morre de amor por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A6/C#",
+       "col": 22
+      },
+      {
+       "chord": "Bm",
+       "col": 29
+      }
+     ],
+     "lyric": "Agora Depois de ter chorado rios"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "       Depois de tanto ter sofrido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 2
+      }
+     ],
+     "lyric": "Agora por fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Vai saber o que um dia eu vivi"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Foi tão difícil entender",
+    "Foi complicado pra mim",
+    "Hoje eu sonhei com você",
+    "Nunca sofri tanto assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 22
+      },
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Foi tão difícil entender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 11
+      },
+      {
+       "chord": "Bm7",
+       "col": 20
+      }
+     ],
+     "lyric": "Foi complicado pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Hoje eu sonhei com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "D/C#",
+       "col": 24
+      }
+     ],
+     "lyric": "Nunca sofri tanto assim"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Te vi beijando na boca",
+    "De alguém que não era eu",
+    "E entregou feito louca",
+    "Aquele amor que era meu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "Te vi beijando na boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 15
+      },
+      {
+       "chord": "Bm7",
+       "col": 25
+      }
+     ],
+     "lyric": "De alguém que não era eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "E entregou feito louca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "Aquele amor que era meu"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Quando acordei, estava ali",
+    "Bem do meu lado",
+    "Nem te a__cordei, então te amei",
+    "Desesperado, inconformado",
+    "",
+    "Então me olhou, e perguntou",
+    "Do meu sufoco, se eu fiquei louco",
+    "É que eu perdi o seu amor",
+    "Num sonho louco"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      }
+     ],
+     "lyric": "Quando acordei, estava ali"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 12
+      }
+     ],
+     "lyric": "Bem do meu lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D/F#",
+       "col": 21
+      },
+      {
+       "chord": "Em",
+       "col": 29
+      },
+      {
+       "chord": "A",
+       "col": 33
+      }
+     ],
+     "lyric": "Nem te a__cordei, então te amei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Desesperado, inconformado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "D#°",
+       "col": 29
+      }
+     ],
+     "lyric": "    Então me olhou, e perguntou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "Gm",
+       "col": 29
+      }
+     ],
+     "lyric": "Do meu sufoco, se eu fiquei louco"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "É que eu perdi o seu amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Num sonho louco"
+    }
+   ]
+  },
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Quantos sonhos, palavras em vão",
+    "Este meu coração já ouviu por aí",
+    "E eu feito um bobo caía",
+    "Inocente não via o começo do fim",
+    "",
+    "Já não sei se entrego ou não",
+    "Já nem sei se é ilusão",
+    "Dessa vez vou tentar ser feliz",
+    "Mais uma vez!",
+    "",
+    "Não posso ter medo de amar!",
+    "Meu corpo sobre o seu",
+    "Seu corpo sobre o meu",
+    "No sabor mais gostoso de um beijo",
+    "Explode o desejo!",
+    "Ah, eu quero te prender",
+    "Até o amanhecer",
+    "",
+    "Nunca mais te deixar ir embora",
+    "Não é só da boca pra fora!",
+    "",
+    "Nunca mais te deixar ir embora",
+    "Não é só da boca pra fora!"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "D7",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "A/C#",
+       "col": 29
+      }
+     ],
+     "lyric": "Quantos sonhos, palavras em vão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 14
+      },
+      {
+       "chord": "A7(4)",
+       "col": 31
+      },
+      {
+       "chord": "A7",
+       "col": 38
+      }
+     ],
+     "lyric": "Este meu coração já ouviu por aí"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "A/C#",
+       "col": 21
+      }
+     ],
+     "lyric": "E eu feito um bobo caía"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 30
+      },
+      {
+       "chord": "Bb°",
+       "col": 33
+      }
+     ],
+     "lyric": "Inocente não via o começo do fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 8
+      },
+      {
+       "chord": "Bm7M",
+       "col": 18
+      }
+     ],
+     "lyric": "Já não sei se entrego ou não",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 8
+      },
+      {
+       "chord": "Bm6",
+       "col": 16
+      }
+     ],
+     "lyric": "Já nem sei se é ilusão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "D/F#",
+       "col": 18
+      },
+      {
+       "chord": "G",
+       "col": 28
+      },
+      {
+       "chord": "E7M/G#",
+       "col": 31
+      }
+     ],
+     "lyric": "Dessa vez vou tentar ser feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Mais uma vez!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Não posso ter medo de amar!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 5
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Meu corpo sobre o seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "Seu corpo sobre o meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 6
+      },
+      {
+       "chord": "Em",
+       "col": 29
+      },
+      {
+       "chord": "D/F#",
+       "col": 34
+      }
+     ],
+     "lyric": "No sabor mais gostoso de um beijo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 13
+      }
+     ],
+     "lyric": "Explode o desejo!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 9
+      },
+      {
+       "chord": "Bm",
+       "col": 21
+      }
+     ],
+     "lyric": "Ah, eu quero te prender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Até o amanhecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 7
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      },
+      {
+       "chord": "D/F#",
+       "col": 31
+      }
+     ],
+     "lyric": "Nunca mais te deixar ir embora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 13
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Não é só da boca pra fora!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 9
+      },
+      {
+       "chord": "D7",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 7
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      },
+      {
+       "chord": "D/F#",
+       "col": 31
+      }
+     ],
+     "lyric": "Nunca mais te deixar ir embora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 13
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Não é só da boca pra fora!"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

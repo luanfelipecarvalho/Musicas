@@ -1,0 +1,621 @@
+{
+ "id": "deixa-eu",
+ "title": "Deixa Eu",
+ "artist": "Murilo Huff",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Deixa eu",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/murilo-huff/deixa-eu/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:48:32.600Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Agora pronto",
+    "Tudo que eu posto, pensa que é pra você, yeah",
+    "Cê não aceita o fato que a gente terminou sem eu sofrer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 2
+      }
+     ],
+     "lyric": "Agora pronto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "Dm",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 37
+      }
+     ],
+     "lyric": "Tudo que eu posto, pensa que é pra você, yeah"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "Dm",
+       "col": 28
+      },
+      {
+       "chord": "C",
+       "col": 40
+      },
+      {
+       "chord": "G",
+       "col": 52
+      }
+     ],
+     "lyric": "Cê não aceita o fato que a gente terminou sem eu sofrer"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Ô queridona",
+    "Te dói me ver seguindo a vida adiante",
+    "Desculpa, cê deixou de ser interessante",
+    "Por essa cê não esperava"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "Ô queridona"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 32
+      }
+     ],
+     "lyric": "Te dói me ver seguindo a vida adiante"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "Desculpa, cê deixou de ser interessante"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "Por essa cê não esperava"
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "Que a nossa terminada foi a terminada"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "Que a nossa terminada foi a terminada"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Deixa eu",
+    "Pra que que eu vou forçar um drama aqui se nem doeu?",
+    "Foi mal aí se minha superação te ofendeu",
+    "Cê me largou achando que eu ia cair no choro",
+    "Mas o choro errou de olho",
+    "",
+    "Deixa eu",
+    "Pra que que eu vou forçar um drama aqui se nem doeu?",
+    "Foi mal aí se minha superação te ofendeu",
+    "Cê me largou achando que eu ia cair no choro",
+    "Mas o choro errou de olho",
+    "Deixa eu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      }
+     ],
+     "lyric": "Deixa eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 48
+      }
+     ],
+     "lyric": "Pra que que eu vou forçar um drama aqui se nem doeu?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 36
+      }
+     ],
+     "lyric": "Foi mal aí se minha superação te ofendeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 41
+      }
+     ],
+     "lyric": "Cê me largou achando que eu ia cair no choro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Mas o choro errou de olho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": "Deixa eu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 49
+      }
+     ],
+     "lyric": "Pra que que eu vou forçar um drama aqui se nem doeu?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 36
+      }
+     ],
+     "lyric": "Foi mal aí se minha superação te ofendeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 39
+      }
+     ],
+     "lyric": "Cê me largou achando que eu ia cair no choro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Mas o choro errou de olho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      }
+     ],
+     "lyric": "Deixa eu"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "Fm",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Ô queridona",
+    "Te dói me ver seguindo a vida adiante",
+    "Desculpa, cê deixou de ser interessante",
+    "Por essa cê não esperava"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "Ô queridona"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 33
+      }
+     ],
+     "lyric": "Te dói me ver seguindo a vida adiante"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "Desculpa, cê deixou de ser interessante"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "Por essa cê não esperava"
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "Que a nossa terminada foi a terminada"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Que a nossa terminada foi a terminada"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Deixa eu",
+    "Pra que que eu vou forçar um drama aqui se nem doeu?",
+    "Foi mal aí se minha superação te ofendeu",
+    "Cê me largou achando que eu ia cair no choro",
+    "Mas o choro errou de olho",
+    "",
+    "Deixa eu",
+    "Pra que que eu vou forçar um drama aqui se nem doeu?",
+    "Foi mal aí se minha superação te ofendeu",
+    "Cê me largou achando que eu ia cair no choro",
+    "Mas o choro errou de olho",
+    "",
+    "Deixa eu",
+    "Pra que que eu vou forçar um drama aqui se nem doeu?",
+    "Foi mal aí se minha superação te ofendeu",
+    "Cê me largou achando que eu ia cair no choro",
+    "Mas o choro errou de olho",
+    "Deixa eu",
+    "",
+    "Cê me largou achando que eu ia cair no choro",
+    "Mas o choro errou de olho",
+    "",
+    "Deixa eu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      }
+     ],
+     "lyric": "Deixa eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 48
+      }
+     ],
+     "lyric": "Pra que que eu vou forçar um drama aqui se nem doeu?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 35
+      }
+     ],
+     "lyric": "Foi mal aí se minha superação te ofendeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 41
+      }
+     ],
+     "lyric": "Cê me largou achando que eu ia cair no choro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Mas o choro errou de olho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": "Deixa eu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 49
+      }
+     ],
+     "lyric": "Pra que que eu vou forçar um drama aqui se nem doeu?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 35
+      }
+     ],
+     "lyric": "Foi mal aí se minha superação te ofendeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 40
+      }
+     ],
+     "lyric": "Cê me largou achando que eu ia cair no choro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Mas o choro errou de olho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      }
+     ],
+     "lyric": "Deixa eu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 49
+      }
+     ],
+     "lyric": "Pra que que eu vou forçar um drama aqui se nem doeu?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 35
+      }
+     ],
+     "lyric": "Foi mal aí se minha superação te ofendeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 39
+      }
+     ],
+     "lyric": "Cê me largou achando que eu ia cair no choro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Mas o choro errou de olho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "Am",
+       "col": 12
+      }
+     ],
+     "lyric": "Deixa eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 39
+      }
+     ],
+     "lyric": "Cê me largou achando que eu ia cair no choro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Mas o choro errou de olho"
+    },
+    {
+     "chords": [],
+     "lyric": "Deixa eu",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

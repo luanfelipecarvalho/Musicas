@@ -1,0 +1,291 @@
+{
+ "id": "zuar-beber",
+ "title": "Zuar e Beber",
+ "artist": "Henrique & Diego",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Eu vou zuar e beber",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/henrique-diego/zuar-beber/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:49:21.535Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "Eu vou zuar e beber",
+    "Vou locar uma Van",
+    "E levar a mulherada lá pro meu AP",
+    "Que é pra gente beber",
+    "E depois paragadá, pa ra ra, pa ra ra",
+    "e depois paragadá, pa ra ra, pa ra ra... (2x)",
+    "",
+    "Hoje tem farra",
+    "Vou fazer o movimento",
+    "Lá no meu apartamento",
+    "Entrou, gostou , gamou, quer mais...",
+    "Já preparei, abasteci a geladeira",
+    "Tá lotada de cerveja",
+    "O muído vai ser bom demais...",
+    "O prédio vai balançar",
+    "Quando a galera dançar",
+    "",
+    "E a cachaça subir",
+    "Fazer zum, zum...",
+    "Não tem hora pra parar",
+    "O cheiro de amor no ar",
+    "Vai todo mundo pirar",
+    "E ficar nu...",
+    "",
+    "Eu vou zuar e beber ..."
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "Eu vou zuar e beber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "Vou locar uma Van"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "E levar a mulherada lá pro meu AP"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      }
+     ],
+     "lyric": " Que é pra gente beber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "Am",
+       "col": 35
+      }
+     ],
+     "lyric": "E depois paragadá, pa ra ra, pa ra ra"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "e depois paragadá, pa ra ra, pa ra ra... (2x)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      }
+     ],
+     "lyric": "Hoje tem farra",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 16
+      }
+     ],
+     "lyric": "Vou fazer o movimento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 17
+      }
+     ],
+     "lyric": "Lá no meu apartamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Entrou, gostou , gamou, quer mais..."
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 29
+      }
+     ],
+     "lyric": "Já preparei, abasteci a geladeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 16
+      }
+     ],
+     "lyric": "Tá lotada de cerveja"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "O muído vai ser bom demais..."
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      },
+      {
+       "chord": "Am",
+       "col": 13
+      }
+     ],
+     "lyric": "O prédio vai balançar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 12
+      },
+      {
+       "chord": "Am",
+       "col": 16
+      }
+     ],
+     "lyric": "Quando a galera dançar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": "E a cachaça subir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Fazer zum, zum..."
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 11
+      }
+     ],
+     "lyric": "Não tem hora pra parar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 12
+      },
+      {
+       "chord": "Am",
+       "col": 16
+      }
+     ],
+     "lyric": "O cheiro de amor no ar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      },
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "Vai todo mundo pirar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "E ficar nu..."
+    },
+    {
+     "chords": [],
+     "lyric": "Eu vou zuar e beber ...",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

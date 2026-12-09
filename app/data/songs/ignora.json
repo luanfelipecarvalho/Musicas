@@ -1,0 +1,640 @@
+{
+ "id": "ignora",
+ "title": "Ignora",
+ "artist": "Felipe & Rodrigo",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Parece até que não era você",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/felipe-e-rodrigo/ignora/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:49:44.075Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "Eu virei ex",
+    "Mas não virei um estranho",
+    "Então, liguei",
+    "Porque tá feio",
+    "O jeito que cê tá me tratando",
+    "",
+    "Parece até que não era você",
+    "Esses dias pra trás",
+    "Tomando banho de porta aberta",
+    "",
+    "Roubando a coberta",
+    "Me acordando porque eu ronco demais",
+    "",
+    "Capaz que não era você",
+    "E eu tô viajando",
+    "Isso é coisa de casal",
+    "E não de estranho",
+    "",
+    "Então, ignora",
+    "O fato de que eu te conheço",
+    "De frente, do avesso, de lado e de costas",
+    "Sei o que te deixa P da vida",
+    "E o que melhora o seu humor na hora",
+    "Mas já que eu sou estranho",
+    "Se ver esse estranho beijando",
+    "Não chora",
+    "Só ignora",
+    "O fato de que eu te conheço",
+    "De frente, do avesso, de lado e de costas",
+    "Sei o que te deixa P da vida",
+    "E o que melhora o seu humor na hora",
+    "Mas já que eu sou estranho",
+    "Se ver esse estranho beijando",
+    "Não chora",
+    "Só ignora",
+    "",
+    "Parece até que não era você",
+    "Esses dias pra trás",
+    "Tomando banho de porta aberta",
+    "",
+    "Roubando a coberta",
+    "Me acordando porque eu ronco demais",
+    "",
+    "Capaz que não era você",
+    "E eu tô viajando",
+    "Isso é coisa de casal",
+    "E não de estranho",
+    "",
+    "Então, ignora",
+    "O fato de que eu te conheço",
+    "De frente, do avesso, de lado e de costas",
+    "Sei o que te deixa P da vida",
+    "E o que melhora o seu humor na hora",
+    "Mas já que eu sou estranho",
+    "Se ver esse estranho beijando",
+    "Não chora",
+    "Só ignora",
+    "O fato de que eu te conheço",
+    "De frente, do avesso, de lado e de costas",
+    "Sei o que te deixa P da vida",
+    "E o que melhora o seu humor na hora",
+    "Mas já que eu sou estranho",
+    "Se ver esse estranho beijando",
+    "Não chora",
+    "Só ignora"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 9
+      }
+     ],
+     "lyric": "Eu virei ex"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 21
+      },
+      {
+       "chord": "Am",
+       "col": 26
+      }
+     ],
+     "lyric": "Mas não virei um estranho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": "Então, liguei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": "Porque tá feio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Dm",
+       "col": 25
+      }
+     ],
+     "lyric": "O jeito que cê tá me tratando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 7
+      }
+     ],
+     "lyric": "Parece até que não era você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 16
+      }
+     ],
+     "lyric": "Esses dias pra trás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 18
+      }
+     ],
+     "lyric": "Tomando banho de porta aberta"
+    },
+    {
+     "chords": [],
+     "lyric": "Roubando a coberta",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Me acordando porque eu ronco demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 3
+      }
+     ],
+     "lyric": "Capaz que não era você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "E eu tô viajando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Isso é coisa de casal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": "E não de estranho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      }
+     ],
+     "lyric": "Então, ignora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "O fato de que eu te conheço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "De frente, do avesso, de lado e de costas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Sei o que te deixa P da vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 31
+      }
+     ],
+     "lyric": "E o que melhora o seu humor na hora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "Mas já que eu sou estranho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": "Se ver esse estranho beijando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Não chora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 7
+      }
+     ],
+     "lyric": "Só ignora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 20
+      }
+     ],
+     "lyric": "O fato de que eu te conheço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "De frente, do avesso, de lado e de costas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Sei o que te deixa P da vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 31
+      }
+     ],
+     "lyric": "E o que melhora o seu humor na hora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "Mas já que eu sou estranho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": "Se ver esse estranho beijando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Não chora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 7
+      }
+     ],
+     "lyric": "Só ignora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "Dm",
+       "col": 9
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 6
+      }
+     ],
+     "lyric": "Parece até que não era você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 16
+      }
+     ],
+     "lyric": "Esses dias pra trás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 18
+      }
+     ],
+     "lyric": "Tomando banho de porta aberta"
+    },
+    {
+     "chords": [],
+     "lyric": "Roubando a coberta",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Me acordando porque eu ronco demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 3
+      }
+     ],
+     "lyric": "Capaz que não era você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "E eu tô viajando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Isso é coisa de casal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": "E não de estranho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      }
+     ],
+     "lyric": "Então, ignora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "O fato de que eu te conheço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "De frente, do avesso, de lado e de costas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Sei o que te deixa P da vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 31
+      }
+     ],
+     "lyric": "E o que melhora o seu humor na hora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "Mas já que eu sou estranho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": "Se ver esse estranho beijando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Não chora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 7
+      }
+     ],
+     "lyric": "Só ignora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 20
+      }
+     ],
+     "lyric": "O fato de que eu te conheço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "De frente, do avesso, de lado e de costas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Sei o que te deixa P da vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 31
+      }
+     ],
+     "lyric": "E o que melhora o seu humor na hora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "Mas já que eu sou estranho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": "Se ver esse estranho beijando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Não chora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 7
+      }
+     ],
+     "lyric": "Só ignora"
+    }
+   ]
+  }
+ ]
+}

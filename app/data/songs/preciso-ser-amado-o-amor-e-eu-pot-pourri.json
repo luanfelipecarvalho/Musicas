@@ -1,0 +1,840 @@
+{
+ "id": "preciso-ser-amado-o-amor-e-eu-pot-pourri",
+ "title": "Preciso Ser Amado / O Amor e Eu (Pot-Pourri)",
+ "artist": "Murilo Huff",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "F#m",
+ "chorusFirstLine": "Amor e eu , sempre andamos de mãos dadas",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/murilo-huff/preciso-ser-amado-o-amor-e-eu-pot-pourri/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:48:37.773Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "Não preciso de amor",
+    "Eu preciso é ser amado",
+    "O que eu quero é ter alguém",
+    "Que me queira amar também",
+    "E fique do meu lado",
+    "O que eu quero é muito mais",
+    "Do que andar pelas calçadas",
+    "A procura de um olhar",
+    "De um corpo pra sonhar",
+    "Uma nova namorada",
+    "",
+    "Quero além dos horizontes",
+    "Mais que uma madrugada",
+    "Sol que nasce atrás dos montes",
+    "Não clareia a minha estrada",
+    "Eu não faço amor por fazer",
+    "Tem que ser muito mais que prazer",
+    "Tem que ser todo dia",
+    "A grande magia de amar é viver",
+    "Eu não faço amor por fazer",
+    "Tem que ser muito mais que prazer",
+    "Tem que ser todo dia",
+    "",
+    "Sem cama vazia no amanhece",
+    "O amor e eu , somos mesmo parecidos",
+    "Somos velhos conhecidos , feito vinho e o",
+    "Pão",
+    "Feito o trigo e a cevada , feito a dor e a",
+    "Paixão",
+    "O amor e eu(o amor e eu) , somos mesmo",
+    "Parecidos",
+    "Somos velho conhecidos , feito o leite e o",
+    "Café",
+    "Feito o sol e o verão , feito a praia e a",
+    "Maré",
+    "",
+    "Amor e eu , sempre andamos de mãos dadas",
+    "Por atalhos,por estradas , procurando por",
+    "Você",
+    "O amor e eu , estamos loucos de saudade",
+    "Dessa tal felicidade , que só chega com",
+    "Você",
+    "",
+    "O amor e eu , somos mesmo parecidos",
+    "Somos velhos conhecidos , feito a fêmea e",
+    "O cio",
+    "Feito a lava e o vulcão , feito o peixe e",
+    "O rio",
+    "",
+    "O amor e eu , somos mesmo parecidos",
+    "Somos velhos conhecidos , feito o sangue e",
+    "O coração",
+    "Feito o sorriso e os dentes , feito a maçã",
+    "E a sedução",
+    "",
+    "Amor e eu , sempre andamos de mãos dadas",
+    "Por atalhos,por estradas , procurando por",
+    "Você",
+    "O amor e eu , estamos loucos de saudade",
+    "Dessa tal felicidade , que só chega com",
+    "Você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 16
+      }
+     ],
+     "lyric": "Não preciso de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 19
+      },
+      {
+       "chord": "C/E",
+       "col": 23
+      }
+     ],
+     "lyric": "Eu preciso é ser amado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      }
+     ],
+     "lyric": "O que eu quero é ter alguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 23
+      }
+     ],
+     "lyric": "Que me queira amar também"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "E fique do meu lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 23
+      }
+     ],
+     "lyric": "O que eu quero é muito mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "C/E",
+       "col": 28
+      }
+     ],
+     "lyric": "Do que andar pelas calçadas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      }
+     ],
+     "lyric": "A procura de um olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 18
+      }
+     ],
+     "lyric": "De um corpo pra sonhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "Uma nova namorada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      },
+      {
+       "chord": "A7M",
+       "col": 19
+      },
+      {
+       "chord": "F#m7",
+       "col": 25
+      }
+     ],
+     "lyric": "Quero além dos horizontes",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 9
+      },
+      {
+       "chord": "A7M",
+       "col": 18
+      }
+     ],
+     "lyric": "Mais que uma madrugada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#m7",
+       "col": 0
+      },
+      {
+       "chord": "G#7",
+       "col": 8
+      },
+      {
+       "chord": "C#",
+       "col": 24
+      }
+     ],
+     "lyric": "Sol que nasce atrás dos montes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#m7",
+       "col": 0
+      },
+      {
+       "chord": "G#7",
+       "col": 8
+      },
+      {
+       "chord": "C#",
+       "col": 23
+      },
+      {
+       "chord": "Em",
+       "col": 28
+      },
+      {
+       "chord": "A7",
+       "col": 32
+      }
+     ],
+     "lyric": "Não clareia a minha estrada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 13
+      },
+      {
+       "chord": "F#7",
+       "col": 23
+      }
+     ],
+     "lyric": "Eu não faço amor por fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 19
+      }
+     ],
+     "lyric": "Tem que ser muito mais que prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Tem que ser todo dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 3
+      },
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "A grande magia de amar é viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 13
+      },
+      {
+       "chord": "F#7",
+       "col": 23
+      }
+     ],
+     "lyric": "Eu não faço amor por fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 18
+      }
+     ],
+     "lyric": "Tem que ser muito mais que prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Tem que ser todo dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 4
+      },
+      {
+       "chord": "E7",
+       "col": 11
+      },
+      {
+       "chord": "A7",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Sem cama vazia no amanhece",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 30
+      }
+     ],
+     "lyric": " O amor e eu , somos mesmo parecidos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 18
+      },
+      {
+       "chord": "D/E",
+       "col": 35
+      }
+     ],
+     "lyric": " Somos velhos conhecidos , feito vinho e o"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      }
+     ],
+     "lyric": "Pão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 10
+      },
+      {
+       "chord": "D/F#",
+       "col": 21
+      },
+      {
+       "chord": "D/E",
+       "col": 36
+      }
+     ],
+     "lyric": " Feito o trigo e a cevada , feito a dor e a"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": " Paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": " O amor e eu(o amor e eu) , somos mesmo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 4
+      }
+     ],
+     "lyric": "Parecidos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 18
+      },
+      {
+       "chord": "D/E",
+       "col": 37
+      }
+     ],
+     "lyric": " Somos velho conhecidos , feito o leite e o"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 6
+      }
+     ],
+     "lyric": " Café"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "E/G#",
+       "col": 33
+      }
+     ],
+     "lyric": " Feito o sol e o verão , feito a praia e a"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      }
+     ],
+     "lyric": "Maré"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 28
+      }
+     ],
+     "lyric": " Amor e eu , sempre andamos de mãos dadas",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 20
+      },
+      {
+       "chord": "D/E",
+       "col": 33
+      }
+     ],
+     "lyric": " Por atalhos,por estradas , procurando por"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      }
+     ],
+     "lyric": "Você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 38
+      }
+     ],
+     "lyric": " O amor e eu , estamos loucos de saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "D/E",
+       "col": 31
+      }
+     ],
+     "lyric": " Dessa tal felicidade , que só chega com"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      },
+      {
+       "chord": "D/F#",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": "Você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 30
+      }
+     ],
+     "lyric": " O amor e eu , somos mesmo parecidos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 19
+      }
+     ],
+     "lyric": " Somos velhos conhecidos , feito a fêmea e"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      }
+     ],
+     "lyric": "O cio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 22
+      },
+      {
+       "chord": "D/E",
+       "col": 36
+      }
+     ],
+     "lyric": " Feito a lava e o vulcão , feito o peixe e"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      },
+      {
+       "chord": "D/E",
+       "col": 6
+      }
+     ],
+     "lyric": "O rio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "D/F#",
+       "col": 30
+      }
+     ],
+     "lyric": " O amor e eu , somos mesmo parecidos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 19
+      },
+      {
+       "chord": "D/E",
+       "col": 37
+      }
+     ],
+     "lyric": " Somos velhos conhecidos , feito o sangue e"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": " O coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 22
+      },
+      {
+       "chord": "E/G#",
+       "col": 37
+      }
+     ],
+     "lyric": " Feito o sorriso e os dentes , feito a maçã"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": " E a sedução"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 28
+      }
+     ],
+     "lyric": " Amor e eu , sempre andamos de mãos dadas",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 20
+      },
+      {
+       "chord": "D/E",
+       "col": 33
+      }
+     ],
+     "lyric": " Por atalhos,por estradas , procurando por"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      }
+     ],
+     "lyric": "Você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 38
+      }
+     ],
+     "lyric": " O amor e eu , estamos loucos de saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "D/E",
+       "col": 31
+      }
+     ],
+     "lyric": " Dessa tal felicidade , que só chega com"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      },
+      {
+       "chord": "D/F#",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": "Você"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,568 @@
+{
+ "id": "flor-e-o-beija-flor",
+ "title": "Flor e o Beija-flor (part. Marília Mendonça)",
+ "artist": "Henrique & Juliano",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Ai que saudade de um beija-flor",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/henrique-e-juliano/flor-e-o-beija-flor/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:48:42.102Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Dm",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Essa é uma velha história",
+    "De uma flor e um beija-flor",
+    "Que conheceram o  amor",
+    "Numa noite fria de outono"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Essa é uma velha história"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "De uma flor e um beija-flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Que conheceram o  amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "Numa noite fria de outono"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E as folhas caídas no chão",
+    "Da estação que não tem cor",
+    "E a flor conhece o beija-flor",
+    "E ele lhe apresenta o amor",
+    "",
+    "E diz que o frio é uma fase ruim",
+    "Que ela era a flor mais linda do jardim",
+    "E a única que suportou",
+    "Merece conhecer o amor e todo seu calor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 24
+      }
+     ],
+     "lyric": "E as folhas caídas no chão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 24
+      }
+     ],
+     "lyric": "Da estação que não tem cor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 27
+      }
+     ],
+     "lyric": "E a flor conhece o beija-flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "E ele lhe apresenta o amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 24
+      }
+     ],
+     "lyric": "E diz que o frio é uma fase ruim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 31
+      }
+     ],
+     "lyric": "Que ela era a flor mais linda do jardim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 20
+      }
+     ],
+     "lyric": "E a única que suportou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Merece conhecer o amor e todo seu calor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Ai que saudade de um beija-flor",
+    "Que me beijou depois voou",
+    "Pra longe demais",
+    "Pra longe de nós",
+    "",
+    "Saudade de um beija-flor",
+    "Lembranças de um antigo amor",
+    "O dia amanheceu tão lindo",
+    "Eu durmo e acordo sorrindo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Ai que saudade de um beija-flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 23
+      }
+     ],
+     "lyric": "Que me beijou depois voou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "Pra longe demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Pra longe de nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Saudade de um beija-flor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 26
+      }
+     ],
+     "lyric": "Lembranças de um antigo amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "O dia amanheceu tão lindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 22
+      },
+      {
+       "chord": "G",
+       "col": 27
+      },
+      {
+       "chord": "Dm",
+       "col": 30
+      },
+      {
+       "chord": "F",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu durmo e acordo sorrindo"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Essa é uma velha história",
+    "De uma flor e um beija-flor",
+    "Que conheceram o  amor",
+    "Numa noite fria de outono"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Essa é uma velha história"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "De uma flor e um beija-flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Que conheceram o  amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "Numa noite fria de outono"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E as folhas caídas no chão",
+    "Da estação que não tem cor",
+    "E a flor conhece o beija-flor",
+    "E ele lhe apresenta o amor",
+    "",
+    "E diz que o frio é uma fase ruim",
+    "Que ela era a flor mais linda do jardim",
+    "E a única que suportou",
+    "Merece conhecer o amor e todo seu calor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 24
+      }
+     ],
+     "lyric": "E as folhas caídas no chão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 24
+      }
+     ],
+     "lyric": "Da estação que não tem cor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 27
+      }
+     ],
+     "lyric": "E a flor conhece o beija-flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "E ele lhe apresenta o amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 24
+      }
+     ],
+     "lyric": "E diz que o frio é uma fase ruim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 31
+      }
+     ],
+     "lyric": "Que ela era a flor mais linda do jardim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 20
+      }
+     ],
+     "lyric": "E a única que suportou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Merece conhecer o amor e todo seu calor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Ai que saudade de um beija-flor",
+    "Que me beijou depois voou",
+    "Pra longe demais",
+    "Pra longe de nós",
+    "",
+    "Saudade de um beija-flor",
+    "Lembranças de um antigo amor",
+    "O dia amanheceu tão lindo",
+    "Eu durmo e acordo sorrindo",
+    "O dia amanheceu tão lindo",
+    "Eu durmo e acordo sorrindo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Ai que saudade de um beija-flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 23
+      }
+     ],
+     "lyric": "Que me beijou depois voou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "Pra longe demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Pra longe de nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Saudade de um beija-flor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 26
+      }
+     ],
+     "lyric": "Lembranças de um antigo amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "O dia amanheceu tão lindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 22
+      },
+      {
+       "chord": "G",
+       "col": 27
+      },
+      {
+       "chord": "Dm",
+       "col": 30
+      }
+     ],
+     "lyric": "Eu durmo e acordo sorrindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "O dia amanheceu tão lindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": "Eu durmo e acordo sorrindo"
+    }
+   ]
+  }
+ ]
+}

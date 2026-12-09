@@ -1,0 +1,447 @@
+{
+ "id": "cezar-e-paulinho-duas-vezes-voce",
+ "title": "Duas Vezes Você",
+ "artist": "Cezar & Paulinho",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Todos meus sonhos são teus",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/cesar-e-paulinho/duas-vezes-voce/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:47:24.656Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Se a saudade não doesse assim",
+    "Nem tão grande fosse a solidão",
+    "Se eu soubesse gostar só de mim",
+    "Te expulsava do meu coração",
+    "",
+    "Se eu pudesse não ser como sou",
+    "E aprendesse como te odiar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 30
+      }
+     ],
+     "lyric": "Se a saudade não doesse assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Nem tão grande fosse a solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Se eu soubesse gostar só de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Te expulsava do meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 22
+      }
+     ],
+     "lyric": "Se eu pudesse não ser como sou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 28
+      }
+     ],
+     "lyric": "E aprendesse como te odiar"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Mas só sei sentir amor",
+    "Você sabe que ganhou",
+    "Mas não vou me entregar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Mas só sei sentir amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Você sabe que ganhou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Mas não vou me entregar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Todos meus sonhos são teus",
+    "Pois comigo você sempre está",
+    "Mesmo quando eu penso em Deus",
+    "Eu só sei te lembrar, te lembrar",
+    "",
+    "Se fosse preciso escolher",
+    "Em te amar ou poder te esquecer",
+    "Sei que o meu coração pediria",
+    "Duas vezes você",
+    "",
+    "Se eu pudesse não ser como sou",
+    "E aprendesse como te odiar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "Todos meus sonhos são teus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      }
+     ],
+     "lyric": "Pois comigo você sempre está"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Mesmo quando eu penso em Deus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Eu só sei te lembrar, te lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      }
+     ],
+     "lyric": "Se fosse preciso escolher",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      }
+     ],
+     "lyric": "Em te amar ou poder te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Sei que o meu coração pediria"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Duas vezes você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 22
+      }
+     ],
+     "lyric": "Se eu pudesse não ser como sou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "E aprendesse como te odiar"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Mas só sei sentir amor",
+    "Você sabe que ganhou",
+    "Mas não vou me entregar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Mas só sei sentir amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Você sabe que ganhou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Mas não vou me entregar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Todos meus sonhos são teus",
+    "Pois comigo você sempre está",
+    "Mesmo quando eu penso em Deus",
+    "Eu só sei te lembrar, te lembrar",
+    "",
+    "Se fosse preciso escolher",
+    "Em te amar ou poder te esquecer",
+    "Sei que o meu coração pediria",
+    "Duas vezes você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "Todos meus sonhos são teus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 6
+      }
+     ],
+     "lyric": "Pois comigo você sempre está"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Mesmo quando eu penso em Deus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "Eu só sei te lembrar, te lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      }
+     ],
+     "lyric": "Se fosse preciso escolher",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      }
+     ],
+     "lyric": "Em te amar ou poder te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Sei que o meu coração pediria"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Duas vezes você"
+    }
+   ]
+  }
+ ]
+}

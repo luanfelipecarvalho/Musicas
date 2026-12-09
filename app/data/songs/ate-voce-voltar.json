@@ -1,0 +1,686 @@
+{
+ "id": "ate-voce-voltar",
+ "title": "Até Você Voltar",
+ "artist": "Henrique & Juliano",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "De copo sempre cheio, coração vazio",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/henrique-e-juliano/ate-voce-voltar/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:48:51.211Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Aqui sentado nessa mesa",
+    "Só o copo de cerveja é minha companhia",
+    "E essa casa está tão cheia",
+    "E parece vazia sem você comigo",
+    "",
+    "E hoje está fazendo um ano",
+    "Aqui no meu calendário",
+    "",
+    "Ainda está marcando",
+    "O dia e o mês,     foi a primeira vez",
+    "",
+    "E o que me prometeu",
+    "Será que se esqueceu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      }
+     ],
+     "lyric": "Aqui sentado nessa mesa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9/F#",
+       "col": 17
+      }
+     ],
+     "lyric": "Só o copo de cerveja é minha companhia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 23
+      }
+     ],
+     "lyric": "E essa casa está tão cheia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 27
+      }
+     ],
+     "lyric": "E parece vazia sem você comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      }
+     ],
+     "lyric": "E hoje está fazendo um ano",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9/F#",
+       "col": 18
+      }
+     ],
+     "lyric": "Aqui no meu calendário"
+    },
+    {
+     "chords": [],
+     "lyric": "Ainda está marcando",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 15
+      }
+     ],
+     "lyric": "O dia e o mês,     foi a primeira vez"
+    },
+    {
+     "chords": [],
+     "lyric": "E o que me prometeu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      }
+     ],
+     "lyric": "   Será que se esqueceu"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "De todos nossos planos",
+    "",
+    "Nossos filhos, nosso apartamento",
+    "Da nossa lua de mel",
+    "",
+    "Do nosso casamento",
+    "Como pude acreditar",
+    "Nesse seu juramento",
+    "E agora estou sozinho outra vez"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      }
+     ],
+     "lyric": "De todos nossos planos"
+    },
+    {
+     "chords": [],
+     "lyric": "Nossos filhos, nosso apartamento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      }
+     ],
+     "lyric": "   Da nossa lua de mel"
+    },
+    {
+     "chords": [],
+     "lyric": "Do nosso casamento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": "   Como pude acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 15
+      }
+     ],
+     "lyric": "Nesse seu juramento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 17
+      }
+     ],
+     "lyric": "E agora estou sozinho outra vez"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "De copo sempre cheio, coração vazio",
+    "Tô me tornando um cara",
+    "Solitário e frio",
+    "Vai ser difícil eu me apaixonar de novo",
+    "E a culpa é sua",
+    "",
+    "Antes embriagado do que iludido",
+    "",
+    "Acreditar no amor",
+    "Já não faz mais sentido",
+    "Eu vou continuar nessa vida bandida",
+    "Até você voltar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  De copo sempre cheio, coração vazio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Tô me tornando um cara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 17
+      }
+     ],
+     "lyric": "Solitário e frio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 36
+      }
+     ],
+     "lyric": "Vai ser difícil eu me apaixonar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "E a culpa é sua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "  Antes embriagado do que iludido",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Acreditar no amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 20
+      }
+     ],
+     "lyric": "Já não faz mais sentido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu vou continuar nessa vida bandida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Até você voltar"
+    }
+   ]
+  },
+  {
+   "name": "Solo Principal",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "C9",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-refrão",
+   "lyricsLines": [
+    "De todos nossos planos",
+    "",
+    "Nossos filhos, nosso apartamento",
+    "Da nossa lua de mel",
+    "",
+    "Do nosso casamento",
+    "Como pude acreditar",
+    "Nesse seu juramento",
+    "E agora estou sozinho outra vez"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      }
+     ],
+     "lyric": "De todos nossos planos"
+    },
+    {
+     "chords": [],
+     "lyric": "Nossos filhos, nosso apartamento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      }
+     ],
+     "lyric": "   Da nossa lua de mel"
+    },
+    {
+     "chords": [],
+     "lyric": "Do nosso casamento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": "   Como pude acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 15
+      }
+     ],
+     "lyric": "Nesse seu juramento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "E agora estou sozinho outra vez"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "De copo sempre cheio, coração vazio",
+    "Tô me tornando um cara",
+    "Solitário e frio",
+    "Vai ser difícil eu me apaixonar de novo",
+    "E a culpa é sua",
+    "",
+    "Antes embriagado do que iludido",
+    "",
+    "Acreditar no amor",
+    "Já não faz mais sentido",
+    "Eu vou continuar nessa vida bandida",
+    "Até você voltar",
+    "",
+    "De copo sempre cheio, coração vazio",
+    "Tô me tornando um cara",
+    "Solitário e frio",
+    "Vai ser difícil eu me apaixonar de novo",
+    "E a culpa é sua",
+    "",
+    "Antes embriagado do que iludido",
+    "",
+    "Acreditar no amor",
+    "Já não faz mais sentido",
+    "Eu vou continuar nessa vida bandida",
+    "Até você voltar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  De copo sempre cheio, coração vazio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Tô me tornando um cara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 17
+      }
+     ],
+     "lyric": "Solitário e frio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 36
+      }
+     ],
+     "lyric": "Vai ser difícil eu me apaixonar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "E a culpa é sua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "  Antes embriagado do que iludido",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Acreditar no amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 20
+      }
+     ],
+     "lyric": "Já não faz mais sentido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu vou continuar nessa vida bandida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Até você voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  De copo sempre cheio, coração vazio",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Tô me tornando um cara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 17
+      }
+     ],
+     "lyric": "Solitário e frio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 36
+      }
+     ],
+     "lyric": "Vai ser difícil eu me apaixonar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "E a culpa é sua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "  Antes embriagado do que iludido",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Acreditar no amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 20
+      }
+     ],
+     "lyric": "Já não faz mais sentido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu vou continuar nessa vida bandida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Até você voltar"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [
+    "Até você voltar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "C9",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Até você voltar",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

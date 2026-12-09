@@ -1,0 +1,607 @@
+{
+ "id": "dois-enganados-part-marilia-mendonca",
+ "title": "Dois Enganados (part. Marília Mendonça)",
+ "artist": "Murilo Huff",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "E na hora da cama",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/murilo-huff/dois-enganados-part-marilia-mendonca/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:48:08.367Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Tô ficando com alguém",
+    "Que terminou faz pouco tempo",
+    "",
+    "E ainda guarda sentimento",
+    "",
+    "Olha eu aqui também",
+    "Ainda to me remoendo",
+    "Por causa do meu antigo relacionamento"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      }
+     ],
+     "lyric": "Tô ficando com alguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": "Que terminou faz pouco tempo"
+    },
+    {
+     "chords": [],
+     "lyric": "E ainda guarda sentimento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "Olha eu aqui também",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      }
+     ],
+     "lyric": "Ainda to me remoendo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "Dm",
+       "col": 34
+      },
+      {
+       "chord": "G",
+       "col": 39
+      }
+     ],
+     "lyric": "Por causa do meu antigo relacionamento"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Dois enganados",
+    "",
+    "Dando uma chance pro amor",
+    "Eu quero voltar no passado",
+    "Ela sonha em ter de volta o que passou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 1
+      }
+     ],
+     "lyric": "Dois enganados"
+    },
+    {
+     "chords": [],
+     "lyric": "Dando uma chance pro amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": "Eu quero voltar no passado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "Dm",
+       "col": 36
+      },
+      {
+       "chord": "G",
+       "col": 40
+      }
+     ],
+     "lyric": "Ela sonha em ter de volta o que passou"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E na hora da cama",
+    "O corpo não aceita",
+    "A pele não esquenta",
+    "",
+    "Nem beijar a gente beija",
+    "",
+    "Respiro, fecho os olhos",
+    "E já que eu não esqueço",
+    "Lembro de quem eu amo",
+    "",
+    "E só assim eu compareço",
+    "",
+    "Uôô, uôô",
+    "E quem tá comigo, tá fazendo o mesmo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "E na hora da cama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "O corpo não aceita"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "A pele não esquenta"
+    },
+    {
+     "chords": [],
+     "lyric": "Nem beijar a gente beija",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 18
+      }
+     ],
+     "lyric": "Respiro, fecho os olhos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "E já que eu não esqueço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "Lembro de quem eu amo"
+    },
+    {
+     "chords": [],
+     "lyric": "E só assim eu compareço",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "Uôô, uôô",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 35
+      }
+     ],
+     "lyric": "E quem tá comigo, tá fazendo o mesmo"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 0
+      },
+      {
+       "chord": "G#",
+       "col": 4
+      },
+      {
+       "chord": "A#m",
+       "col": 8
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 0
+      },
+      {
+       "chord": "G#",
+       "col": 4
+      },
+      {
+       "chord": "A#m",
+       "col": 8
+      },
+      {
+       "chord": "G#",
+       "col": 13
+      },
+      {
+       "chord": "F#",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Dois enganados",
+    "",
+    "Dando uma chance pro amor",
+    "Eu quero voltar no passado",
+    "Ela sonha em ter de volta o que passou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D#m",
+       "col": 1
+      }
+     ],
+     "lyric": "Dois enganados"
+    },
+    {
+     "chords": [],
+     "lyric": "Dando uma chance pro amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 5
+      }
+     ],
+     "lyric": "Eu quero voltar no passado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 14
+      },
+      {
+       "chord": "D#m",
+       "col": 36
+      },
+      {
+       "chord": "G#",
+       "col": 41
+      }
+     ],
+     "lyric": "Ela sonha em ter de volta o que passou"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E na hora da cama",
+    "O corpo não aceita",
+    "A pele não esquenta",
+    "",
+    "Nem beijar a gente beija",
+    "",
+    "Respiro, fecho os olhos",
+    "E já que eu não esqueço",
+    "Lembro de quem eu amo",
+    "",
+    "E só assim eu compareço",
+    "",
+    "E na hora da cama",
+    "O corpo não aceita",
+    "A pele não esquenta",
+    "",
+    "Nem beijar a gente beija",
+    "",
+    "Respiro, fecho os olhos",
+    "E já que eu não esqueço",
+    "Lembro de quem eu amo",
+    "",
+    "E só assim eu compareço",
+    "",
+    "Uôô, uôô",
+    "E quem tá comigo, tá fazendo o mesmo",
+    "Uôô, uôô",
+    "E quem tá comigo, tá fazendo o mesmo",
+    "",
+    "Dois enganados"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 14
+      }
+     ],
+     "lyric": "E na hora da cama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 14
+      }
+     ],
+     "lyric": "O corpo não aceita"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A#m",
+       "col": 15
+      }
+     ],
+     "lyric": "A pele não esquenta"
+    },
+    {
+     "chords": [],
+     "lyric": "Nem beijar a gente beija",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 18
+      }
+     ],
+     "lyric": "Respiro, fecho os olhos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 20
+      }
+     ],
+     "lyric": "E já que eu não esqueço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A#m",
+       "col": 18
+      }
+     ],
+     "lyric": "Lembro de quem eu amo"
+    },
+    {
+     "chords": [],
+     "lyric": "E só assim eu compareço",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 14
+      }
+     ],
+     "lyric": "E na hora da cama",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 14
+      }
+     ],
+     "lyric": "O corpo não aceita"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A#m",
+       "col": 15
+      }
+     ],
+     "lyric": "A pele não esquenta"
+    },
+    {
+     "chords": [],
+     "lyric": "Nem beijar a gente beija",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 18
+      }
+     ],
+     "lyric": "Respiro, fecho os olhos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 20
+      }
+     ],
+     "lyric": "E já que eu não esqueço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A#m",
+       "col": 18
+      }
+     ],
+     "lyric": "Lembro de quem eu amo"
+    },
+    {
+     "chords": [],
+     "lyric": "E só assim eu compareço",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 2
+      },
+      {
+       "chord": "G#",
+       "col": 7
+      }
+     ],
+     "lyric": "Uôô, uôô",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A#m",
+       "col": 35
+      }
+     ],
+     "lyric": "E quem tá comigo, tá fazendo o mesmo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 2
+      },
+      {
+       "chord": "G#",
+       "col": 7
+      }
+     ],
+     "lyric": "Uôô, uôô"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 35
+      },
+      {
+       "chord": "F#9",
+       "col": 39
+      }
+     ],
+     "lyric": "E quem tá comigo, tá fazendo o mesmo"
+    },
+    {
+     "chords": [],
+     "lyric": "Dois enganados",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

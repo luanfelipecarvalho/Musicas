@@ -1,0 +1,541 @@
+{
+ "id": "ce-que-sabe",
+ "title": "Cê Que Sabe",
+ "artist": "Cristiano Araújo",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Ôuô, cê que sabe, amor",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/cristiano-araujo/ce-que-sabe/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:51:01.542Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "O que temos pra hoje é saudade",
+    "Mas qual de nós vai procurar",
+    "Um pretexto, um motivo pra voltar",
+    "",
+    "Foi ontem mas eu já sinto vontade",
+    "Das bocas juntas e o calor",
+    "Do nosso lugarzinho de amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 29
+      }
+     ],
+     "lyric": "  O que temos pra hoje é saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      }
+     ],
+     "lyric": "   Mas qual de nós vai procurar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#5",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 23
+      }
+     ],
+     "lyric": "    Um pretexto, um motivo pra voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 32
+      }
+     ],
+     "lyric": "  Foi ontem mas eu já sinto vontade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      }
+     ],
+     "lyric": "   Das bocas juntas e o calor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#5",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "    Do nosso lugarzinho de amor"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Já é tarde, tá frio",
+    "É noite, eu sozinho",
+    "Minhas mãos tão comichando pra ligar",
+    "Final 1504 pra falar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Já é tarde, tá frio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  É noite, eu sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      }
+     ],
+     "lyric": "   Minhas mãos tão comichando pra ligar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#5",
+       "col": 0
+      }
+     ],
+     "lyric": "    Final 1504 pra falar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Ôuô, cê que sabe, amor",
+    "Se a gente fica junto ou dá um tempo",
+    "Mesmo assim eu te espero, te espero",
+    "",
+    "Ôuô, cê que sabe, amor",
+    "Nossa relação tem tudo pra dar certo",
+    "Nós já estamos tão perto, tão perto",
+    "Coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "  Ôuô, cê que sabe, amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Se a gente fica junto ou dá um tempo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Mesmo assim eu te espero, te espero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "  Ôuô, cê que sabe, amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Nossa relação tem tudo pra dar certo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Nós já estamos tão perto, tão perto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Coração"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Já é tarde, tá frio",
+    "É noite, eu sozinho",
+    "Minhas mãos tão comichando pra ligar",
+    "Final 1504 pra falar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Já é tarde, tá frio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  É noite, eu sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      }
+     ],
+     "lyric": "   Minhas mãos tão comichando pra ligar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#5",
+       "col": 0
+      }
+     ],
+     "lyric": "    Final 1504 pra falar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Ôuô, cê que sabe, amor",
+    "Se a gente fica junto ou dá um tempo",
+    "Mesmo assim eu te espero, te espero",
+    "",
+    "Ôuô, cê que sabe, amor",
+    "Nossa relação tem tudo pra dar certo",
+    "Nós já estamos tão perto, tão perto",
+    "",
+    "Ôuô, cê que sabe, amor",
+    "Se a gente fica junto ou dá um tempo",
+    "Mesmo assim eu te espero, te espero",
+    "",
+    "Ôuô, cê que sabe, amor",
+    "Nossa relação tem tudo pra dar certo",
+    "Nós já estamos tão perto, tão perto",
+    "Coração",
+    "",
+    "Nossa relação tem tudo pra dar certo",
+    "Nós já estamos tão perto, tão perto",
+    "",
+    "O que temos pra hoje é saudade"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "  Ôuô, cê que sabe, amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Se a gente fica junto ou dá um tempo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Mesmo assim eu te espero, te espero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "  Ôuô, cê que sabe, amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Nossa relação tem tudo pra dar certo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Nós já estamos tão perto, tão perto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "  Ôuô, cê que sabe, amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Se a gente fica junto ou dá um tempo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Mesmo assim eu te espero, te espero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "  Ôuô, cê que sabe, amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Nossa relação tem tudo pra dar certo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Nós já estamos tão perto, tão perto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D/F#",
+       "col": 8
+      }
+     ],
+     "lyric": "Coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "D#5",
+       "col": 35
+      }
+     ],
+     "lyric": "   Nossa relação tem tudo pra dar certo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 20
+      }
+     ],
+     "lyric": "Nós já estamos tão perto, tão perto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  O que temos pra hoje é saudade",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

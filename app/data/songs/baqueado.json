@@ -1,0 +1,724 @@
+{
+ "id": "baqueado",
+ "title": "Baqueado (part. Ícaro e Gilmar)",
+ "artist": "Panda",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Quando falta um pouquin",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/panda-cantor/baqueado/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:47:43.543Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "F#7",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "F#7",
+       "col": 18
+      },
+      {
+       "chord": "Bm",
+       "col": 37
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Já foi",
+    "Metade da garrafa",
+    "E voce ainda ta aqui",
+    "Literalmente na mente",
+    "",
+    "De um cara que mente",
+    "",
+    "Já te esqueceu",
+    "Dessa dose pra frente",
+    "Eu vou bebendo por beber",
+    "",
+    "Quanto mais o grau sobe",
+    "Menos fico sobrio",
+    "Mais sobra voce em mim, Em mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      }
+     ],
+     "lyric": "Já foi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 3
+      }
+     ],
+     "lyric": "Metade da garrafa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "E voce ainda ta aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 8
+      }
+     ],
+     "lyric": "Literalmente na mente"
+    },
+    {
+     "chords": [],
+     "lyric": "De um cara que mente",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 1
+      }
+     ],
+     "lyric": "Já te esqueceu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 17
+      }
+     ],
+     "lyric": "Dessa dose pra frente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Eu vou bebendo por beber"
+    },
+    {
+     "chords": [],
+     "lyric": "Quanto mais o grau sobe",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 12
+      }
+     ],
+     "lyric": "Menos fico sobrio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Mais sobra voce em mim, Em mim"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Quando falta um pouquin",
+    "Pra esquecer",
+    "Eu tomo um golin pra lembrar",
+    "A garrafa acabando e eu aqui",
+    "Me acabando de tanto chorar",
+    "",
+    "Quando falta um pouquin",
+    "Pra esquecer",
+    "Eu tomo um golin pra lembrar",
+    "A garrafa acabou e eu aqui",
+    "Baqueado de tanto chorar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Quando falta um pouquin"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 8
+      }
+     ],
+     "lyric": "Pra esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 26
+      }
+     ],
+     "lyric": "Eu tomo um golin pra lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "A garrafa acabando e eu aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Me acabando de tanto chorar"
+    },
+    {
+     "chords": [],
+     "lyric": "Quando falta um pouquin",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 8
+      }
+     ],
+     "lyric": "Pra esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 26
+      }
+     ],
+     "lyric": "Eu tomo um golin pra lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "A garrafa acabou e eu aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Baqueado de tanto chorar"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 18
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Já foi",
+    "Metade da garrafa",
+    "E voce ainda ta aqui",
+    "Literalmente na mente",
+    "",
+    "De um cara que mente",
+    "",
+    "Já te esqueceu",
+    "Dessa dose pra frente",
+    "Eu vou bebendo por beber",
+    "",
+    "Quanto mais o grau sobe",
+    "Menos fico sobrio",
+    "Mais sobra voce em mim, Em mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      }
+     ],
+     "lyric": "Já foi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 3
+      }
+     ],
+     "lyric": "Metade da garrafa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "E voce ainda ta aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 8
+      }
+     ],
+     "lyric": "Literalmente na mente"
+    },
+    {
+     "chords": [],
+     "lyric": "De um cara que mente",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 1
+      }
+     ],
+     "lyric": "Já te esqueceu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 17
+      }
+     ],
+     "lyric": "Dessa dose pra frente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Eu vou bebendo por beber"
+    },
+    {
+     "chords": [],
+     "lyric": "Quanto mais o grau sobe",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 12
+      }
+     ],
+     "lyric": "Menos fico sobrio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Mais sobra voce em mim, Em mim"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Quando falta um pouquin",
+    "Pra esquecer",
+    "Eu tomo um golin pra lembrar",
+    "A garrafa acabando e eu aqui",
+    "Me acabando de tanto chorar",
+    "",
+    "Quando falta um pouquin",
+    "Pra esquecer",
+    "Eu tomo um golin pra lembrar",
+    "A garrafa acabou e eu aqui",
+    "Baqueado de tanto chorar",
+    "",
+    "Quando falta um pouquin",
+    "Pra esquecer",
+    "Eu tomo um golin pra lembrar",
+    "A garrafa acabando e eu aqui",
+    "Me acabando de tanto chorar",
+    "",
+    "Quando falta um pouquin",
+    "Pra esquecer",
+    "Eu tomo um golin pra lembrar",
+    "A garrafa acabou e eu aqui",
+    "Baqueado de tanto chorar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Quando falta um pouquin"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 8
+      }
+     ],
+     "lyric": "Pra esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 26
+      }
+     ],
+     "lyric": "Eu tomo um golin pra lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "A garrafa acabando e eu aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Me acabando de tanto chorar"
+    },
+    {
+     "chords": [],
+     "lyric": "Quando falta um pouquin",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 8
+      }
+     ],
+     "lyric": "Pra esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 26
+      }
+     ],
+     "lyric": "Eu tomo um golin pra lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "A garrafa acabou e eu aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Baqueado de tanto chorar"
+    },
+    {
+     "chords": [],
+     "lyric": "Quando falta um pouquin",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 8
+      }
+     ],
+     "lyric": "Pra esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 26
+      }
+     ],
+     "lyric": "Eu tomo um golin pra lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "A garrafa acabando e eu aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Me acabando de tanto chorar"
+    },
+    {
+     "chords": [],
+     "lyric": "Quando falta um pouquin",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 8
+      }
+     ],
+     "lyric": "Pra esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 26
+      }
+     ],
+     "lyric": "Eu tomo um golin pra lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "A garrafa acabou e eu aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Baqueado de tanto chorar"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 17
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

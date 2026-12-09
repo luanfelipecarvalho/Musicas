@@ -1,0 +1,857 @@
+{
+ "id": "nem-dormindo-consigo-te-esquecer-mil-coracoes",
+ "title": "Nem Dormindo Consigo te Esquecer / Mil Corações",
+ "artist": "Panda",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "E uma saudade bate forte",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/panda-cantor/nem-dormindo-consigo-te-esquecer-mil-coracoes/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:47:53.174Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Não é fácil ficar sem você",
+    "Minha menina",
+    "Acordar toda noite e ver",
+    "Você não está",
+    "De manhã quando o sol aparece",
+    "Através da cortina",
+    "É difícil conter o desejo",
+    "De ir te encontrar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      }
+     ],
+     "lyric": "Não é fácil ficar sem você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 9
+      },
+      {
+       "chord": "Am/G",
+       "col": 14
+      }
+     ],
+     "lyric": "Minha menina"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "Acordar toda noite e ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      }
+     ],
+     "lyric": "Você não está"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "Am/G",
+       "col": 26
+      }
+     ],
+     "lyric": "De manhã quando o sol aparece"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 15
+      }
+     ],
+     "lyric": "Através da cortina"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 4
+      },
+      {
+       "chord": "D/F#",
+       "col": 22
+      }
+     ],
+     "lyric": "É difícil conter o desejo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "De ir te encontrar"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "E nos cantos vazios da casa",
+    "Procuro    teus olhos",
+    "Você deve estar por aí",
+    "Numa rua qualquer",
+    "Então saio de mim",
+    "E sem medo,   eu te procuro",
+    "Com o meu pensamento",
+    "Enquanto esfria o café"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "E nos cantos vazios da casa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "Am/G",
+       "col": 22
+      }
+     ],
+     "lyric": "Procuro    teus olhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Você deve estar por aí"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Numa rua qualquer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      }
+     ],
+     "lyric": "Então saio de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am/G",
+       "col": 7
+      },
+      {
+       "chord": "D/F#",
+       "col": 14
+      }
+     ],
+     "lyric": "E sem medo,   eu te procuro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 7
+      }
+     ],
+     "lyric": "Com o meu pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 21
+      },
+      {
+       "chord": "F",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Enquanto esfria o café"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E uma saudade bate forte",
+    "Dói no fundo",
+    "Vontade louca",
+    "De te amar mais uma vez",
+    "Será que todas",
+    "As pessoas desse mundo",
+    "Fazem amor gostoso como a gente fez?",
+    "",
+    "Foi uma transa",
+    "Só um caso e nada mais",
+    "Foi de repente",
+    "Sem a gente perceber",
+    "Mas foi tão lindo",
+    "Foi tão bom e é por isso",
+    "Que nem dormindo",
+    "Eu consigo te esquecer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "C7M",
+       "col": 20
+      }
+     ],
+     "lyric": "E uma saudade bate forte"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7M",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "C7M",
+       "col": 17
+      }
+     ],
+     "lyric": "Dói no fundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      }
+     ],
+     "lyric": "Vontade louca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 8
+      },
+      {
+       "chord": "Dm",
+       "col": 21
+      }
+     ],
+     "lyric": "De te amar mais uma vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E4",
+       "col": 10
+      }
+     ],
+     "lyric": "Será que todas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "As pessoas desse mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Fazem amor gostoso como a gente fez?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 10
+      }
+     ],
+     "lyric": "Foi uma transa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "C7M",
+       "col": 23
+      }
+     ],
+     "lyric": "Só um caso e nada mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 10
+      }
+     ],
+     "lyric": "Foi de repente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "C7",
+       "col": 21
+      }
+     ],
+     "lyric": "Sem a gente perceber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "Mas foi tão lindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "G/B",
+       "col": 25
+      },
+      {
+       "chord": "Am",
+       "col": 30
+      }
+     ],
+     "lyric": "Foi tão bom e é por isso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 12
+      }
+     ],
+     "lyric": "Que nem dormindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu consigo te esquecer"
+    }
+   ]
+  },
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Já faz tanto tempo que saí da sua vida",
+    "Sei o quanto eu errei, e foi por isso que parti",
+    "O mundo aqui de fora não me deu outra saída",
+    "Você não sai do pensamento",
+    "E hoje sei o tempo que perdi",
+    "",
+    "Mas confesso que eu tenho tanto medo de voltar",
+    "Medo de encontrar alguém que está tomando o meu lugar",
+    "Não sei se ainda quer que eu volte",
+    "É um risco que eu vou correr",
+    "Se quer me dar mais uma chance",
+    "Um pedido eu quero te fazer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "Bm7",
+       "col": 24
+      },
+      {
+       "chord": "Em",
+       "col": 35
+      },
+      {
+       "chord": "G7",
+       "col": 40
+      }
+     ],
+     "lyric": "Já faz tanto tempo que saí da sua vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 33
+      }
+     ],
+     "lyric": "Sei o quanto eu errei, e foi por isso que parti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "Bm7",
+       "col": 29
+      },
+      {
+       "chord": "Em",
+       "col": 38
+      },
+      {
+       "chord": "G7",
+       "col": 44
+      }
+     ],
+     "lyric": "O mundo aqui de fora não me deu outra saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Você não sai do pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 3
+      },
+      {
+       "chord": "D4",
+       "col": 25
+      },
+      {
+       "chord": "D",
+       "col": 30
+      }
+     ],
+     "lyric": "E hoje sei o tempo que perdi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "Am7",
+       "col": 20
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      },
+      {
+       "chord": "C",
+       "col": 47
+      },
+      {
+       "chord": "D",
+       "col": 50
+      }
+     ],
+     "lyric": "Mas confesso que eu tenho tanto medo de voltar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 36
+      },
+      {
+       "chord": "C",
+       "col": 46
+      }
+     ],
+     "lyric": "Medo de encontrar alguém que está tomando o meu lugar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      }
+     ],
+     "lyric": "Não sei se ainda quer que eu volte"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "É um risco que eu vou correr"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "Em",
+       "col": 26
+      }
+     ],
+     "lyric": "Se quer me dar mais uma chance"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Um pedido eu quero te fazer"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Se ainda me ama, desenhe um coração",
+    "Com o meu nome e deixe no portão",
+    "Se ainda me ama",
+    "Se ainda me ama, desenhe um coração",
+    "Com o meu nome e deixe no portão",
+    "Se ainda me ama"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "Se ainda me ama, desenhe um coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 30
+      }
+     ],
+     "lyric": "Com o meu nome e deixe no portão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Se ainda me ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "Se ainda me ama, desenhe um coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 30
+      }
+     ],
+     "lyric": "Com o meu nome e deixe no portão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Se ainda me ama"
+    }
+   ]
+  }
+ ]
+}

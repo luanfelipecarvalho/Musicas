@@ -1,0 +1,686 @@
+{
+ "id": "leao",
+ "title": "Leão",
+ "artist": "Marília Mendonça",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "Que o Sol da manhã te dissolva",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/marilia-mendonca/leao/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:50:10.803Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "G#",
+       "col": 3
+      },
+      {
+       "chord": "C#m",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "G#",
+       "col": 6
+      },
+      {
+       "chord": "C#m",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Que o Sol da manhã te dissolva",
+    "Seu vampiro de filmes pastelão",
+    "Mas quem vai nos julgar?",
+    "Sou seu despenteado leão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Que o Sol da manhã te dissolva"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 8
+      },
+      {
+       "chord": "C#m",
+       "col": 28
+      }
+     ],
+     "lyric": "Seu vampiro de filmes pastelão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "Mas quem vai nos julgar?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 9
+      },
+      {
+       "chord": "C#m",
+       "col": 22
+      }
+     ],
+     "lyric": "Sou seu despenteado leão"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Sei que cê me entende bem",
+    "Sempre foge quando namora",
+    "",
+    "Se você não ama ninguém",
+    "Porque tá me escutando agora?",
+    "",
+    "Sua linda, tão louca",
+    "Minha Monalisa, tira a minha roupa",
+    "Me fascina nessa   sina",
+    "Me beija na boca",
+    "Minha mulher menina",
+    "Me ensina ser vida louca",
+    "Teu olho piscina",
+    "Me afoga e faz boca a boca",
+    "Renova minha rima",
+    "Vem de garfo que hoje é sopa, menina"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "  Sei que cê me entende bem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 24
+      }
+     ],
+     "lyric": "Sempre foge quando namora"
+    },
+    {
+     "chords": [],
+     "lyric": "Se você não ama ninguém",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 31
+      }
+     ],
+     "lyric": "    Porque tá me escutando agora?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      }
+     ],
+     "lyric": "Sua linda, tão louca",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 11
+      }
+     ],
+     "lyric": "Minha Monalisa, tira a minha roupa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "Me fascina nessa   sina"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 13
+      }
+     ],
+     "lyric": "Me beija na boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 16
+      }
+     ],
+     "lyric": "Minha mulher menina"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Me ensina ser vida louca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 13
+      }
+     ],
+     "lyric": "Teu olho piscina"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 23
+      }
+     ],
+     "lyric": "Me afoga e faz boca a boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 14
+      }
+     ],
+     "lyric": "Renova minha rima"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 25
+      }
+     ],
+     "lyric": "Vem de garfo que hoje é sopa, menina"
+    }
+   ]
+  },
+  {
+   "name": "Terceira Parte",
+   "lyricsLines": [
+    "Mas quem vai nos julgar?",
+    "Vilão particular",
+    "",
+    "Se eu subo nesse palco aqui",
+    "Foi Deus que me criou assim",
+    "E os holofotes vem ao meu encontro",
+    "É que eu te amo e nem te conto",
+    "Não, não posso ser seu santo",
+    "",
+    "Sou fato ou hipótese",
+    "Sou rei, cigano ou nômade",
+    "Desculpe esse meu jeito soberano",
+    "Mas hoje é por você que eu canto",
+    "É por você que eu canto"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 21
+      },
+      {
+       "chord": "G#",
+       "col": 25
+      },
+      {
+       "chord": "C#m",
+       "col": 29
+      }
+     ],
+     "lyric": "Mas quem vai nos julgar?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "G#",
+       "col": 17
+      },
+      {
+       "chord": "C#m",
+       "col": 21
+      }
+     ],
+     "lyric": "Vilão particular"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Se eu subo nesse palco aqui",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 5
+      },
+      {
+       "chord": "C#m",
+       "col": 19
+      }
+     ],
+     "lyric": "Foi Deus que me criou assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 16
+      },
+      {
+       "chord": "G#",
+       "col": 33
+      }
+     ],
+     "lyric": "E os holofotes vem ao meu encontro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "É que eu te amo e nem te conto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      },
+      {
+       "chord": "G#",
+       "col": 24
+      },
+      {
+       "chord": "C#m",
+       "col": 29
+      }
+     ],
+     "lyric": "Não, não posso ser seu santo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 15
+      }
+     ],
+     "lyric": "Sou fato ou hipótese",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Sou rei, cigano ou nômade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 19
+      },
+      {
+       "chord": "G#",
+       "col": 29
+      }
+     ],
+     "lyric": "Desculpe esse meu jeito soberano"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 28
+      }
+     ],
+     "lyric": "Mas hoje é por você que eu canto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "G#",
+       "col": 19
+      },
+      {
+       "chord": "C#m",
+       "col": 24
+      }
+     ],
+     "lyric": "É por você que eu canto"
+    }
+   ]
+  },
+  {
+   "name": "Quarta Parte",
+   "lyricsLines": [
+    "Sei que cê me quer também",
+    "Marília leoa gostosa",
+    "Posso te ligar meu bem?",
+    "Que que cê tá fazendo agora?",
+    "Tão lindo, tão louco",
+    "Meu grande amigo",
+    "Depois de você os outros são outros",
+    "Cê tá fodido, vamo fazer amor",
+    "Cantar o sertanejo antigo",
+    "Me beija na boca, amor",
+    "Pode ser até que você não me dê moral",
+    "Até me ver no espaço pela banca de jornal"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "  Sei que cê me quer também"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 19
+      }
+     ],
+     "lyric": "Marília leoa gostosa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Posso te ligar meu bem?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Que que cê tá fazendo agora?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      }
+     ],
+     "lyric": "Tão lindo, tão louco"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 13
+      }
+     ],
+     "lyric": "Meu grande amigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 18
+      }
+     ],
+     "lyric": "Depois de você os outros são outros"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 27
+      }
+     ],
+     "lyric": "Cê tá fodido, vamo fazer amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 22
+      }
+     ],
+     "lyric": "Cantar o sertanejo antigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 13
+      }
+     ],
+     "lyric": "Me beija na boca, amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 23
+      }
+     ],
+     "lyric": "Pode ser até que você não me dê moral"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 2
+      },
+      {
+       "chord": "C#m",
+       "col": 27
+      }
+     ],
+     "lyric": "Até me ver no espaço pela banca de jornal"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "G#",
+       "col": 6
+      },
+      {
+       "chord": "C#m",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "G#",
+       "col": 6
+      },
+      {
+       "chord": "C#m",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

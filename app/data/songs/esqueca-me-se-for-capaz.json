@@ -1,0 +1,421 @@
+{
+ "id": "esqueca-me-se-for-capaz",
+ "title": "Esqueça-me Se For Capaz (part. Maiara & Maraisa)",
+ "artist": "Marília Mendonça",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "Bm",
+ "chorusFirstLine": "Beijar outras bocas depois que termina",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/marilia-mendonca/esqueca-me-se-for-capaz/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:50:05.767Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "F#m",
+       "col": 7
+      },
+      {
+       "chord": "Bm",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Já que devolveu minhas roupas",
+    "Já que arquivou nossas fotos",
+    "Deve ter outra pessoa, aposto"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      }
+     ],
+     "lyric": "Já que devolveu minhas roupas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      }
+     ],
+     "lyric": "Já que arquivou nossas fotos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "Bm",
+       "col": 25
+      }
+     ],
+     "lyric": "Deve ter outra pessoa, aposto"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Tá aproveitando a vida",
+    "Os novos amigos",
+    "Indo pra lugares que não ia comigo",
+    "Tá se enganando e nem sabe disso"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      }
+     ],
+     "lyric": "Tá aproveitando a vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "Os novos amigos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 31
+      }
+     ],
+     "lyric": "Indo pra lugares que não ia comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 23
+      }
+     ],
+     "lyric": "Tá se enganando e nem sabe disso"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Beijar outras bocas depois que termina",
+    "É fácil demais",
+    "Fazer sexo por fazer todo mundo faz",
+    "Mas esqueça-me se for capaz",
+    "",
+    "Pode namorar e postar",
+    "Pra tentar tirar minha paz",
+    "Mudar telefone, de cidade, vai",
+    "Mas esqueça-me se for capaz"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 15
+      }
+     ],
+     "lyric": "Beijar outras bocas depois que termina"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "É fácil demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 33
+      }
+     ],
+     "lyric": "Fazer sexo por fazer todo mundo faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Mas esqueça-me se for capaz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 10
+      }
+     ],
+     "lyric": "Pode namorar e postar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Pra tentar tirar minha paz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 28
+      }
+     ],
+     "lyric": "Mudar telefone, de cidade, vai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Mas esqueça-me se for capaz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "F#m",
+       "col": 7
+      },
+      {
+       "chord": "Bm",
+       "col": 12
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Tá aproveitando a vida",
+    "Os novos amigos",
+    "Indo pra lugares que não ia comigo",
+    "Tá se enganando e nem sabe disso"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      }
+     ],
+     "lyric": "Tá aproveitando a vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "Os novos amigos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 31
+      }
+     ],
+     "lyric": "Indo pra lugares que não ia comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 23
+      }
+     ],
+     "lyric": "Tá se enganando e nem sabe disso"
+    }
+   ]
+  },
+  {
+   "name": "Refrão final",
+   "lyricsLines": [
+    "Beijar outras bocas depois que termina",
+    "É fácil demais",
+    "Fazer sexo por fazer todo mundo faz",
+    "Mas esqueça-me se for capaz",
+    "",
+    "Pode namorar e postar",
+    "Pra tentar tirar minha paz",
+    "Mudar telefone, de cidade, vai",
+    "Mas esqueça-me se for capaz",
+    "",
+    "Esqueça-me se for capaz",
+    "Esqueça-me se for capaz"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 15
+      }
+     ],
+     "lyric": "Beijar outras bocas depois que termina"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "É fácil demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 33
+      }
+     ],
+     "lyric": "Fazer sexo por fazer todo mundo faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Mas esqueça-me se for capaz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 10
+      }
+     ],
+     "lyric": "Pode namorar e postar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Pra tentar tirar minha paz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 28
+      }
+     ],
+     "lyric": "Mudar telefone, de cidade, vai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Mas esqueça-me se for capaz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 4
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 15
+      }
+     ],
+     "lyric": "Esqueça-me se for capaz",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 15
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "Esqueça-me se for capaz"
+    }
+   ]
+  }
+ ]
+}

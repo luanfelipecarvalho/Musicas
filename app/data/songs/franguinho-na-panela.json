@@ -1,0 +1,529 @@
+{
+ "id": "franguinho-na-panela",
+ "title": "Franguinho Na Panela",
+ "artist": "Cezar & Paulinho",
+ "style": "raiz",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "O recanto onde moro é uma linda passarela",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/cesar-e-paulinho/franguinho-na-panela/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:47:33.528Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "O recanto onde moro é uma linda passarela",
+    "O carijó canta cedo, bem pertinho da janela",
+    "Eu levanto quando bate o sininho da capela",
+    "E lá vou eu pro roçado, tenho Deus de sentinela",
+    "Têm dia que o meu almoço, é um pão com mortadela",
+    "Mais lá no meu ranchinho a mulher e os filhinhos",
+    "Tem franguinho na panela"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 39
+      }
+     ],
+     "lyric": "O recanto onde moro é uma linda passarela",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 39
+      }
+     ],
+     "lyric": "O carijó canta cedo, bem pertinho da janela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 38
+      }
+     ],
+     "lyric": "Eu levanto quando bate o sininho da capela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 46
+      }
+     ],
+     "lyric": "E lá vou eu pro roçado, tenho Deus de sentinela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 20
+      },
+      {
+       "chord": "A",
+       "col": 44
+      }
+     ],
+     "lyric": "Têm dia que o meu almoço, é um pão com mortadela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "Bm",
+       "col": 30
+      },
+      {
+       "chord": "E",
+       "col": 43
+      }
+     ],
+     "lyric": "Mais lá no meu ranchinho a mulher e os filhinhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": "Tem franguinho na panela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu tenho um burrinho preto bão de arado e bão de sela",
+    "Pro leitinho das crianças, a vaquinha Cinderela",
+    "Galinha tá no terreiro papagaio tagarela",
+    "Eu ando de qualquer jeito, de butina ou de chinela",
+    "Na roça a fome aperta, vou apertando as fivela",
+    "Mas lá no meu ranchinho a mulher e os filhinhos",
+    "Tem franguinho na panela"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 50
+      }
+     ],
+     "lyric": "Eu tenho um burrinho preto bão de arado e bão de sela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 43
+      }
+     ],
+     "lyric": "Pro leitinho das crianças, a vaquinha Cinderela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 36
+      }
+     ],
+     "lyric": "Galinha tá no terreiro papagaio tagarela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 22
+      },
+      {
+       "chord": "A",
+       "col": 48
+      }
+     ],
+     "lyric": "Eu ando de qualquer jeito, de butina ou de chinela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 21
+      },
+      {
+       "chord": "A",
+       "col": 45
+      }
+     ],
+     "lyric": "Na roça a fome aperta, vou apertando as fivela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "Bm",
+       "col": 28
+      },
+      {
+       "chord": "E",
+       "col": 43
+      }
+     ],
+     "lyric": "Mas lá no meu ranchinho a mulher e os filhinhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Tem franguinho na panela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Terceira Parte",
+   "lyricsLines": [
+    "Quando eu fico sem serviço a tristeza me atropela",
+    "Eu pego uns bicos pra fora, deixo cedo a currutela",
+    "Eu levo meu viradinho é um fundinho de tigela",
+    "É só farinha com ovo, mais da gema bem amarela",
+    "É esse o meu almoço, que desce seco na goela",
+    "Mais lá no meu ranchinho a mulher e os filhinhos",
+    "Tem franguinho na panela"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 44
+      }
+     ],
+     "lyric": "Quando eu fico sem serviço a tristeza me atropela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 45
+      }
+     ],
+     "lyric": "Eu pego uns bicos pra fora, deixo cedo a currutela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 41
+      }
+     ],
+     "lyric": "Eu levo meu viradinho é um fundinho de tigela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 41
+      }
+     ],
+     "lyric": "É só farinha com ovo, mais da gema bem amarela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 42
+      }
+     ],
+     "lyric": "É esse o meu almoço, que desce seco na goela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "Bm",
+       "col": 27
+      },
+      {
+       "chord": "E",
+       "col": 41
+      }
+     ],
+     "lyric": "Mais lá no meu ranchinho a mulher e os filhinhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Tem franguinho na panela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Quarta Parte",
+   "lyricsLines": [
+    "Minha mulher é um doce e diz que eu sou o doce dela",
+    "Ela faz tudo pra mim, e tudo o que eu faço é pra ela",
+    "Não vestimos lã nem linho é no algodão e na flanela",
+    "É assim a nossa vida, que levamos na cautela",
+    "Se eu morrer Deus dá jeito, pois a vida é muito bela",
+    "Não vai faltar no ranchinho pra mulher e os filhinhos",
+    "Um franguinho na panela"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 42
+      }
+     ],
+     "lyric": "Minha mulher é um doce e diz que eu sou o doce dela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 48
+      }
+     ],
+     "lyric": "Ela faz tudo pra mim, e tudo o que eu faço é pra ela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 46
+      }
+     ],
+     "lyric": "Não vestimos lã nem linho é no algodão e na flanela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 40
+      }
+     ],
+     "lyric": "É assim a nossa vida, que levamos na cautela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 27
+      },
+      {
+       "chord": "A",
+       "col": 53
+      }
+     ],
+     "lyric": "Se eu morrer Deus dá jeito, pois a vida é muito bela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "Bm",
+       "col": 32
+      },
+      {
+       "chord": "E",
+       "col": 45
+      }
+     ],
+     "lyric": "Não vai faltar no ranchinho pra mulher e os filhinhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Um franguinho na panela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 5
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

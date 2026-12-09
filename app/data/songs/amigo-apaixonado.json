@@ -1,0 +1,719 @@
+{
+ "id": "amigo-apaixonado",
+ "title": "Amigo Apaixonado",
+ "artist": "Victor & Leo",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Sempre fui um grande amigo seu",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/victor-leo/amigo-apaixonado/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:50:30.731Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am9",
+       "col": 0
+      },
+      {
+       "chord": "D4",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D4",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am9",
+       "col": 0
+      },
+      {
+       "chord": "D4",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D4",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Pensando bem eu gosto mesmo de você",
+    "Pensando bem quero dizer",
+    "Que amo ter te conhecido",
+    "Nada melhor que eu deixar você saber",
+    "Pois é tão triste esconder",
+    "Um sentimento tão bonito"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G5",
+       "col": 10
+      },
+      {
+       "chord": "D/F#",
+       "col": 34
+      }
+     ],
+     "lyric": "Pensando bem eu gosto mesmo de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 25
+      }
+     ],
+     "lyric": "Pensando bem quero dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am/C",
+       "col": 4
+      },
+      {
+       "chord": "D5",
+       "col": 23
+      }
+     ],
+     "lyric": "Que amo ter te conhecido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G5",
+       "col": 9
+      },
+      {
+       "chord": "D/F#",
+       "col": 34
+      }
+     ],
+     "lyric": "Nada melhor que eu deixar você saber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "Pois é tão triste esconder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am/C",
+       "col": 4
+      },
+      {
+       "chord": "D5",
+       "col": 23
+      }
+     ],
+     "lyric": "Um sentimento tão bonito"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Hoje mesmo vou te procurar",
+    "Falar de mim",
+    "Sei que nem chegou a imaginar",
+    "Que eu pudesse te amar tanto assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      }
+     ],
+     "lyric": "Hoje mesmo vou te procurar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "   Falar de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      }
+     ],
+     "lyric": "Sei que nem chegou a imaginar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "Que eu pudesse te amar tanto assim"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Sempre fui um grande amigo seu",
+    "Só que não sei mais se assim vai ser",
+    "Sempre te contei segredos meus",
+    "Estou apaixonado por você",
+    "Esse amor entrou no coração",
+    "Agora diz o que é que a gente faz",
+    "Pode dizer sim ou dizer não",
+    "Ser só seu amigo não dá mais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 18
+      },
+      {
+       "chord": "Em",
+       "col": 30
+      }
+     ],
+     "lyric": "  Sempre fui um grande amigo seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Só que não sei mais se assim vai ser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "Sempre te contei segredos meus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Estou apaixonado por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 14
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      }
+     ],
+     "lyric": "Esse amor entrou no coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "Agora diz o que é que a gente faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Pode dizer sim ou dizer não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      }
+     ],
+     "lyric": "Ser só seu amigo não dá mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G5",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Nada melhor que eu deixar você saber",
+    "Pois é tão triste esconder",
+    "Um sentimento tão bonito"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "D/F#",
+       "col": 34
+      }
+     ],
+     "lyric": "Nada melhor que eu deixar você saber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 26
+      }
+     ],
+     "lyric": "Pois é tão triste esconder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Um sentimento tão bonito"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Hoje mesmo vou te procurar",
+    "Falar de mim",
+    "Sei que nem chegou a imaginar",
+    "Que eu pudesse te amar tanto assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      }
+     ],
+     "lyric": "Hoje mesmo vou te procurar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Falar de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      }
+     ],
+     "lyric": "Sei que nem chegou a imaginar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 33
+      }
+     ],
+     "lyric": "Que eu pudesse te amar tanto assim"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Sempre fui um grande amigo seu",
+    "Só que não sei mais se assim vai ser",
+    "Sempre te contei segredos meus",
+    "Estou apaixonado por você",
+    "Esse amor entrou no coração",
+    "Agora diz o que é que a gente faz",
+    "Pode dizer sim ou dizer não",
+    "Ser só seu amigo não dá mais",
+    "",
+    "Sempre fui um grande amigo seu",
+    "Só que não sei mais se assim vai ser",
+    "Sempre te contei segredos meus",
+    "Estou apaixonado por você",
+    "Esse amor entrou no coração",
+    "Agora diz o que é que a gente faz",
+    "Pode dizer sim ou dizer não",
+    "Ser só seu amigo não dá mais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 18
+      },
+      {
+       "chord": "Em",
+       "col": 30
+      }
+     ],
+     "lyric": "  Sempre fui um grande amigo seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Só que não sei mais se assim vai ser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "Sempre te contei segredos meus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Estou apaixonado por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 14
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      }
+     ],
+     "lyric": "Esse amor entrou no coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "Agora diz o que é que a gente faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Pode dizer sim ou dizer não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Ser só seu amigo não dá mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 18
+      },
+      {
+       "chord": "Em",
+       "col": 30
+      }
+     ],
+     "lyric": "  Sempre fui um grande amigo seu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Só que não sei mais se assim vai ser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "Sempre te contei segredos meus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Estou apaixonado por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 14
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      }
+     ],
+     "lyric": "Esse amor entrou no coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "Agora diz o que é que a gente faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Pode dizer sim ou dizer não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Ser só seu amigo não dá mais"
+    }
+   ]
+  }
+ ]
+}

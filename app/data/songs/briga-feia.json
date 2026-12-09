@@ -1,0 +1,622 @@
+{
+ "id": "briga-feia",
+ "title": "Briga Feia",
+ "artist": "Henrique & Juliano",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "B",
+ "chorusFirstLine": "A briga foi feia",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/henrique-e-juliano/briga-feia/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:48:56.309Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "Era só você ter",
+    "Pedido desculpas",
+    "E você já saiu pra rua",
+    "E beijou uma ou duas bocas",
+    "Que pode tá fazendo o mesmo",
+    "Com raiva de alguém do mesmo jeito",
+    "Que tá procurando se acalmar",
+    "Em um beijo alheio"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      }
+     ],
+     "lyric": "   Era só você ter"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 11
+      }
+     ],
+     "lyric": "Pedido desculpas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 0
+      }
+     ],
+     "lyric": "  E você já saiu pra rua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 6
+      }
+     ],
+     "lyric": "E beijou uma ou duas bocas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      }
+     ],
+     "lyric": "   Que pode tá fazendo o mesmo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 5
+      }
+     ],
+     "lyric": "Com raiva de alguém do mesmo jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 2
+      }
+     ],
+     "lyric": "Que tá procurando se acalmar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 7
+      }
+     ],
+     "lyric": "Em um beijo alheio"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Hoje eu acordei com",
+    "A cabeça no lugar, ah",
+    "Mas é que eu descobri",
+    "Que você tava lá",
+    "",
+    "Me obrigando a",
+    "Terminar, ah ah"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "   Hoje eu acordei com"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 15
+      }
+     ],
+     "lyric": "A cabeça no lugar, ah"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "   Mas é que eu descobri"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 15
+      }
+     ],
+     "lyric": "Que você tava lá"
+    },
+    {
+     "chords": [],
+     "lyric": "Me obrigando a",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Terminar, ah ah"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "A briga foi feia",
+    "",
+    "Teve dedo na cara",
+    "Teve voz alterada",
+    "",
+    "Teve tudo que tem",
+    "Em uma discussão",
+    "Mas eu não, eu não",
+    "Tava terminando, não",
+    "Você confundiu seu coração",
+    "",
+    "A briga foi feia",
+    "",
+    "Teve dedo na cara",
+    "Teve voz alterada",
+    "",
+    "Teve tudo que tem",
+    "Em uma discussão",
+    "Mas eu não, eu não",
+    "Tava terminando, não",
+    "Você confundiu seu coração",
+    "",
+    "Eu não tava terminando",
+    "Não"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "   A briga foi feia"
+    },
+    {
+     "chords": [],
+     "lyric": "Teve dedo na cara",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 0
+      }
+     ],
+     "lyric": "  Teve voz alterada"
+    },
+    {
+     "chords": [],
+     "lyric": "Teve tudo que tem",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 14
+      }
+     ],
+     "lyric": "Em uma discussão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": "Mas eu não, eu não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 18
+      }
+     ],
+     "lyric": "Tava terminando, não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 24
+      }
+     ],
+     "lyric": "Você confundiu seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "   A briga foi feia",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Teve dedo na cara",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 0
+      }
+     ],
+     "lyric": "  Teve voz alterada"
+    },
+    {
+     "chords": [],
+     "lyric": "Teve tudo que tem",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 14
+      }
+     ],
+     "lyric": "Em uma discussão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": "Mas eu não, eu não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 18
+      }
+     ],
+     "lyric": "Tava terminando, não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 24
+      }
+     ],
+     "lyric": "Você confundiu seu coração"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu não tava terminando",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "Não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 3
+      },
+      {
+       "chord": "F#",
+       "col": 6
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Hoje eu acordei com",
+    "A cabeça no lugar, ah",
+    "Mas é que eu descobri",
+    "Que você tava lá",
+    "",
+    "Me obrigando a",
+    "Terminar, ah ah"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 0
+      }
+     ],
+     "lyric": "   Hoje eu acordei com"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 15
+      }
+     ],
+     "lyric": "A cabeça no lugar, ah"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "   Mas é que eu descobri"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 15
+      }
+     ],
+     "lyric": "Que você tava lá"
+    },
+    {
+     "chords": [],
+     "lyric": "Me obrigando a",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Terminar, ah ah"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "A briga foi feia",
+    "",
+    "Teve dedo na cara",
+    "Teve voz alterada",
+    "",
+    "Teve tudo que tem",
+    "Em uma discussão",
+    "Mas eu não, eu não",
+    "Tava terminando, não",
+    "Você confundiu seu coração",
+    "",
+    "A briga foi feia",
+    "",
+    "Teve dedo na cara",
+    "Teve voz alterada",
+    "",
+    "Teve tudo que tem",
+    "Em uma discussão",
+    "Mas eu não, eu não",
+    "Tava terminando, não",
+    "Você confundiu seu coração",
+    "",
+    "Eu não tava terminando",
+    "Não",
+    "A briga foi feia"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "   A briga foi feia"
+    },
+    {
+     "chords": [],
+     "lyric": "Teve dedo na cara",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 0
+      }
+     ],
+     "lyric": "  Teve voz alterada"
+    },
+    {
+     "chords": [],
+     "lyric": "Teve tudo que tem",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 14
+      }
+     ],
+     "lyric": "Em uma discussão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": "Mas eu não, eu não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 18
+      }
+     ],
+     "lyric": "Tava terminando, não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 24
+      }
+     ],
+     "lyric": "Você confundiu seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "   A briga foi feia",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Teve dedo na cara",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 0
+      }
+     ],
+     "lyric": "  Teve voz alterada"
+    },
+    {
+     "chords": [],
+     "lyric": "Teve tudo que tem",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 14
+      }
+     ],
+     "lyric": "Em uma discussão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": "Mas eu não, eu não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 18
+      }
+     ],
+     "lyric": "Tava terminando, não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 24
+      }
+     ],
+     "lyric": "Você confundiu seu coração"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu não tava terminando",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "Não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 13
+      }
+     ],
+     "lyric": "A briga foi feia"
+    }
+   ]
+  }
+ ]
+}

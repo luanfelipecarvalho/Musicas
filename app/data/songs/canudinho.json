@@ -1,0 +1,856 @@
+{
+ "id": "canudinho",
+ "title": "Canudinho",
+ "artist": "Henrique & Diego",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Por você eu bebo o mar, de canudinho",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/henrique-diego/canudinho/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:49:30.969Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "G4",
+       "col": 3
+      },
+      {
+       "chord": "D7(4/9)",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Por você eu bebo o mar, de canudinho",
+    "E atravesso o pólo norte de shortinho",
+    "Entro descalço no vulcão em erupção",
+    "Faço de tudo pra ganhar seu seu coração",
+    "",
+    "Por você eu bebo o mar, de canudinho",
+    "E atravesso o pólo norte de shortinho",
+    "Entro descalço no vulcão em erupção",
+    "Faço de tudo pra ganhar seu seu coração",
+    "",
+    "Por você eu bebo o mar, de canudinho",
+    "E atravesso o pólo norte de shortinho",
+    "Entro descalço no vulcão em erupção",
+    "Faço de tudo pra ganhar seu seu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "Dm",
+       "col": 34
+      }
+     ],
+     "lyric": "  Por você eu bebo o mar, de canudinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "E atravesso o pólo norte de shortinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "Dm",
+       "col": 33
+      }
+     ],
+     "lyric": "Entro descalço no vulcão em erupção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "Faço de tudo pra ganhar seu seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "Dm",
+       "col": 33
+      }
+     ],
+     "lyric": "Por você eu bebo o mar, de canudinho",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "E atravesso o pólo norte de shortinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "Dm",
+       "col": 33
+      }
+     ],
+     "lyric": "Entro descalço no vulcão em erupção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "Faço de tudo pra ganhar seu seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "Dm",
+       "col": 32
+      }
+     ],
+     "lyric": "Por você eu bebo o mar, de canudinho",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "E atravesso o pólo norte de shortinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "Dm",
+       "col": 33
+      }
+     ],
+     "lyric": "Entro descalço no vulcão em erupção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "Faço de tudo pra ganhar seu seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Dm",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Dm",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Bateu bem forte",
+    "Foi fulminante, balançou meu coração",
+    "Menina linda, tô ficando sem noção",
+    "Parei na tua, te quero toda pra mim",
+    "",
+    "Não quero saber",
+    "Se tem neguinho já de olho em você",
+    "Se está fechada a porta do seu coração",
+    "Faço de tudo, solto a imaginação"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": "Bateu bem forte"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 34
+      }
+     ],
+     "lyric": "Foi fulminante, balançou meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 32
+      }
+     ],
+     "lyric": "Menina linda, tô ficando sem noção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "Parei na tua, te quero toda pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Não quero saber",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 33
+      }
+     ],
+     "lyric": "Se tem neguinho já de olho em você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 36
+      }
+     ],
+     "lyric": "Se está fechada a porta do seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Faço de tudo, solto a imaginação"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Pago pra ver",
+    "Tente entender quero você",
+    "Quero você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": "Pago pra ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "Dm",
+       "col": 24
+      },
+      {
+       "chord": "Em",
+       "col": 28
+      }
+     ],
+     "lyric": "Tente entender quero você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Quero você"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Por você eu bebo o mar, de canudinho",
+    "E atravesso o pólo norte de shortinho",
+    "Entro descalço no vulcão em erupção",
+    "Faço de tudo pra ganhar seu seu coração",
+    "",
+    "Por você eu bebo o mar, de canudinho",
+    "E atravesso o pólo norte de shortinho",
+    "Entro descalço no vulcão em erupção",
+    "Faço de tudo pra ganhar seu seu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "Dm",
+       "col": 34
+      }
+     ],
+     "lyric": "  Por você eu bebo o mar, de canudinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "E atravesso o pólo norte de shortinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "Dm",
+       "col": 33
+      }
+     ],
+     "lyric": "Entro descalço no vulcão em erupção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "Faço de tudo pra ganhar seu seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "Dm",
+       "col": 33
+      }
+     ],
+     "lyric": "Por você eu bebo o mar, de canudinho",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "E atravesso o pólo norte de shortinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "Dm",
+       "col": 33
+      }
+     ],
+     "lyric": "Entro descalço no vulcão em erupção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "Faço de tudo pra ganhar seu seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Dm",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Dm",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Bateu bem forte",
+    "Foi fulminante, balançou meu coração",
+    "Menina linda, tô ficando sem noção",
+    "Parei na tua,    te quero toda pra mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": "Bateu bem forte"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 34
+      }
+     ],
+     "lyric": "Foi fulminante, balançou meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 32
+      }
+     ],
+     "lyric": "Menina linda, tô ficando sem noção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Parei na tua,    te quero toda pra mim"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Pago pra ver",
+    "Tente entender quero você",
+    "Eu quero você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": "Pago pra ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "Dm",
+       "col": 24
+      },
+      {
+       "chord": "Em",
+       "col": 28
+      }
+     ],
+     "lyric": "Tente entender quero você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu quero você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gb",
+       "col": 0
+      },
+      {
+       "chord": "Ab",
+       "col": 4
+      },
+      {
+       "chord": "Bbm",
+       "col": 8
+      },
+      {
+       "chord": "Cm",
+       "col": 13
+      },
+      {
+       "chord": "Db",
+       "col": 17
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Por você eu bebo o mar, de canudinho",
+    "E atravesso o pólo norte de shortinho",
+    "Entro descalço no vulcão em erupção",
+    "Faço de tudo pra ganhar seu seu coração",
+    "",
+    "Por você eu bebo o mar, de canudinho",
+    "E atravesso o pólo norte de shortinho",
+    "Entro descalço no vulcão em erupção",
+    "Faço de tudo pra ganhar seu seu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 20
+      },
+      {
+       "chord": "Ebm",
+       "col": 32
+      }
+     ],
+     "lyric": "Por você eu bebo o mar, de canudinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gb",
+       "col": 7
+      },
+      {
+       "chord": "Db",
+       "col": 33
+      }
+     ],
+     "lyric": "E atravesso o pólo norte de shortinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 22
+      },
+      {
+       "chord": "Ebm",
+       "col": 33
+      }
+     ],
+     "lyric": "Entro descalço no vulcão em erupção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gb",
+       "col": 9
+      },
+      {
+       "chord": "Db",
+       "col": 37
+      }
+     ],
+     "lyric": "Faço de tudo pra ganhar seu seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 20
+      },
+      {
+       "chord": "Ebm",
+       "col": 32
+      }
+     ],
+     "lyric": "Por você eu bebo o mar, de canudinho",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gb",
+       "col": 7
+      },
+      {
+       "chord": "Db",
+       "col": 33
+      }
+     ],
+     "lyric": "E atravesso o pólo norte de shortinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 22
+      },
+      {
+       "chord": "Ebm",
+       "col": 33
+      }
+     ],
+     "lyric": "Entro descalço no vulcão em erupção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gb",
+       "col": 9
+      },
+      {
+       "chord": "Db",
+       "col": 35
+      }
+     ],
+     "lyric": "Faço de tudo pra ganhar seu seu coração"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 0
+      },
+      {
+       "chord": "Gb",
+       "col": 4
+      },
+      {
+       "chord": "Ab",
+       "col": 8
+      },
+      {
+       "chord": "Db",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

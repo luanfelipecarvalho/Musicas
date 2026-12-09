@@ -1,0 +1,722 @@
+{
+ "id": "singular-madri-louca-de-saudade",
+ "title": "Singular / Madri / Louca de Saudade",
+ "artist": "Henrique & Diego",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Vai, sentir saudades assim como eu",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/henrique-diego/singular-madri-louca-de-saudade/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:49:26.042Z",
+ "parts": [
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Hoje, me bateu uma saudade de você",
+    "Olhando as fotos de nós dois não deu pra segurar",
+    "Eu sei que um dia ainda a gente vai se ver",
+    "Tenho mil motivos pra acreditar",
+    "",
+    "Ficou pela metade a nossa despedida",
+    "Nenhum de nós teve coragem pra dizer adeus",
+    "Se era amor, vai ser por toda a vida",
+    "Cada perfume que sentir vai preferir o meu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": " Hoje, me bateu uma saudade de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 1
+      }
+     ],
+     "lyric": "Olhando as fotos de nós dois não deu pra segurar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu sei que um dia ainda a gente vai se ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "Tenho mil motivos pra acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Ficou pela metade a nossa despedida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 1
+      }
+     ],
+     "lyric": "Nenhum de nós teve coragem pra dizer adeus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 5
+      }
+     ],
+     "lyric": "Se era amor, vai ser por toda a vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Cm",
+       "col": 21
+      }
+     ],
+     "lyric": "Cada perfume que sentir vai preferir o meu"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Vai, sentir saudades assim como eu",
+    "Em algum momento vai lembrar",
+    "De tudo aquilo que a gente viveu",
+    "Era amor e amor é singular",
+    "",
+    "Duvido alguém amar como eu amei",
+    "Ninguém vai te querer como eu te quis",
+    "E aquele seu sorriso que eu guardei",
+    "É só pra te lembrar que era feliz"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Vai, sentir saudades assim como eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 0
+      }
+     ],
+     "lyric": "Em algum momento vai lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      }
+     ],
+     "lyric": "De tudo aquilo que a gente viveu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      }
+     ],
+     "lyric": "Era amor e amor é singular"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Duvido alguém amar como eu amei",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 0
+      }
+     ],
+     "lyric": "Ninguém vai te querer como eu te quis"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      }
+     ],
+     "lyric": "E aquele seu sorriso que eu guardei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "Cm",
+       "col": 16
+      }
+     ],
+     "lyric": "É só pra te lembrar que era feliz"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Que saudade amor",
+    "Estou sabendo que ai na Espanha tudo é lindo",
+    "Você me deixou",
+    "E aqui dentro meu coração ficou partido"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": " Que saudade amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      },
+      {
+       "chord": "C9",
+       "col": 28
+      }
+     ],
+     "lyric": " Estou sabendo que ai na Espanha tudo é lindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 13
+      }
+     ],
+     "lyric": " Você me deixou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": " E aqui dentro meu coração ficou partido"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Nessa cidade, não vou mais sorrir",
+    "Que bom seria, se São Paulo",
+    "Fosse do lado de Madri",
+    "Iêêêê, uôôôôô"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      },
+      {
+       "chord": "C9",
+       "col": 27
+      }
+     ],
+     "lyric": " Nessa cidade, não vou mais sorrir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      },
+      {
+       "chord": "C9",
+       "col": 27
+      }
+     ],
+     "lyric": " Que bom seria, se São Paulo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Fosse do lado de Madri"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      },
+      {
+       "chord": "C9",
+       "col": 13
+      }
+     ],
+     "lyric": "Iêêêê, uôôôôô"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "No puedo   más mi corazón",
+    "Tá doendo aqui na solidão",
+    "No puedo   más vivir sin ti",
+    "",
+    "Volta logo pra São Paulo",
+    "",
+    "Ou eu vou pra Madri",
+    "",
+    "Volta logo pra São Paulo",
+    "",
+    "Ou eu vou pra Madri"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "C9",
+       "col": 23
+      }
+     ],
+     "lyric": " No puedo   más mi corazón"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Tá doendo aqui na solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": " No puedo   más vivir sin ti"
+    },
+    {
+     "chords": [],
+     "lyric": "Volta logo pra São Paulo",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Ou eu vou pra Madri",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Volta logo pra São Paulo",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Ou eu vou pra Madri",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Em7",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "Fm",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Se uma canção me lembrar",
+    "Troque o CD, não ouça mais",
+    "Se um perfume me recordar",
+    "Troque de marca, não use mais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Se uma canção me lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Troque o CD, não ouça mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Se um perfume me recordar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Troque de marca, não use mais"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Já que me trocou por um outro alguém",
+    "Substituir é o que te convém"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 34
+      }
+     ],
+     "lyric": "Já que me trocou por um outro alguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 26
+      },
+      {
+       "chord": "Am7",
+       "col": 29
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Substituir é o que te convém"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Mas quando o coração não me enxergar",
+    "Vai te deixar louca de saudade, louca de saudade",
+    "O coração vai me desejar",
+    "E te deixar louca de saudade, louca de saudade",
+    "Eu quero ver então",
+    "Se vai poder trocar de coração",
+    "",
+    "Mas quando o coração não me enxergar",
+    "Vai te deixar louca de saudade, louca de saudade",
+    "O coração vai me desejar",
+    "E te deixar louca de saudade, louca de saudade",
+    "Eu quero ver então",
+    "Se vai poder trocar de coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "Em7",
+       "col": 34
+      }
+     ],
+     "lyric": "Mas quando o coração não me enxergar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      },
+      {
+       "chord": "Fm",
+       "col": 33
+      }
+     ],
+     "lyric": "Vai te deixar louca de saudade, louca de saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "Em7",
+       "col": 21
+      }
+     ],
+     "lyric": "O coração vai me desejar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      },
+      {
+       "chord": "Fm",
+       "col": 31
+      }
+     ],
+     "lyric": "E te deixar louca de saudade, louca de saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 10
+      }
+     ],
+     "lyric": "Eu quero ver então"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      }
+     ],
+     "lyric": "Se vai poder trocar de coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "Em7",
+       "col": 34
+      }
+     ],
+     "lyric": "Mas quando o coração não me enxergar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      },
+      {
+       "chord": "Fm",
+       "col": 33
+      }
+     ],
+     "lyric": "Vai te deixar louca de saudade, louca de saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "Em7",
+       "col": 21
+      }
+     ],
+     "lyric": "O coração vai me desejar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      },
+      {
+       "chord": "Fm",
+       "col": 31
+      }
+     ],
+     "lyric": "E te deixar louca de saudade, louca de saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 10
+      }
+     ],
+     "lyric": "Eu quero ver então"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      }
+     ],
+     "lyric": "Se vai poder trocar de coração"
+    }
+   ]
+  }
+ ]
+}

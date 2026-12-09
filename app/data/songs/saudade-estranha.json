@@ -1,0 +1,586 @@
+{
+ "id": "saudade-estranha",
+ "title": "Saudade Estranha",
+ "artist": "Murilo Huff",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "Eb",
+ "chorusFirstLine": "Mas não vai seguir em frente",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/murilo-huff/saudade-estranha/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:48:28.230Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "É inevitável",
+    "",
+    "Você pode entrar dentro do carro",
+    "Dar uns beijo no sinal fechado",
+    "Você pode ir pra casa dele",
+    "Pode até entrar dentro do quarto",
+    "",
+    "Mas não vai seguir em frente",
+    "Não vai chegar nos finalmente",
+    "",
+    "Eu estrago sua noite",
+    "Sem nem tá presente",
+    "",
+    "Do nada bate uma saudade estranha",
+    "Vontade louca de correr de lá",
+    "Cê faz o que os dono dos motel ama",
+    "Cê paga e vai embora sem usar",
+    "Do nada bate uma saudade estranha",
+    "Vontade louca de correr de lá",
+    "Cê faz o que os dono dos motel ama",
+    "Cê paga e vai embora sem usar",
+    "",
+    "Se não vai me esquecer",
+    "Pra quê? Pra quê tentar?",
+    "Se não vai me esquecer",
+    "Pra quê? Pra quê tentar?",
+    "",
+    "É inevitável",
+    "",
+    "Você pode entrar dentro do carro",
+    "Dar uns beijo no sinal fechado",
+    "",
+    "Você pode ir pra casa dele",
+    "Pode até entrar dentro do quarto",
+    "",
+    "Mas não vai seguir em frente",
+    "Não vai chegar nos finalmente",
+    "",
+    "Eu estrago sua noite",
+    "Sem nem tá presente",
+    "",
+    "Do nada bate uma saudade estranha",
+    "Vontade louca de correr de lá",
+    "Cê faz o que os dono dos motel ama",
+    "Cê paga e vai embora sem usar",
+    "Do nada bate uma saudade estranha",
+    "Vontade louca de correr de lá",
+    "Cê faz o que os dono dos motel ama",
+    "Cê paga e vai embora sem usar",
+    "",
+    "Se não vai me esquecer",
+    "Pra quê? Pra quê tentar?",
+    "Se não vai me esquecer",
+    "Pra quê? Pra quê tentar?",
+    "",
+    "Do nada bate uma saudade estranha",
+    "(Vontade louca de correr de lá)",
+    "Cê faz o que os dono dos motel ama",
+    "Cê paga e vai embora sem usar",
+    "",
+    "Se não vai me esquecer",
+    "Pra quê? Pra quê tentar?",
+    "Se não vai me esquecer",
+    "Pra quê? Pra quê tentar?",
+    "",
+    "Pra quê? Fala pra mim, vai"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      }
+     ],
+     "lyric": "É inevitável",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Você pode entrar dentro do carro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 24
+      }
+     ],
+     "lyric": "Dar uns beijo no sinal fechado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 23
+      }
+     ],
+     "lyric": "Você pode ir pra casa dele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 26
+      }
+     ],
+     "lyric": "Pode até entrar dentro do quarto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 23
+      }
+     ],
+     "lyric": "Mas não vai seguir em frente",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 24
+      }
+     ],
+     "lyric": "Não vai chegar nos finalmente"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu estrago sua noite",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 16
+      }
+     ],
+     "lyric": "Sem nem tá presente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 3
+      }
+     ],
+     "lyric": "Do nada bate uma saudade estranha",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 3
+      }
+     ],
+     "lyric": "Vontade louca de correr de lá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 3
+      }
+     ],
+     "lyric": "Cê faz o que os dono dos motel ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "Cê paga e vai embora sem usar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 3
+      }
+     ],
+     "lyric": "Do nada bate uma saudade estranha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 3
+      }
+     ],
+     "lyric": "Vontade louca de correr de lá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 3
+      }
+     ],
+     "lyric": "Cê faz o que os dono dos motel ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "Cê paga e vai embora sem usar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 18
+      }
+     ],
+     "lyric": "Se não vai me esquecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 5
+      },
+      {
+       "chord": "Bb",
+       "col": 20
+      }
+     ],
+     "lyric": "Pra quê? Pra quê tentar?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 0
+      },
+      {
+       "chord": "Ab",
+       "col": 20
+      }
+     ],
+     "lyric": "Se não vai me esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 5
+      },
+      {
+       "chord": "Bb",
+       "col": 20
+      }
+     ],
+     "lyric": "Pra quê? Pra quê tentar?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      }
+     ],
+     "lyric": "É inevitável",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Você pode entrar dentro do carro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 25
+      }
+     ],
+     "lyric": "Dar uns beijo no sinal fechado"
+    },
+    {
+     "chords": [],
+     "lyric": "Você pode ir pra casa dele",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 27
+      }
+     ],
+     "lyric": "Pode até entrar dentro do quarto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 23
+      }
+     ],
+     "lyric": "Mas não vai seguir em frente",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 23
+      }
+     ],
+     "lyric": "Não vai chegar nos finalmente"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu estrago sua noite",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 15
+      }
+     ],
+     "lyric": "Sem nem tá presente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 3
+      }
+     ],
+     "lyric": "Do nada bate uma saudade estranha",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 3
+      }
+     ],
+     "lyric": "Vontade louca de correr de lá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 3
+      }
+     ],
+     "lyric": "Cê faz o que os dono dos motel ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "Cê paga e vai embora sem usar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 3
+      }
+     ],
+     "lyric": "Do nada bate uma saudade estranha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 3
+      }
+     ],
+     "lyric": "Vontade louca de correr de lá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 3
+      }
+     ],
+     "lyric": "Cê faz o que os dono dos motel ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "Cê paga e vai embora sem usar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 18
+      }
+     ],
+     "lyric": "Se não vai me esquecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 5
+      },
+      {
+       "chord": "Bb",
+       "col": 20
+      }
+     ],
+     "lyric": "Pra quê? Pra quê tentar?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 0
+      },
+      {
+       "chord": "Ab",
+       "col": 20
+      }
+     ],
+     "lyric": "Se não vai me esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 5
+      },
+      {
+       "chord": "Bb",
+       "col": 20
+      }
+     ],
+     "lyric": "Pra quê? Pra quê tentar?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 3
+      }
+     ],
+     "lyric": "Do nada bate uma saudade estranha",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [],
+     "lyric": "(Vontade louca de correr de lá)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 3
+      }
+     ],
+     "lyric": "Cê faz o que os dono dos motel ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "Cê paga e vai embora sem usar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 18
+      }
+     ],
+     "lyric": "Se não vai me esquecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 5
+      },
+      {
+       "chord": "Bb",
+       "col": 20
+      }
+     ],
+     "lyric": "Pra quê? Pra quê tentar?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 0
+      },
+      {
+       "chord": "Ab",
+       "col": 20
+      }
+     ],
+     "lyric": "Se não vai me esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 5
+      },
+      {
+       "chord": "Bb",
+       "col": 20
+      }
+     ],
+     "lyric": "Pra quê? Pra quê tentar?"
+    },
+    {
+     "chords": [],
+     "lyric": "Pra quê? Fala pra mim, vai",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,657 @@
+{
+ "id": "vou-te-amar-cigana-mentes-tao-bem-pot-pourri",
+ "title": "Vou Te Amar (Cigana) / Mentes Tão Bem (Pot-Pourri)",
+ "artist": "Murilo Huff",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Vou te amar, pra sempre vou te amar",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/murilo-huff/vou-te-amar-cigana-mentes-tao-bem-pot-pourri/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:48:22.854Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "Um dia uma cigana leu a minha mão",
+    "Falou que o destino do meu coração",
+    "Daria muitas voltas, mas ia encontrar você",
+    "",
+    "Eu confesso que na hora duvidei",
+    "Lembrei de quantas vezes eu acreditei",
+    "Mas não dava certo, não era pra acontecer",
+    "",
+    "Foi só você chegar, pra me convencer",
+    "Estava escrito nas estrelas, que eu ia te",
+    "Conhecer",
+    "Foi só você me olhar, que eu me apaixonei",
+    "Valeu a pena esperar, esse é o grande amor",
+    "Que eu sempre sonhei"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      }
+     ],
+     "lyric": "Um dia uma cigana leu a minha mão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 4
+      }
+     ],
+     "lyric": "Falou que o destino do meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 39
+      },
+      {
+       "chord": "E",
+       "col": 43
+      }
+     ],
+     "lyric": "Daria muitas voltas, mas ia encontrar você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "Eu confesso que na hora duvidei",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 4
+      }
+     ],
+     "lyric": "Lembrei de quantas vezes eu acreditei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 40
+      }
+     ],
+     "lyric": "Mas não dava certo, não era pra acontecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "Ab",
+       "col": 5
+      },
+      {
+       "chord": "F#m",
+       "col": 9
+      },
+      {
+       "chord": "C#m",
+       "col": 28
+      }
+     ],
+     "lyric": "Foi só você chegar, pra me convencer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "Bm",
+       "col": 31
+      }
+     ],
+     "lyric": "Estava escrito nas estrelas, que eu ia te"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "Ab",
+       "col": 9
+      }
+     ],
+     "lyric": "Conhecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "Ab",
+       "col": 5
+      },
+      {
+       "chord": "F#m",
+       "col": 9
+      },
+      {
+       "chord": "C#m",
+       "col": 32
+      }
+     ],
+     "lyric": "Foi só você me olhar, que eu me apaixonei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "Bm",
+       "col": 24
+      }
+     ],
+     "lyric": "Valeu a pena esperar, esse é o grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": "Que eu sempre sonhei"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Vou te amar, pra sempre vou te amar",
+    "Quero seu carinho, sua boca pra beijar",
+    "Vou te amar, pra sempre vou te amar",
+    "Tudo que eu preciso, só você pode me da",
+    "Um dia uma cigana leu a minha mão!",
+    "",
+    "Me Promete Amor Sincero Uma Vida Inteira",
+    "Que Com Você o Meu Inverno Vira primavera",
+    "Vive me Jurando Estar apaixonada",
+    "Prometeu o Mundo e nunca me deu nada, Você Não Cumpri",
+    "Nada",
+    "",
+    "Que Se Eu Seguir o seu caminho eu Chegarei ao Céu",
+    "Eu Vou provando O Gosto amargo do Seu Doce Mel",
+    "Na mentira das Palavras Entro no seu jogo",
+    "Procurando água só encontro fogo Me queimo nesse Fogo",
+    "",
+    "Quando Você Fala, tão apaixonada",
+    "Meu Amor eu Sempre estarei contigo",
+    "Olho nos seus olhos me emociono e choro",
+    "Sei Que É mentira mais me sinto Vivo",
+    "Mesmo sendo falso o Ar, Sinto que respiro",
+    "",
+    "Mentes Tão Bem",
+    "Que Parece Verdade",
+    "O Que Você Me Fala",
+    "Vou Acreditando",
+    "",
+    "Mentes Tão Bem",
+    "Que até chego a imaginar",
+    "",
+    "Que não quer me enganar",
+    "Que ama de Verdade",
+    "Mentes Tão Bem"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "F#m",
+       "col": 24
+      }
+     ],
+     "lyric": "Vou te amar, pra sempre vou te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 36
+      },
+      {
+       "chord": "E",
+       "col": 39
+      }
+     ],
+     "lyric": "Quero seu carinho, sua boca pra beijar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "F#m",
+       "col": 24
+      }
+     ],
+     "lyric": "Vou te amar, pra sempre vou te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      },
+      {
+       "chord": "Bm",
+       "col": 23
+      },
+      {
+       "chord": "A",
+       "col": 39
+      }
+     ],
+     "lyric": "Tudo que eu preciso, só você pode me da"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "Um dia uma cigana leu a minha mão!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 36
+      },
+      {
+       "chord": "D/F#",
+       "col": 42
+      }
+     ],
+     "lyric": "Me Promete Amor Sincero Uma Vida Inteira",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 22
+      },
+      {
+       "chord": "G",
+       "col": 38
+      },
+      {
+       "chord": "D/F#",
+       "col": 42
+      }
+     ],
+     "lyric": "Que Com Você o Meu Inverno Vira primavera"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 11
+      },
+      {
+       "chord": "C9",
+       "col": 29
+      }
+     ],
+     "lyric": "Vive me Jurando Estar apaixonada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 9
+      },
+      {
+       "chord": "Am7",
+       "col": 32
+      },
+      {
+       "chord": "Am/G",
+       "col": 36
+      }
+     ],
+     "lyric": "Prometeu o Mundo e nunca me deu nada, Você Não Cumpri"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 3
+      }
+     ],
+     "lyric": "Nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 47
+      },
+      {
+       "chord": "D/F#",
+       "col": 51
+      }
+     ],
+     "lyric": "Que Se Eu Seguir o seu caminho eu Chegarei ao Céu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 44
+      },
+      {
+       "chord": "D/F#",
+       "col": 48
+      }
+     ],
+     "lyric": "Eu Vou provando O Gosto amargo do Seu Doce Mel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 16
+      },
+      {
+       "chord": "C9",
+       "col": 37
+      }
+     ],
+     "lyric": "Na mentira das Palavras Entro no seu jogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 10
+      },
+      {
+       "chord": "Am7",
+       "col": 28
+      },
+      {
+       "chord": "Am/G",
+       "col": 32
+      },
+      {
+       "chord": "D/F#",
+       "col": 49
+      }
+     ],
+     "lyric": "Procurando água só encontro fogo Me queimo nesse Fogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Quando Você Fala, tão apaixonada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "D/F#",
+       "col": 22
+      },
+      {
+       "chord": "Em",
+       "col": 28
+      }
+     ],
+     "lyric": "Meu Amor eu Sempre estarei contigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 35
+      }
+     ],
+     "lyric": "Olho nos seus olhos me emociono e choro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D/F#",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      }
+     ],
+     "lyric": "Sei Que É mentira mais me sinto Vivo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "Am7",
+       "col": 22
+      },
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "Mesmo sendo falso o Ar, Sinto que respiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Mentes Tão Bem",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "D/F#",
+       "col": 19
+      }
+     ],
+     "lyric": "Que Parece Verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 15
+      }
+     ],
+     "lyric": "O Que Você Me Fala"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 6
+      }
+     ],
+     "lyric": "Vou Acreditando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Mentes Tão Bem",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 19
+      }
+     ],
+     "lyric": "Que até chego a imaginar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": "Que não quer me enganar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Que ama de Verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 15
+      }
+     ],
+     "lyric": "Mentes Tão Bem"
+    }
+   ]
+  }
+ ]
+}

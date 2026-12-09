@@ -1,0 +1,628 @@
+{
+ "id": "dois-gumes",
+ "title": "Dois Gumes",
+ "artist": "Felipe & Rodrigo",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "Am",
+ "chorusFirstLine": "Cê acha que cê sai na frente",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/felipe-e-rodrigo/dois-gumes/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:49:39.188Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Você nem saiu direito",
+    "E já tá fazendo errado",
+    "E eu nem perguntei nada",
+    "E já chegou boato",
+    "E eu que nem sou de farra",
+    "Mesmo assim fiquei tentado",
+    "Só que se eu ceder agora",
+    "No final vai fazer mal é pro meu lado",
+    "Se eu beber vai dar saudade",
+    "Se eu te ver vai dar ciúme",
+    "O ciúme é traiçoeiro",
+    "E a saudade é faca de dois gumes",
+    "Melhor eu ficar quieto em casa",
+    "Com a porta fechada",
+    "E o coração imune"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "Você nem saiu direito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 16
+      }
+     ],
+     "lyric": "E já tá fazendo errado"
+    },
+    {
+     "chords": [],
+     "lyric": "E eu nem perguntei nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 14
+      }
+     ],
+     "lyric": "E já chegou boato"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "E eu que nem sou de farra"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "Mesmo assim fiquei tentado"
+    },
+    {
+     "chords": [],
+     "lyric": "Só que se eu ceder agora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 33
+      }
+     ],
+     "lyric": "No final vai fazer mal é pro meu lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Se eu beber vai dar saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Se eu te ver vai dar ciúme"
+    },
+    {
+     "chords": [],
+     "lyric": "O ciúme é traiçoeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 27
+      }
+     ],
+     "lyric": "E a saudade é faca de dois gumes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "Melhor eu ficar quieto em casa"
+    },
+    {
+     "chords": [],
+     "lyric": "Com a porta fechada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": "E o coração imune"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Cê acha que cê sai na frente",
+    "Pegando esse tanto de gente",
+    "Com essa postura imatura",
+    "Tipo término de um adolescente",
+    "Pode ir soltando seus foguete",
+    "Comemorar sua liberdade",
+    "Vai ver que por trás de cachaça, de farra e fumaça",
+    "Tem sempre a saudade",
+    "Cê acha que cê sai na frente",
+    "Pegando esse tanto de gente",
+    "Com essa postura imatura",
+    "Tipo término de um adolescente",
+    "Pode ir soltando seus foguete",
+    "Comemorar sua liberdade",
+    "Vai ver que por trás de cachaça, de farra e fumaça",
+    "Tem sempre a saudade",
+    "Se eu beber vai dar saudade",
+    "Se eu te ver vai dar ciúme",
+    "O ciúme é traiçoeiro",
+    "E a saudade é faca de dois gumes",
+    "Melhor eu ficar quieto em casa",
+    "Com a porta fechada",
+    "E o coração imune"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "Cê acha que cê sai na frente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Pegando esse tanto de gente"
+    },
+    {
+     "chords": [],
+     "lyric": "Com essa postura imatura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Tipo término de um adolescente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 22
+      }
+     ],
+     "lyric": "Pode ir soltando seus foguete"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "Comemorar sua liberdade"
+    },
+    {
+     "chords": [],
+     "lyric": "Vai ver que por trás de cachaça, de farra e fumaça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Tem sempre a saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "Cê acha que cê sai na frente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Pegando esse tanto de gente"
+    },
+    {
+     "chords": [],
+     "lyric": "Com essa postura imatura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Tipo término de um adolescente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 22
+      }
+     ],
+     "lyric": "Pode ir soltando seus foguete"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "Comemorar sua liberdade"
+    },
+    {
+     "chords": [],
+     "lyric": "Vai ver que por trás de cachaça, de farra e fumaça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Tem sempre a saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Se eu beber vai dar saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Se eu te ver vai dar ciúme"
+    },
+    {
+     "chords": [],
+     "lyric": "O ciúme é traiçoeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 27
+      }
+     ],
+     "lyric": "E a saudade é faca de dois gumes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "Melhor eu ficar quieto em casa"
+    },
+    {
+     "chords": [],
+     "lyric": "Com a porta fechada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": "E o coração imune"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Cê acha que cê sai na frente",
+    "Pegando esse tanto de gente",
+    "Com essa postura imatura",
+    "Tipo término de um adolescente",
+    "Pode ir soltando seus foguete",
+    "Comemorar sua liberdade",
+    "Vai ver que por trás de cachaça, de farra e fumaça",
+    "Tem sempre a saudade",
+    "Cê acha que cê sai na frente",
+    "Pegando esse tanto de gente",
+    "Com essa postura imatura",
+    "Tipo término de um adolescente",
+    "Pode ir soltando seus foguete",
+    "Comemorar sua liberdade",
+    "Vai ver que por trás de cachaça, de farra e fumaça",
+    "Tem sempre a saudade",
+    "Vai ver que por trás de cachaça, de farra e fumaça",
+    "Tem sempre a saudade",
+    "Vai ver que por trás de cachaça, de farra e fumaça",
+    "Tem sempre a saudade"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "Cê acha que cê sai na frente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Pegando esse tanto de gente"
+    },
+    {
+     "chords": [],
+     "lyric": "Com essa postura imatura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Tipo término de um adolescente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 22
+      }
+     ],
+     "lyric": "Pode ir soltando seus foguete"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "Comemorar sua liberdade"
+    },
+    {
+     "chords": [],
+     "lyric": "Vai ver que por trás de cachaça, de farra e fumaça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Tem sempre a saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "Cê acha que cê sai na frente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Pegando esse tanto de gente"
+    },
+    {
+     "chords": [],
+     "lyric": "Com essa postura imatura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Tipo término de um adolescente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 22
+      }
+     ],
+     "lyric": "Pode ir soltando seus foguete"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "Comemorar sua liberdade"
+    },
+    {
+     "chords": [],
+     "lyric": "Vai ver que por trás de cachaça, de farra e fumaça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Tem sempre a saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [],
+     "lyric": "Vai ver que por trás de cachaça, de farra e fumaça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Tem sempre a saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [],
+     "lyric": "Vai ver que por trás de cachaça, de farra e fumaça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Tem sempre a saudade"
+    }
+   ]
+  }
+ ]
+}

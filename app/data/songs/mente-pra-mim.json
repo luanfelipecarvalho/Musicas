@@ -1,0 +1,562 @@
+{
+ "id": "mente-pra-mim",
+ "title": "Mente Pra Mim",
+ "artist": "Cristiano Araújo",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "Mente pra mim é o que eu gosto",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/cristiano-araujo/mente-pra-mim/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:51:05.735Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "B",
+       "col": 8
+      },
+      {
+       "chord": "F#",
+       "col": 11
+      },
+      {
+       "chord": "G#m",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Olha dentro dos meus olhos",
+    "E me conta umas mentiras só pra me agradar",
+    "Fala que hoje eu tô bonito",
+    "Que ainda pensa em mim quando vai se deitar",
+    "",
+    "Diz que quando acorda todo dia",
+    "Seu primeiro pensamento pode ser que seja eu",
+    "Mente pra esse cara inocente",
+    "Fala que ele ainda vai ser seu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "Olha dentro dos meus olhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "E me conta umas mentiras só pra me agradar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 1
+      }
+     ],
+     "lyric": "Fala que hoje eu tô bonito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 20
+      },
+      {
+       "chord": "G#m",
+       "col": 43
+      }
+     ],
+     "lyric": "Que ainda pensa em mim quando vai se deitar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      }
+     ],
+     "lyric": "Diz que quando acorda todo dia",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Seu primeiro pensamento pode ser que seja eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 1
+      }
+     ],
+     "lyric": "Mente pra esse cara inocente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 20
+      }
+     ],
+     "lyric": "Fala que ele ainda vai ser seu"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "O amor da sua vida era eu",
+    "Não era ver__dade",
+    "Eu vou amar doendo, eu vou amar sofrendo",
+    "Mesmo sabendo que tudo pode acabar!"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 4
+      }
+     ],
+     "lyric": "O amor da sua vida era eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#4",
+       "col": 9
+      },
+      {
+       "chord": "F#",
+       "col": 14
+      },
+      {
+       "chord": "F#4",
+       "col": 18
+      },
+      {
+       "chord": "F#",
+       "col": 22
+      }
+     ],
+     "lyric": "Não era ver__dade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "F#m",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu vou amar doendo, eu vou amar sofrendo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 4
+      }
+     ],
+     "lyric": "Mesmo sabendo que tudo pode acabar!"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Mente pra mim é o que eu gosto",
+    "Quanto mais você me ilude mais eu te adoro",
+    "Menina indecente, que finge ser carente",
+    "E é desse jeito que eu te provoco",
+    "",
+    "Mente pra mim é o que eu gosto",
+    "Quanto mais você me ilude mais eu te adoro",
+    "Menina indecente, que finge ser carente",
+    "E é desse jeito que eu te provoco"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      }
+     ],
+     "lyric": "Mente pra mim é o que eu gosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      }
+     ],
+     "lyric": "Quanto mais você me ilude mais eu te adoro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Menina indecente, que finge ser carente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "E é desse jeito que eu te provoco"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      }
+     ],
+     "lyric": "Mente pra mim é o que eu gosto",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      }
+     ],
+     "lyric": "Quanto mais você me ilude mais eu te adoro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Menina indecente, que finge ser carente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "E é desse jeito que eu te provoco"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 8
+      },
+      {
+       "chord": "B",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "O amor da sua vida era eu",
+    "Não era ver__dade",
+    "Eu vou amar doendo, eu vou amar sofrendo",
+    "Mesmo sabendo que tudo pode acabar!"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 4
+      }
+     ],
+     "lyric": "O amor da sua vida era eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#4",
+       "col": 9
+      },
+      {
+       "chord": "F#",
+       "col": 14
+      },
+      {
+       "chord": "F#4",
+       "col": 18
+      },
+      {
+       "chord": "F#",
+       "col": 22
+      }
+     ],
+     "lyric": "Não era ver__dade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "F#m",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu vou amar doendo, eu vou amar sofrendo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 4
+      }
+     ],
+     "lyric": "Mesmo sabendo que tudo pode acabar!"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Mente pra mim é o que eu gosto",
+    "Quanto mais você me ilude mais eu te adoro",
+    "Menina indecente, que finge ser carente",
+    "E é desse jeito que eu te provoco",
+    "",
+    "Mente pra mim é o que eu gosto",
+    "Quanto mais você me ilude mais eu te adoro",
+    "Menina indecente, que finge ser carente",
+    "E é desse jeito que eu te provoco",
+    "",
+    "Mente pra mim é o que eu gosto",
+    "Quanto mais você me ilude mais eu te adoro",
+    "Menina indecente, que finge ser carente",
+    "E é desse jeito que eu te provoco",
+    "",
+    "Mente pra mim é o que eu gosto",
+    "Quanto mais você me ilude mais eu te adoro",
+    "Menina indecente, que finge ser carente",
+    "E é desse jeito que eu te provoco"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      }
+     ],
+     "lyric": "Mente pra mim é o que eu gosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      }
+     ],
+     "lyric": "Quanto mais você me ilude mais eu te adoro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Menina indecente, que finge ser carente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "E é desse jeito que eu te provoco"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      }
+     ],
+     "lyric": "Mente pra mim é o que eu gosto",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      }
+     ],
+     "lyric": "Quanto mais você me ilude mais eu te adoro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Menina indecente, que finge ser carente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "E é desse jeito que eu te provoco"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      }
+     ],
+     "lyric": "Mente pra mim é o que eu gosto",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      }
+     ],
+     "lyric": "Quanto mais você me ilude mais eu te adoro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Menina indecente, que finge ser carente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "E é desse jeito que eu te provoco"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      }
+     ],
+     "lyric": "Mente pra mim é o que eu gosto",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      }
+     ],
+     "lyric": "Quanto mais você me ilude mais eu te adoro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Menina indecente, que finge ser carente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 32
+      }
+     ],
+     "lyric": "E é desse jeito que eu te provoco"
+    }
+   ]
+  }
+ ]
+}

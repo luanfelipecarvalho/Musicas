@@ -1,0 +1,466 @@
+{
+ "id": "eu-te-seguro",
+ "title": "Eu Te Seguro",
+ "artist": "Panda",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Você até despenteada",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/panda-cantor/eu-te-seguro/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:47:37.829Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira parte",
+   "lyricsLines": [
+    "Tem manhãs que a gente acorda",
+    "Mesmo muito inseguro",
+    "",
+    "Querendo sumir com todos",
+    "Espelhos do mundo",
+    "E hoje foi um dia assim pra ela"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "  Tem manhãs que a gente acorda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 12
+      }
+     ],
+     "lyric": "Mesmo muito inseguro"
+    },
+    {
+     "chords": [],
+     "lyric": "Querendo sumir com todos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7",
+       "col": 3
+      }
+     ],
+     "lyric": "Espelhos do mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 28
+      }
+     ],
+     "lyric": "E hoje foi um dia assim pra ela"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Só hoje, eu falei",
+    "Mais de 50 eu te amos pra ela",
+    "Eu falei",
+    "",
+    "Que não tem mais ninguém no mundo",
+    "Que me congela",
+    "Além dela, só ela, ela"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 15
+      },
+      {
+       "chord": "A7M",
+       "col": 18
+      }
+     ],
+     "lyric": "Só hoje, eu falei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "Mais de 50 eu te amos pra ela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 6
+      }
+     ],
+     "lyric": "Eu falei"
+    },
+    {
+     "chords": [],
+     "lyric": "Que não tem mais ninguém no mundo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7(11)",
+       "col": 11
+      }
+     ],
+     "lyric": "Que me congela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 14
+      }
+     ],
+     "lyric": "Além dela, só ela, ela"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Você até despenteada",
+    "Vestida ou desarrumada",
+    "É linda de todos os ângulos",
+    "",
+    "E nem é de beleza só",
+    "Que eu tô falando",
+    "",
+    "Não tem porquê cê tá chorando",
+    "",
+    "Vestida ou desarrumada",
+    "Com humor ou emburrada",
+    "E quando tiver caindo o seu mundo",
+    "No dia em que se sentir insegura",
+    "Eu te seguro"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 13
+      }
+     ],
+     "lyric": "Você até despenteada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 14
+      }
+     ],
+     "lyric": "Vestida ou desarrumada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 20
+      }
+     ],
+     "lyric": "É linda de todos os ângulos"
+    },
+    {
+     "chords": [],
+     "lyric": "E nem é de beleza só",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 13
+      }
+     ],
+     "lyric": "Que eu tô falando"
+    },
+    {
+     "chords": [],
+     "lyric": "Não tem porquê cê tá chorando",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 1
+      }
+     ],
+     "lyric": "Vestida ou desarrumada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 1
+      }
+     ],
+     "lyric": "Com humor ou emburrada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 4
+      }
+     ],
+     "lyric": "E quando tiver caindo o seu mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 4
+      }
+     ],
+     "lyric": "No dia em que se sentir insegura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "Eu te seguro"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 0
+      },
+      {
+       "chord": "F#m7",
+       "col": 6
+      },
+      {
+       "chord": "D2",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Só hoje, eu falei",
+    "",
+    "Mais de 50 eu te amos pra ela",
+    "Eu falei",
+    "",
+    "Que não tem mais ninguém no mundo",
+    "Que me congela",
+    "Além dela, só ela, ela"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 15
+      }
+     ],
+     "lyric": "Só hoje, eu falei"
+    },
+    {
+     "chords": [],
+     "lyric": "Mais de 50 eu te amos pra ela",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 6
+      }
+     ],
+     "lyric": "Eu falei"
+    },
+    {
+     "chords": [],
+     "lyric": "Que não tem mais ninguém no mundo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 11
+      }
+     ],
+     "lyric": "Que me congela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 14
+      }
+     ],
+     "lyric": "Além dela, só ela, ela"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Você até despenteada",
+    "Vestida ou desarrumada",
+    "É linda de todos os ângulos",
+    "",
+    "E nem é de beleza só",
+    "Que eu tô falando",
+    "",
+    "Não tem porquê cê tá chorando",
+    "",
+    "Vestida ou desarrumada",
+    "Com humor ou emburrada",
+    "E quando tiver caindo o seu mundo",
+    "No dia em que se sentir insegura",
+    "Eu te seguro"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 13
+      }
+     ],
+     "lyric": "Você até despenteada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 14
+      }
+     ],
+     "lyric": "Vestida ou desarrumada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "É linda de todos os ângulos"
+    },
+    {
+     "chords": [],
+     "lyric": "E nem é de beleza só",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 13
+      }
+     ],
+     "lyric": "Que eu tô falando"
+    },
+    {
+     "chords": [],
+     "lyric": "Não tem porquê cê tá chorando",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 1
+      }
+     ],
+     "lyric": "Vestida ou desarrumada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 1
+      }
+     ],
+     "lyric": "Com humor ou emburrada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 4
+      }
+     ],
+     "lyric": "E quando tiver caindo o seu mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 4
+      }
+     ],
+     "lyric": "No dia em que se sentir insegura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "Eu te seguro"
+    }
+   ]
+  }
+ ]
+}

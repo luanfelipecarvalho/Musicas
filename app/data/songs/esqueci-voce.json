@@ -1,0 +1,613 @@
+{
+ "id": "esqueci-voce",
+ "title": "Esqueci Você",
+ "artist": "Henrique & Diego",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "Am",
+ "chorusFirstLine": "Se eu te ligo na mesa do bar",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/henrique-diego/esqueci-voce/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:49:16.641Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Eu esqueci você, to ligando em plena madrugada",
+    "E te acordando pra dizer,    eu esqueci você",
+    "Eu já nem lembro mais",
+    "Que teu beijo tinha gosto de saudade",
+    "",
+    "Que no seu perfume era tão doce",
+    "Eu nem me   lembro mais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Eu esqueci você, to ligando em plena madrugada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 26
+      }
+     ],
+     "lyric": "E te acordando pra dizer,    eu esqueci você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 11
+      }
+     ],
+     "lyric": "Eu já nem lembro mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Que teu beijo tinha gosto de saudade"
+    },
+    {
+     "chords": [],
+     "lyric": "Que no seu perfume era tão doce",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "A7",
+       "col": 20
+      }
+     ],
+     "lyric": "Eu nem me   lembro mais"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Se eu te ligo na mesa do bar",
+    "Se você já cansou de escutar",
+    "Que um dia eu iria esquecer",
+    "Esse dia chegou, acabou de chegar",
+    "Se ainda guardo lembranças de nós",
+    "Na memória do meu celular",
+    "Se carrego comigo a foto",
+    "Que a gente tirou la na beira do mar",
+    "Tudo isso é pra você lembrar",
+    "Lembrar que eu te esqueci"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 10
+      }
+     ],
+     "lyric": "Se eu te ligo na mesa do bar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Se você já cansou de escutar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "Que um dia eu iria esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 13
+      }
+     ],
+     "lyric": "Esse dia chegou, acabou de chegar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 11
+      }
+     ],
+     "lyric": "Se ainda guardo lembranças de nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Na memória do meu celular"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Se carrego comigo a foto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "Que a gente tirou la na beira do mar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Tudo isso é pra você lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "Lembrar que eu te esqueci"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Eu esqueci você, to ligando em plena madrugada",
+    "E te acordando pra dizer,    eu esqueci você",
+    "Eu já nem lembro mais",
+    "Que teu beijo tinha gosto de saudade",
+    "",
+    "Que no seu perfume era tão doce",
+    "Eu nem me lembro mais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Eu esqueci você, to ligando em plena madrugada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 26
+      }
+     ],
+     "lyric": "E te acordando pra dizer,    eu esqueci você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 11
+      }
+     ],
+     "lyric": "Eu já nem lembro mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Que teu beijo tinha gosto de saudade"
+    },
+    {
+     "chords": [],
+     "lyric": "Que no seu perfume era tão doce",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      },
+      {
+       "chord": "A7",
+       "col": 22
+      }
+     ],
+     "lyric": "Eu nem me lembro mais"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Se eu te ligo na mesa do bar",
+    "Se você já cansou de escutar",
+    "Que um dia eu iria esquecer",
+    "Esse dia chegou, acabou de chegar",
+    "Se ainda guardo lembranças de nós",
+    "Na memória do meu celular",
+    "Se carrego comigo a foto",
+    "Que a gente tirou la na beira do mar",
+    "Tudo isso é pra você lembrar",
+    "Lembrar que eu te esqueci",
+    "",
+    "Se eu te ligo na mesa do bar",
+    "Se você já cansou de escutar",
+    "Que um dia eu iria esquecer",
+    "Esse dia chegou, acabou de chegar",
+    "Se ainda guardo lembranças de nós",
+    "Na memória do meu celular",
+    "Se carrego comigo a foto",
+    "Que a gente tirou la na beira do mar",
+    "Tudo isso é pra você lembrar",
+    "Lembrar que eu te esqueci",
+    "",
+    "Tudo isso é pra você lembrar",
+    "Lembrar que eu te esqueci"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 10
+      }
+     ],
+     "lyric": "Se eu te ligo na mesa do bar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Se você já cansou de escutar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "Que um dia eu iria esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 13
+      }
+     ],
+     "lyric": "Esse dia chegou, acabou de chegar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 11
+      }
+     ],
+     "lyric": "Se ainda guardo lembranças de nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Na memória do meu celular"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Se carrego comigo a foto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "Que a gente tirou la na beira do mar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Tudo isso é pra você lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "Lembrar que eu te esqueci"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 10
+      }
+     ],
+     "lyric": "Se eu te ligo na mesa do bar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Se você já cansou de escutar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "Que um dia eu iria esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 13
+      }
+     ],
+     "lyric": "Esse dia chegou, acabou de chegar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 11
+      }
+     ],
+     "lyric": "Se ainda guardo lembranças de nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Na memória do meu celular"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Se carrego comigo a foto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "Que a gente tirou la na beira do mar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Tudo isso é pra você lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "Lembrar que eu te esqueci"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Tudo isso é pra você lembrar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "Dm",
+       "col": 24
+      },
+      {
+       "chord": "Am",
+       "col": 28
+      }
+     ],
+     "lyric": "Lembrar que eu te esqueci"
+    }
+   ]
+  }
+ ]
+}

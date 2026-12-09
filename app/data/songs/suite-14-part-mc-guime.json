@@ -1,0 +1,765 @@
+{
+ "id": "suite-14-part-mc-guime",
+ "title": "Suíte 14 (part. Mc Guimê)",
+ "artist": "Henrique & Diego",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Suíte 14, banheira de espuma",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/henrique-diego/suite-14-part-mc-guime/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:49:08.063Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      },
+      {
+       "chord": "C7M(9)",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira parte",
+   "lyricsLines": [
+    "E vai ver que o frio é maior",
+    "Quando eu não for mais seu cobertor",
+    "Nem ouvir minha voz dizendo",
+    "Já é hora, acorda, amor",
+    "",
+    "Ainda é tempo pra nós",
+    "Seu lugar é aqui",
+    "Nem passou, nem vai passar",
+    "Quando a gente ama é assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 7
+      }
+     ],
+     "lyric": "E vai ver que o frio é maior"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7M(9)",
+       "col": 11
+      }
+     ],
+     "lyric": "Quando eu não for mais seu cobertor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Nem ouvir minha voz dizendo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Já é hora, acorda, amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      }
+     ],
+     "lyric": "    Ainda é tempo pra nós",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7M(9)",
+       "col": 0
+      }
+     ],
+     "lyric": "       Seu lugar é aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Nem passou, nem vai passar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Quando a gente ama é assim"
+    }
+   ]
+  },
+  {
+   "name": "Pré-refrão",
+   "lyricsLines": [
+    "Briga, separa, quebra a cara e volta",
+    "Vê que sem o outro",
+    "A vida é tão sem graça",
+    "Me ligue agora, tô te esperando",
+    "Vou te contar o que eu tô imaginando"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "   Briga, separa, quebra a cara e volta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Vê que sem o outro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": "A vida é tão sem graça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "   Me ligue agora, tô te esperando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 26
+      }
+     ],
+     "lyric": "  Vou te contar o que eu tô imaginando"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Suíte 14, banheira de espuma",
+    "Nós dois se amando",
+    "E a lua por testemunha",
+    "",
+    "Jantar à luz de vela",
+    "Champagne com cereja",
+    "E a vida inteira",
+    "O nosso amor de sobremesa"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": "Suíte 14, banheira de espuma"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Nós dois se amando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "E a lua por testemunha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Jantar à luz de vela",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      }
+     ],
+     "lyric": "Champagne com cereja"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  E a vida inteira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 10
+      }
+     ],
+     "lyric": "O nosso amor de sobremesa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "B7",
+       "col": 13
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Segunda parte",
+   "lyricsLines": [
+    "É, de sobremesa cê vem curtindo",
+    "Mulher, mas que beleza te ver sorrindo",
+    "É o que me faz ver o dia mais lindo",
+    "Viver em paz, nós dois num só caminho",
+    "",
+    "Vou de mansinho, faço a pena valer",
+    "Te amo odeio",
+    "",
+    "Mas mesmo assim quero você",
+    "Só você pra me ganhar com o olhar",
+    "Curtindo até me perco te dou direito",
+    "",
+    "De me achar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      }
+     ],
+     "lyric": "É, de sobremesa cê vem curtindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "Mulher, mas que beleza te ver sorrindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  É o que me faz ver o dia mais lindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Viver em paz, nós dois num só caminho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      }
+     ],
+     "lyric": "   Vou de mansinho, faço a pena valer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      }
+     ],
+     "lyric": "Te amo odeio"
+    },
+    {
+     "chords": [],
+     "lyric": "Mas mesmo assim quero você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Só você pra me ganhar com o olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      }
+     ],
+     "lyric": "Curtindo até me perco te dou direito"
+    },
+    {
+     "chords": [],
+     "lyric": "De me achar",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Pré-refrão",
+   "lyricsLines": [
+    "Briga, separa, quebra a cara e volta",
+    "Vê que sem o outro",
+    "A vida é tão sem graça",
+    "Me ligue agora, tô te esperando",
+    "Vou te contar o que eu tô imaginando"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "   Briga, separa, quebra a cara e volta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Vê que sem o outro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": "A vida é tão sem graça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "   Me ligue agora, tô te esperando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 26
+      }
+     ],
+     "lyric": "  Vou te contar o que eu tô imaginando"
+    }
+   ]
+  },
+  {
+   "name": "Refrão final",
+   "lyricsLines": [
+    "Suíte 14, banheira de espuma",
+    "Nós dois se amando",
+    "E a lua por testemunha",
+    "",
+    "Jantar à luz de vela",
+    "Champagne com cereja",
+    "E a vida inteira",
+    "O nosso amor de sobremesa",
+    "",
+    "Suíte 14, banheira de espuma",
+    "Nós dois se amando",
+    "E a lua por testemunha",
+    "",
+    "Jantar à luz de vela",
+    "Champagne com cereja",
+    "E a vida inteira",
+    "O nosso amor de sobremesa",
+    "A vida inteira",
+    "O nosso amor de sobremesa"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": "Suíte 14, banheira de espuma"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Nós dois se amando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "E a lua por testemunha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Jantar à luz de vela",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      }
+     ],
+     "lyric": "Champagne com cereja"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  E a vida inteira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 10
+      }
+     ],
+     "lyric": "O nosso amor de sobremesa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": "Suíte 14, banheira de espuma",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Nós dois se amando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "E a lua por testemunha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Jantar à luz de vela",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      }
+     ],
+     "lyric": "Champagne com cereja"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  E a vida inteira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 10
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      },
+      {
+       "chord": "C",
+       "col": 28
+      }
+     ],
+     "lyric": "O nosso amor de sobremesa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  A vida inteira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "B7",
+       "col": 22
+      }
+     ],
+     "lyric": "O nosso amor de sobremesa"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [
+    "Quer ser durona",
+    "",
+    "Mas é sensível como vidro",
+    "Se emociona",
+    "",
+    "Com nós se amando em uma hidro",
+    "Vem como brilho da estrela",
+    "",
+    "Que brilha da ilha particular",
+    "Você merece o melhor",
+    "",
+    "Então venha aqui buscar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 6
+      }
+     ],
+     "lyric": "Quer ser durona"
+    },
+    {
+     "chords": [],
+     "lyric": "Mas é sensível como vidro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7M(9)",
+       "col": 3
+      }
+     ],
+     "lyric": "Se emociona"
+    },
+    {
+     "chords": [],
+     "lyric": "Com nós se amando em uma hidro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Vem como brilho da estrela"
+    },
+    {
+     "chords": [],
+     "lyric": "Que brilha da ilha particular",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Você merece o melhor"
+    },
+    {
+     "chords": [],
+     "lyric": "Então venha aqui buscar",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

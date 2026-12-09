@@ -1,6 +1,18 @@
 {
- "version": "2026-12-09T18:49:54.714Z",
+ "version": "2026-12-09T21:52:21.840Z",
  "songs": [
+  {
+   "id": "1000-coracoes",
+   "title": "1000 Corações",
+   "artist": "Gian & Giovani",
+   "style": "romantico",
+   "originalKey": "G",
+   "chorusFirstLine": "Já faz tanto tempo que saí da sua vida",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/1000-coracoes.json"
+  },
   {
    "id": "24-horas-de-amor",
    "title": "24 Horas de Amor",
@@ -146,6 +158,18 @@
    "file": "songs/agora-e-a-hora.json"
   },
   {
+   "id": "agora-sonho-louco-nao-posso-ter-medo-de-amar-part-fred-fabricio-e-icaro-gilmar",
+   "title": "Agora / Sonho Louco / Não Posso Ter Medo de Amar (part. Fred & Fabrício e Ícaro & Gilmar)",
+   "artist": "Panda",
+   "style": "romantico",
+   "originalKey": "D",
+   "chorusFirstLine": "Agora, agora fala que me ama",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/agora-sonho-louco-nao-posso-ter-medo-de-amar-part-fred-fabricio-e-icaro-gilmar.json"
+  },
+  {
    "id": "agora-vai",
    "title": "Agora Vai / Passou da Conta (pot-pourri)",
    "artist": "Bruno & Marrone",
@@ -193,6 +217,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/alo.json"
+  },
+  {
+   "id": "amigo-apaixonado",
+   "title": "Amigo Apaixonado",
+   "artist": "Victor & Leo",
+   "style": "romantico",
+   "originalKey": "G",
+   "chorusFirstLine": "Sempre fui um grande amigo seu",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/amigo-apaixonado.json"
   },
   {
    "id": "amo-noite-dia",
@@ -255,6 +291,42 @@
    "file": "songs/antes-de-voltar-pra-casa.json"
   },
   {
+   "id": "aquela-pessoa",
+   "title": "Aquela Pessoa",
+   "artist": "Henrique & Juliano",
+   "style": "universitario",
+   "originalKey": "Am",
+   "chorusFirstLine": "Todo mundo tem uma pessoa, aquela pessoa",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/aquela-pessoa.json"
+  },
+  {
+   "id": "ate-voce-voltar",
+   "title": "Até Você Voltar",
+   "artist": "Henrique & Juliano",
+   "style": "universitario",
+   "originalKey": "G",
+   "chorusFirstLine": "De copo sempre cheio, coração vazio",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/ate-voce-voltar.json"
+  },
+  {
+   "id": "baqueado",
+   "title": "Baqueado (part. Ícaro e Gilmar)",
+   "artist": "Panda",
+   "style": "universitario",
+   "originalKey": "D",
+   "chorusFirstLine": "Quando falta um pouquin",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/baqueado.json"
+  },
+  {
    "id": "bijuteria",
    "title": "Bijuteria",
    "artist": "Bruno & Marrone",
@@ -289,6 +361,30 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/boate-azul.json"
+  },
+  {
+   "id": "borboletas",
+   "title": "Borboletas",
+   "artist": "Victor & Leo",
+   "style": "romantico",
+   "originalKey": "D",
+   "chorusFirstLine": "Não sei dizer o que mudou",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/borboletas.json"
+  },
+  {
+   "id": "briga-feia",
+   "title": "Briga Feia",
+   "artist": "Henrique & Juliano",
+   "style": "universitario",
+   "originalKey": "B",
+   "chorusFirstLine": "A briga foi feia",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/briga-feia.json"
   },
   {
    "id": "cada-volta-um-recomeco",
@@ -328,6 +424,18 @@
    "file": "songs/canarinho-prisioneiro.json"
   },
   {
+   "id": "canudinho",
+   "title": "Canudinho",
+   "artist": "Henrique & Diego",
+   "style": "universitario",
+   "originalKey": "C",
+   "chorusFirstLine": "Por você eu bebo o mar, de canudinho",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/canudinho.json"
+  },
+  {
    "id": "cara-ou-coroa",
    "title": "Cara Ou Coroa",
    "artist": "Zezé Di Camargo & Luciano",
@@ -338,6 +446,54 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/cara-ou-coroa.json"
+  },
+  {
+   "id": "caso-indefinido",
+   "title": "Caso Indefinido",
+   "artist": "Cristiano Araújo",
+   "style": "universitario",
+   "originalKey": "C#m",
+   "chorusFirstLine": "Se você quiser",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/caso-indefinido.json"
+  },
+  {
+   "id": "ce-que-sabe",
+   "title": "Cê Que Sabe",
+   "artist": "Cristiano Araújo",
+   "style": "universitario",
+   "originalKey": "G",
+   "chorusFirstLine": "Ôuô, cê que sabe, amor",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/ce-que-sabe.json"
+  },
+  {
+   "id": "cezar-e-paulinho-duas-vezes-voce",
+   "title": "Duas Vezes Você",
+   "artist": "Cezar & Paulinho",
+   "style": "romantico",
+   "originalKey": "G",
+   "chorusFirstLine": "Todos meus sonhos são teus",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/cezar-e-paulinho-duas-vezes-voce.json"
+  },
+  {
+   "id": "cheiro-de-shampoo-onde-voce-esta-da-boca-pra-fora-sou-eu-pout-pourri",
+   "title": "Cheiro de Shampoo / Onde Você Está / Da Boca Pra Fora / Sou Eu (Pot-Pourri)",
+   "artist": "Murilo Huff",
+   "style": "romantico",
+   "originalKey": "E",
+   "chorusFirstLine": "Da boca pra fora a gente diz tudo que quer",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/cheiro-de-shampoo-onde-voce-esta-da-boca-pra-fora-sou-eu-pout-pourri.json"
   },
   {
    "id": "chitaozinho-e-xororo-evidencias",
@@ -378,6 +534,18 @@
    "file": "songs/choram-as-rosas.json"
   },
   {
+   "id": "com-voce",
+   "title": "Com Você",
+   "artist": "Henrique & Diego",
+   "style": "universitario",
+   "originalKey": "G",
+   "chorusFirstLine": "A gente tem tudo pra dar certo",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/com-voce.json"
+  },
+  {
    "id": "como-um-anjo",
    "title": "Como Um Anjo",
    "artist": "Zezé Di Camargo & Luciano",
@@ -388,6 +556,42 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/como-um-anjo.json"
+  },
+  {
+   "id": "conveniencia-tudo-menos-isso",
+   "title": "Foi Por Conveniência",
+   "artist": "Marília Mendonça",
+   "style": "universitario",
+   "originalKey": "Bm",
+   "chorusFirstLine": "Não foi por amor",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/conveniencia-tudo-menos-isso.json"
+  },
+  {
+   "id": "convite-de-casamento",
+   "title": "Convite de Casamento",
+   "artist": "Gian & Giovani",
+   "style": "romantico",
+   "originalKey": "C",
+   "chorusFirstLine": "O tempo passou e eu sofri calado",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/convite-de-casamento.json"
+  },
+  {
+   "id": "coracao-bandido-part-maiara-e-maraisa",
+   "title": "Coração Bandido (part. Maiara e Maraisa)",
+   "artist": "Marília Mendonça",
+   "style": "universitario",
+   "originalKey": "F",
+   "chorusFirstLine": "Eu não vou mais te esconder",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/coracao-bandido-part-maiara-e-maraisa.json"
   },
   {
    "id": "coracao-bandido",
@@ -426,6 +630,18 @@
    "file": "songs/coracao-na-contra-mao.json"
   },
   {
+   "id": "cuida-bem-dela",
+   "title": "Cuida Bem Dela",
+   "artist": "Henrique & Juliano",
+   "style": "universitario",
+   "originalKey": "Am",
+   "chorusFirstLine": "Cuida bem dela",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/cuida-bem-dela.json"
+  },
+  {
    "id": "da-boca-pra-fora",
    "title": "Da Boca Pra Fora",
    "artist": "Zezé Di Camargo & Luciano",
@@ -450,6 +666,30 @@
    "file": "songs/dama-de-vermelho.json"
   },
   {
+   "id": "de-igual-pra-igual",
+   "title": "De Igual Pra Igual",
+   "artist": "Matogrosso & Mathias",
+   "style": "romantico",
+   "originalKey": "F",
+   "chorusFirstLine": "Não toque em mim",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/de-igual-pra-igual.json"
+  },
+  {
+   "id": "de-quem-a-culpa",
+   "title": "De Quem É a Culpa?",
+   "artist": "Marília Mendonça",
+   "style": "universitario",
+   "originalKey": "G",
+   "chorusFirstLine": "Não finja que eu não tô falando",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/de-quem-a-culpa.json"
+  },
+  {
    "id": "de-tanto-te-querer",
    "title": "De Tanto Te Querer",
    "artist": "Jorge & Mateus",
@@ -472,6 +712,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/decida.json"
+  },
+  {
+   "id": "deixa-eu",
+   "title": "Deixa Eu",
+   "artist": "Murilo Huff",
+   "style": "universitario",
+   "originalKey": "C",
+   "chorusFirstLine": "Deixa eu",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/deixa-eu.json"
   },
   {
    "id": "deixa",
@@ -534,6 +786,30 @@
    "file": "songs/dois-coracoes-e-uma-historia.json"
   },
   {
+   "id": "dois-enganados-part-marilia-mendonca",
+   "title": "Dois Enganados (part. Marília Mendonça)",
+   "artist": "Murilo Huff",
+   "style": "universitario",
+   "originalKey": "C",
+   "chorusFirstLine": "E na hora da cama",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/dois-enganados-part-marilia-mendonca.json"
+  },
+  {
+   "id": "dois-gumes",
+   "title": "Dois Gumes",
+   "artist": "Felipe & Rodrigo",
+   "style": "universitario",
+   "originalKey": "Am",
+   "chorusFirstLine": "Cê acha que cê sai na frente",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/dois-gumes.json"
+  },
+  {
    "id": "dormi-na-praca",
    "title": "Dormi Na Praça",
    "artist": "Bruno & Marrone",
@@ -594,6 +870,42 @@
    "file": "songs/e-amor.json"
   },
   {
+   "id": "efeitos",
+   "title": "Efeitos (part. Jorge)",
+   "artist": "Cristiano Araújo",
+   "style": "universitario",
+   "originalKey": "Dm",
+   "chorusFirstLine": "Preciso de um remédio que cure essa saudade",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/efeitos.json"
+  },
+  {
+   "id": "esqueca-me-se-for-capaz",
+   "title": "Esqueça-me Se For Capaz (part. Maiara & Maraisa)",
+   "artist": "Marília Mendonça",
+   "style": "universitario",
+   "originalKey": "Bm",
+   "chorusFirstLine": "Beijar outras bocas depois que termina",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/esqueca-me-se-for-capaz.json"
+  },
+  {
+   "id": "esqueci-voce",
+   "title": "Esqueci Você",
+   "artist": "Henrique & Diego",
+   "style": "universitario",
+   "originalKey": "Am",
+   "chorusFirstLine": "Se eu te ligo na mesa do bar",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/esqueci-voce.json"
+  },
+  {
    "id": "esqueci",
    "title": "Esqueci",
    "artist": "Bruno & Marrone",
@@ -642,6 +954,18 @@
    "file": "songs/eu-sosseguei.json"
   },
   {
+   "id": "eu-te-seguro",
+   "title": "Eu Te Seguro",
+   "artist": "Panda",
+   "style": "universitario",
+   "originalKey": "A",
+   "chorusFirstLine": "Você até despenteada",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/eu-te-seguro.json"
+  },
+  {
    "id": "evidencias",
    "title": "Evidências",
    "artist": "Bruno & Marrone",
@@ -652,6 +976,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/evidencias.json"
+  },
+  {
+   "id": "fada",
+   "title": "Fada",
+   "artist": "Victor & Leo",
+   "style": "romantico",
+   "originalKey": "G",
+   "chorusFirstLine": "Madrugada de amor que não vai acabar",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/fada.json"
   },
   {
    "id": "favo-de-mel",
@@ -702,6 +1038,18 @@
    "file": "songs/ficar-por-ficar.json"
   },
   {
+   "id": "fim-de-noite-part-humberto-ronaldo-mariana-fagundes-e-icaro-e-gilmar",
+   "title": "Fim de Noite (part. Humberto & Ronaldo, Mariana Fagundes e Ícaro e Gilmar)",
+   "artist": "Panda",
+   "style": "universitario",
+   "originalKey": "G",
+   "chorusFirstLine": "Você nunca vai me ver sofrer",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/fim-de-noite-part-humberto-ronaldo-mariana-fagundes-e-icaro-e-gilmar.json"
+  },
+  {
    "id": "fio-de-cabelo",
    "title": "Fio de Cabelo",
    "artist": "Bruno & Marrone",
@@ -712,6 +1060,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/fio-de-cabelo.json"
+  },
+  {
+   "id": "flor-e-o-beija-flor",
+   "title": "Flor e o Beija-flor (part. Marília Mendonça)",
+   "artist": "Henrique & Juliano",
+   "style": "universitario",
+   "originalKey": "C",
+   "chorusFirstLine": "Ai que saudade de um beija-flor",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/flor-e-o-beija-flor.json"
   },
   {
    "id": "flor",
@@ -748,6 +1108,42 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/fogao-de-lenha.json"
+  },
+  {
+   "id": "fotos",
+   "title": "Fotos",
+   "artist": "Victor & Leo",
+   "style": "romantico",
+   "originalKey": "C",
+   "chorusFirstLine": "Uma vida pra tirar você da minha",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/fotos.json"
+  },
+  {
+   "id": "franguinho-na-panela",
+   "title": "Franguinho Na Panela",
+   "artist": "Cezar & Paulinho",
+   "style": "raiz",
+   "originalKey": "A",
+   "chorusFirstLine": "O recanto onde moro é uma linda passarela",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/franguinho-na-panela.json"
+  },
+  {
+   "id": "frente-frente",
+   "title": "Frente a Frente",
+   "artist": "Matogrosso & Mathias",
+   "style": "romantico",
+   "originalKey": "A",
+   "chorusFirstLine": "Vai, se teu amor acabou",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/frente-frente.json"
   },
   {
    "id": "fruto-especial",
@@ -798,6 +1194,18 @@
    "file": "songs/garoto-de-rua.json"
   },
   {
+   "id": "gosta-de-rua",
+   "title": "Gosta de Rua",
+   "artist": "Felipe & Rodrigo",
+   "style": "universitario",
+   "originalKey": "D",
+   "chorusFirstLine": "Já que cê gosta tanto de rua",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/gosta-de-rua.json"
+  },
+  {
    "id": "hoje-eu-quero-te-amar",
    "title": "Hoje Eu Quero Te Amar",
    "artist": "Zezé Di Camargo & Luciano",
@@ -808,6 +1216,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/hoje-eu-quero-te-amar.json"
+  },
+  {
+   "id": "ignora",
+   "title": "Ignora",
+   "artist": "Felipe & Rodrigo",
+   "style": "universitario",
+   "originalKey": "C",
+   "chorusFirstLine": "Parece até que não era você",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/ignora.json"
   },
   {
    "id": "indiferenca",
@@ -868,6 +1288,30 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/juras-de-amor.json"
+  },
+  {
+   "id": "leao",
+   "title": "Leão",
+   "artist": "Marília Mendonça",
+   "style": "universitario",
+   "originalKey": "E",
+   "chorusFirstLine": "Que o Sol da manhã te dissolva",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/leao.json"
+  },
+  {
+   "id": "lembrancas-de-amor",
+   "title": "Lembranças de Amor",
+   "artist": "Victor & Leo",
+   "style": "romantico",
+   "originalKey": "C",
+   "chorusFirstLine": "Preciso te dizer o que acontece",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/lembrancas-de-amor.json"
   },
   {
    "id": "liga-la-em-casa",
@@ -931,6 +1375,18 @@
    "file": "songs/logo-eu.json"
   },
   {
+   "id": "loira-do-carro-branco",
+   "title": "Loira do Carro Branco",
+   "artist": "Cezar & Paulinho",
+   "style": "raiz",
+   "originalKey": "D",
+   "chorusFirstLine": "Viajando solitário mergulhado na tristeza",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/loira-do-carro-branco.json"
+  },
+  {
    "id": "louca-de-saudade",
    "title": "Louca de Saudade",
    "artist": "Jorge & Mateus",
@@ -955,6 +1411,30 @@
    "file": "songs/marianne.json"
   },
   {
+   "id": "matogrosso-e-mathias-24-horas-de-amor",
+   "title": "24 Horas de Amor",
+   "artist": "Matogrosso & Mathias",
+   "style": "romantico",
+   "originalKey": "B",
+   "chorusFirstLine": "E de repente vi você sair com a toalha no seu corpo",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/matogrosso-e-mathias-24-horas-de-amor.json"
+  },
+  {
+   "id": "maus-bocados",
+   "title": "Maus Bocados",
+   "artist": "Cristiano Araújo",
+   "style": "universitario",
+   "originalKey": "A",
+   "chorusFirstLine": "É que eu também passei",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/maus-bocados.json"
+  },
+  {
    "id": "me-leva-pra-casa",
    "title": "Me Leva Pra Casa",
    "artist": "Zezé Di Camargo & Luciano",
@@ -977,6 +1457,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/menina-veneno.json"
+  },
+  {
+   "id": "mente-pra-mim",
+   "title": "Mente Pra Mim",
+   "artist": "Cristiano Araújo",
+   "style": "universitario",
+   "originalKey": "E",
+   "chorusFirstLine": "Mente pra mim é o que eu gosto",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/mente-pra-mim.json"
   },
   {
    "id": "mentes-tao-bem",
@@ -1111,6 +1603,18 @@
    "file": "songs/na-conta-da-loucura.json"
   },
   {
+   "id": "na-hora-do-adeus",
+   "title": "Na Hora do Adeus",
+   "artist": "Matogrosso & Mathias",
+   "style": "romantico",
+   "originalKey": "Am",
+   "chorusFirstLine": "Saí da tua vida eu só representava",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/na-hora-do-adeus.json"
+  },
+  {
    "id": "na-hora-h",
    "title": "Na Hora H",
    "artist": "Zezé Di Camargo & Luciano",
@@ -1133,6 +1637,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/nao-aprendi-dizer-adeus.json"
+  },
+  {
+   "id": "nem-dormindo-consigo-te-esquecer-mil-coracoes",
+   "title": "Nem Dormindo Consigo te Esquecer / Mil Corações",
+   "artist": "Panda",
+   "style": "romantico",
+   "originalKey": "C",
+   "chorusFirstLine": "E uma saudade bate forte",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/nem-dormindo-consigo-te-esquecer-mil-coracoes.json"
   },
   {
    "id": "no-dia-em-que-eu-sai-de-casa",
@@ -1183,6 +1699,18 @@
    "file": "songs/nosso-amor-ouro.json"
   },
   {
+   "id": "nova-york",
+   "title": "Nova York",
+   "artist": "Victor & Leo",
+   "style": "romantico",
+   "originalKey": "G",
+   "chorusFirstLine": "Tinha um sonho ir pra Nova York",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/nova-york.json"
+  },
+  {
    "id": "nuvem-de-lagrimas",
    "title": "Nuvem de Lágrimas",
    "artist": "Chitãozinho & Xororó",
@@ -1230,6 +1758,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/o-ultimo-julgamento.json"
+  },
+  {
+   "id": "olha-amor",
+   "title": "Olha Amor",
+   "artist": "Gian & Giovani",
+   "style": "romantico",
+   "originalKey": "E",
+   "chorusFirstLine": "Olha amor, tô morrendo de saudade",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/olha-amor.json"
   },
   {
    "id": "os-anjos-cantam",
@@ -1388,6 +1928,18 @@
    "file": "songs/pra-nao-pensar-em-voce.json"
   },
   {
+   "id": "preciso-ser-amado-o-amor-e-eu-pot-pourri",
+   "title": "Preciso Ser Amado / O Amor e Eu (Pot-Pourri)",
+   "artist": "Murilo Huff",
+   "style": "romantico",
+   "originalKey": "F#m",
+   "chorusFirstLine": "Amor e eu , sempre andamos de mãos dadas",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/preciso-ser-amado-o-amor-e-eu-pot-pourri.json"
+  },
+  {
    "id": "preciso-ser-amado",
    "title": "Preciso Ser Amado",
    "artist": "Zezé Di Camargo & Luciano",
@@ -1460,6 +2012,18 @@
    "file": "songs/quer-casar-comigo.json"
   },
   {
+   "id": "raspao",
+   "title": "Raspão",
+   "artist": "Henrique & Diego",
+   "style": "universitario",
+   "originalKey": "F#",
+   "chorusFirstLine": "Poxa, como ela tava linda",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/raspao.json"
+  },
+  {
    "id": "saudade-bandida",
    "title": "Saudade Bandida",
    "artist": "Zezé Di Camargo & Luciano",
@@ -1470,6 +2034,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/saudade-bandida.json"
+  },
+  {
+   "id": "saudade-estranha",
+   "title": "Saudade Estranha",
+   "artist": "Murilo Huff",
+   "style": "universitario",
+   "originalKey": "Eb",
+   "chorusFirstLine": "Mas não vai seguir em frente",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/saudade-estranha.json"
   },
   {
    "id": "saudades-da-minha-terra",
@@ -1495,6 +2071,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/se-nao-tivesse-ido.json"
+  },
+  {
+   "id": "seja-ex",
+   "title": "Seja Ex",
+   "artist": "Henrique & Juliano",
+   "style": "universitario",
+   "originalKey": "Ab",
+   "chorusFirstLine": "Cê foi embora pra ser ex, seja ex",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/seja-ex.json"
   },
   {
    "id": "sem-medo-de-ser-feliz",
@@ -1545,6 +2133,30 @@
    "file": "songs/seu-amor-ainda-tudo.json"
   },
   {
+   "id": "sinais",
+   "title": "Sinais",
+   "artist": "Luan Santana",
+   "style": "universitario",
+   "originalKey": "A",
+   "chorusFirstLine": "Sinais, me ajudaram",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/sinais.json"
+  },
+  {
+   "id": "singular-madri-louca-de-saudade",
+   "title": "Singular / Madri / Louca de Saudade",
+   "artist": "Henrique & Diego",
+   "style": "universitario",
+   "originalKey": "A",
+   "chorusFirstLine": "Vai, sentir saudades assim como eu",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/singular-madri-louca-de-saudade.json"
+  },
+  {
    "id": "sinonimos",
    "title": "Sinônimos (part. Zé Ramalho)",
    "artist": "Chitãozinho & Xororó",
@@ -1555,6 +2167,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/sinonimos.json"
+  },
+  {
+   "id": "so-com-ela-part-matheus-fernandes",
+   "title": "Só Com Ela (Part. Matheus Fernandes)",
+   "artist": "Murilo Huff",
+   "style": "universitario",
+   "originalKey": "D",
+   "chorusFirstLine": "Agora eu sou safado com ela, cachorro só com ela",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/so-com-ela-part-matheus-fernandes.json"
   },
   {
    "id": "so-pro-meu-prazer",
@@ -1615,6 +2239,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/sou-eu.json"
+  },
+  {
+   "id": "suite-14-part-mc-guime",
+   "title": "Suíte 14 (part. Mc Guimê)",
+   "artist": "Henrique & Diego",
+   "style": "universitario",
+   "originalKey": "G",
+   "chorusFirstLine": "Suíte 14, banheira de espuma",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/suite-14-part-mc-guime.json"
   },
   {
    "id": "surto-de-amor-jorge-e-mateus",
@@ -1701,6 +2337,18 @@
    "file": "songs/tem-nada-ver.json"
   },
   {
+   "id": "tem-que-ser-voce",
+   "title": "Tem Que Ser Você",
+   "artist": "Victor & Leo",
+   "style": "romantico",
+   "originalKey": "C",
+   "chorusFirstLine": "Que hoje eu te amo",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/tem-que-ser-voce.json"
+  },
+  {
    "id": "temporal-de-amor",
    "title": "Temporal de Amor",
    "artist": "Leonardo",
@@ -1711,6 +2359,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/temporal-de-amor.json"
+  },
+  {
+   "id": "tentei-te-esquecer",
+   "title": "Tentei Te Esquecer",
+   "artist": "Matogrosso & Mathias",
+   "style": "romantico",
+   "originalKey": "G",
+   "chorusFirstLine": "Tentei te esquecer, não deu",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/tentei-te-esquecer.json"
   },
   {
    "id": "tristeza-do-jeca",
@@ -1725,6 +2385,18 @@
    "file": "songs/tristeza-do-jeca.json"
   },
   {
+   "id": "tudo-que-voce-quiser",
+   "title": "Tudo Que Você Quiser",
+   "artist": "Luan Santana",
+   "style": "universitario",
+   "originalKey": "C",
+   "chorusFirstLine": "Eu troco minha paz por um beijo seu",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/tudo-que-voce-quiser.json"
+  },
+  {
    "id": "um-bom-perdedor",
    "title": "Um Bom Perdedor",
    "artist": "Bruno & Marrone",
@@ -1735,6 +2407,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/um-bom-perdedor.json"
+  },
+  {
+   "id": "um-dia-te-levo-comigo-do-brasil-a-argentina",
+   "title": "Um Dia Te Levo Comigo / do Brasil À Argentina",
+   "artist": "Panda",
+   "style": "romantico",
+   "originalKey": "G",
+   "chorusFirstLine": "Pra todo mal da minha vida, pra curar",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/um-dia-te-levo-comigo-do-brasil-a-argentina.json"
   },
   {
    "id": "va-pro-inferno-com-seu-amor",
@@ -1848,6 +2532,18 @@
    "file": "songs/vontade-dividida.json"
   },
   {
+   "id": "vou-te-amar-cigana-mentes-tao-bem-pot-pourri",
+   "title": "Vou Te Amar (Cigana) / Mentes Tão Bem (Pot-Pourri)",
+   "artist": "Murilo Huff",
+   "style": "romantico",
+   "originalKey": "A",
+   "chorusFirstLine": "Vou te amar, pra sempre vou te amar",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/vou-te-amar-cigana-mentes-tao-bem-pot-pourri.json"
+  },
+  {
    "id": "zeze-di-camargo-e-luciano-alo",
    "title": "Alô",
    "artist": "Zezé Di Camargo & Luciano",
@@ -1870,6 +2566,18 @@
    "hasChords": true,
    "spotifyUrl": null,
    "file": "songs/zeze-di-camargo-e-luciano-passou-da-conta.json"
+  },
+  {
+   "id": "zuar-beber",
+   "title": "Zuar e Beber",
+   "artist": "Henrique & Diego",
+   "style": "universitario",
+   "originalKey": "C",
+   "chorusFirstLine": "Eu vou zuar e beber",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/zuar-beber.json"
   }
  ]
 }

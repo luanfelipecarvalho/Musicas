@@ -1,0 +1,576 @@
+{
+ "id": "matogrosso-e-mathias-24-horas-de-amor",
+ "title": "24 Horas de Amor",
+ "artist": "Matogrosso & Mathias",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "B",
+ "chorusFirstLine": "E de repente vi você sair com a toalha no seu corpo",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/matogrosso-e-mathias/24-horas-de-amor/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:47:11.998Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Quando acordei pela manhã",
+    "Senti o perfume que há muito",
+    "Muito tempo não sentia",
+    "Olhei depressa ao meu redor",
+    "E apalpei o seu lugar em nossa cama tão vazia",
+    "Eu que cheguei de um sono bom",
+    "Chorei ao ver tudo acabado",
+    "Tanto amor, tanta doçura",
+    "Mas o perfume era real",
+    "Que acreditei estar ali sua presença de ternura",
+    "",
+    "E de repente vi você sair com a toalha no seu corpo",
+    "E se agarrar em mim",
+    "Como nos velhos tempos de amor tão louco",
+    "Nada mais sei de nós porque morremos abraçados no desejo",
+    "Na doação total",
+    "Perdidos na loucura destes beijos",
+    "",
+    "A tarde nos surpreendeu e no delírio do desejo nem um pouco",
+    "Mais dormimos",
+    "Porque o amor pedia bis",
+    "E outra vez nos abraçamos",
+    "Tudo de novo repetimos",
+    "E neste fogo da paixão",
+    "Vivemos 24 horas sem sair de nossa alcova",
+    "Este prazer nunca parou",
+    "Porque o nosso grande amor todos os dias se renova",
+    "",
+    "E de repente vi você sair com a toalha no seu corpo",
+    "E se agarrar em mim",
+    "Como nos velhos tempos de amor tão louco",
+    "Nada mais sei de nós porque morremos abraçados no desejo",
+    "Na doação total",
+    "Perdidos na loucura destes beijos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 0
+      },
+      {
+       "chord": "B7M(9)",
+       "col": 4
+      },
+      {
+       "chord": "B2",
+       "col": 12
+      },
+      {
+       "chord": "B7M(9)",
+       "col": 16
+      },
+      {
+       "chord": "B",
+       "col": 24
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 0
+      },
+      {
+       "chord": "B7M(9)",
+       "col": 4
+      },
+      {
+       "chord": "B2",
+       "col": 12
+      },
+      {
+       "chord": "B7M(9)",
+       "col": 16
+      },
+      {
+       "chord": "B",
+       "col": 24
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 1
+      },
+      {
+       "chord": "D#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Quando acordei pela manhã",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m7",
+       "col": 13
+      }
+     ],
+     "lyric": "Senti o perfume que há muito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 23
+      },
+      {
+       "chord": "C#4",
+       "col": 28
+      },
+      {
+       "chord": "C#m",
+       "col": 33
+      }
+     ],
+     "lyric": "Muito tempo não sentia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "Olhei depressa ao meu redor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 17
+      },
+      {
+       "chord": "B",
+       "col": 44
+      },
+      {
+       "chord": "C#m",
+       "col": 47
+      }
+     ],
+     "lyric": "E apalpei o seu lugar em nossa cama tão vazia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 0
+      },
+      {
+       "chord": "D#m",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu que cheguei de um sono bom"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m7",
+       "col": 15
+      }
+     ],
+     "lyric": "Chorei ao ver tudo acabado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 17
+      },
+      {
+       "chord": "C#4",
+       "col": 23
+      },
+      {
+       "chord": "C#m",
+       "col": 28
+      }
+     ],
+     "lyric": "Tanto amor, tanta doçura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "Mas o perfume era real"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dº",
+       "col": 18
+      },
+      {
+       "chord": "F#7",
+       "col": 42
+      }
+     ],
+     "lyric": "Que acreditei estar ali sua presença de ternura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 7
+      },
+      {
+       "chord": "F#7",
+       "col": 46
+      },
+      {
+       "chord": "A",
+       "col": 52
+      }
+     ],
+     "lyric": "E de repente vi você sair com a toalha no seu corpo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": "E se agarrar em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dº",
+       "col": 9
+      },
+      {
+       "chord": "F#7",
+       "col": 34
+      }
+     ],
+     "lyric": "Como nos velhos tempos de amor tão louco"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 11
+      },
+      {
+       "chord": "F#7",
+       "col": 52
+      },
+      {
+       "chord": "A",
+       "col": 59
+      }
+     ],
+     "lyric": "Nada mais sei de nós porque morremos abraçados no desejo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Na doação total"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 29
+      }
+     ],
+     "lyric": "Perdidos na loucura destes beijos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 0
+      },
+      {
+       "chord": "B7M(9)",
+       "col": 4
+      },
+      {
+       "chord": "B2",
+       "col": 12
+      },
+      {
+       "chord": "B7M(9)",
+       "col": 16
+      },
+      {
+       "chord": "B",
+       "col": 24
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 0
+      },
+      {
+       "chord": "B7M(9)",
+       "col": 4
+      },
+      {
+       "chord": "B2",
+       "col": 12
+      },
+      {
+       "chord": "B7M(9)",
+       "col": 16
+      },
+      {
+       "chord": "B",
+       "col": 24
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#m",
+       "col": 21
+      },
+      {
+       "chord": "G#m7",
+       "col": 40
+      }
+     ],
+     "lyric": "A tarde nos surpreendeu e no delírio do desejo nem um pouco",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 6
+      },
+      {
+       "chord": "C#4",
+       "col": 11
+      },
+      {
+       "chord": "C#m",
+       "col": 15
+      }
+     ],
+     "lyric": " Mais dormimos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "Porque o amor pedia bis"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 14
+      }
+     ],
+     "lyric": "E outra vez nos abraçamos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 18
+      },
+      {
+       "chord": "C#m",
+       "col": 22
+      }
+     ],
+     "lyric": "Tudo de novo repetimos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#m",
+       "col": 20
+      }
+     ],
+     "lyric": "E neste fogo da paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m7",
+       "col": 14
+      },
+      {
+       "chord": "C#m",
+       "col": 40
+      },
+      {
+       "chord": "C#4",
+       "col": 45
+      },
+      {
+       "chord": "C#m",
+       "col": 50
+      }
+     ],
+     "lyric": "Vivemos 24 horas sem sair de nossa alcova"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "Este prazer nunca parou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dº",
+       "col": 23
+      },
+      {
+       "chord": "F#7",
+       "col": 45
+      }
+     ],
+     "lyric": "Porque o nosso grande amor todos os dias se renova"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 7
+      },
+      {
+       "chord": "F#7",
+       "col": 46
+      },
+      {
+       "chord": "A",
+       "col": 52
+      }
+     ],
+     "lyric": "E de repente vi você sair com a toalha no seu corpo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": "E se agarrar em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dº",
+       "col": 9
+      },
+      {
+       "chord": "F#7",
+       "col": 36
+      }
+     ],
+     "lyric": "Como nos velhos tempos de amor tão louco"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 11
+      },
+      {
+       "chord": "F#7",
+       "col": 52
+      },
+      {
+       "chord": "A",
+       "col": 59
+      }
+     ],
+     "lyric": "Nada mais sei de nós porque morremos abraçados no desejo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Na doação total"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 29
+      }
+     ],
+     "lyric": "Perdidos na loucura destes beijos"
+    }
+   ]
+  }
+ ]
+}

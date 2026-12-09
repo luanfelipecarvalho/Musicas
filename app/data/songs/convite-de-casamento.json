@@ -1,0 +1,903 @@
+{
+ "id": "convite-de-casamento",
+ "title": "Convite de Casamento",
+ "artist": "Gian & Giovani",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "O tempo passou e eu sofri calado",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/gian-e-giovanni/convite-de-casamento/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:51:18.726Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "G/B",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "G/B",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "A gente morou e cresceu na mesma rua",
+    "Como se fosse o sol e a lua",
+    "Dividindo o mesmo céu",
+    "",
+    "Eu a vi desabrochar, ser desejada",
+    "Uma jóia cobiçada,",
+    "O mais lindo dos troféus",
+    "",
+    "Eu fui seu guardião",
+    "Eu fui seu anjo amigo",
+    "Mas não sabia que comigo",
+    "Por ela carregava uma paixão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 21
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "A gente morou e cresceu na mesma rua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 9
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "Como se fosse o sol e a lua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F/E",
+       "col": 5
+      },
+      {
+       "chord": "Dm",
+       "col": 16
+      }
+     ],
+     "lyric": "Dividindo o mesmo céu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 17
+      },
+      {
+       "chord": "Am",
+       "col": 30
+      }
+     ],
+     "lyric": "Eu a vi desabrochar, ser desejada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "Uma jóia cobiçada,"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "O mais lindo dos troféus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu fui seu guardião",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu fui seu anjo amigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Mas não sabia que comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "G5+",
+       "col": 29
+      }
+     ],
+     "lyric": "Por ela carregava uma paixão"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu a vi se aconchegar em outros braços",
+    "E saí contando os passos",
+    "Me sentindo tão    sozinho",
+    "",
+    "No corpo o sabor amargo do ciúme",
+    "A gente quando não se assume",
+    "Fica chorando sem carinho"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 19
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu a vi se aconchegar em outros braços"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "E saí contando os passos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F/E",
+       "col": 7
+      },
+      {
+       "chord": "Dm",
+       "col": 16
+      }
+     ],
+     "lyric": "Me sentindo tão    sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 4
+      },
+      {
+       "chord": "Em",
+       "col": 19
+      },
+      {
+       "chord": "Am",
+       "col": 29
+      }
+     ],
+     "lyric": "No corpo o sabor amargo do ciúme",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "A gente quando não se assume"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Fica chorando sem carinho"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "O tempo passou e eu sofri calado",
+    "Não deu pra tirar ela do pensamento",
+    "Eu ia dizer que estava apaixonado",
+    "Recebi o convite do seu casamento",
+    "Com letras douradas num papel bonito",
+    "Chorei de emoção quando acabei de ler",
+    "Num cantinho rabiscado no verso",
+    "Ela disse: \"Meu amor, eu confesso",
+    "Estou casando, mas o grande amor",
+    "Da minha vida é você\""
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "O tempo passou e eu sofri calado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "Não deu pra tirar ela do pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu ia dizer que estava apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 36
+      }
+     ],
+     "lyric": "  Recebi o convite do seu casamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "C7",
+       "col": 35
+      }
+     ],
+     "lyric": "Com letras douradas num papel bonito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "Fm",
+       "col": 35
+      }
+     ],
+     "lyric": "Chorei de emoção quando acabei de ler"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "Num cantinho rabiscado no verso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Ela disse: \"Meu amor, eu confesso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Estou casando, mas o grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Da minha vida é você\""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "G/B",
+       "col": 12
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "G/B",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu a vi se aconchegar em outros braços",
+    "E saí contando os passos",
+    "Me sentindo tão    sozinho",
+    "",
+    "No corpo o sabor amargo do ciúme",
+    "A gente quando não se assume",
+    "Fica chorando sem carinho"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 19
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu a vi se aconchegar em outros braços"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "E saí contando os passos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F/E",
+       "col": 7
+      },
+      {
+       "chord": "Dm",
+       "col": 16
+      }
+     ],
+     "lyric": "Me sentindo tão    sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 4
+      },
+      {
+       "chord": "Em",
+       "col": 19
+      },
+      {
+       "chord": "Am",
+       "col": 29
+      }
+     ],
+     "lyric": "No corpo o sabor amargo do ciúme",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "A gente quando não se assume"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Fica chorando sem carinho"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "O tempo passou e eu sofri calado",
+    "Não deu pra tirar ela do pensamento",
+    "Eu ia dizer que estava apaixonado",
+    "Recebi o convite do seu casamento",
+    "Com letras douradas num papel bonito",
+    "Chorei de emoção quando acabei de ler",
+    "Num cantinho rabiscado no verso",
+    "Ela disse: \"Meu amor, eu confesso",
+    "Estou casando, mas o grande amor",
+    "Da minha vida é você\"",
+    "",
+    "O tempo passou e eu sofri calado",
+    "Não deu pra tirar ela do pensamento",
+    "Eu ia dizer que estava apaixonado",
+    "Recebi o convite do seu casamento",
+    "Com letras douradas num papel bonito",
+    "Chorei de emoção quando acabei de ler",
+    "Num cantinho rabiscado no verso",
+    "Ela disse: \"Meu amor, eu confesso",
+    "Estou casando, mas o grande amor",
+    "Da minha vida é você",
+    "",
+    "Estou casando, mas o grande amor",
+    "Da minha vida é você",
+    "",
+    "Estou casando, mas o grande amor",
+    "Da minha vida é você\""
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "O tempo passou e eu sofri calado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "Não deu pra tirar ela do pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu ia dizer que estava apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 36
+      }
+     ],
+     "lyric": "  Recebi o convite do seu casamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "C7",
+       "col": 35
+      }
+     ],
+     "lyric": "Com letras douradas num papel bonito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "Fm",
+       "col": 35
+      }
+     ],
+     "lyric": "Chorei de emoção quando acabei de ler"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "Num cantinho rabiscado no verso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Ela disse: \"Meu amor, eu confesso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Estou casando, mas o grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Da minha vida é você\""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "O tempo passou e eu sofri calado",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "Não deu pra tirar ela do pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu ia dizer que estava apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 36
+      }
+     ],
+     "lyric": "  Recebi o convite do seu casamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "C7",
+       "col": 35
+      }
+     ],
+     "lyric": "Com letras douradas num papel bonito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "Fm",
+       "col": 35
+      }
+     ],
+     "lyric": "Chorei de emoção quando acabei de ler"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "Num cantinho rabiscado no verso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Ela disse: \"Meu amor, eu confesso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Estou casando, mas o grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "Da minha vida é você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Estou casando, mas o grande amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "Da minha vida é você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Estou casando, mas o grande amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      },
+      {
+       "chord": "Am",
+       "col": 27
+      },
+      {
+       "chord": "G/B",
+       "col": 31
+      },
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "Da minha vida é você\""
+    }
+   ]
+  }
+ ]
+}

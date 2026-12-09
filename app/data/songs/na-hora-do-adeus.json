@@ -1,0 +1,596 @@
+{
+ "id": "na-hora-do-adeus",
+ "title": "Na Hora do Adeus",
+ "artist": "Matogrosso & Mathias",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Am",
+ "chorusFirstLine": "Saí da tua vida eu só representava",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/matogrosso-e-mathias/na-hora-do-adeus/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:47:19.471Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 4
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "Am",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Na hora do adeus, você olhou pra mim",
+    "E não acreditou ao ver chegar o fim",
+    "Tentou me seduzir,   chorando me agarrou",
+    "Teu corpo ofereceu, pediu, me suplicou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 13
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "Na hora do adeus, você olhou pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 13
+      },
+      {
+       "chord": "Am",
+       "col": 33
+      },
+      {
+       "chord": "A7",
+       "col": 37
+      }
+     ],
+     "lyric": "E não acreditou ao ver chegar o fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 15
+      },
+      {
+       "chord": "G7",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 38
+      },
+      {
+       "chord": "E7",
+       "col": 41
+      }
+     ],
+     "lyric": "Tentou me seduzir,   chorando me agarrou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "Dm",
+       "col": 16
+      },
+      {
+       "chord": "E7",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 36
+      },
+      {
+       "chord": "A7",
+       "col": 40
+      }
+     ],
+     "lyric": "Teu corpo ofereceu, pediu, me suplicou"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E perguntou: por que?",
+    "Mas eu não respondi",
+    "Só pra não te ofender",
+    "Disse adeus e saí"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 14
+      }
+     ],
+     "lyric": "E perguntou: por que?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G7",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "E7",
+       "col": 24
+      }
+     ],
+     "lyric": "   Mas eu não respondi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "Dm",
+       "col": 19
+      }
+     ],
+     "lyric": "Só pra não te ofender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 16
+      },
+      {
+       "chord": "A7",
+       "col": 20
+      }
+     ],
+     "lyric": "Disse adeus e saí"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Saí da tua vida eu só representava",
+    "O cheque no final do mês",
+    "Você não respeitou quem te amou demais",
+    "Só abusou de mim e me passou pra trás",
+    "Saí da tua vida de cabeça erguida",
+    "Coisa que você não fez",
+    "Eu já chorei demais, agora vem a sua vez",
+    "Eu acho que vai ser melhor",
+    "Melhor pros três",
+    "",
+    "Segundo Ritmo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 12
+      },
+      {
+       "chord": "G7",
+       "col": 31
+      }
+     ],
+     "lyric": "Saí da tua vida eu só representava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "O cheque no final do mês"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 10
+      },
+      {
+       "chord": "Dm",
+       "col": 33
+      }
+     ],
+     "lyric": "Você não respeitou quem te amou demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 14
+      },
+      {
+       "chord": "Am",
+       "col": 35
+      },
+      {
+       "chord": "A7",
+       "col": 39
+      }
+     ],
+     "lyric": "Só abusou de mim e me passou pra trás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 12
+      },
+      {
+       "chord": "G7",
+       "col": 30
+      }
+     ],
+     "lyric": "Saí da tua vida de cabeça erguida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Coisa que você não fez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 16
+      },
+      {
+       "chord": "Dm",
+       "col": 38
+      }
+     ],
+     "lyric": "Eu já chorei demais, agora vem a sua vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 17
+      }
+     ],
+     "lyric": "Eu acho que vai ser melhor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 14
+      }
+     ],
+     "lyric": "Melhor pros três"
+    },
+    {
+     "chords": [],
+     "lyric": "Segundo Ritmo",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 4
+      },
+      {
+       "chord": "E7",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E perguntou por que?",
+    "Mas eu não respondi",
+    "Só pra não te ofender",
+    "Disse adeus e saí"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 13
+      }
+     ],
+     "lyric": "E perguntou por que?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G7",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "E7",
+       "col": 24
+      }
+     ],
+     "lyric": "   Mas eu não respondi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "Dm",
+       "col": 19
+      }
+     ],
+     "lyric": "Só pra não te ofender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 16
+      },
+      {
+       "chord": "A7",
+       "col": 20
+      }
+     ],
+     "lyric": "Disse adeus e saí"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Saí da tua vida eu só representava",
+    "O cheque no final do mês",
+    "Você não respeitou quem te amou demais",
+    "Só abusou de mim e me passou pra trás",
+    "Saí da tua vida de cabeça erguida",
+    "Coisa que você não fez",
+    "Eu já chorei demais",
+    "Agora vem a sua vez",
+    "Eu acho que vai ser melhor",
+    "Melhor pros três"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 12
+      },
+      {
+       "chord": "G7",
+       "col": 31
+      }
+     ],
+     "lyric": "Saí da tua vida eu só representava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "O cheque no final do mês"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 10
+      },
+      {
+       "chord": "Dm",
+       "col": 35
+      }
+     ],
+     "lyric": "Você não respeitou quem te amou demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 14
+      },
+      {
+       "chord": "Am",
+       "col": 35
+      },
+      {
+       "chord": "A7",
+       "col": 39
+      }
+     ],
+     "lyric": "Só abusou de mim e me passou pra trás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 12
+      },
+      {
+       "chord": "G7",
+       "col": 30
+      }
+     ],
+     "lyric": "Saí da tua vida de cabeça erguida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Coisa que você não fez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 10
+      }
+     ],
+     "lyric": "Eu já chorei demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 13
+      }
+     ],
+     "lyric": "Agora vem a sua vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 17
+      }
+     ],
+     "lyric": "Eu acho que vai ser melhor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 9
+      }
+     ],
+     "lyric": "Melhor pros três"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [
+    "Na hora do adeus, você olhou pra mim",
+    "E não acreditou ao ver chegar o fim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 13
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "Na hora do adeus, você olhou pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 13
+      },
+      {
+       "chord": "Am",
+       "col": 33
+      },
+      {
+       "chord": "Dm",
+       "col": 37
+      },
+      {
+       "chord": "Am",
+       "col": 41
+      }
+     ],
+     "lyric": "E não acreditou ao ver chegar o fim"
+    }
+   ]
+  }
+ ]
+}

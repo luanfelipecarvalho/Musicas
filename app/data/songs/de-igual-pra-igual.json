@@ -1,0 +1,564 @@
+{
+ "id": "de-igual-pra-igual",
+ "title": "De Igual Pra Igual",
+ "artist": "Matogrosso & Mathias",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "F",
+ "chorusFirstLine": "Não toque em mim",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/matogrosso-e-mathias/de-igual-pra-igual/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:47:15.682Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "F7M",
+       "col": 4
+      },
+      {
+       "chord": "Gm",
+       "col": 9
+      },
+      {
+       "chord": "C7",
+       "col": 13
+      },
+      {
+       "chord": "Cm7",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "F7M",
+       "col": 4
+      },
+      {
+       "chord": "Gm",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "F",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "C7",
+       "col": 22
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Você mentiu",
+    "",
+    "Quando jurava para mim fidelidade",
+    "",
+    "Fui apenas um escravo da maldade",
+    "Você quis, você lutou    e conseguiu",
+    "Você feriu",
+    "Os sentimentos que a ti eu dediquei",
+    "Quantas vezes o teu pranto enxuguei",
+    "Por pensar que era por mim que chorava"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "Você mentiu"
+    },
+    {
+     "chords": [],
+     "lyric": "Quando jurava para mim fidelidade",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Fui apenas um escravo da maldade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 22
+      },
+      {
+       "chord": "C7",
+       "col": 34
+      },
+      {
+       "chord": "Gm",
+       "col": 38
+      },
+      {
+       "chord": "C7",
+       "col": 42
+      }
+     ],
+     "lyric": "Você quis, você lutou    e conseguiu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 3
+      },
+      {
+       "chord": "Gm/D",
+       "col": 11
+      }
+     ],
+     "lyric": "Você feriu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "C7",
+       "col": 33
+      }
+     ],
+     "lyric": "Os sentimentos que a ti eu dediquei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 33
+      },
+      {
+       "chord": "Gm/D",
+       "col": 37
+      }
+     ],
+     "lyric": "Quantas vezes o teu pranto enxuguei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 29
+      },
+      {
+       "chord": "Gm",
+       "col": 39
+      },
+      {
+       "chord": "C7",
+       "col": 43
+      }
+     ],
+     "lyric": "Por pensar que era por mim que chorava"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Você fingiu",
+    "",
+    "Você brincou com a minha sensibilidade",
+    "",
+    "É o fim do nosso caso na verdade",
+    "Só nos restam recordações"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "Você fingiu"
+    },
+    {
+     "chords": [],
+     "lyric": "Você brincou com a minha sensibilidade",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "É o fim do nosso caso na verdade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 20
+      }
+     ],
+     "lyric": "   Só nos restam recordações"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Não toque em mim",
+    "Hoje descobri que você não é nada",
+    "Não podemos seguir juntos nesta estrada",
+    "É o fim do amor sincero que senti",
+    "Mas aprendi",
+    "Fazer amor pra te ferir sem sentir nada",
+    "Enquanto eu amava você me enganava",
+    "",
+    "De igual pra igual",
+    "Quem sabe a gente pode ser feliz"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "Não toque em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 30
+      }
+     ],
+     "lyric": "Hoje descobri que você não é nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 36
+      }
+     ],
+     "lyric": "Não podemos seguir juntos nesta estrada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 32
+      },
+      {
+       "chord": "F7",
+       "col": 35
+      }
+     ],
+     "lyric": "É o fim do amor sincero que senti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 4
+      }
+     ],
+     "lyric": "Mas aprendi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 36
+      }
+     ],
+     "lyric": "Fazer amor pra te ferir sem sentir nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 31
+      }
+     ],
+     "lyric": "Enquanto eu amava você me enganava"
+    },
+    {
+     "chords": [],
+     "lyric": "De igual pra igual",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 24
+      },
+      {
+       "chord": "F7",
+       "col": 33
+      }
+     ],
+     "lyric": "Quem sabe a gente pode ser feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "Gm",
+       "col": 7
+      },
+      {
+       "chord": "C7",
+       "col": 11
+      },
+      {
+       "chord": "F",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "C7",
+       "col": 21
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Você fingiu",
+    "",
+    "Você brincou com a minha sensibilidade",
+    "",
+    "É o fim do nosso caso na verdade",
+    "Só nos restam recordações"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "Você fingiu"
+    },
+    {
+     "chords": [],
+     "lyric": "Você brincou com a minha sensibilidade",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "É o fim do nosso caso na verdade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 20
+      }
+     ],
+     "lyric": "   Só nos restam recordações"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Não toque em mim",
+    "Hoje descobri que você não é nada",
+    "Não podemos seguir juntos nesta estrada",
+    "É o fim do amor sincero que senti",
+    "Mas aprendi",
+    "Fazer amor pra te ferir sem sentir nada",
+    "Enquanto eu amava você me enganava",
+    "",
+    "De igual pra igual",
+    "Quem sabe a gente pode ser feliz",
+    "Ser feliz, ser feliz",
+    "Ser feliz, ser feliz",
+    "Ser feliz, ser feliz"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "Não toque em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 30
+      }
+     ],
+     "lyric": "Hoje descobri que você não é nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "Não podemos seguir juntos nesta estrada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 32
+      },
+      {
+       "chord": "F7",
+       "col": 35
+      }
+     ],
+     "lyric": "É o fim do amor sincero que senti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 4
+      }
+     ],
+     "lyric": "Mas aprendi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 36
+      }
+     ],
+     "lyric": "Fazer amor pra te ferir sem sentir nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 31
+      }
+     ],
+     "lyric": "Enquanto eu amava você me enganava"
+    },
+    {
+     "chords": [],
+     "lyric": "De igual pra igual",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 24
+      },
+      {
+       "chord": "F7",
+       "col": 30
+      }
+     ],
+     "lyric": "Quem sabe a gente pode ser feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": "Ser feliz, ser feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": "Ser feliz, ser feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": "Ser feliz, ser feliz"
+    }
+   ]
+  }
+ ]
+}

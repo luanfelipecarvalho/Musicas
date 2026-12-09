@@ -1,0 +1,802 @@
+{
+ "id": "1000-coracoes",
+ "title": "1000 Corações",
+ "artist": "Gian & Giovani",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Já faz tanto tempo que saí da sua vida",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/gian-e-giovanni/1000-coracoes/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:51:28.268Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Já faz tanto tempo que saí da sua vida",
+    "Sei o quanto eu errei, e foi por isso que parti",
+    "O mundo aqui de fora não me deu outra saída",
+    "Você não sai do pensamento",
+    "E hoje sei o tempo que perdi",
+    "",
+    "Mas confesso que eu tenho tanto medo de voltar",
+    "Medo de encontrar alguém que está tomando o meu lugar",
+    "Não sei se ainda quer que eu volte",
+    "É um risco que eu vou correr",
+    "Se quer me dar mais uma chance",
+    "Um pedido eu quero te fazer",
+    "",
+    "Se ainda me ama, desenhe um coração",
+    "Com o meu nome e deixe no portão",
+    "Se ainda me ama",
+    "Se ainda me ama, desenhe um coração",
+    "Com o meu nome e deixe no portão",
+    "Se ainda me ama",
+    "",
+    "Hoje sou um prisioneiro do que eu mesmo fiz",
+    "A porta da prisão fechada, e eu não via a hora de   sair",
+    "Agora está em suas mãos  a chave que eu perdi",
+    "É um simples coração desenhado que pedi",
+    "",
+    "Eu mal podia esperar a hora de chegar",
+    "E assim poder te ver",
+    "Mas quanto mais chegava perto",
+    "Não sabia ao certo o que ia acontecer",
+    "",
+    "De repente, eu vi de longe",
+    "Alguma coisa que me fez chorar",
+    "A surpresa foi tão grande",
+    "Que eu não pude acreditar",
+    "",
+    "Mil corações deixados no portão com o meu nome",
+    "Escrito com batom",
+    "Mil corações",
+    "Mil corações deixados no portão com o meu nome",
+    "Escrito com batom",
+    "Mil corações"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G/B",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 6
+      },
+      {
+       "chord": "D4",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "Bm7",
+       "col": 24
+      },
+      {
+       "chord": "Em",
+       "col": 35
+      },
+      {
+       "chord": "G7(4/9)",
+       "col": 40
+      },
+      {
+       "chord": "G",
+       "col": 48
+      }
+     ],
+     "lyric": "Já faz tanto tempo que saí da sua vida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      },
+      {
+       "chord": "G/B",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 35
+      },
+      {
+       "chord": "Em7",
+       "col": 40
+      },
+      {
+       "chord": "D/F#",
+       "col": 45
+      },
+      {
+       "chord": "D7",
+       "col": 50
+      }
+     ],
+     "lyric": "Sei o quanto eu errei, e foi por isso que parti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "Bm7",
+       "col": 29
+      },
+      {
+       "chord": "Em",
+       "col": 38
+      },
+      {
+       "chord": "G7(4/9)",
+       "col": 44
+      },
+      {
+       "chord": "G",
+       "col": 52
+      }
+     ],
+     "lyric": "O mundo aqui de fora não me deu outra saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G/B",
+       "col": 20
+      }
+     ],
+     "lyric": "Você não sai do pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 3
+      },
+      {
+       "chord": "D4",
+       "col": 25
+      },
+      {
+       "chord": "D",
+       "col": 30
+      }
+     ],
+     "lyric": "E hoje sei o tempo que perdi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "Am7",
+       "col": 20
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      },
+      {
+       "chord": "C",
+       "col": 47
+      },
+      {
+       "chord": "D",
+       "col": 50
+      }
+     ],
+     "lyric": "Mas confesso que eu tenho tanto medo de voltar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 36
+      },
+      {
+       "chord": "C",
+       "col": 46
+      }
+     ],
+     "lyric": "Medo de encontrar alguém que está tomando o meu lugar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      }
+     ],
+     "lyric": "Não sei se ainda quer que eu volte"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "É um risco que eu vou correr"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "Em",
+       "col": 26
+      }
+     ],
+     "lyric": "Se quer me dar mais uma chance"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Um pedido eu quero te fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "Se ainda me ama, desenhe um coração",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 30
+      }
+     ],
+     "lyric": "Com o meu nome e deixe no portão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Se ainda me ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "Se ainda me ama, desenhe um coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 30
+      }
+     ],
+     "lyric": "Com o meu nome e deixe no portão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Se ainda me ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G/B",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 6
+      },
+      {
+       "chord": "D4",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "Bm7",
+       "col": 18
+      },
+      {
+       "chord": "Em",
+       "col": 35
+      },
+      {
+       "chord": "G7(4/9)",
+       "col": 45
+      },
+      {
+       "chord": "G",
+       "col": 54
+      }
+     ],
+     "lyric": "Hoje sou um prisioneiro do que eu mesmo fiz",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G/B",
+       "col": 21
+      },
+      {
+       "chord": "D7(4)",
+       "col": 36
+      },
+      {
+       "chord": "Em7",
+       "col": 48
+      },
+      {
+       "chord": "D/F#",
+       "col": 52
+      },
+      {
+       "chord": "D7",
+       "col": 58
+      }
+     ],
+     "lyric": "A porta da prisão fechada, e eu não via a hora de   sair"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Bm7",
+       "col": 22
+      },
+      {
+       "chord": "Em",
+       "col": 38
+      },
+      {
+       "chord": "G7(4/9)",
+       "col": 47
+      },
+      {
+       "chord": "G",
+       "col": 55
+      }
+     ],
+     "lyric": "Agora está em suas mãos  a chave que eu perdi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 18
+      },
+      {
+       "chord": "Am7",
+       "col": 24
+      },
+      {
+       "chord": "D4",
+       "col": 36
+      },
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "É um simples coração desenhado que pedi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am7",
+       "col": 16
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu mal podia esperar a hora de chegar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "E assim poder te ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 6
+      },
+      {
+       "chord": "D/F#",
+       "col": 18
+      }
+     ],
+     "lyric": "Mas quanto mais chegava perto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "Não sabia ao certo o que ia acontecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "Em",
+       "col": 23
+      }
+     ],
+     "lyric": "De repente, eu vi de longe",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Alguma coisa que me fez chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "A surpresa foi tão grande"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Que eu não pude acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 28
+      },
+      {
+       "chord": "G",
+       "col": 44
+      }
+     ],
+     "lyric": "Mil corações deixados no portão com o meu nome",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "Escrito com batom"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": "Mil corações"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 28
+      },
+      {
+       "chord": "G",
+       "col": 44
+      }
+     ],
+     "lyric": "Mil corações deixados no portão com o meu nome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": " Escrito com batom"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": "Mil corações"
+    }
+   ]
+  }
+ ]
+}

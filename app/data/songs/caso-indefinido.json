@@ -1,0 +1,760 @@
+{
+ "id": "caso-indefinido",
+ "title": "Caso Indefinido",
+ "artist": "Cristiano Araújo",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "C#m",
+ "chorusFirstLine": "Se você quiser",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/cristiano-araujo/caso-indefinido/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:50:49.361Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "A2",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "C#7(4/9)",
+       "col": 5
+      },
+      {
+       "chord": "C#m",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "A2",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "B2",
+       "col": 5
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Será que alguém",
+    "",
+    "Explica a nossa relação",
+    "Um caso indefinido, mas rola paixão",
+    "Adoro esse perigo",
+    "Mexe demais comigo",
+    "Mas não te tenho em minhas mãos",
+    "",
+    "Se você quiser",
+    "Podemos ser um caso indefinido",
+    "",
+    "Ou nada mais",
+    "Apenas bons amigos",
+    "Namorar, casar ter filhos",
+    "Passar a vida inteira juntos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      }
+     ],
+     "lyric": "Será que alguém"
+    },
+    {
+     "chords": [],
+     "lyric": "Explica a nossa relação",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 4
+      }
+     ],
+     "lyric": "Um caso indefinido, mas rola paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 2
+      },
+      {
+       "chord": "E/G#",
+       "col": 16
+      }
+     ],
+     "lyric": "Adoro esse perigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "E/G#",
+       "col": 17
+      }
+     ],
+     "lyric": "Mexe demais comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 5
+      },
+      {
+       "chord": "B2",
+       "col": 32
+      }
+     ],
+     "lyric": "Mas não te tenho em minhas mãos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 15
+      }
+     ],
+     "lyric": "Se você quiser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 3
+      }
+     ],
+     "lyric": "Podemos ser um caso indefinido"
+    },
+    {
+     "chords": [],
+     "lyric": "Ou nada mais",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 2
+      }
+     ],
+     "lyric": "Apenas bons amigos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      }
+     ],
+     "lyric": "Namorar, casar ter filhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 23
+      },
+      {
+       "chord": "B2",
+       "col": 29
+      }
+     ],
+     "lyric": "Passar a vida inteira juntos"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "E vai saber se um dia seremos nós",
+    "Nenhum beijo, para calar nossa voz",
+    "Um minuto, uma hora",
+    "Não importa o tempo",
+    "Se estamos sós"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 9
+      },
+      {
+       "chord": "C#m",
+       "col": 27
+      }
+     ],
+     "lyric": "E vai saber se um dia seremos nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 8
+      },
+      {
+       "chord": "C#m",
+       "col": 32
+      }
+     ],
+     "lyric": "Nenhum beijo, para calar nossa voz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 6
+      }
+     ],
+     "lyric": "Um minuto, uma hora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 7
+      }
+     ],
+     "lyric": "Não importa o tempo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "B2",
+       "col": 12
+      }
+     ],
+     "lyric": "Se estamos sós"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Se você quiser",
+    "A gente casa ou namora",
+    "A gente fica ou enrola",
+    "O que eu mais quero",
+    "É que você me queira",
+    "",
+    "Se você quiser",
+    "A gente casa ou namora",
+    "A gente fica ou enrola",
+    "O que eu mais quero",
+    "É que você me queira",
+    "Por um momento ou pra vida inteira"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 15
+      }
+     ],
+     "lyric": "Se você quiser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 3
+      },
+      {
+       "chord": "C#m",
+       "col": 19
+      }
+     ],
+     "lyric": "A gente casa ou namora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 19
+      }
+     ],
+     "lyric": "A gente fica ou enrola"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 16
+      }
+     ],
+     "lyric": "O que eu mais quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      }
+     ],
+     "lyric": "É que você me queira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 15
+      }
+     ],
+     "lyric": "Se você quiser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 3
+      },
+      {
+       "chord": "C#m",
+       "col": 19
+      }
+     ],
+     "lyric": "A gente casa ou namora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 19
+      }
+     ],
+     "lyric": "A gente fica ou enrola"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 16
+      }
+     ],
+     "lyric": "O que eu mais quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      },
+      {
+       "chord": "B2",
+       "col": 21
+      },
+      {
+       "chord": "A2",
+       "col": 25
+      }
+     ],
+     "lyric": "É que você me queira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 10
+      },
+      {
+       "chord": "C#m",
+       "col": 30
+      }
+     ],
+     "lyric": "Por um momento ou pra vida inteira"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "E vai saber se um dia seremos nós",
+    "Nenhum beijo, para calar nossa voz",
+    "Um minuto, uma hora",
+    "Não importa o tempo",
+    "Se estamos sós"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 9
+      },
+      {
+       "chord": "C#m",
+       "col": 27
+      }
+     ],
+     "lyric": "E vai saber se um dia seremos nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 8
+      },
+      {
+       "chord": "C#m",
+       "col": 32
+      }
+     ],
+     "lyric": "Nenhum beijo, para calar nossa voz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 6
+      }
+     ],
+     "lyric": "Um minuto, uma hora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 7
+      }
+     ],
+     "lyric": "Não importa o tempo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "B2",
+       "col": 12
+      }
+     ],
+     "lyric": "Se estamos sós"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Se você quiser",
+    "A gente casa ou namora",
+    "A gente fica ou enrola",
+    "O que eu mais quero",
+    "É que você me queira",
+    "",
+    "Se você quiser",
+    "A gente casa ou namora",
+    "A gente fica ou enrola",
+    "O que eu mais quero",
+    "É que você me queira",
+    "",
+    "Se você quiser",
+    "A gente casa ou namora",
+    "A gente fica ou enrola",
+    "O que eu mais quero",
+    "É que você me queira",
+    "",
+    "Se você quiser",
+    "A gente casa ou namora",
+    "A gente fica ou enrola",
+    "O que eu mais quero",
+    "É que você me queira",
+    "Por um momento ou pra vida inteira"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 15
+      }
+     ],
+     "lyric": "Se você quiser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 3
+      },
+      {
+       "chord": "C#m",
+       "col": 19
+      }
+     ],
+     "lyric": "A gente casa ou namora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 19
+      }
+     ],
+     "lyric": "A gente fica ou enrola"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 16
+      }
+     ],
+     "lyric": "O que eu mais quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      }
+     ],
+     "lyric": "É que você me queira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 15
+      }
+     ],
+     "lyric": "Se você quiser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 3
+      },
+      {
+       "chord": "C#m",
+       "col": 19
+      }
+     ],
+     "lyric": "A gente casa ou namora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 19
+      }
+     ],
+     "lyric": "A gente fica ou enrola"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 16
+      }
+     ],
+     "lyric": "O que eu mais quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      }
+     ],
+     "lyric": "É que você me queira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 15
+      }
+     ],
+     "lyric": "Se você quiser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 3
+      },
+      {
+       "chord": "C#m",
+       "col": 19
+      }
+     ],
+     "lyric": "A gente casa ou namora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 19
+      }
+     ],
+     "lyric": "A gente fica ou enrola"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 16
+      }
+     ],
+     "lyric": "O que eu mais quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      }
+     ],
+     "lyric": "É que você me queira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 15
+      }
+     ],
+     "lyric": "Se você quiser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 3
+      },
+      {
+       "chord": "C#m",
+       "col": 19
+      }
+     ],
+     "lyric": "A gente casa ou namora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 19
+      }
+     ],
+     "lyric": "A gente fica ou enrola"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 16
+      }
+     ],
+     "lyric": "O que eu mais quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      },
+      {
+       "chord": "B2",
+       "col": 21
+      },
+      {
+       "chord": "A2",
+       "col": 25
+      }
+     ],
+     "lyric": "É que você me queira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 10
+      },
+      {
+       "chord": "C#m",
+       "col": 30
+      }
+     ],
+     "lyric": "Por um momento ou pra vida inteira"
+    }
+   ]
+  }
+ ]
+}

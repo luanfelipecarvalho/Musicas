@@ -1,0 +1,704 @@
+{
+ "id": "seja-ex",
+ "title": "Seja Ex",
+ "artist": "Henrique & Juliano",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "Ab",
+ "chorusFirstLine": "Cê foi embora pra ser ex, seja ex",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/henrique-e-juliano/seja-ex/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:49:03.898Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 0
+      },
+      {
+       "chord": "Ab",
+       "col": 4
+      },
+      {
+       "chord": "Eb",
+       "col": 8
+      },
+      {
+       "chord": "Fm",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Minha esperança é você sair",
+    "Beijar uma boca nos primeiros dez minutos",
+    "",
+    "Que aí eu pego ódio da sua cara e",
+    "",
+    "Se voltar, cê não bagunça",
+    "Mais um cara inseguro"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 25
+      }
+     ],
+     "lyric": "Minha esperança é você sair"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 37
+      }
+     ],
+     "lyric": "Beijar uma boca nos primeiros dez minutos"
+    },
+    {
+     "chords": [],
+     "lyric": "Que aí eu pego ódio da sua cara e",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Se voltar, cê não bagunça",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 13
+      }
+     ],
+     "lyric": "Mais um cara inseguro"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Porque se continuar nessa levada",
+    "Cê vai ser o meu talvez pra sempre",
+    "",
+    "Porque aqui a gente briga",
+    "",
+    "Cê vai embora, mas lá fora cê respeita",
+    "Não beija e não beira gente",
+    "",
+    "Cê tá freando a minha vida",
+    "Porque você não sabe o que sente"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 29
+      }
+     ],
+     "lyric": "Porque se continuar nessa levada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 29
+      }
+     ],
+     "lyric": "Cê vai ser o meu talvez pra sempre"
+    },
+    {
+     "chords": [],
+     "lyric": "Porque aqui a gente briga",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Cê vai embora, mas lá fora cê respeita",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 23
+      }
+     ],
+     "lyric": "Não beija e não beira gente"
+    },
+    {
+     "chords": [],
+     "lyric": "Cê tá freando a minha vida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 17
+      }
+     ],
+     "lyric": "Porque você não sabe o que sente"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Cê foi embora pra ser ex, seja ex",
+    "Cê foi embora pra sumir, some",
+    "O que cê tá fazendo com a minha vida",
+    "",
+    "É putaria, me desculpa",
+    "Não tem outro nome",
+    "",
+    "Cê foi embora pra ser ex, seja ex",
+    "Cê foi embora, então desaparece",
+    "Porque a gente já passou dos trinta",
+    "",
+    "Cê não é mais uma menina",
+    "E eu não sou moleque",
+    "",
+    "Cê foi embora pra ser ex, seja ex",
+    "Cê foi embora pra sumir, some",
+    "O que cê tá fazendo com a minha vida",
+    "",
+    "É putaria, me desculpa",
+    "Não tem outro nome",
+    "",
+    "Cê foi embora pra ser ex, seja ex",
+    "Cê foi embora, então desaparece",
+    "Porque a gente já passou dos trinta",
+    "",
+    "Cê não é mais uma menina",
+    "E eu não sou moleque",
+    "Cresce"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 27
+      }
+     ],
+     "lyric": "Cê foi embora pra ser ex, seja ex"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 26
+      }
+     ],
+     "lyric": "Cê foi embora pra sumir, some"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 33
+      }
+     ],
+     "lyric": "O que cê tá fazendo com a minha vida"
+    },
+    {
+     "chords": [],
+     "lyric": "É putaria, me desculpa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 15
+      }
+     ],
+     "lyric": "Não tem outro nome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 19
+      },
+      {
+       "chord": "Db",
+       "col": 27
+      }
+     ],
+     "lyric": "Cê foi embora pra ser ex, seja ex",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 28
+      }
+     ],
+     "lyric": "Cê foi embora, então desaparece"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 31
+      }
+     ],
+     "lyric": "Porque a gente já passou dos trinta"
+    },
+    {
+     "chords": [],
+     "lyric": "Cê não é mais uma menina",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 16
+      }
+     ],
+     "lyric": "E eu não sou moleque"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 27
+      }
+     ],
+     "lyric": "Cê foi embora pra ser ex, seja ex",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 26
+      }
+     ],
+     "lyric": "Cê foi embora pra sumir, some"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 33
+      }
+     ],
+     "lyric": "O que cê tá fazendo com a minha vida"
+    },
+    {
+     "chords": [],
+     "lyric": "É putaria, me desculpa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 15
+      }
+     ],
+     "lyric": "Não tem outro nome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 19
+      },
+      {
+       "chord": "Db",
+       "col": 27
+      }
+     ],
+     "lyric": "Cê foi embora pra ser ex, seja ex",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 28
+      }
+     ],
+     "lyric": "Cê foi embora, então desaparece"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 31
+      }
+     ],
+     "lyric": "Porque a gente já passou dos trinta"
+    },
+    {
+     "chords": [],
+     "lyric": "Cê não é mais uma menina",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 16
+      }
+     ],
+     "lyric": "E eu não sou moleque"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 5
+      }
+     ],
+     "lyric": "Cresce"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 0
+      },
+      {
+       "chord": "Ab",
+       "col": 4
+      },
+      {
+       "chord": "Eb",
+       "col": 8
+      },
+      {
+       "chord": "Fm",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Porque se continuar nessa levada",
+    "Cê vai ser o meu talvez pra sempre",
+    "",
+    "Porque aqui a gente briga",
+    "",
+    "Cê vai embora, mas lá fora cê respeita",
+    "Não beija e não beira gente",
+    "",
+    "Cê tá freando a minha vida",
+    "Porque você não sabe o que sente"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 29
+      }
+     ],
+     "lyric": "Porque se continuar nessa levada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 29
+      }
+     ],
+     "lyric": "Cê vai ser o meu talvez pra sempre"
+    },
+    {
+     "chords": [],
+     "lyric": "Porque aqui a gente briga",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Cê vai embora, mas lá fora cê respeita",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 23
+      }
+     ],
+     "lyric": "Não beija e não beira gente"
+    },
+    {
+     "chords": [],
+     "lyric": "Cê tá freando a minha vida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 17
+      }
+     ],
+     "lyric": "Porque você não sabe o que sente"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Cê foi embora pra ser ex, seja ex",
+    "Cê foi embora pra sumir, some",
+    "O que cê tá fazendo com a minha vida",
+    "",
+    "É putaria, me desculpa",
+    "Não tem outro nome",
+    "",
+    "Cê foi embora pra ser ex, seja ex",
+    "Cê foi embora, então desaparece",
+    "Porque a gente já passou dos trinta",
+    "",
+    "Cê não é mais uma menina",
+    "E eu não sou moleque",
+    "",
+    "Cê foi embora pra ser ex, seja ex",
+    "Cê foi embora pra sumir, some",
+    "O que cê tá fazendo com a minha vida",
+    "",
+    "É putaria, me desculpa",
+    "Não tem outro nome",
+    "",
+    "Cê foi embora pra ser ex, seja ex",
+    "Cê foi embora, então desaparece",
+    "Porque a gente já passou dos trinta",
+    "",
+    "Cê não é mais uma menina",
+    "E eu não sou moleque",
+    "",
+    "Cresce"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 27
+      }
+     ],
+     "lyric": "Cê foi embora pra ser ex, seja ex"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 26
+      }
+     ],
+     "lyric": "Cê foi embora pra sumir, some"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 33
+      }
+     ],
+     "lyric": "O que cê tá fazendo com a minha vida"
+    },
+    {
+     "chords": [],
+     "lyric": "É putaria, me desculpa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 15
+      }
+     ],
+     "lyric": "Não tem outro nome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 19
+      },
+      {
+       "chord": "Db",
+       "col": 27
+      }
+     ],
+     "lyric": "Cê foi embora pra ser ex, seja ex",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 28
+      }
+     ],
+     "lyric": "Cê foi embora, então desaparece"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 31
+      }
+     ],
+     "lyric": "Porque a gente já passou dos trinta"
+    },
+    {
+     "chords": [],
+     "lyric": "Cê não é mais uma menina",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 16
+      }
+     ],
+     "lyric": "E eu não sou moleque"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 27
+      }
+     ],
+     "lyric": "Cê foi embora pra ser ex, seja ex",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 26
+      }
+     ],
+     "lyric": "Cê foi embora pra sumir, some"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 33
+      }
+     ],
+     "lyric": "O que cê tá fazendo com a minha vida"
+    },
+    {
+     "chords": [],
+     "lyric": "É putaria, me desculpa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 15
+      }
+     ],
+     "lyric": "Não tem outro nome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 19
+      },
+      {
+       "chord": "Db",
+       "col": 27
+      }
+     ],
+     "lyric": "Cê foi embora pra ser ex, seja ex",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 28
+      }
+     ],
+     "lyric": "Cê foi embora, então desaparece"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 31
+      }
+     ],
+     "lyric": "Porque a gente já passou dos trinta"
+    },
+    {
+     "chords": [],
+     "lyric": "Cê não é mais uma menina",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 16
+      }
+     ],
+     "lyric": "E eu não sou moleque"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Db",
+       "col": 5
+      },
+      {
+       "chord": "Ab",
+       "col": 9
+      }
+     ],
+     "lyric": "Cresce",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

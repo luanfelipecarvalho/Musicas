@@ -1,0 +1,298 @@
+{
+ "id": "so-com-ela-part-matheus-fernandes",
+ "title": "Só Com Ela (Part. Matheus Fernandes)",
+ "artist": "Murilo Huff",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Agora eu sou safado com ela, cachorro só com ela",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/murilo-huff/so-com-ela-part-matheus-fernandes/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:48:13.540Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Eu sei que o meu passado me condena",
+    "Eu conto as camas que eu já balancei",
+    "",
+    "Aqui nessa cidade eu fui problema",
+    "Mas o problema é que eu me apaixonei",
+    "",
+    "Por alguém que não tem o beijo parecido com ninguém",
+    "Não tem pra ninguém",
+    "Quem tiver meu contato, finge que não tem"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Eu sei que o meu passado me condena",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "Eu conto as camas que eu já balancei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Aqui nessa cidade eu fui problema",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "Mas o problema é que eu me apaixonei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 22
+      },
+      {
+       "chord": "A",
+       "col": 43
+      }
+     ],
+     "lyric": "Por alguém que não tem o beijo parecido com ninguém",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 14
+      }
+     ],
+     "lyric": "Não tem pra ninguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "E",
+       "col": 37
+      }
+     ],
+     "lyric": "Quem tiver meu contato, finge que não tem"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Agora eu sou safado com ela, cachorro só com ela",
+    "Eu faço amor gostoso, mas é só na cama dela",
+    "Do jeito que eu tô amando demais",
+    "Quem fez amor comigo, fez",
+    "Quem não fez, não faz mais",
+    "",
+    "Agora eu sou safado com ela, cachorro só com ela",
+    "Eu faço amor gostoso, mas é só na cama dela",
+    "Do jeito que eu tô amando demais",
+    "Quem fez amor comigo, fez",
+    "Quem não fez, não faz mais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "A",
+       "col": 48
+      }
+     ],
+     "lyric": "Agora eu sou safado com ela, cachorro só com ela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 17
+      },
+      {
+       "chord": "F#m",
+       "col": 41
+      }
+     ],
+     "lyric": "Eu faço amor gostoso, mas é só na cama dela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "Do jeito que eu tô amando demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Quem fez amor comigo, fez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Quem não fez, não faz mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "A",
+       "col": 48
+      }
+     ],
+     "lyric": "Agora eu sou safado com ela, cachorro só com ela",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      },
+      {
+       "chord": "C#m",
+       "col": 41
+      }
+     ],
+     "lyric": "Eu faço amor gostoso, mas é só na cama dela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "Do jeito que eu tô amando demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Quem fez amor comigo, fez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Quem não fez, não faz mais"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

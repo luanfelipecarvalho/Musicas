@@ -1,0 +1,703 @@
+{
+ "id": "sinais",
+ "title": "Sinais",
+ "artist": "Luan Santana",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Sinais, me ajudaram",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/luan-santana/sinais/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:51:14.408Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 0
+      },
+      {
+       "chord": "F#m7(11)",
+       "col": 4
+      },
+      {
+       "chord": "D9",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 0
+      },
+      {
+       "chord": "F#m7(11)",
+       "col": 4
+      },
+      {
+       "chord": "D9",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Vi seu sorriso em meu sonho",
+    "Segui seu rastro na areia do deserto",
+    "Eu escutei sua voz ao vento",
+    "Senti seu cheiro cada vez de mim mais perto"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 0
+      },
+      {
+       "chord": "F#m7(11)",
+       "col": 26
+      }
+     ],
+     "lyric": "   Vi seu sorriso em meu sonho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "   Segui seu rastro na areia do deserto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 0
+      },
+      {
+       "chord": "F#m7(11)",
+       "col": 26
+      }
+     ],
+     "lyric": "   Eu escutei sua voz ao vento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "   Senti seu cheiro cada vez de mim mais perto"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Virei um louco meio obsecado",
+    "Pra te encontrar em algum lugar do mundo",
+    "E mesmo sem nunca ter te tocado",
+    "Me pertencia    bem lá no fundo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m7(11)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 32
+      }
+     ],
+     "lyric": "         Virei um louco meio obsecado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 5
+      }
+     ],
+     "lyric": "Pra te encontrar em algum lugar do mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7(11)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 32
+      }
+     ],
+     "lyric": "         E mesmo sem nunca ter te tocado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 4
+      },
+      {
+       "chord": "Bm",
+       "col": 13
+      },
+      {
+       "chord": "E",
+       "col": 27
+      }
+     ],
+     "lyric": "Me pertencia    bem lá no fundo"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Sinais, me mostraram o caminho até você",
+    "Vagalumes guiam-me sem perceber",
+    "E no fim da estrada uma luz parece ser você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 3
+      },
+      {
+       "chord": "F#m7(11)",
+       "col": 38
+      }
+     ],
+     "lyric": "Sinais, me mostraram o caminho até você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 29
+      }
+     ],
+     "lyric": "Vagalumes guiam-me sem perceber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "E no fim da estrada uma luz parece ser você"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Sinais, me ajudaram",
+    "A perceber o meu caminho é você",
+    "E ninguém no mundo vai fazer",
+    "Eu me sentir denovo assim",
+    "",
+    "Sinais, vindos de um lugar",
+    "Tão longe às vezes se encondem",
+    "No   farol em uma ilha",
+    "Numa noite tão vazia eu beijei você",
+    "Até o amanhecer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 15
+      }
+     ],
+     "lyric": "Sinais, me ajudaram"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7(11)",
+       "col": 3
+      },
+      {
+       "chord": "D9",
+       "col": 20
+      }
+     ],
+     "lyric": "A perceber o meu caminho é você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9/C#",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 7
+      }
+     ],
+     "lyric": "E ninguém no mundo vai fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 23
+      },
+      {
+       "chord": "D9",
+       "col": 26
+      },
+      {
+       "chord": "E",
+       "col": 30
+      }
+     ],
+     "lyric": "Eu me sentir denovo assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Sinais, vindos de um lugar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7(11)",
+       "col": 5
+      },
+      {
+       "chord": "D9",
+       "col": 25
+      }
+     ],
+     "lyric": "Tão longe às vezes se encondem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9/C#",
+       "col": 1
+      },
+      {
+       "chord": "Bm",
+       "col": 8
+      }
+     ],
+     "lyric": "No   farol em uma ilha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "Numa noite tão vazia eu beijei você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 8
+      }
+     ],
+     "lyric": "Até o amanhecer"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 0
+      },
+      {
+       "chord": "F#m7(11)",
+       "col": 4
+      },
+      {
+       "chord": "D9",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 0
+      },
+      {
+       "chord": "F#m7(11)",
+       "col": 4
+      },
+      {
+       "chord": "D9",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Vi seu sorriso em meu sonho",
+    "Segui seu rastro na areia do deserto",
+    "Eu escutei sua voz ao vento",
+    "Senti seu cheiro cada vez de mim mais perto"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 0
+      },
+      {
+       "chord": "F#m7(11)",
+       "col": 26
+      }
+     ],
+     "lyric": "   Vi seu sorriso em meu sonho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "   Segui seu rastro na areia do deserto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 0
+      },
+      {
+       "chord": "F#m7(11)",
+       "col": 26
+      }
+     ],
+     "lyric": "   Eu escutei sua voz ao vento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "   Senti seu cheiro cada vez de mim mais perto"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Virei um louco meio obsecado",
+    "Pra te encontrar em algum lugar do mundo",
+    "E mesmo sem nunca ter te tocado",
+    "Me pertencia bem lá no fundo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m7(11)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 32
+      }
+     ],
+     "lyric": "         Virei um louco meio obsecado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 5
+      }
+     ],
+     "lyric": "Pra te encontrar em algum lugar do mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7(11)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 32
+      }
+     ],
+     "lyric": "         E mesmo sem nunca ter te tocado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 4
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      },
+      {
+       "chord": "E",
+       "col": 24
+      }
+     ],
+     "lyric": "Me pertencia bem lá no fundo"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Sinais, me mostraram o caminho até você",
+    "Vagalumes guiam-me sem perceber",
+    "E no fim da estrada uma luz parece ser você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 3
+      },
+      {
+       "chord": "F#m7(11)",
+       "col": 38
+      }
+     ],
+     "lyric": "Sinais, me mostraram o caminho até você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 29
+      }
+     ],
+     "lyric": "Vagalumes guiam-me sem perceber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "E no fim da estrada uma luz parece ser você"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Sinais, me ajudaram",
+    "A perceber o meu caminho é você",
+    "E ninguém no mundo vai fazer",
+    "Eu me sentir denovo assim",
+    "",
+    "Sinais, vindos de um lugar",
+    "Tão longe às vezes se encondem",
+    "No   farol em uma ilha",
+    "Numa noite tão vazia eu beijei você",
+    "Até o amanhecer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 15
+      }
+     ],
+     "lyric": "Sinais, me ajudaram"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7(11)",
+       "col": 3
+      },
+      {
+       "chord": "D9",
+       "col": 20
+      }
+     ],
+     "lyric": "A perceber o meu caminho é você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9/C#",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 7
+      }
+     ],
+     "lyric": "E ninguém no mundo vai fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 23
+      },
+      {
+       "chord": "D9",
+       "col": 26
+      },
+      {
+       "chord": "E",
+       "col": 30
+      }
+     ],
+     "lyric": "Eu me sentir denovo assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Sinais, vindos de um lugar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7(11)",
+       "col": 5
+      },
+      {
+       "chord": "D9",
+       "col": 25
+      }
+     ],
+     "lyric": "Tão longe às vezes se encondem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9/C#",
+       "col": 1
+      },
+      {
+       "chord": "Bm",
+       "col": 8
+      }
+     ],
+     "lyric": "No   farol em uma ilha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "Numa noite tão vazia eu beijei você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 8
+      }
+     ],
+     "lyric": "Até o amanhecer"
+    }
+   ]
+  }
+ ]
+}

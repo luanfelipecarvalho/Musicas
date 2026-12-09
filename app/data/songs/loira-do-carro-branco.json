@@ -1,0 +1,480 @@
+{
+ "id": "loira-do-carro-branco",
+ "title": "Loira do Carro Branco",
+ "artist": "Cezar & Paulinho",
+ "style": "raiz",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Viajando solitário mergulhado na tristeza",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/cesar-e-paulinho/loira-do-carro-branco/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:47:29.547Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Viajando solitário mergulhado na tristeza",
+    "Numa curva da estrada eu tive uma surpresa",
+    "Uma loira encantadora bonita por natureza",
+    "Me pediu uma carona eu atendi com destreza",
+    "Sentou bem pertinho de mim com muita delicadeza",
+    "O meu carro foi o trono",
+    "Eu passei a ser o dono",
+    "Da rainha da beleza",
+    "",
+    "Foi o dia mais feliz que o meu coração sentiu",
+    "Mas meu mundo encantado de repente destruiu",
+    "Ao ver a loira tremendo, gemendo e suando frio",
+    "Parei o carro depressa na travessia de um rio",
+    "Enquanto eu fui buscar a água",
+    "Que tão triste ela pediu",
+    "Ouvi cantar os pneus",
+    "E me dizendo adeus com meu carro ela sumiu",
+    "",
+    "Somente um bilhetinho na estrada eu encontrei",
+    "Quando acabei de ler emocionado eu fiquei",
+    "No bilhete ela dizia por você me apaixonei",
+    "Só peço que me perdoe, do golpe que eu lhe dei",
+    "Para alimentar a esperança o seu carro eu levarei",
+    "Me procure por favor, quando me der seu amor",
+    "O carro lhe entregarei",
+    "",
+    "Quem estiver me ouvindo preste muita atenção",
+    "O meu carro não tem placas mas vou dar a descrição",
+    "É branco e tem uma loira charmosa na direção",
+    "Dou o carro de presente a quem fizer a prisão",
+    "Por ela ter roubado o carro já dei absolvição",
+    "Mas vou lhe dar um castigo",
+    "Vai ter que viver comigo por roubar meu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 35
+      }
+     ],
+     "lyric": "Viajando solitário mergulhado na tristeza",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "Numa curva da estrada eu tive uma surpresa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 37
+      }
+     ],
+     "lyric": "Uma loira encantadora bonita por natureza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "Me pediu uma carona eu atendi com destreza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 24
+      },
+      {
+       "chord": "A",
+       "col": 43
+      }
+     ],
+     "lyric": "Sentou bem pertinho de mim com muita delicadeza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 18
+      }
+     ],
+     "lyric": "O meu carro foi o trono"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Eu passei a ser o dono"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": "Da rainha da beleza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 42
+      }
+     ],
+     "lyric": "Foi o dia mais feliz que o meu coração sentiu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "Mas meu mundo encantado de repente destruiu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 42
+      }
+     ],
+     "lyric": "Ao ver a loira tremendo, gemendo e suando frio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 43
+      }
+     ],
+     "lyric": "Parei o carro depressa na travessia de um rio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Enquanto eu fui buscar a água"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Que tão triste ela pediu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Ouvi cantar os pneus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 20
+      },
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "E me dizendo adeus com meu carro ela sumiu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "A",
+       "col": 42
+      }
+     ],
+     "lyric": "Somente um bilhetinho na estrada eu encontrei",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "Quando acabei de ler emocionado eu fiquei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 38
+      }
+     ],
+     "lyric": "No bilhete ela dizia por você me apaixonei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 43
+      }
+     ],
+     "lyric": "Só peço que me perdoe, do golpe que eu lhe dei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 22
+      },
+      {
+       "chord": "A",
+       "col": 45
+      }
+     ],
+     "lyric": "Para alimentar a esperança o seu carro eu levarei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "D",
+       "col": 42
+      }
+     ],
+     "lyric": "Me procure por favor, quando me der seu amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "O carro lhe entregarei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "A",
+       "col": 39
+      }
+     ],
+     "lyric": "Quem estiver me ouvindo preste muita atenção",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 45
+      }
+     ],
+     "lyric": "O meu carro não tem placas mas vou dar a descrição"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 41
+      }
+     ],
+     "lyric": "É branco e tem uma loira charmosa na direção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 41
+      }
+     ],
+     "lyric": "Dou o carro de presente a quem fizer a prisão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "A",
+       "col": 42
+      }
+     ],
+     "lyric": "Por ela ter roubado o carro já dei absolvição"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 23
+      }
+     ],
+     "lyric": "Mas vou lhe dar um castigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "A",
+       "col": 29
+      },
+      {
+       "chord": "D",
+       "col": 45
+      }
+     ],
+     "lyric": "Vai ter que viver comigo por roubar meu coração"
+    }
+   ]
+  }
+ ]
+}

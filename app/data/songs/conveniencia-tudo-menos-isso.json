@@ -1,0 +1,695 @@
+{
+ "id": "conveniencia-tudo-menos-isso",
+ "title": "Foi Por Conveniência",
+ "artist": "Marília Mendonça",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "Bm",
+ "chorusFirstLine": "Não foi por amor",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/marilia-mendonca/conveniencia-tudo-menos-isso/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:49:52.751Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 4
+      },
+      {
+       "chord": "Em",
+       "col": 9
+      },
+      {
+       "chord": "G5",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Bonito não é, nem chega aos pés",
+    "Do conto de fadas que a moça sonhou",
+    "Não foi por querer, foi por convencer",
+    "De tanto forçar, ele se acostumou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 3
+      },
+      {
+       "chord": "F#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Bonito não é, nem chega aos pés"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      },
+      {
+       "chord": "G2",
+       "col": 25
+      }
+     ],
+     "lyric": "Do conto de fadas que a moça sonhou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "F#m",
+       "col": 25
+      }
+     ],
+     "lyric": "Não foi por querer, foi por convencer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      },
+      {
+       "chord": "G2",
+       "col": 24
+      }
+     ],
+     "lyric": "De tanto forçar, ele se acostumou"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Não soltou",
+    "Água mole na pedra bateu",
+    "De tão dura a pedra  ce____deu",
+    "Ela achou que era amor",
+    "Ele achou confortável, ficou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B5",
+       "col": 8
+      }
+     ],
+     "lyric": "Não soltou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#5",
+       "col": 6
+      },
+      {
+       "chord": "E5",
+       "col": 22
+      }
+     ],
+     "lyric": "Água mole na pedra bateu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G5",
+       "col": 8
+      },
+      {
+       "chord": "G5",
+       "col": 18
+      },
+      {
+       "chord": "A5",
+       "col": 22
+      },
+      {
+       "chord": "Bm",
+       "col": 28
+      }
+     ],
+     "lyric": "De tão dura a pedra  ce____deu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 7
+      }
+     ],
+     "lyric": "Ela achou que era amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Ele achou confortável, ficou"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Não foi por amor",
+    "Foi aquele domingo de cama vazia",
+    "Saudade dos filhos",
+    "",
+    "Da mensagem de bom dia",
+    "Medo de morrer sozinho",
+    "Pressão da família",
+    "Foi tudo menos isso que chamam de amor",
+    "",
+    "Não teve pedido, nem data marcada",
+    "Nem quer casar comigo",
+    "Nem beijo na escada",
+    "",
+    "Em nome da solidão e da carência",
+    "Não foi por amor, foi por conveniência"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "Não foi por amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "G5",
+       "col": 30
+      }
+     ],
+     "lyric": "Foi aquele domingo de cama vazia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 13
+      }
+     ],
+     "lyric": "Saudade dos filhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Da mensagem de bom dia",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Medo de morrer sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G5",
+       "col": 14
+      }
+     ],
+     "lyric": "Pressão da família"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "Foi tudo menos isso que chamam de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 12
+      },
+      {
+       "chord": "G5",
+       "col": 30
+      }
+     ],
+     "lyric": "Não teve pedido, nem data marcada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 18
+      }
+     ],
+     "lyric": "Nem quer casar comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": "Nem beijo na escada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 12
+      },
+      {
+       "chord": "G5",
+       "col": 27
+      }
+     ],
+     "lyric": "Em nome da solidão e da carência",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 33
+      }
+     ],
+     "lyric": "Não foi por amor, foi por conveniência"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "G5",
+       "col": 3
+      },
+      {
+       "chord": "Gm",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 4
+      },
+      {
+       "chord": "Em",
+       "col": 9
+      },
+      {
+       "chord": "G5",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 4
+      },
+      {
+       "chord": "Em",
+       "col": 9
+      },
+      {
+       "chord": "G5",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão 2",
+   "lyricsLines": [
+    "Água mole na pedra bateu",
+    "De tão dura a pedra  ce__deu",
+    "Ela achou que era amor",
+    "Ele achou confortável, ficou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 9
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      }
+     ],
+     "lyric": "   Água mole na pedra bateu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G2",
+       "col": 8
+      },
+      {
+       "chord": "G2",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 22
+      },
+      {
+       "chord": "Bm",
+       "col": 26
+      }
+     ],
+     "lyric": "De tão dura a pedra  ce__deu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 7
+      }
+     ],
+     "lyric": "Ela achou que era amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Ele achou confortável, ficou"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Não foi por amor",
+    "Foi aquele domingo de cama vazia",
+    "Saudade dos filhos",
+    "Da mensagem de bom dia",
+    "",
+    "Medo de morrer sozinho",
+    "Pressão da família",
+    "Foi tudo menos isso que chamam de amor",
+    "",
+    "Não teve pedido, nem data marcada",
+    "Nem quer casar comigo",
+    "Nem beijo na escada",
+    "",
+    "Em nome da solidão e da carência",
+    "Não foi por amor, foi por conveniência",
+    "",
+    "Não foi por amor, foi por conveniência",
+    "",
+    "Não foi por amor, foi por conveniência"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "Não foi por amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "G5",
+       "col": 30
+      }
+     ],
+     "lyric": "Foi aquele domingo de cama vazia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 13
+      }
+     ],
+     "lyric": "Saudade dos filhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Da mensagem de bom dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Medo de morrer sozinho",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G5",
+       "col": 14
+      }
+     ],
+     "lyric": "Pressão da família"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "Foi tudo menos isso que chamam de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 12
+      },
+      {
+       "chord": "G5",
+       "col": 30
+      }
+     ],
+     "lyric": "Não teve pedido, nem data marcada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 18
+      }
+     ],
+     "lyric": "Nem quer casar comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": "Nem beijo na escada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 12
+      },
+      {
+       "chord": "G5",
+       "col": 27
+      }
+     ],
+     "lyric": "Em nome da solidão e da carência",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 33
+      }
+     ],
+     "lyric": "Não foi por amor, foi por conveniência"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "G5",
+       "col": 3
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 33
+      }
+     ],
+     "lyric": "Não foi por amor, foi por conveniência",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "G5",
+       "col": 3
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 14
+      }
+     ],
+     "lyric": "Não foi por amor, foi por conveniência",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

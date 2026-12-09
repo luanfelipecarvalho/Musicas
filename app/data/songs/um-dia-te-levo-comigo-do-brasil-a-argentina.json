@@ -1,0 +1,580 @@
+{
+ "id": "um-dia-te-levo-comigo-do-brasil-a-argentina",
+ "title": "Um Dia Te Levo Comigo / do Brasil À Argentina",
+ "artist": "Panda",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Pra todo mal da minha vida, pra curar",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/panda-cantor/um-dia-te-levo-comigo-do-brasil-a-argentina/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:48:03.551Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Não dá pra esquecer teus olhos nem todos",
+    "Os beijos que você me dá",
+    "Não dá pra esquecer o cheiro e o ouro do",
+    "Cabelo a me iluminar",
+    "A vida passa tão sem graça mas quando",
+    "Você tá perto fica tudo bem",
+    "Eu corro a 200 por hora mas se é pra te",
+    "Ver mais cedo, eu posso ir bem mais além",
+    "",
+    "Sofro e morro todo dia vivendo essa agonia que me tira a paz",
+    "Um dia te levo comigo e de saudades",
+    "Suas eu não choro mais",
+    "Quem tem amor assim distante não tem o",
+    "Bastante pra sobreviver",
+    "",
+    "Pra todo mal da minha vida, pra curar",
+    "Qualquer ferida, meu remédio é você",
+    "",
+    "Pra todo mal da minha vida, pra curar",
+    "Qualquer ferida, meu remédio é você",
+    "",
+    "Já comprei o passaporte dos meus sonhos",
+    "No primeiro avião eu vou pra buscar meu",
+    "Amor",
+    "",
+    "Ela mora na província de Santa Fé",
+    "E Rosário me espera, e se Deus quiser",
+    "Hoje mesmo eu vou, pra Argentina",
+    "",
+    "Ya no puedo más vivir quedarme un día",
+    "Sin sentir, tu calor",
+    "De piensar me vuelvo loco de envolverme",
+    "En tus besos, deliciosos",
+    "",
+    "Eu não fico nem um minuto mais nesse",
+    "País",
+    "Vou buscar alguém, alguém pra me fazer",
+    "Feliz",
+    "",
+    "No primeiro avião, hoje mesmo vou viajar",
+    "Eu vou pra Argentina",
+    "Uou uou",
+    "Tô indo te buscar",
+    "",
+    "Eu vou pra Argentina",
+    "Uou uou",
+    "Tô indo te buscar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "Am7",
+       "col": 10
+      },
+      {
+       "chord": "B7",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      }
+     ],
+     "lyric": "Não dá pra esquecer teus olhos nem todos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Os beijos que você me dá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "Não dá pra esquecer o cheiro e o ouro do"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Cabelo a me iluminar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 3
+      }
+     ],
+     "lyric": "A vida passa tão sem graça mas quando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "Cm",
+       "col": 18
+      }
+     ],
+     "lyric": "Você tá perto fica tudo bem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 6
+      }
+     ],
+     "lyric": "Eu corro a 200 por hora mas se é pra te"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 35
+      },
+      {
+       "chord": "D",
+       "col": 41
+      }
+     ],
+     "lyric": "Ver mais cedo, eu posso ir bem mais além"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "Sofro e morro todo dia vivendo essa agonia que me tira a paz",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "Um dia te levo comigo e de saudades"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Suas eu não choro mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Quem tem amor assim distante não tem o"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      }
+     ],
+     "lyric": "Bastante pra sobreviver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "Pra todo mal da minha vida, pra curar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "Qualquer ferida, meu remédio é você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "Pra todo mal da minha vida, pra curar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "Qualquer ferida, meu remédio é você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Já comprei o passaporte dos meus sonhos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 26
+      }
+     ],
+     "lyric": "No primeiro avião eu vou pra buscar meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Ela mora na província de Santa Fé",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "E Rosário me espera, e se Deus quiser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Hoje mesmo eu vou, pra Argentina"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 34
+      }
+     ],
+     "lyric": "Ya no puedo más vivir quedarme un día",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Sin sentir, tu calor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 34
+      }
+     ],
+     "lyric": "De piensar me vuelvo loco de envolverme"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "En tus besos, deliciosos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 30
+      },
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "   Eu não fico nem um minuto mais nesse",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 3
+      }
+     ],
+     "lyric": "País"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "   Vou buscar alguém, alguém pra me fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      }
+     ],
+     "lyric": "Feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 29
+      },
+      {
+       "chord": "D",
+       "col": 38
+      },
+      {
+       "chord": "Em",
+       "col": 42
+      }
+     ],
+     "lyric": "   No primeiro avião, hoje mesmo vou viajar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu vou pra Argentina"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      }
+     ],
+     "lyric": "Uou uou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "Em",
+       "col": 17
+      }
+     ],
+     "lyric": "Tô indo te buscar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu vou pra Argentina",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      }
+     ],
+     "lyric": "Uou uou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Tô indo te buscar"
+    }
+   ]
+  }
+ ]
+}

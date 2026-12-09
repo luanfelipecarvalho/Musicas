@@ -1,0 +1,751 @@
+{
+ "id": "efeitos",
+ "title": "Efeitos (part. Jorge)",
+ "artist": "Cristiano Araújo",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "Dm",
+ "chorusFirstLine": "Preciso de um remédio que cure essa saudade",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/cristiano-araujo/efeitos/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:50:57.025Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "Bb",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Seus efeitos ainda dominam em mim",
+    "As lembranças só me distanciam do fim",
+    "Da batalha travada em tentar te esquecer",
+    "",
+    "Te vejo nos meus sonhos me devolvendo o céu",
+    "Então sinto na boca o gosto do mel",
+    "Que eu sentia sempre que beijava você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 25
+      },
+      {
+       "chord": "F",
+       "col": 34
+      }
+     ],
+     "lyric": "   Seus efeitos ainda dominam em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "As lembranças só me distanciam do fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 26
+      },
+      {
+       "chord": "Dm",
+       "col": 38
+      }
+     ],
+     "lyric": "Da batalha travada em tentar te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 36
+      },
+      {
+       "chord": "F",
+       "col": 45
+      }
+     ],
+     "lyric": "   Te vejo nos meus sonhos me devolvendo o céu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Então sinto na boca o gosto do mel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 29
+      },
+      {
+       "chord": "Dm",
+       "col": 36
+      }
+     ],
+     "lyric": "Que eu sentia sempre que beijava você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Só sei que esse romance ainda vive em mim",
+    "O efeito do seu beijo que me deixou assim",
+    "Assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 34
+      },
+      {
+       "chord": "Dm",
+       "col": 42
+      }
+     ],
+     "lyric": "   Só sei que esse romance ainda vive em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 39
+      }
+     ],
+     "lyric": "O efeito do seu beijo que me deixou assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      }
+     ],
+     "lyric": "Assim"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Preciso de um remédio que cure essa saudade",
+    "Que diminua a dor que no meu peito invade",
+    "Que me cure ou me ajude a esquecer",
+    "Iêee, iêee",
+    "",
+    "Preciso de um antídoto que salve esse amor",
+    "Que tire os sintomas que me causam dor",
+    "Eu não sei mais o que vou fazer",
+    "Se pra curar o meu remédio é você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 36
+      },
+      {
+       "chord": "C",
+       "col": 42
+      }
+     ],
+     "lyric": "  Preciso de um remédio que cure essa saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 40
+      }
+     ],
+     "lyric": "Que diminua a dor que no meu peito invade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 32
+      }
+     ],
+     "lyric": "Que me cure ou me ajude a esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      }
+     ],
+     "lyric": "Iêee, iêee"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 35
+      },
+      {
+       "chord": "C",
+       "col": 42
+      }
+     ],
+     "lyric": "  Preciso de um antídoto que salve esse amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 36
+      }
+     ],
+     "lyric": "Que tire os sintomas que me causam dor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu não sei mais o que vou fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": "Se pra curar o meu remédio é você"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "Bb",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Seus efeitos ainda dominam em mim",
+    "As lembranças só me distanciam do fim",
+    "Da batalha travada em tentar te esquecer",
+    "",
+    "Te vejo nos meus sonhos me devolvendo o céu",
+    "Então sinto na boca o gosto do mel",
+    "Que eu sentia sempre que beijava você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 25
+      },
+      {
+       "chord": "F",
+       "col": 34
+      }
+     ],
+     "lyric": "   Seus efeitos ainda dominam em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "As lembranças só me distanciam do fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 26
+      },
+      {
+       "chord": "Dm",
+       "col": 38
+      }
+     ],
+     "lyric": "Da batalha travada em tentar te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 36
+      },
+      {
+       "chord": "F",
+       "col": 45
+      }
+     ],
+     "lyric": "   Te vejo nos meus sonhos me devolvendo o céu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Então sinto na boca o gosto do mel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 29
+      },
+      {
+       "chord": "Dm",
+       "col": 36
+      },
+      {
+       "chord": "C",
+       "col": 40
+      }
+     ],
+     "lyric": "Que eu sentia sempre que beijava você"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Só sei que esse romance ainda vive em mim",
+    "O efeito do seu beijo que me deixou assim",
+    "Assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 34
+      },
+      {
+       "chord": "Dm",
+       "col": 42
+      }
+     ],
+     "lyric": "   Só sei que esse romance ainda vive em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 39
+      }
+     ],
+     "lyric": "O efeito do seu beijo que me deixou assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      }
+     ],
+     "lyric": "Assim"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Preciso de um remédio que cure essa saudade",
+    "Que diminua a dor que no meu peito invade",
+    "Que me cure ou me ajude a esquecer",
+    "Iêee, iêee",
+    "",
+    "Preciso de um antídoto que salve esse amor",
+    "Que tire os sintomas que me causam dor",
+    "Eu não sei mais o que vou fazer",
+    "Se pra curar o meu remédio é você",
+    "",
+    "Preciso de um remédio que cure essa saudade",
+    "Que diminua a dor que no meu peito invade",
+    "Que me cure ou me ajude a esquecer",
+    "Iêee, iêee",
+    "",
+    "Preciso de um antídoto que salve esse amor",
+    "Que tire os sintomas que me causam dor",
+    "Eu não sei mais o que vou fazer",
+    "Se pra curar o meu remédio é você",
+    "Seus efeitos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 36
+      },
+      {
+       "chord": "C",
+       "col": 42
+      }
+     ],
+     "lyric": "  Preciso de um remédio que cure essa saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 38
+      }
+     ],
+     "lyric": "Que diminua a dor que no meu peito invade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 32
+      }
+     ],
+     "lyric": "Que me cure ou me ajude a esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      }
+     ],
+     "lyric": "Iêee, iêee"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 35
+      },
+      {
+       "chord": "C",
+       "col": 42
+      }
+     ],
+     "lyric": "  Preciso de um antídoto que salve esse amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 36
+      }
+     ],
+     "lyric": "Que tire os sintomas que me causam dor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu não sei mais o que vou fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 32
+      },
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "Se pra curar o meu remédio é você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 36
+      },
+      {
+       "chord": "C",
+       "col": 42
+      }
+     ],
+     "lyric": "  Preciso de um remédio que cure essa saudade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 38
+      }
+     ],
+     "lyric": "Que diminua a dor que no meu peito invade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 32
+      }
+     ],
+     "lyric": "Que me cure ou me ajude a esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      }
+     ],
+     "lyric": "Iêee, iêee"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 35
+      },
+      {
+       "chord": "C",
+       "col": 42
+      }
+     ],
+     "lyric": "  Preciso de um antídoto que salve esse amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 36
+      }
+     ],
+     "lyric": "Que tire os sintomas que me causam dor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu não sei mais o que vou fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "Dm",
+       "col": 32
+      },
+      {
+       "chord": "Bb",
+       "col": 36
+      },
+      {
+       "chord": "C",
+       "col": 40
+      }
+     ],
+     "lyric": "Se pra curar o meu remédio é você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      }
+     ],
+     "lyric": "   Seus efeitos"
+    }
+   ]
+  }
+ ]
+}

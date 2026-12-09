@@ -1,0 +1,730 @@
+{
+ "id": "fada",
+ "title": "Fada",
+ "artist": "Victor & Leo",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Madrugada de amor que não vai acabar",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/victor-leo/fada/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:50:20.780Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "Em",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Fada, fada querida",
+    "Dona da minha vida",
+    "Você se foi, levou meu calor",
+    "Você se foi, mas não me levou",
+    "",
+    "Lua, lua de encanto",
+    "Ouça pra quem eu canto",
+    "Ela levou minha magia",
+    "Mas ela é minha alegria"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 15
+      }
+     ],
+     "lyric": "Fada, fada querida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 15
+      }
+     ],
+     "lyric": "Dona da minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 26
+      }
+     ],
+     "lyric": "Você se foi, levou meu calor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      },
+      {
+       "chord": "D",
+       "col": 31
+      }
+     ],
+     "lyric": "Você se foi, mas não me levou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 15
+      }
+     ],
+     "lyric": "Lua, lua de encanto",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 18
+      }
+     ],
+     "lyric": "Ouça pra quem eu canto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "Em",
+       "col": 19
+      }
+     ],
+     "lyric": "Ela levou minha magia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "Em",
+       "col": 21
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Mas ela é minha alegria"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Vejo uma luz, uma estrela brilhar",
+    "Sinto um cheiro de perfume no ar",
+    "Vejo minha fada e sua vara de condão",
+    "Tocando meu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Vejo uma luz, uma estrela brilhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 23
+      }
+     ],
+     "lyric": "Sinto um cheiro de perfume no ar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Vejo minha fada e sua vara de condão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Tocando meu coração"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Madrugada de amor que não vai acabar",
+    "Se estou sonhando, não quero mais acordar",
+    "Minha história linda, meu conto de amor",
+    "",
+    "Algo aqui me diz que essa paixão não é em vão",
+    "O meu sentimento é bem mais que uma emoção",
+    "Eu espero o tempo que for, minha fada do amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 23
+      }
+     ],
+     "lyric": "Madrugada de amor que não vai acabar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "Se estou sonhando, não quero mais acordar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 27
+      },
+      {
+       "chord": "G",
+       "col": 37
+      },
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "Minha história linda, meu conto de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 30
+      }
+     ],
+     "lyric": "Algo aqui me diz que essa paixão não é em vão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "O meu sentimento é bem mais que uma emoção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "C",
+       "col": 34
+      },
+      {
+       "chord": "D",
+       "col": 39
+      },
+      {
+       "chord": "G",
+       "col": 43
+      }
+     ],
+     "lyric": "Eu espero o tempo que for, minha fada do amor"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "Em",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Vejo uma luz, uma estrela brilhar",
+    "Sinto um cheiro de perfume no ar",
+    "Vejo minha fada e sua vara de condão",
+    "Tocando meu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Vejo uma luz, uma estrela brilhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 23
+      }
+     ],
+     "lyric": "Sinto um cheiro de perfume no ar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Vejo minha fada e sua vara de condão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Tocando meu coração"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Madrugada de amor que não vai acabar",
+    "Se estou sonhando, não quero mais acordar",
+    "Minha história linda, meu conto de amor",
+    "",
+    "Algo aqui me diz que essa paixão não é em vão",
+    "O meu sentimento é bem mais que uma emoção",
+    "Eu espero o tempo que for, minha fada do amor",
+    "",
+    "Madrugada de amor que não vai acabar",
+    "Se estou sonhando, não quero mais acordar",
+    "Minha história linda, meu conto de amor",
+    "",
+    "Algo aqui me diz que essa paixão não é em vão",
+    "O meu sentimento é bem mais que uma emoção",
+    "Eu espero o tempo que for, minha fada do amor",
+    "Eu espero o tempo que for, minha fada do amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 23
+      }
+     ],
+     "lyric": "Madrugada de amor que não vai acabar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "Se estou sonhando, não quero mais acordar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 27
+      },
+      {
+       "chord": "G",
+       "col": 37
+      },
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "Minha história linda, meu conto de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 30
+      }
+     ],
+     "lyric": "Algo aqui me diz que essa paixão não é em vão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "O meu sentimento é bem mais que uma emoção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "C",
+       "col": 34
+      },
+      {
+       "chord": "D",
+       "col": 39
+      },
+      {
+       "chord": "G",
+       "col": 43
+      }
+     ],
+     "lyric": "Eu espero o tempo que for, minha fada do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 23
+      }
+     ],
+     "lyric": "Madrugada de amor que não vai acabar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "Se estou sonhando, não quero mais acordar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 27
+      },
+      {
+       "chord": "G",
+       "col": 37
+      },
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "Minha história linda, meu conto de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 30
+      }
+     ],
+     "lyric": "Algo aqui me diz que essa paixão não é em vão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "O meu sentimento é bem mais que uma emoção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "C",
+       "col": 34
+      },
+      {
+       "chord": "D",
+       "col": 39
+      },
+      {
+       "chord": "G",
+       "col": 43
+      }
+     ],
+     "lyric": "Eu espero o tempo que for, minha fada do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "C",
+       "col": 34
+      },
+      {
+       "chord": "D",
+       "col": 39
+      },
+      {
+       "chord": "G",
+       "col": 43
+      }
+     ],
+     "lyric": "Eu espero o tempo que for, minha fada do amor"
+    }
+   ]
+  }
+ ]
+}

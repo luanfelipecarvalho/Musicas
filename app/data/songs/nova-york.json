@@ -1,0 +1,583 @@
+{
+ "id": "nova-york",
+ "title": "Nova York",
+ "artist": "Victor & Leo",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Tinha um sonho ir pra Nova York",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/victor-leo/nova-york/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:50:34.860Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "Am",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "Am",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Essa é a história de um novo herói",
+    "Cabelos compridos a rolar no vento",
+    "Pela estrada no seu caminhão",
+    "Cravado no peito a sombra de um dragão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "   Essa é a história de um novo herói"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "   Cabelos compridos a rolar no vento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "   Pela estrada no seu caminhão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "   Cravado no peito a sombra de um dragão"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Tinha um sonho ir pra Nova York",
+    "",
+    "Levar a namorada",
+    "Fazer seu caminhão voar nas nuvens",
+    "Mas enquanto isso na estrada",
+    "Saudade vai, vai, vai",
+    "Saudade vem, vem, vem te buscar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "  Tinha um sonho ir pra Nova York"
+    },
+    {
+     "chords": [],
+     "lyric": "Levar a namorada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "  Fazer seu caminhão voar nas nuvens"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "  Mas enquanto isso na estrada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Saudade vai, vai, vai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Saudade vem, vem, vem te buscar"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "Am",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "Am",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Essa é a história de um novo herói",
+    "Cabelos compridos a rolar no vento",
+    "Pela estrada no seu caminhão",
+    "Cravado no peito a sombra de um dragão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "   Essa é a história de um novo herói"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "   Cabelos compridos a rolar no vento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "   Pela estrada no seu caminhão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "   Cravado no peito a sombra de um dragão"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Tinha um sonho ir pra Nova York",
+    "",
+    "Levar a namorada",
+    "Fazer seu caminhão voar nas nuvens",
+    "Mas enquanto isso na estrada",
+    "Saudade vai, vai, vai",
+    "Saudade vem, vem, vem te buscar",
+    "",
+    "Saudade vai, vai, vai",
+    "Saudade vem, vem, vem te buscar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "  Tinha um sonho ir pra Nova York"
+    },
+    {
+     "chords": [],
+     "lyric": "Levar a namorada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "  Fazer seu caminhão voar nas nuvens"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "  Mas enquanto isso na estrada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Saudade vai, vai, vai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Saudade vem, vem, vem te buscar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Saudade vai, vai, vai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Saudade vem, vem, vem te buscar"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "Am",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "Am",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

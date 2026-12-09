@@ -1,0 +1,420 @@
+{
+ "id": "frente-frente",
+ "title": "Frente a Frente",
+ "artist": "Matogrosso & Mathias",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Vai, se teu amor acabou",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/matogrosso-e-mathias/frente-frente/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:47:06.540Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 5
+      },
+      {
+       "chord": "F#m",
+       "col": 8
+      },
+      {
+       "chord": "E",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Nós precisamos conversar",
+    "Decidir o que vai ser",
+    "Se é uma briga de momento ou separação",
+    "Você tem que me dizer",
+    "Quero ouvir a sua voz",
+    "Me falando frente a frente",
+    "O que vai ser de nós",
+    "",
+    "O que eu não posso é ficar",
+    "Esperando por você",
+    "Sem saber se vai voltar",
+    "Ou vai me esquecer",
+    "Você tem que resolver",
+    "Se me quer ou vai abrir",
+    "A indecisão me mata",
+    "Você tem que decidir"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Nós precisamos conversar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "E6",
+       "col": 22
+      },
+      {
+       "chord": "Fº",
+       "col": 26
+      }
+     ],
+     "lyric": "Decidir o que vai ser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 11
+      },
+      {
+       "chord": "C#m",
+       "col": 32
+      }
+     ],
+     "lyric": "Se é uma briga de momento ou separação"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "Você tem que me dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 9
+      }
+     ],
+     "lyric": "Quero ouvir a sua voz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 6
+      }
+     ],
+     "lyric": "Me falando frente a frente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "E5+",
+       "col": 18
+      }
+     ],
+     "lyric": "O que vai ser de nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 14
+      }
+     ],
+     "lyric": "O que eu não posso é ficar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "Fº",
+       "col": 19
+      }
+     ],
+     "lyric": "Esperando por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 7
+      }
+     ],
+     "lyric": "Sem saber se vai voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 8
+      }
+     ],
+     "lyric": "Ou vai me esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "Você tem que resolver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 8
+      }
+     ],
+     "lyric": "Se me quer ou vai abrir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 5
+      }
+     ],
+     "lyric": "A indecisão me mata"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      },
+      {
+       "chord": "E5+",
+       "col": 18
+      }
+     ],
+     "lyric": "Você tem que decidir"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Vai, se teu amor acabou",
+    "Diz pra mim",
+    "Mas não me deixe assim",
+    "Sei que vou passar um mal pedaço",
+    "Vou sofrer",
+    "Mas com o tempo vou parar de enlouquecer",
+    "É pior  duvidar e perder",
+    "Diz que está na hora desse jogo se acabar",
+    "Se é pra ficar assim prefiro terminar",
+    "Mesmo te amando posso te dizer adeus",
+    "Adeus",
+    "Adeus"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 14
+      },
+      {
+       "chord": "F°",
+       "col": 21
+      }
+     ],
+     "lyric": "Vai, se teu amor acabou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      }
+     ],
+     "lyric": "Diz pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 12
+      }
+     ],
+     "lyric": "Mas não me deixe assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Sei que vou passar um mal pedaço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "C#m7(5-)",
+       "col": 11
+      }
+     ],
+     "lyric": "Vou sofrer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 11
+      },
+      {
+       "chord": "Bm",
+       "col": 36
+      }
+     ],
+     "lyric": "Mas com o tempo vou parar de enlouquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 4
+      },
+      {
+       "chord": "F#m",
+       "col": 9
+      },
+      {
+       "chord": "F#7",
+       "col": 22
+      }
+     ],
+     "lyric": "É pior  duvidar e perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 1
+      },
+      {
+       "chord": "E7",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 37
+      },
+      {
+       "chord": "C#m7(5-)",
+       "col": 42
+      }
+     ],
+     "lyric": "Diz que está na hora desse jogo se acabar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 12
+      },
+      {
+       "chord": "Bm",
+       "col": 33
+      }
+     ],
+     "lyric": "Se é pra ficar assim prefiro terminar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 11
+      },
+      {
+       "chord": "F#m",
+       "col": 31
+      },
+      {
+       "chord": "Bm",
+       "col": 37
+      },
+      {
+       "chord": "Bm7",
+       "col": 41
+      }
+     ],
+     "lyric": "Mesmo te amando posso te dizer adeus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "C#7",
+       "col": 10
+      }
+     ],
+     "lyric": "Adeus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 2
+      }
+     ],
+     "lyric": "Adeus"
+    }
+   ]
+  }
+ ]
+}

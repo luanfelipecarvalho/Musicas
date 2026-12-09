@@ -1,0 +1,735 @@
+{
+ "id": "gosta-de-rua",
+ "title": "Gosta de Rua",
+ "artist": "Felipe & Rodrigo",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Já que cê gosta tanto de rua",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/felipe-e-rodrigo/gosta-de-rua/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:49:48.000Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em7",
+       "col": 3
+      },
+      {
+       "chord": "Bm7",
+       "col": 8
+      },
+      {
+       "chord": "A2",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Tá, então tá!",
+    "",
+    "Era alguém parecido",
+    "",
+    "seu sapato nem viu rua",
+    "Tá, então tá!",
+    "",
+    "Então explica essa foto sua"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 1
+      }
+     ],
+     "lyric": "Tá, então tá!"
+    },
+    {
+     "chords": [],
+     "lyric": "Era alguém parecido",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "seu sapato nem viu rua",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Tá, então tá!"
+    },
+    {
+     "chords": [],
+     "lyric": "Então explica essa foto sua",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Calou, porque a língua tem culpa",
+    "Travou, porque você não muda",
+    "Sempre a mesma história que cê joga",
+    "",
+    "Pra cima de mim",
+    "Será que eu tenho cara de idiota?",
+    "",
+    "Parece que sim!",
+    "",
+    "Já vi de tudo nessa vida",
+    "Gente que gosta de tapa",
+    "",
+    "e alguns de carinho",
+    "Mas seu fetiche é trair"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 3
+      }
+     ],
+     "lyric": "Calou, porque a língua tem culpa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 4
+      }
+     ],
+     "lyric": "Travou, porque você não muda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Sempre a mesma história que cê joga"
+    },
+    {
+     "chords": [],
+     "lyric": "Pra cima de mim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 1
+      }
+     ],
+     "lyric": "Será que eu tenho cara de idiota?"
+    },
+    {
+     "chords": [],
+     "lyric": "Parece que sim!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Já vi de tudo nessa vida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 20
+      }
+     ],
+     "lyric": "Gente que gosta de tapa"
+    },
+    {
+     "chords": [],
+     "lyric": "e alguns de carinho",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A2",
+       "col": 21
+      }
+     ],
+     "lyric": "Mas seu fetiche é trair"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Já que cê gosta tanto de rua",
+    "Pega suas coisas e vaza",
+    "Hoje cê dorme em qualquer fim de mundo",
+    "",
+    "Menos aqui em casa",
+    "",
+    "Já que cê gosta tanto de rua",
+    "Pega suas coisas e vaza",
+    "Hoje cê dorme em qualquer fim de mundo",
+    "",
+    "Menos aqui em casa",
+    "",
+    "Já que cê gosta tanto de rua",
+    "Pega suas coisas e vaza",
+    "Hoje cê dorme em qualquer fim de mundo",
+    "",
+    "Menos aqui em casa",
+    "",
+    "Tô terminando com você",
+    "E com as mentiras que cê fala"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em7",
+       "col": 26
+      }
+     ],
+     "lyric": "Já que cê gosta tanto de rua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 20
+      }
+     ],
+     "lyric": "Pega suas coisas e vaza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 23
+      }
+     ],
+     "lyric": "Hoje cê dorme em qualquer fim de mundo"
+    },
+    {
+     "chords": [],
+     "lyric": "Menos aqui em casa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em7",
+       "col": 26
+      }
+     ],
+     "lyric": "Já que cê gosta tanto de rua",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 20
+      }
+     ],
+     "lyric": "Pega suas coisas e vaza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 23
+      }
+     ],
+     "lyric": "Hoje cê dorme em qualquer fim de mundo"
+    },
+    {
+     "chords": [],
+     "lyric": "Menos aqui em casa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em7",
+       "col": 26
+      }
+     ],
+     "lyric": "Já que cê gosta tanto de rua",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 20
+      }
+     ],
+     "lyric": "Pega suas coisas e vaza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 23
+      }
+     ],
+     "lyric": "Hoje cê dorme em qualquer fim de mundo"
+    },
+    {
+     "chords": [],
+     "lyric": "Menos aqui em casa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em7(9)",
+       "col": 23
+      }
+     ],
+     "lyric": "  Tô terminando com você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 26
+      }
+     ],
+     "lyric": "E com as mentiras que cê fala"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em7",
+       "col": 3
+      },
+      {
+       "chord": "Bm7",
+       "col": 8
+      },
+      {
+       "chord": "A2",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Calou, porque a língua tem culpa",
+    "Travou, porque você não muda",
+    "Sempre a mesma história que cê joga",
+    "",
+    "Pra cima de mim",
+    "Será que eu tenho cara de idiota?",
+    "",
+    "Parece que sim!",
+    "",
+    "Já vi de tudo nessa vida",
+    "Gente que gosta de tapa",
+    "",
+    "e alguns de carinho",
+    "Mas seu fetiche é trair"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 3
+      }
+     ],
+     "lyric": "Calou, porque a língua tem culpa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 4
+      }
+     ],
+     "lyric": "Travou, porque você não muda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Sempre a mesma história que cê joga"
+    },
+    {
+     "chords": [],
+     "lyric": "Pra cima de mim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 1
+      }
+     ],
+     "lyric": "Será que eu tenho cara de idiota?"
+    },
+    {
+     "chords": [],
+     "lyric": "Parece que sim!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Já vi de tudo nessa vida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 20
+      }
+     ],
+     "lyric": "Gente que gosta de tapa"
+    },
+    {
+     "chords": [],
+     "lyric": "e alguns de carinho",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A2",
+       "col": 21
+      }
+     ],
+     "lyric": "Mas seu fetiche é trair"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Já que cê gosta tanto de rua",
+    "Pega suas coisas e vaza",
+    "Hoje cê dorme em qualquer fim de mundo",
+    "",
+    "Menos aqui em casa",
+    "",
+    "Já que cê gosta tanto de rua",
+    "Pega suas coisas e vaza",
+    "Hoje cê dorme em qualquer fim de mundo",
+    "",
+    "Menos aqui em casa",
+    "",
+    "Já que cê gosta tanto de rua",
+    "Pega suas coisas e vaza",
+    "Hoje cê dorme em qualquer fim de mundo",
+    "",
+    "Menos aqui em casa",
+    "",
+    "Já que cê gosta tanto de rua",
+    "Pega suas coisas e vaza",
+    "Hoje cê dorme em qualquer fim de mundo",
+    "",
+    "Menos aqui em casa",
+    "",
+    "Já que cê gosta tanto de rua",
+    "Pega suas coisas e vaza",
+    "Hoje cê dorme em qualquer fim de mundo",
+    "",
+    "Menos aqui em casa",
+    "",
+    "Tô terminando com você",
+    "E com as mentiras que cê fala"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em7",
+       "col": 26
+      }
+     ],
+     "lyric": "Já que cê gosta tanto de rua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 20
+      }
+     ],
+     "lyric": "Pega suas coisas e vaza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 23
+      }
+     ],
+     "lyric": "Hoje cê dorme em qualquer fim de mundo"
+    },
+    {
+     "chords": [],
+     "lyric": "Menos aqui em casa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em7",
+       "col": 26
+      }
+     ],
+     "lyric": "Já que cê gosta tanto de rua",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 20
+      }
+     ],
+     "lyric": "Pega suas coisas e vaza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 23
+      }
+     ],
+     "lyric": "Hoje cê dorme em qualquer fim de mundo"
+    },
+    {
+     "chords": [],
+     "lyric": "Menos aqui em casa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em7",
+       "col": 26
+      }
+     ],
+     "lyric": "Já que cê gosta tanto de rua",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 20
+      }
+     ],
+     "lyric": "Pega suas coisas e vaza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 23
+      }
+     ],
+     "lyric": "Hoje cê dorme em qualquer fim de mundo"
+    },
+    {
+     "chords": [],
+     "lyric": "Menos aqui em casa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em7",
+       "col": 26
+      }
+     ],
+     "lyric": "Já que cê gosta tanto de rua",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 20
+      }
+     ],
+     "lyric": "Pega suas coisas e vaza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 23
+      }
+     ],
+     "lyric": "Hoje cê dorme em qualquer fim de mundo"
+    },
+    {
+     "chords": [],
+     "lyric": "Menos aqui em casa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em7",
+       "col": 26
+      }
+     ],
+     "lyric": "Já que cê gosta tanto de rua",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 20
+      }
+     ],
+     "lyric": "Pega suas coisas e vaza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 23
+      }
+     ],
+     "lyric": "Hoje cê dorme em qualquer fim de mundo"
+    },
+    {
+     "chords": [],
+     "lyric": "Menos aqui em casa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em7(9)",
+       "col": 23
+      }
+     ],
+     "lyric": "  Tô terminando com você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 26
+      }
+     ],
+     "lyric": "E com as mentiras que cê fala"
+    }
+   ]
+  }
+ ]
+}

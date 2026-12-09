@@ -1,0 +1,398 @@
+{
+ "id": "fim-de-noite-part-humberto-ronaldo-mariana-fagundes-e-icaro-e-gilmar",
+ "title": "Fim de Noite (part. Humberto & Ronaldo, Mariana Fagundes e Ícaro e Gilmar)",
+ "artist": "Panda",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Você nunca vai me ver sofrer",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/panda-cantor/fim-de-noite-part-humberto-ronaldo-mariana-fagundes-e-icaro-e-gilmar/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:47:48.777Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Você nunca vai me ver sofrer",
+    "Não consegue me fazer chorar",
+    "Não vai!",
+    "Isso eu disse pra te convencer",
+    "Que eu nem ligava em te perder",
+    "Que eu queria tudo terminar",
+    "",
+    "Na primeira noite, eu nem liguei",
+    "Deu até vontade de dançar",
+    "Demais!",
+    "Eu conheci pessoas que eu gostei",
+    "Só no fim da festa eu me lembrei",
+    "Que você não vinha me buscar",
+    "",
+    "No fim da noite que eu não quis você",
+    "Que eu tinha todo o tempo pra viver",
+    "Que o meu coração foi despertar",
+    "A solidão (solidão)",
+    "Eu descobri que nada sei de mim",
+    "Eu digo não, mas eu te amo, sim",
+    "E sem você não sei nem me cuidar",
+    "",
+    "No fim da noite, eu queria te ver",
+    "E nos teus braços dormir e sonhar",
+    "Meu pensamento buscando você",
+    "Tudo pra me arrepender de te deixar",
+    "",
+    "No fim da noite, não sei o que fazer",
+    "Sou de momentos, sem nada depois",
+    "E um sentimento me faz entender",
+    "Que o amor da noite é o fruto de nós dois"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Você nunca vai me ver sofrer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 26
+      }
+     ],
+     "lyric": "Não consegue me fazer chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 5
+      }
+     ],
+     "lyric": "Não vai!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Isso eu disse pra te convencer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 28
+      }
+     ],
+     "lyric": "Que eu nem ligava em te perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Que eu queria tudo terminar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 30
+      },
+      {
+       "chord": "G",
+       "col": 35
+      }
+     ],
+     "lyric": "Na primeira noite, eu nem liguei",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 23
+      }
+     ],
+     "lyric": "Deu até vontade de dançar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 3
+      }
+     ],
+     "lyric": "Demais!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Eu conheci pessoas que eu gostei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "Só no fim da festa eu me lembrei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Que você não vinha me buscar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 35
+      }
+     ],
+     "lyric": "No fim da noite que eu não quis você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 33
+      }
+     ],
+     "lyric": "Que eu tinha todo o tempo pra viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Que o meu coração foi despertar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "A solidão (solidão)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu descobri que nada sei de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu digo não, mas eu te amo, sim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 30
+      }
+     ],
+     "lyric": "E sem você não sei nem me cuidar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 14
+      },
+      {
+       "chord": "Am",
+       "col": 24
+      }
+     ],
+     "lyric": "No fim da noite, eu queria te ver",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "E nos teus braços dormir e sonhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "Meu pensamento buscando você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 33
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "Tudo pra me arrepender de te deixar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "No fim da noite, não sei o que fazer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 23
+      },
+      {
+       "chord": "D",
+       "col": 31
+      }
+     ],
+     "lyric": "Sou de momentos, sem nada depois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 13
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "E um sentimento me faz entender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "Que o amor da noite é o fruto de nós dois"
+    }
+   ]
+  }
+ ]
+}

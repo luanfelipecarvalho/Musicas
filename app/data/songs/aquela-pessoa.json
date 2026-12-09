@@ -1,0 +1,491 @@
+{
+ "id": "aquela-pessoa",
+ "title": "Aquela Pessoa",
+ "artist": "Henrique & Juliano",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "Am",
+ "chorusFirstLine": "Todo mundo tem uma pessoa, aquela pessoa",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/henrique-e-juliano/aquela-pessoa/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T21:49:00.328Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F9/C",
+       "col": 0
+      },
+      {
+       "chord": "G/D",
+       "col": 6
+      },
+      {
+       "chord": "Am",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Você também tem que eu sei",
+    "Aquela pessoa, não adianta negar",
+    "Que tem passe livre",
+    "Carta branca na sua vida    pra ir e voltar",
+    "Quando quiser, nunca vai deixar de ser o que é"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 1
+      },
+      {
+       "chord": "G/D",
+       "col": 24
+      }
+     ],
+     "lyric": "Você também tem que eu sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 10
+      },
+      {
+       "chord": "Em",
+       "col": 30
+      }
+     ],
+     "lyric": "Aquela pessoa, não adianta negar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 2
+      }
+     ],
+     "lyric": "Que tem passe livre"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 41
+      }
+     ],
+     "lyric": "Carta branca na sua vida    pra ir e voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 11
+      },
+      {
+       "chord": "G/D",
+       "col": 29
+      },
+      {
+       "chord": "Am",
+       "col": 45
+      },
+      {
+       "chord": "G/D",
+       "col": 49
+      }
+     ],
+     "lyric": "Quando quiser, nunca vai deixar de ser o que é"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Todo mundo tem uma pessoa, aquela pessoa",
+    "Que te faz esquecer todas as outras",
+    "Todo mundo tem uma pessoa, aquela pessoa",
+    "Não precisa dia e nem hora pra chegar",
+    "Na portaria do meu coração já tem seu nome",
+    "",
+    "Pode entrar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 1
+      },
+      {
+       "chord": "G/D",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 38
+      }
+     ],
+     "lyric": "Todo mundo tem uma pessoa, aquela pessoa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/D",
+       "col": 17
+      }
+     ],
+     "lyric": "Que te faz esquecer todas as outras"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 1
+      },
+      {
+       "chord": "G/D",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 38
+      }
+     ],
+     "lyric": "Todo mundo tem uma pessoa, aquela pessoa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/D",
+       "col": 13
+      },
+      {
+       "chord": "F9",
+       "col": 35
+      }
+     ],
+     "lyric": "Não precisa dia e nem hora pra chegar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/D",
+       "col": 35
+      }
+     ],
+     "lyric": "Na portaria do meu coração já tem seu nome"
+    },
+    {
+     "chords": [],
+     "lyric": "Pode entrar",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F9/C",
+       "col": 0
+      },
+      {
+       "chord": "G/D",
+       "col": 6
+      },
+      {
+       "chord": "Am",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Você também tem que eu sei",
+    "Aquela pessoa, não adianta",
+    "Que tem passe livre",
+    "Carta branca na sua vida    pra ir e voltar",
+    "Quando quiser, nunca vai deixar de ser o que é"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 1
+      },
+      {
+       "chord": "G/D",
+       "col": 24
+      }
+     ],
+     "lyric": "Você também tem que eu sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 10
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "Aquela pessoa, não adianta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 2
+      }
+     ],
+     "lyric": "Que tem passe livre"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 41
+      }
+     ],
+     "lyric": "Carta branca na sua vida    pra ir e voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 11
+      },
+      {
+       "chord": "G/D",
+       "col": 29
+      },
+      {
+       "chord": "Am",
+       "col": 45
+      },
+      {
+       "chord": "G/D",
+       "col": 49
+      }
+     ],
+     "lyric": "Quando quiser, nunca vai deixar de ser o que é"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Todo mundo tem uma pessoa, aquela pessoa",
+    "Que te faz esquecer todas as outras",
+    "Todo mundo tem uma pessoa, aquela pessoa",
+    "Não precisa dia e nem hora pra chegar",
+    "Na portaria do meu coração já tem seu nome",
+    "",
+    "Todo mundo tem uma pessoa, aquela pessoa",
+    "Que te faz esquecer todas as outras",
+    "Todo mundo tem uma pessoa, aquela pessoa",
+    "Não precisa dia e nem hora pra chegar",
+    "Na portaria do meu coração já tem seu nome"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 1
+      },
+      {
+       "chord": "G/D",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 38
+      }
+     ],
+     "lyric": "Todo mundo tem uma pessoa, aquela pessoa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/D",
+       "col": 17
+      }
+     ],
+     "lyric": "Que te faz esquecer todas as outras"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 1
+      },
+      {
+       "chord": "G/D",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 38
+      }
+     ],
+     "lyric": "Todo mundo tem uma pessoa, aquela pessoa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/D",
+       "col": 13
+      },
+      {
+       "chord": "F9",
+       "col": 35
+      }
+     ],
+     "lyric": "Não precisa dia e nem hora pra chegar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/D",
+       "col": 31
+      }
+     ],
+     "lyric": "Na portaria do meu coração já tem seu nome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 1
+      },
+      {
+       "chord": "G/D",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 38
+      }
+     ],
+     "lyric": "Todo mundo tem uma pessoa, aquela pessoa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/D",
+       "col": 17
+      }
+     ],
+     "lyric": "Que te faz esquecer todas as outras"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 1
+      },
+      {
+       "chord": "G/D",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 38
+      }
+     ],
+     "lyric": "Todo mundo tem uma pessoa, aquela pessoa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/D",
+       "col": 13
+      },
+      {
+       "chord": "F9",
+       "col": 35
+      }
+     ],
+     "lyric": "Não precisa dia e nem hora pra chegar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/D",
+       "col": 31
+      }
+     ],
+     "lyric": "Na portaria do meu coração já tem seu nome"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F9/C",
+       "col": 0
+      },
+      {
+       "chord": "G/D",
+       "col": 6
+      },
+      {
+       "chord": "Am",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}
