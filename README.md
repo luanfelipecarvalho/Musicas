@@ -22,7 +22,7 @@ https://luanfelipecarvalho.github.io/Musicas/
 
 Cada push em `main` publica a pasta `app/` (GitHub Actions, `.github/workflows/pages.yml`). No iPad, abra esse endereço no Safari e use Compartilhar → Adicionar à Tela de Início. Os caminhos são relativos, então o app funciona nesse subcaminho `/Musicas/`.
 
-Na primeira vez, em **Settings → Pages → Build and deployment**, a origem precisa ser **GitHub Actions**. O token da Action não consegue ligar o Pages sozinho.
+A origem em **Settings → Pages → Build and deployment** é **GitHub Actions**. O token da Action não consegue ligar o Pages sozinho; isso só precisa ser feito uma vez.
 
 ## Offline / atualização
 O Service Worker (app/sw.js) guarda o app e todas as músicas. Depois de mudar qualquer arquivo ou importar músicas, aumente VERSION em app/sw.js
