@@ -1,0 +1,13 @@
+{
+  "name": "repertorio",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Repertório: songbook PWA para iPad (letra/cifra, transposição, rolagem automática, offline).",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "import": "node tools/import.mjs",
+    "test": "node tools/test-transpose.mjs && node tools/test-app.mjs"
+  },
+  "devDependencies": { "playwright-core": "^1.49.0" }
+}

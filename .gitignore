@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+venv/
+scratch/
+screenshots/
+tmp/
+*.log
+.DS_Store
+.cache/
+.env
+.env.*

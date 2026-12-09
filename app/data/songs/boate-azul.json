@@ -1,0 +1,773 @@
+{
+ "id": "boate-azul",
+ "title": "Boate Azul",
+ "artist": "Bruno & Marrone",
+ "style": "raiz",
+ "styleConfirmed": true,
+ "originalKey": "Cm",
+ "chorusFirstLine": "Sair de que jeito",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/boate-azul/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T17:38:23.597Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 4
+      },
+      {
+       "chord": "Eb",
+       "col": 8
+      },
+      {
+       "chord": "Cm",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "Cm",
+       "col": 7
+      },
+      {
+       "chord": "C7",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 4
+      },
+      {
+       "chord": "Eb",
+       "col": 8
+      },
+      {
+       "chord": "Ab",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "Cm",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Doente de amor procurei remédio",
+    "Na vida noturna",
+    "Com a flor da noite",
+    "Em uma boate aqui na zona sul",
+    "",
+    "A dor do amor é com outro amor",
+    "Que a gente cura",
+    "Vim curar a dor desse mal de amor",
+    "Na boate azul",
+    "E quando a noite vai se agonizando",
+    "No clarão da aurora",
+    "Os integrantes da vida noturna",
+    "Se foram dormir",
+    "E a dama da noite que estava comigo",
+    "Também foi embora",
+    "Fecharam-se as portas",
+    "Sozinho de novo",
+    "Tive que sair"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 12
+      }
+     ],
+     "lyric": "Doente de amor procurei remédio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 11
+      }
+     ],
+     "lyric": "Na vida noturna"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 15
+      }
+     ],
+     "lyric": "Com a flor da noite"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Em uma boate aqui na zona sul"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 11
+      }
+     ],
+     "lyric": "A dor do amor é com outro amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 13
+      }
+     ],
+     "lyric": "Que a gente cura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Vim curar a dor desse mal de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 11
+      },
+      {
+       "chord": "C7",
+       "col": 15
+      }
+     ],
+     "lyric": "Na boate azul"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 12
+      }
+     ],
+     "lyric": "E quando a noite vai se agonizando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 16
+      }
+     ],
+     "lyric": "No clarão da aurora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Os integrantes da vida noturna"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 13
+      },
+      {
+       "chord": "C7",
+       "col": 17
+      }
+     ],
+     "lyric": "Se foram dormir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 13
+      }
+     ],
+     "lyric": "E a dama da noite que estava comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 14
+      }
+     ],
+     "lyric": "Também foi embora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 16
+      }
+     ],
+     "lyric": "Fecharam-se as portas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": "Sozinho de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": "Tive que sair"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Sair de que jeito",
+    "Se nem sei o rumo para onde vou",
+    "Muito vagamente me lembro que estou",
+    "Em uma boate aqui na zona sul",
+    "Eu bebi demais",
+    "E não consigo me lembrar sequer",
+    "Qual era o nome daquela mulher",
+    "A flor da noite na boate azul"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "  Sair de que jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 29
+      }
+     ],
+     "lyric": "Se nem sei o rumo para onde vou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Muito vagamente me lembro que estou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "Em uma boate aqui na zona sul"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Eu bebi demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 29
+      }
+     ],
+     "lyric": "E não consigo me lembrar sequer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Qual era o nome daquela mulher"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "C",
+       "col": 27
+      },
+      {
+       "chord": "C7",
+       "col": 30
+      }
+     ],
+     "lyric": "A flor da noite na boate azul"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 4
+      },
+      {
+       "chord": "Eb",
+       "col": 8
+      },
+      {
+       "chord": "Cm",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "Cm",
+       "col": 7
+      },
+      {
+       "chord": "C7",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "E quando a noite vai se agonizando",
+    "No clarão da aurora",
+    "Os integrantes da vida noturna",
+    "Se foram dormir",
+    "E a dama da noite que estava comigo",
+    "Também foi embora",
+    "Fecharam-se as portas",
+    "Sozinho de novo",
+    "Tive que sair"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 12
+      }
+     ],
+     "lyric": "E quando a noite vai se agonizando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 16
+      }
+     ],
+     "lyric": "No clarão da aurora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Os integrantes da vida noturna"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 13
+      },
+      {
+       "chord": "C7",
+       "col": 17
+      }
+     ],
+     "lyric": "Se foram dormir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 13
+      }
+     ],
+     "lyric": "E a dama da noite que estava comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 14
+      }
+     ],
+     "lyric": "Também foi embora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 16
+      }
+     ],
+     "lyric": "Fecharam-se as portas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": "Sozinho de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": "Tive que sair"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Sair de que jeito",
+    "Se nem sei o rumo para onde vou",
+    "Muito vagamente me lembro que estou",
+    "Em uma boate aqui na zona sul",
+    "Eu bebi demais",
+    "E não consigo me lembrar sequer",
+    "Qual era o nome daquela mulher",
+    "A flor da noite na boate azul",
+    "",
+    "Sair de que jeito",
+    "Se nem sei o rumo para onde vou",
+    "Muito vagamente me lembro que estou",
+    "Em uma boate aqui na zona sul",
+    "Eu bebi demais",
+    "E não consigo me lembrar sequer",
+    "Qual era o nome daquela mulher",
+    "A flor da noite na boate azul"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "  Sair de que jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 29
+      }
+     ],
+     "lyric": "Se nem sei o rumo para onde vou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Muito vagamente me lembro que estou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "Em uma boate aqui na zona sul"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Eu bebi demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 29
+      }
+     ],
+     "lyric": "E não consigo me lembrar sequer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Qual era o nome daquela mulher"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "C",
+       "col": 27
+      },
+      {
+       "chord": "C7",
+       "col": 30
+      }
+     ],
+     "lyric": "A flor da noite na boate azul"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Sair de que jeito",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 29
+      }
+     ],
+     "lyric": "Se nem sei o rumo para onde vou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Muito vagamente me lembro que estou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "Em uma boate aqui na zona sul"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Eu bebi demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 29
+      }
+     ],
+     "lyric": "E não consigo me lembrar sequer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Qual era o nome daquela mulher"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "A flor da noite na boate azul"
+    }
+   ]
+  }
+ ]
+}

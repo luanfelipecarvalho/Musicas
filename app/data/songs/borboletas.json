@@ -1,0 +1,16 @@
+{
+ "id": "borboletas",
+ "title": "Borboletas",
+ "artist": "Victor & Leo",
+ "style": "universitario",
+ "styleConfirmed": false,
+ "originalKey": "C",
+ "chorusFirstLine": "",
+ "spotifyUrl": null,
+ "sourceUrls": {},
+ "hasChords": false,
+ "hasLyrics": false,
+ "placeholder": true,
+ "note": "Música de exemplo (placeholder): título, cantor, tom e estilo ilustrativos; sem letra nem cifra.",
+ "parts": []
+}

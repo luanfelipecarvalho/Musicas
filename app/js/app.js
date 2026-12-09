@@ -1,0 +1,642 @@
+import { store } from "./store.js";
+import { keyList, semitonesBetween, preferFlats, transposeChord } from "./transpose.js";
+
+// Arquivos do app, relativos à pasta do próprio script (funciona em / e em /Musicas/).
+const asset = (p) => new URL("../" + p, import.meta.url).href;
+
+/* =====================================================================
+   Estado
+   ===================================================================== */
+const SPEEDS = [8, 14, 20, 26, 32, 40, 50, 62, 76, 92]; // px/s, níveis 1..10
+const STYLE_LABEL = { universitario: "Universitário", raiz: "Raiz" };
+const FILTER_KINDS = ["todas", "cantor", "tom", "universitario", "raiz"];
+const SORT_KINDS = ["cantor", "tom", "universitario", "raiz"];
+const KEY_ORDER = ["C", "C#", "Db", "D", "D#", "Eb", "E", "F", "F#", "Gb", "G", "G#", "Ab", "A", "A#", "Bb", "B"];
+
+function validFilter(f) {
+  return f && FILTER_KINDS.includes(f.kind) ? { kind: f.kind, value: f.value ?? null } : { kind: "todas", value: null };
+}
+const state = {
+  index: [],
+  songs: new Map(),
+  filter: validFilter(store.get("filter", { kind: "todas" })),
+  sort: SORT_KINDS.includes(store.get("sort")) ? store.get("sort") : "tom",
+  query: "",
+  menu: null, // null | "filter" | "filter-cantor" | "filter-tom" | "sort"
+  theme: store.get("theme") === "light" ? "light" : "dark",
+  speed: Math.min(SPEEDS.length, Math.max(1, Number(store.get("speed", 4)) || 4)),
+  homeScroll: 0,
+  lastOpened: null,
+  current: null, // { meta, song, mode, key }
+  lastHash: null,
+};
+
+const app = document.getElementById("app");
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const norm = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+/* =====================================================================
+   Ícones
+   ===================================================================== */
+const svg = (inner, extra = "") => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" ${extra}>${inner}</svg>`;
+const ICON = {
+  music: svg('<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>'),
+  search: svg('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),
+  plus: svg('<path d="M12 5v14M5 12h14"/>'),
+  x: svg('<path d="M6 6l12 12M18 6 6 18"/>'),
+  filter: svg('<path d="M3 5h18l-7 8v6l-4 2v-8z"/>'),
+  sort: svg('<path d="M4 6h10M4 12h7M4 18h4"/><path d="M18 5v14m0 0-3-3m3 3 3-3"/>'),
+  chevDown: svg('<path d="m6 9 6 6 6-6"/>'),
+  chevRight: svg('<path d="m9 6 6 6-6 6"/>'),
+  chevLeft: svg('<path d="m15 6-6 6 6 6"/>'),
+  back: svg('<path d="m15 5-7 7 7 7"/>'),
+  check: svg('<path d="m5 12 5 5 9-10"/>', 'class="check"'),
+  sun: svg('<circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/>', 'class="ico-sun"'),
+  moon: svg('<path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/>', 'class="ico-moon"'),
+  play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4.5" width="4.2" height="15" rx="1"/><rect x="13.8" y="4.5" width="4.2" height="15" rx="1"/></svg>',
+  reset: svg('<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>'),
+  next: svg('<path d="M5 5l9 7-9 7z" fill="currentColor"/><path d="M19 5v14"/>'),
+  spotify: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.5 17.3a.75.75 0 0 1-1 .25c-2.8-1.7-6.3-2.1-10.4-1.15a.75.75 0 1 1-.33-1.46c4.5-1.03 8.36-.58 11.46 1.32.36.22.47.68.27 1.04zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.2-1.97-8.08-2.54-11.87-1.39a.94.94 0 1 1-.55-1.8c4.33-1.31 9.7-.68 13.4 1.6.44.27.58.85.31 1.28zm.13-3.4C15.24 8.33 8.82 8.12 5.16 9.23a1.12 1.12 0 1 1-.65-2.15c4.2-1.28 11.3-1.03 15.75 1.62a1.12 1.12 0 1 1-1.16 1.93z"/></svg>',
+};
+const themeIcon = `<span style="display:contents">${ICON.sun}${ICON.moon}</span>`;
+
+/* =====================================================================
+   Dados
+   ===================================================================== */
+async function loadIndex() {
+  const res = await fetch(asset("data/index.json"), { cache: "no-cache" });
+  if (!res.ok) throw new Error("index.json: " + res.status);
+  state.index = (await res.json()).songs;
+}
+async function loadSong(meta) {
+  if (state.songs.has(meta.id)) return state.songs.get(meta.id);
+  const res = await fetch(asset("data/" + meta.file));
+  if (!res.ok) throw new Error(meta.file + ": " + res.status);
+  const song = await res.json();
+  state.songs.set(meta.id, song);
+  return song;
+}
+
+/* =====================================================================
+   Lista (filtro + ordenação + busca). Também define a ordem do "Próxima música".
+   ===================================================================== */
+const keyRank = (k) => {
+  if (!k || k === "-") return 999;
+  const m = k.match(/^([A-G][#b]?)(m)?$/);
+  return m ? KEY_ORDER.indexOf(m[1]) * 2 + (m[2] ? 1 : 0) : 998;
+};
+const byTitle = (a, b) => a.title.localeCompare(b.title, "pt-BR");
+const byKeyTitle = (a, b) => keyRank(a.originalKey) - keyRank(b.originalKey) || byTitle(a, b);
+
+function filtered() {
+  const q = norm(state.query).trim();
+  const f = state.filter;
+  return state.index.filter((s) => {
+    if (f.kind === "cantor" && s.artist !== f.value) return false;
+    if (f.kind === "tom" && s.originalKey !== f.value) return false;
+    if ((f.kind === "universitario" || f.kind === "raiz") && s.style !== f.kind) return false;
+    if (q && !norm(s.title + " " + s.artist + " " + s.chorusFirstLine).includes(q)) return false;
+    return true;
+  });
+}
+
+function grouped(list = filtered(), sort = state.sort) {
+  const groups = new Map();
+  for (const s of list) {
+    let key, label, value, plain = true;
+    if (sort === "tom") { key = s.originalKey || "-"; label = "Tom"; value = s.originalKey || "Sem tom"; plain = !s.originalKey; }
+    else if (sort === "cantor") { key = s.artist; label = "Cantor"; value = s.artist; }
+    else { key = s.style; label = "Estilo"; value = STYLE_LABEL[s.style] || s.style; }
+    if (!groups.has(key)) groups.set(key, { key, label, value, plain, items: [] });
+    groups.get(key).items.push(s);
+  }
+  const arr = [...groups.values()];
+  if (sort === "tom") arr.sort((a, b) => keyRank(a.key) - keyRank(b.key));
+  else if (sort === "cantor") arr.sort((a, b) => a.value.localeCompare(b.value, "pt-BR"));
+  else arr.sort((a, b) => (b.key === sort) - (a.key === sort));
+  for (const g of arr) g.items.sort(sort === "tom" ? byTitle : byKeyTitle);
+  return arr;
+}
+const flatList = (list) => grouped(list).flatMap((g) => g.items);
+
+/* =====================================================================
+   Tela inicial
+   ===================================================================== */
+function filterLabel() {
+  const f = state.filter;
+  if (f.kind === "todas") return "Todas";
+  if (f.kind === "cantor") return "Cantor · " + f.value;
+  if (f.kind === "tom") return "Tom · " + f.value;
+  return STYLE_LABEL[f.kind];
+}
+
+function renderMenu() {
+  const m = state.menu;
+  const sel = (on) => (on ? " is-selected" : "");
+  const chk = (on) => (on ? ICON.check : "");
+  if (m === "filter") {
+    const f = state.filter;
+    return `<div class="menu" role="menu" data-menu="filter">
+      <div class="menu-title">Filtrar por</div>
+      <button class="menu-item${sel(f.kind === "todas")}" data-action="set-filter" data-kind="todas"><span class="mi-label">Todas</span>${chk(f.kind === "todas")}</button>
+      <button class="menu-item${sel(f.kind === "cantor")}" data-action="filter-sub" data-sub="cantor"><span class="mi-label">Cantor${f.kind === "cantor" ? " · " + esc(f.value) : ""}</span>${ICON.chevRight}</button>
+      <button class="menu-item${sel(f.kind === "tom")}" data-action="filter-sub" data-sub="tom"><span class="mi-label">Tom${f.kind === "tom" ? " · " + esc(f.value) : ""}</span>${ICON.chevRight}</button>
+      <button class="menu-item${sel(f.kind === "universitario")}" data-action="set-filter" data-kind="universitario"><span class="mi-label">Universitário</span>${chk(f.kind === "universitario")}</button>
+      <button class="menu-item${sel(f.kind === "raiz")}" data-action="set-filter" data-kind="raiz"><span class="mi-label">Raiz</span>${chk(f.kind === "raiz")}</button>
+    </div>`;
+  }
+  if (m === "filter-cantor" || m === "filter-tom") {
+    const kind = m === "filter-cantor" ? "cantor" : "tom";
+    const counts = new Map();
+    for (const s of state.index) {
+      const v = kind === "cantor" ? s.artist : s.originalKey;
+      if (v) counts.set(v, (counts.get(v) || 0) + 1);
+    }
+    const values = [...counts.keys()].sort(kind === "cantor" ? (a, b) => a.localeCompare(b, "pt-BR") : (a, b) => keyRank(a) - keyRank(b));
+    return `<div class="menu" role="menu" data-menu="${m}">
+      <button class="menu-item back" data-action="filter-sub" data-sub="">${ICON.chevLeft}<span class="mi-label">${kind === "cantor" ? "Cantor" : "Tom"}</span></button>
+      <div class="menu-sep"></div>
+      ${values.map((v) => {
+        const on = state.filter.kind === kind && state.filter.value === v;
+        return `<button class="menu-item sub${sel(on)}" data-action="set-filter" data-kind="${kind}" data-value="${esc(v)}"><span class="mi-label">${esc(v)}</span><span class="mi-count">${counts.get(v)}</span>${chk(on)}</button>`;
+      }).join("")}
+    </div>`;
+  }
+  if (m === "sort") {
+    const opt = (k, label) => `<button class="menu-item${sel(state.sort === k)}" data-action="set-sort" data-sort="${k}"><span class="mi-label">${label}</span>${chk(state.sort === k)}</button>`;
+    return `<div class="menu" role="menu" data-menu="sort">
+      <div class="menu-title">Ordenar por</div>
+      ${opt("cantor", "Cantor")}${opt("tom", "Tom")}${opt("universitario", "Universitário")}${opt("raiz", "Raiz")}
+    </div>`;
+  }
+  return "";
+}
+
+function renderTools() {
+  const open = state.menu;
+  const f = state.filter;
+  const isFilter = Boolean(open && open.startsWith("filter"));
+  return `
+    ${open ? '<div class="menu-scrim" data-action="close-menu"></div>' : ""}
+    <div class="menu-wrap">
+      <button class="pill-btn${f.kind !== "todas" ? " is-active" : ""}" data-action="open-menu" data-menu="filter" aria-haspopup="menu" aria-expanded="${isFilter}">${ICON.filter}<span class="label-k">Filtro:</span><span class="label-v">${esc(filterLabel())}</span>${ICON.chevDown}</button>
+      ${isFilter ? renderMenu() : ""}
+    </div>
+    <div class="menu-wrap">
+      <button class="pill-btn is-active" data-action="open-menu" data-menu="sort" aria-haspopup="menu" aria-expanded="${open === "sort"}">${ICON.sort}<span class="label-k">Ordenar:</span><span class="label-v">${esc(state.sort === "universitario" ? "Universitário" : state.sort)}</span>${ICON.chevDown}</button>
+      ${open === "sort" ? renderMenu() : ""}
+    </div>
+    <span class="spacer"></span>
+    <span class="count" id="home-count"></span>`;
+}
+
+const tagFor = (s) => `<span class="tag ${s.style === "universitario" ? "univ" : "raiz"}">${esc(STYLE_LABEL[s.style] || s.style)}</span>`;
+
+function renderList() {
+  const list = filtered();
+  if (!list.length) {
+    return `<div class="empty">Nenhuma música encontrada${state.query ? " para “" + esc(state.query) + "”" : " com esse filtro"}.<br><button data-action="clear-all">Limpar filtro e busca</button></div>`;
+  }
+  return grouped(list).map((g) => `
+    <section class="group" data-group="${esc(g.key)}">
+      <div class="group-head"><span class="g-k">${g.label}</span><span class="g-v${g.plain ? " plain" : ""}">${esc(g.value)}</span><span class="g-line"></span><span class="g-n">${g.items.length} ${g.items.length === 1 ? "música" : "músicas"}</span></div>
+      <div class="rows">
+        ${g.items.map((s) => `
+        <a class="row${s.id === state.lastOpened ? " is-last" : ""}" href="#/song/${esc(s.id)}" data-action="open-song" data-id="${esc(s.id)}">
+          <div class="row-main">
+            <div class="row-title">${esc(s.title)}</div>
+            <div class="row-meta"><span class="row-artist">${esc(s.artist)}</span>${s.originalKey ? `<span class="badge">${esc(s.originalKey)}</span>` : ""}${tagFor(s)}</div>
+          </div>
+          <div class="row-chorus${s.placeholder ? " placeholder" : ""}">${s.placeholder ? '<span class="dots">…</span><span class="tag exemplo">exemplo</span>' : s.chorusFirstLine ? "“" + esc(s.chorusFirstLine) + "”" : ""}</div>
+          <div class="row-go">${ICON.chevRight}</div>
+        </a>`).join("")}
+      </div>
+    </section>`).join("");
+}
+
+function updateCount() {
+  const c = document.getElementById("home-count");
+  if (c) { const n = filtered().length; c.textContent = n + (n === 1 ? " música" : " músicas"); }
+}
+function updateHomeParts() {
+  const tools = document.getElementById("home-tools");
+  if (tools) tools.innerHTML = renderTools();
+  const list = document.getElementById("home-list");
+  if (list) list.innerHTML = renderList();
+  updateCount();
+}
+
+function renderHome() {
+  document.body.className = "";
+  app.innerHTML = `
+    <main class="home">
+      <header class="home-top">
+        <div class="brand"><div class="brand-mark">${ICON.music}</div><h1>Repertório</h1></div>
+        <label class="search">
+          ${ICON.search}
+          <input id="search" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Buscar: título, cantor ou trecho" value="${esc(state.query)}" />
+          <button class="clear" data-action="clear-query" aria-label="Limpar busca" style="${state.query ? "" : "display:none"}">${ICON.x}</button>
+          <span class="add-hint" title="Importar música nova exige o servidor (próxima etapa)">${ICON.plus} Nova música</span>
+        </label>
+        <button class="icon-btn" data-action="toggle-theme" aria-label="Alternar tema claro/escuro">${themeIcon}</button>
+      </header>
+      <div class="home-tools" id="home-tools"></div>
+      <div id="home-list"></div>
+    </main>`;
+  updateHomeParts();
+}
+
+/* =====================================================================
+   Tela da música
+   ===================================================================== */
+function songKey(meta) {
+  const orig = meta.originalKey;
+  if (!orig) return null;
+  const saved = store.get("key." + meta.id);
+  try { if (saved && keyList(orig).includes(saved)) return saved; } catch { /* ignora */ }
+  return orig;
+}
+
+function nextOf(id) {
+  let list = flatList(filtered());
+  let i = list.findIndex((s) => s.id === id);
+  if (i < 0) { list = flatList(state.index); i = list.findIndex((s) => s.id === id); }
+  return i >= 0 ? list[i + 1] || null : null;
+}
+
+/* Divide a linha em segmentos que começam em cada acorde; a largura nunca é menor que o acorde (transposto) + 1. */
+function segments(lyric, chords, semis, flats) {
+  const cols = [0];
+  for (const c of chords) if (!cols.includes(c.col)) cols.push(c.col);
+  cols.sort((a, b) => a - b);
+  let end = lyric.length;
+  for (const c of chords) end = Math.max(end, c.col + c.chord.length);
+  return cols.map((a, i) => {
+    const b = i + 1 < cols.length ? cols[i + 1] : end;
+    const ch = chords.find((c) => c.col === a);
+    const chord = ch ? transposeChord(ch.chord, semis, flats) : "";
+    const text = a < lyric.length ? lyric.slice(a, Math.min(b, lyric.length)) : "";
+    const last = i + 1 === cols.length;
+    return { chord, text, width: Math.max(b - a, chord.length, last || !chord ? 0 : chord.length + 1) };
+  });
+}
+
+function cifraBody(song, semis, flats) {
+  return song.parts.map((p) => `
+    <section class="section">
+      ${p.name ? `<div class="section-label">[${esc(p.name)}]</div>` : ""}
+      ${p.chordLines.map((l) => {
+        if (!l.lyric.trim()) {
+          return `<div class="prog">${segments("", l.chords, semis, flats).map((s) => `<span class="seg" style="min-width:${s.width}ch"><span class="c">${esc(s.chord)}</span></span>`).join("")}</div>`;
+        }
+        return `<div class="cline${l.gap ? " gap" : ""}">${segments(l.lyric, l.chords, semis, flats).map((s) => `<span class="seg" style="min-width:${s.width}ch"><span class="c">${esc(s.chord)}</span><span class="l">${esc(s.text)}</span></span>`).join("")}</div>`;
+      }).join("")}
+    </section>`).join("");
+}
+
+function letraBody(song) {
+  return song.parts.map((p) => {
+    const verses = [[]];
+    for (const t of p.lyricsLines) { if (t === "") verses.push([]); else verses[verses.length - 1].push(t); }
+    const body = p.lyricsLines.length
+      ? verses.filter((v) => v.length).map((v) => `<div class="lverse">${v.map((t) => `<div class="lline">${esc(t)}</div>`).join("")}</div>`).join("")
+      : '<div class="linstr">Instrumental</div>';
+    return `<section class="section">${p.name ? `<div class="section-label">[${esc(p.name)}]</div>` : ""}${body}</section>`;
+  }).join("");
+}
+
+function songBody() {
+  const { meta, song, mode, key } = state.current;
+  if (meta.placeholder) {
+    return '<div class="notice"><b>Música de exemplo.</b> Esta linha é só ilustrativa (título, cantor, tom e estilo inventados para mostrar o app). A letra e a cifra de verdade entram quando a música for importada.</div>';
+  }
+  if (mode === "cifra") {
+    if (!song.hasChords) {
+      return '<div class="notice"><b>Sem cifra para esta música.</b> Só a letra foi importada. Importe o link do Cifra Club para ter as cifras e o tom.</div>' + letraBody(song);
+    }
+    const orig = meta.originalKey;
+    const semis = orig && key ? semitonesBetween(orig, key) : 0;
+    return cifraBody(song, semis, key ? preferFlats(key) : false);
+  }
+  return letraBody(song);
+}
+
+function autoBoxHtml() {
+  return `<div class="auto-box${auto.running ? " running" : ""}" id="auto-box">
+    <button class="auto-play" data-action="auto-toggle" aria-label="${auto.running ? "Pausar rolagem" : "Iniciar rolagem"}" aria-pressed="${auto.running}">${auto.running ? ICON.pause : ICON.play}</button>
+    <div class="spd"><button data-action="speed-down" aria-label="Mais devagar">−</button><span class="v" id="spd-v">${state.speed}</span><button data-action="speed-up" aria-label="Mais rápido">+</button></div>
+  </div>`;
+}
+
+function songHeader() {
+  const { meta, song, mode, key } = state.current;
+  const next = nextOf(meta.id);
+  const isCifra = mode === "cifra";
+  const canTom = isCifra && song.hasChords && meta.originalKey && !meta.placeholder;
+  let tom = "";
+  if (canTom) {
+    const isOrig = key === meta.originalKey;
+    tom = `<label class="tom-box${isOrig ? " is-orig" : ""}"><span class="k">Tom</span>
+      <span class="sel-wrap"><select id="tom-select" aria-label="Tom">${keyList(meta.originalKey).map((k) => `<option value="${esc(k)}"${k === key ? " selected" : ""}>${esc(k)}</option>`).join("")}</select><span class="chev">${ICON.chevDown}</span></span>
+      ${isOrig ? "" : `<button type="button" class="reset" data-action="reset-key" aria-label="Voltar ao tom original ${esc(meta.originalKey)}">${ICON.reset}${esc(meta.originalKey)}</button>`}
+    </label>`;
+  }
+  const nextBtn = next
+    ? `<button class="next-btn" data-action="next" data-pos="top" aria-label="Próxima música: ${esc(next.title)}"><span class="nb-k">Próxima</span><span class="nb-title">${esc(next.title)}</span>${ICON.next}</button>`
+    : `<button class="next-btn" data-pos="top" disabled><span class="nb-k">Fim da lista</span><span class="nb-title"></span>${ICON.next}</button>`;
+  const spotifyHref = meta.spotifyUrl || "https://open.spotify.com/search/" + encodeURIComponent(meta.title + " " + meta.artist);
+  return `
+    <div class="hdr-row hdr-a">
+      <button class="icon-btn" data-action="back" aria-label="Voltar para a lista">${ICON.back}</button>
+      <div class="sh-title">
+        <h1>${esc(meta.title)}</h1>
+        <div class="sh-sub"><span class="sh-artist">${esc(meta.artist)}</span>${meta.originalKey ? `<span class="badge">${esc(isCifra && key ? key : meta.originalKey)}</span>` : ""}${tagFor(meta)}${meta.placeholder ? '<span class="tag exemplo">exemplo</span>' : ""}</div>
+      </div>
+      <a class="spotify-btn" href="${esc(spotifyHref)}" target="_blank" rel="noopener" aria-label="Abrir no Spotify">${ICON.spotify}<span>Spotify</span></a>
+      <button class="icon-btn" data-action="toggle-theme" aria-label="Alternar tema claro/escuro">${themeIcon}</button>
+    </div>
+    <div class="hdr-row hdr-b">
+      <div class="switch" role="tablist">
+        <button class="${!isCifra ? "active" : ""}" data-action="set-mode" data-mode="letra" role="tab">Letra</button>
+        <button class="${isCifra ? "active" : ""}" data-action="set-mode" data-mode="cifra" role="tab">Cifra</button>
+      </div>
+      ${tom}
+      ${autoBoxHtml()}
+      ${nextBtn}
+    </div>`;
+}
+
+function songFooter() {
+  const next = nextOf(state.current.meta.id);
+  if (!next) {
+    return '<button class="next-card" disabled><span class="nc-body"><div class="nc-k">Fim da lista</div><div class="nc-title">Era a última música</div></span></button>';
+  }
+  return `<button class="next-card" data-action="next" data-pos="bottom" aria-label="Próxima música: ${esc(next.title)}">
+    <span class="nc-body"><div class="nc-k">Próxima música</div><div class="nc-title">${esc(next.title)}</div><div class="nc-sub">${esc(next.artist)}${next.originalKey ? " · " + esc(next.originalKey) : ""}</div></span>${ICON.next}</button>`;
+}
+
+function renderSong() {
+  document.body.className = "mode-" + state.current.mode;
+  app.innerHTML = '<header class="song-header" id="song-header"></header><main class="song-body" id="song-body"></main><footer class="song-footer" id="song-footer"></footer>';
+  refreshSong();
+}
+function refreshSong() {
+  document.getElementById("song-header").innerHTML = songHeader();
+  document.getElementById("song-body").innerHTML = songBody();
+  document.getElementById("song-footer").innerHTML = songFooter();
+}
+
+/* =====================================================================
+   Rolagem automática
+   ===================================================================== */
+const auto = { running: false, pos: 0, last: 0, raf: 0 };
+const speedPx = () => SPEEDS[state.speed - 1];
+const maxScroll = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+
+function autoUI() {
+  const box = document.getElementById("auto-box");
+  if (!box) return;
+  box.classList.toggle("running", auto.running);
+  const b = box.querySelector(".auto-play");
+  b.innerHTML = auto.running ? ICON.pause : ICON.play;
+  b.setAttribute("aria-pressed", String(auto.running));
+  b.setAttribute("aria-label", auto.running ? "Pausar rolagem" : "Iniciar rolagem");
+  const v = document.getElementById("spd-v");
+  if (v) v.textContent = state.speed;
+}
+function autoStart() {
+  if (auto.running || !state.current) return;
+  if (window.scrollY >= maxScroll() - 1) return; // já está no fim
+  auto.running = true;
+  auto.pos = window.scrollY;
+  auto.last = performance.now();
+  auto.raf = requestAnimationFrame(autoTick);
+  autoUI();
+}
+function autoStop() {
+  if (auto.raf) cancelAnimationFrame(auto.raf);
+  auto.raf = 0;
+  if (!auto.running) return;
+  auto.running = false;
+  autoUI();
+}
+function autoToggle() { if (auto.running) autoStop(); else autoStart(); }
+function autoTick(t) {
+  if (!auto.running) return;
+  const dt = Math.min(0.1, (t - auto.last) / 1000);
+  auto.last = t;
+  if (Math.abs(window.scrollY - auto.pos) > 3) auto.pos = window.scrollY; // o usuário mexeu na tela
+  auto.pos += speedPx() * dt;
+  const max = maxScroll();
+  if (auto.pos >= max) { window.scrollTo(0, max); autoStop(); return; }
+  window.scrollTo(0, auto.pos);
+  auto.raf = requestAnimationFrame(autoTick);
+}
+function setSpeed(n) {
+  state.speed = Math.min(SPEEDS.length, Math.max(1, n));
+  store.set("speed", state.speed);
+  autoUI();
+}
+
+/* =====================================================================
+   Tela sempre ligada (Wake Lock)
+   ===================================================================== */
+const wake = { sentinel: null, wanted: false, requests: 0, supported: "wakeLock" in navigator };
+async function wakeAcquire() {
+  wake.wanted = true;
+  if (!wake.supported || wake.sentinel || document.visibilityState !== "visible") return;
+  try {
+    wake.requests++;
+    wake.sentinel = await navigator.wakeLock.request("screen");
+    wake.sentinel.addEventListener("release", () => { wake.sentinel = null; });
+  } catch { wake.sentinel = null; }
+}
+function wakeRelease() {
+  wake.wanted = false;
+  if (wake.sentinel) { wake.sentinel.release().catch(() => {}); wake.sentinel = null; }
+}
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && wake.wanted) wakeAcquire(); });
+
+/* =====================================================================
+   Tema
+   ===================================================================== */
+function applyTheme() {
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", state.theme === "light" ? "#f7f5f1" : "#0b0b0d");
+}
+function toggleTheme() {
+  state.theme = state.theme === "light" ? "dark" : "light";
+  store.set("theme", state.theme);
+  applyTheme();
+}
+
+/* =====================================================================
+   Navegação por hash: #/  e  #/song/<id>?mode=letra|cifra
+   ===================================================================== */
+history.scrollRestoration = "manual";
+
+function nav(path, { replace = false, fromHome } = {}) {
+  const url = "#" + path;
+  const st = fromHome !== undefined ? { fromHome } : history.state;
+  if (replace) history.replaceState(st, "", url); else history.pushState(st, "", url);
+  route();
+}
+
+function parseHash() {
+  const raw = location.hash.replace(/^#/, "") || "/";
+  const [p, q] = raw.split("?");
+  const params = new URLSearchParams(q || "");
+  const m = p.match(/^\/song\/([^/]+)$/);
+  return m ? { view: "song", id: decodeURIComponent(m[1]), mode: params.get("mode") === "cifra" ? "cifra" : "letra" } : { view: "home" };
+}
+
+let routeToken = 0;
+async function route() {
+  state.lastHash = location.hash;
+  const r = parseHash();
+  const token = ++routeToken;
+  autoStop();
+  if (r.view === "home") {
+    wakeRelease();
+    state.current = null;
+    state.menu = null;
+    renderHome();
+    window.scrollTo(0, state.homeScroll);
+    return;
+  }
+  const meta = state.index.find((s) => s.id === r.id);
+  if (!meta) { history.replaceState(null, "", "#/"); return route(); }
+  let song;
+  try { song = await loadSong(meta); } catch (e) { app.innerHTML = `<div class="boot">Não foi possível carregar a música (${esc(e.message)}).</div>`; return; }
+  if (token !== routeToken) return;
+  state.lastOpened = meta.id;
+  state.current = { meta, song, mode: r.mode, key: songKey(meta) };
+  renderSong();
+  window.scrollTo(0, 0);
+  wakeAcquire();
+}
+window.addEventListener("popstate", () => { if (location.hash !== state.lastHash) route(); });
+window.addEventListener("hashchange", () => { if (location.hash !== state.lastHash) route(); });
+
+function openSong(id) {
+  state.homeScroll = window.scrollY;
+  nav("/song/" + encodeURIComponent(id), { fromHome: true });
+}
+function goHome() {
+  autoStop();
+  if (history.state && history.state.fromHome) history.back();
+  else nav("/", { replace: true, fromHome: false });
+}
+function goNext() {
+  const next = nextOf(state.current.meta.id);
+  if (!next) return;
+  autoStop();
+  nav("/song/" + encodeURIComponent(next.id) + "?mode=" + state.current.mode, { replace: true });
+}
+function setMode(mode) {
+  if (mode === state.current.mode) return;
+  nav("/song/" + encodeURIComponent(state.current.meta.id) + "?mode=" + mode, { replace: true });
+}
+function setKey(k) {
+  const { meta } = state.current;
+  state.current.key = k;
+  if (k === meta.originalKey) store.del("key." + meta.id); else store.set("key." + meta.id, k);
+  const y = window.scrollY;
+  refreshSong();
+  window.scrollTo(0, y);
+}
+
+/* =====================================================================
+   Eventos
+   ===================================================================== */
+app.addEventListener("click", (e) => {
+  const el = e.target.closest("[data-action]");
+  if (!el) {
+    if (state.current && e.target.closest("#song-body")) autoToggle(); // toque na letra/cifra liga e desliga a rolagem
+    return;
+  }
+  switch (el.dataset.action) {
+    case "open-song": e.preventDefault(); openSong(el.dataset.id); break;
+    case "back": goHome(); break;
+    case "next": goNext(); break;
+    case "set-mode": setMode(el.dataset.mode); break;
+    case "toggle-theme": toggleTheme(); break;
+    case "auto-toggle": autoToggle(); break;
+    case "speed-up": setSpeed(state.speed + 1); break;
+    case "speed-down": setSpeed(state.speed - 1); break;
+    case "reset-key": e.preventDefault(); setKey(state.current.meta.originalKey); break;
+    case "open-menu": state.menu = state.menu && state.menu.startsWith(el.dataset.menu) ? null : el.dataset.menu; updateHomeParts(); break;
+    case "close-menu": state.menu = null; updateHomeParts(); break;
+    case "filter-sub": state.menu = el.dataset.sub ? "filter-" + el.dataset.sub : "filter"; updateHomeParts(); break;
+    case "set-filter":
+      state.filter = { kind: el.dataset.kind, value: el.dataset.value ?? null };
+      store.set("filter", state.filter);
+      state.menu = null; updateHomeParts(); break;
+    case "set-sort":
+      state.sort = el.dataset.sort; store.set("sort", state.sort);
+      state.menu = null; updateHomeParts(); break;
+    case "clear-query": {
+      state.query = "";
+      const i = document.getElementById("search");
+      if (i) { i.value = ""; i.focus(); }
+      toggleClear(); updateHomeParts(); break;
+    }
+    case "clear-all":
+      state.query = ""; state.filter = { kind: "todas", value: null }; store.set("filter", state.filter);
+      renderHome(); break;
+  }
+});
+function toggleClear() { const b = document.querySelector(".search .clear"); if (b) b.style.display = state.query ? "" : "none"; }
+app.addEventListener("input", (e) => {
+  if (e.target.id !== "search") return;
+  state.query = e.target.value;
+  toggleClear();
+  document.getElementById("home-list").innerHTML = renderList();
+  updateCount();
+});
+app.addEventListener("change", (e) => {
+  if (e.target.id === "tom-select") { const v = e.target.value; e.target.blur(); setKey(v); }
+});
+
+// Teclado / pedal de virar página (Bluetooth): Espaço, Seta ↓, Page Down, Seta →
+window.addEventListener("keydown", (e) => {
+  if (!state.current) return;
+  if (!(e.key === " " || e.key === "ArrowDown" || e.key === "PageDown" || e.key === "ArrowRight")) return;
+  const t = e.target;
+  if (t && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) return;
+  e.preventDefault();
+  if (t && /^(BUTTON|A)$/.test(t.tagName)) t.blur();
+  if (e.repeat) return;
+  autoToggle();
+});
+window.addEventListener("keyup", (e) => { if (state.current && e.key === " ") e.preventDefault(); });
+window.addEventListener("pagehide", () => { autoStop(); wakeRelease(); });
+
+/* =====================================================================
+   Inicialização + Service Worker
+   ===================================================================== */
+async function registerSW() {
+  if (!("serviceWorker" in navigator) || !/^https?:$/.test(location.protocol)) return;
+  try {
+    // sw.js fica na pasta do app; o escopo é essa pasta, não a raiz do domínio.
+    const script = new URL("../sw.js", import.meta.url);
+    const scope = new URL("../", import.meta.url);
+    const reg = await navigator.serviceWorker.register(script.href, { scope: scope.href });
+    const ready = await navigator.serviceWorker.ready;
+    if (navigator.onLine && ready.active) ready.active.postMessage({ type: "precache" });
+    reg.update().catch(() => {});
+  } catch (e) { console.warn("SW:", e); }
+}
+
+async function init() {
+  applyTheme();
+  try { await loadIndex(); } catch (e) {
+    app.innerHTML = `<div class="boot">Não foi possível carregar o repertório (${esc(e.message)}). Abra o app uma vez com internet para guardar tudo offline.</div>`;
+    return;
+  }
+  await route();
+  registerSW();
+}
+window.__rep = { state, auto, wake, SPEEDS }; // para testes e depuração
+init();

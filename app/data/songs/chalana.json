@@ -1,0 +1,16 @@
+{
+ "id": "chalana",
+ "title": "Chalana",
+ "artist": "Almir Sater",
+ "style": "raiz",
+ "styleConfirmed": false,
+ "originalKey": "D",
+ "chorusFirstLine": "",
+ "spotifyUrl": null,
+ "sourceUrls": {},
+ "hasChords": false,
+ "hasLyrics": false,
+ "placeholder": true,
+ "note": "Música de exemplo (placeholder): título, cantor, tom e estilo ilustrativos; sem letra nem cifra.",
+ "parts": []
+}
