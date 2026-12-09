@@ -1,0 +1,447 @@
+{
+ "id": "va-pro-inferno-com-seu-amor",
+ "title": "Vá Pro Inferno Com Seu Amor",
+ "artist": "Chitãozinho & Xororó",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "defaultKey": "E",
+ "chorusFirstLine": "Não adianta mais",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/chitaozinho-e-xororo/va-pro-inferno-com-seu-amor/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:46:11.837Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Não adianta mais",
+    "Chega de sofrer, chega de chorar",
+    "Você abusou demais",
+    "Já não temos condições para continuar",
+    "",
+    "Onde eu andei, você andou",
+    "Onde jurei, você jurou",
+    "",
+    "Onde chorei, você chorou",
+    "Minha proposta você aceitou",
+    "",
+    "Amei demais, você abusou",
+    "Meu coração você maltratou",
+    "",
+    "Tudo que fiz você zombou",
+    "Do que eu era, nem sei quem sou",
+    "",
+    "Vá pro inferno com seu amor",
+    "Só eu amei",
+    "Você não me amou",
+    "",
+    "Não adianta mais",
+    "Chega de sofrer, chega de chorar",
+    "Você abusou demais",
+    "Já não temos condições para continuar",
+    "",
+    "Onde eu andei, você andou",
+    "Onde jurei, você jurou",
+    "",
+    "Onde chorei, você chorou",
+    "Minha proposta você aceitou",
+    "",
+    "Amei demais, você abusou",
+    "Meu coração você maltratou",
+    "",
+    "Tudo que fiz você zombou",
+    "Do que eu era, nem sei quem sou",
+    "",
+    "Vá pro inferno com seu amor",
+    "Só eu amei",
+    "Você não me amou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "D7",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "D7",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "   Não adianta mais",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 33
+      }
+     ],
+     "lyric": "   Chega de sofrer, chega de chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 19
+      }
+     ],
+     "lyric": "   Você abusou demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "D7",
+       "col": 26
+      },
+      {
+       "chord": "G",
+       "col": 39
+      }
+     ],
+     "lyric": "   Já não temos condições para continuar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "   Onde eu andei, você andou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 23
+      }
+     ],
+     "lyric": "   Onde jurei, você jurou"
+    },
+    {
+     "chords": [],
+     "lyric": "   Onde chorei, você chorou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "   Minha proposta você aceitou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": "   Amei demais, você abusou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 26
+      }
+     ],
+     "lyric": "   Meu coração você maltratou"
+    },
+    {
+     "chords": [],
+     "lyric": "   Tudo que fiz você zombou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "   Do que eu era, nem sei quem sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G7",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "   Vá pro inferno com seu amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 12
+      }
+     ],
+     "lyric": "   Só eu amei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "   Você não me amou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "D7",
+       "col": 11
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "D7",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "   Não adianta mais",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 33
+      }
+     ],
+     "lyric": "   Chega de sofrer, chega de chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 19
+      }
+     ],
+     "lyric": "   Você abusou demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "D7",
+       "col": 26
+      },
+      {
+       "chord": "G",
+       "col": 39
+      }
+     ],
+     "lyric": "   Já não temos condições para continuar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "   Onde eu andei, você andou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 23
+      }
+     ],
+     "lyric": "   Onde jurei, você jurou"
+    },
+    {
+     "chords": [],
+     "lyric": "   Onde chorei, você chorou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "   Minha proposta você aceitou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": "   Amei demais, você abusou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 26
+      }
+     ],
+     "lyric": "   Meu coração você maltratou"
+    },
+    {
+     "chords": [],
+     "lyric": "   Tudo que fiz você zombou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "   Do que eu era, nem sei quem sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G7",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "   Vá pro inferno com seu amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 12
+      }
+     ],
+     "lyric": "   Só eu amei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "   Você não me amou"
+    }
+   ]
+  }
+ ]
+}

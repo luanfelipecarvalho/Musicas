@@ -1,0 +1,709 @@
+{
+ "id": "choram-as-rosas",
+ "title": "Choram As Rosas",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Choram as rosas",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/choram-as-rosas/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:20:39.484Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "Em",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Choram as rosas",
+    "Seu perfume agora",
+    "Se transforma em lágrimas",
+    "Eu me sinto tão perdi____do",
+    "Choram as rosas",
+    "",
+    "Chora minha alma",
+    "Como um pássaro de asas machucadas",
+    "Nos meus sonhos te procu____ro",
+    "Chora minha alma"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      }
+     ],
+     "lyric": "  Choram as rosas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 8
+      }
+     ],
+     "lyric": "Seu perfume agora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Se transforma em lágrimas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 20
+      },
+      {
+       "chord": "C9",
+       "col": 26
+      }
+     ],
+     "lyric": "Eu me sinto tão perdi____do"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Choram as rosas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 12
+      }
+     ],
+     "lyric": "Chora minha alma",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Como um pássaro de asas machucadas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 23
+      },
+      {
+       "chord": "C9",
+       "col": 29
+      }
+     ],
+     "lyric": "Nos meus sonhos te procu____ro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": "Chora minha alma"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Lágrimas que invade meu coração",
+    "Lágrimas palavras da alma",
+    "Lágrimas a pura linguagem do amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 28
+      }
+     ],
+     "lyric": "   Lágrimas que invade meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "   Lágrimas palavras da alma"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "C9",
+       "col": 31
+      }
+     ],
+     "lyric": "Lágrimas a pura linguagem do amor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Choram as rosas",
+    "Porque não quero estar aqui",
+    "Sem seu perfume",
+    "Porque já sei    que te perdi",
+    "E entre outras coi__sas",
+    "Eu choro por ti"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 13
+      }
+     ],
+     "lyric": "  Choram as rosas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "C9",
+       "col": 16
+      }
+     ],
+     "lyric": "   Porque não quero estar aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "  Sem seu perfume"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "   Porque já sei    que te perdi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 16
+      },
+      {
+       "chord": "C9",
+       "col": 21
+      }
+     ],
+     "lyric": "E entre outras coi__sas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D/F#",
+       "col": 17
+      },
+      {
+       "chord": "C9",
+       "col": 23
+      }
+     ],
+     "lyric": "Eu choro por ti"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Falta seu cheiro",
+    "Que eu sentia quando você me abraçava",
+    "",
+    "Sem teu corpo",
+    "Sem teu beijo",
+    "Tudo é sem graça"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 14
+      }
+     ],
+     "lyric": "  Falta seu cheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Que eu sentia quando você me abraçava"
+    },
+    {
+     "chords": [],
+     "lyric": "Sem teu corpo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 9
+      }
+     ],
+     "lyric": "Sem teu beijo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "   Tudo é sem graça"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Lágrimas que invade meu coração",
+    "Lágrimas palavras da alma",
+    "Lágrimas a pura linguagem do amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 28
+      }
+     ],
+     "lyric": "   Lágrimas que invade meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "   Lágrimas palavras da alma"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "C9",
+       "col": 31
+      }
+     ],
+     "lyric": "Lágrimas a pura linguagem do amor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Choram as rosas",
+    "Porque não quero estar aqui",
+    "Sem seu perfume",
+    "Porque já sei    que te perdi",
+    "E entre outras coi__sas",
+    "Eu choro por ti",
+    "",
+    "Choram as rosas",
+    "Porque não quero estar aqui",
+    "Sem seu perfume",
+    "Porque já sei    que te perdi",
+    "E entre outras coi__sas",
+    "Eu choro por ti"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 13
+      }
+     ],
+     "lyric": "  Choram as rosas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "C9",
+       "col": 16
+      }
+     ],
+     "lyric": "   Porque não quero estar aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "  Sem seu perfume"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "   Porque já sei    que te perdi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 16
+      },
+      {
+       "chord": "C9",
+       "col": 21
+      }
+     ],
+     "lyric": "E entre outras coi__sas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "Em",
+       "col": 20
+      },
+      {
+       "chord": "C9",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu choro por ti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 13
+      }
+     ],
+     "lyric": "  Choram as rosas",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "C9",
+       "col": 16
+      }
+     ],
+     "lyric": "   Porque não quero estar aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "  Sem seu perfume"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "   Porque já sei    que te perdi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 16
+      },
+      {
+       "chord": "C9",
+       "col": 21
+      }
+     ],
+     "lyric": "E entre outras coi__sas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Eu choro por ti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "C9",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

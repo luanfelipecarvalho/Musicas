@@ -1,0 +1,849 @@
+{
+ "id": "irmao-da-lua-amigo-das-estrelas",
+ "title": "Irmão da Lua, Amigo Das Estrelas",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Na madrugada",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/irmao-da-lua-amigo-das-estrelas/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:36:09.603Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Cansei de me perder",
+    "",
+    "No caminho dessa madrugada",
+    "Ser irmão da lua chorar na calçada",
+    "Amigo das estrelas buscando carinho",
+    "Também preciso ser feliz",
+    "",
+    "E tem que ser agora",
+    "Se não a vida passa",
+    "No romper da aurora",
+    "E num piscar de olhos",
+    "A gente está sozinho"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "Cansei de me perder"
+    },
+    {
+     "chords": [],
+     "lyric": "No caminho dessa madrugada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 34
+      }
+     ],
+     "lyric": "    Ser irmão da lua chorar na calçada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "Amigo das estrelas buscando carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "Também preciso ser feliz"
+    },
+    {
+     "chords": [],
+     "lyric": "E tem que ser agora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      }
+     ],
+     "lyric": "    Se não a vida passa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 20
+      }
+     ],
+     "lyric": "No romper da aurora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "E num piscar de olhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "A gente está sozinho"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Coração tá cansado",
+    "Ferido abandonado tá pedindo amor",
+    "Querendo sonhar",
+    "",
+    "Um afeto, um carinho",
+    "Uma noite pra matar a saudade",
+    "Milhões de beijos pra te dar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "Dm",
+       "col": 18
+      }
+     ],
+     "lyric": "   Coração tá cansado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 24
+      }
+     ],
+     "lyric": "Ferido abandonado tá pedindo amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Querendo sonhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "Dm",
+       "col": 19
+      }
+     ],
+     "lyric": "   Um afeto, um carinho",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 26
+      }
+     ],
+     "lyric": "Uma noite pra matar a saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 22
+      },
+      {
+       "chord": "C7",
+       "col": 27
+      }
+     ],
+     "lyric": "Milhões de beijos pra te dar"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E quando você chegar, vai chover amor",
+    "Feito terra e mar, mel e beija flor",
+    "Feito rima e verso, peixe e pescador",
+    "",
+    "E quando você chegar",
+    "",
+    "Muda até o tempo",
+    "Tempestade vira calmaria e vento",
+    "Só vai dar você    no meu pensamento"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "E quando você chegar, vai chover amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 36
+      }
+     ],
+     "lyric": "   Feito terra e mar, mel e beija flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 29
+      },
+      {
+       "chord": "C7",
+       "col": 34
+      }
+     ],
+     "lyric": "Feito rima e verso, peixe e pescador"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "E quando você chegar",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Muda até o tempo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 32
+      }
+     ],
+     "lyric": "    Tempestade vira calmaria e vento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "Só vai dar você    no meu pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Na madrugada",
+    "",
+    "Um jantar a luz de velas",
+    "Depois do amor, fala por nós",
+    "",
+    "Chove lá fora",
+    "Aqui dentro o sol brilha demais",
+    "Em nossos lençóis"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      }
+     ],
+     "lyric": "Na madrugada"
+    },
+    {
+     "chords": [],
+     "lyric": "Um jantar a luz de velas",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Depois do amor, fala por nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 10
+      }
+     ],
+     "lyric": "Chove lá fora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 28
+      }
+     ],
+     "lyric": "Aqui dentro o sol brilha demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G/B",
+       "col": 18
+      }
+     ],
+     "lyric": "Em nossos lençóis"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "G11",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E quando você chegar, vai chover amor",
+    "Feito terra e mar, mel e beija flor",
+    "Feito rima e verso, peixe e pescador",
+    "",
+    "E quando você chegar",
+    "",
+    "Muda até o tempo",
+    "Tempestade vira calmaria e vento",
+    "Só vai dar você    no meu pensamento"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "E quando você chegar, vai chover amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 36
+      }
+     ],
+     "lyric": "   Feito terra e mar, mel e beija flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 29
+      },
+      {
+       "chord": "C7",
+       "col": 34
+      }
+     ],
+     "lyric": "Feito rima e verso, peixe e pescador"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "E quando você chegar",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Muda até o tempo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 32
+      }
+     ],
+     "lyric": "    Tempestade vira calmaria e vento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "Só vai dar você    no meu pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Na madrugada",
+    "",
+    "Um jantar a luz de velas",
+    "Depois do amor, fala por nós",
+    "",
+    "Chove lá fora",
+    "Aqui dentro o sol brilha demais",
+    "Em nossos lençóis"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      }
+     ],
+     "lyric": "Na madrugada"
+    },
+    {
+     "chords": [],
+     "lyric": "Um jantar a luz de velas",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Depois do amor, fala por nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 10
+      }
+     ],
+     "lyric": "Chove lá fora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 28
+      }
+     ],
+     "lyric": "Aqui dentro o sol brilha demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Em nossos lençóis"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Na madrugada",
+    "",
+    "Um jantar a luz de velas",
+    "Depois do amor, fala por nós",
+    "",
+    "Chove lá fora",
+    "Aqui dentro o sol brilha demais",
+    "Em nossos lençóis",
+    "",
+    "Na madrugada",
+    "",
+    "Um jantar a luz de velas",
+    "Depois do amor, fala por nós",
+    "",
+    "Chove lá fora",
+    "Aqui dentro o sol brilha demais",
+    "Em nossos lençóis"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 12
+      }
+     ],
+     "lyric": "   Na madrugada"
+    },
+    {
+     "chords": [],
+     "lyric": "Um jantar a luz de velas",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 26
+      },
+      {
+       "chord": "D4",
+       "col": 29
+      }
+     ],
+     "lyric": "Depois do amor, fala por nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 13
+      }
+     ],
+     "lyric": "   Chove lá fora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Aqui dentro o sol brilha demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 13
+      }
+     ],
+     "lyric": "Em nossos lençóis"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 9
+      }
+     ],
+     "lyric": "Na madrugada",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Um jantar a luz de velas",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 26
+      },
+      {
+       "chord": "D4",
+       "col": 29
+      }
+     ],
+     "lyric": "Depois do amor, fala por nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 12
+      }
+     ],
+     "lyric": "   Chove lá fora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Aqui dentro o sol brilha demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 13
+      }
+     ],
+     "lyric": "Em nossos lençóis"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

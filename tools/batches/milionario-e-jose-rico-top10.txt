@@ -1,0 +1,12 @@
+# Milionário & José Rico - 10 primeiras da lista principal (Músicas populares) de https://www.cifraclub.com.br/milionario-e-jose-rico/
+# coletado em 2026-12-09, ordem da pagina. Formato: URL  estilo
+https://www.cifraclub.com.br/milionario-e-jose-rico/decida/ raiz
+https://www.cifraclub.com.br/milionario-e-jose-rico/a-carta/ raiz
+https://www.cifraclub.com.br/milionario-e-jose-rico/solidao/ raiz
+https://www.cifraclub.com.br/milionario-e-jose-rico/sonhei-com-voce/ raiz
+https://www.cifraclub.com.br/milionario-e-jose-rico/dama-de-vermelho/ raiz
+https://www.cifraclub.com.br/milionario-e-jose-rico/estrada-da-vida/ raiz
+https://www.cifraclub.com.br/milionario-e-jose-rico/vontade-dividida/ raiz
+https://www.cifraclub.com.br/milionario-e-jose-rico/boate-azul/ raiz
+https://www.cifraclub.com.br/milionario-e-jose-rico/o-ultimo-julgamento/ raiz
+https://www.cifraclub.com.br/milionario-e-jose-rico/jogo-do-amor/ raiz

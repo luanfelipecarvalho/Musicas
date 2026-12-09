@@ -1,0 +1,715 @@
+{
+ "id": "zeze-di-camargo-e-luciano-passou-da-conta",
+ "title": "Passou da Conta",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "O beijo não é mais gostoso",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/passou-da-conta/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:40:35.901Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Passou da conta",
+    "Agora chega",
+    "Está escrito em seu olhar",
+    "O sentimento quando acaba",
+    "Coração então desaba",
+    "Dá vontade de chorar",
+    "",
+    "O beijo não é mais gostoso",
+    "Fazer amor não dá prazer",
+    "Já não te sinto em meu abraço",
+    "Só eu sei o que é que eu passo",
+    "Nessa falta de você",
+    "",
+    "Vai amanhecer",
+    "E desta vez",
+    "Eu quero acordar sozinho",
+    "Vai ser melhor pra nós",
+    "Vai ser melhor pra mim",
+    "Vai ser melhor assim",
+    "",
+    "Vai, vou te esquecer",
+    "Se você já não me quer mais",
+    "Na sua vida",
+    "Eu vou lembrar você",
+    "Mas tenho que esquecer",
+    "Nossos caminhos",
+    "Já não tem outra saída",
+    "",
+    "O beijo não é mais gostoso",
+    "Fazer amor não dá prazer",
+    "Já não te sinto em meu abraço",
+    "Só eu sei o que é que eu passo",
+    "Nessa falta de você",
+    "",
+    "Vai amanhecer",
+    "E desta vez",
+    "Eu quero acordar sozinho",
+    "Vai ser melhor pra nós",
+    "Vai ser melhor pra mim",
+    "Vai ser melhor assim",
+    "",
+    "Vai, vou te esquecer",
+    "Se você já não me quer mais",
+    "Na sua vida",
+    "Eu vou lembrar você",
+    "Mas tenho que esquecer",
+    "Nossos caminhos",
+    "Já não tem outra saída",
+    "",
+    "Vai amanhecer",
+    "E desta vez",
+    "Eu quero acordar sozinho",
+    "Vai ser melhor pra nós",
+    "Vai ser melhor pra mim",
+    "Vai ser melhor assim",
+    "",
+    "Vai, vou te esquecer",
+    "Se você já não me quer mais",
+    "Na sua vida",
+    "Eu vou lembrar você",
+    "Mas tenho que esquecer",
+    "Nossos caminhos",
+    "Já não tem outra saída"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "Passou da conta",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Agora chega"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Está escrito em seu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "O sentimento quando acaba"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Coração então desaba"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "Dá vontade de chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "O beijo não é mais gostoso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Fazer amor não dá prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Já não te sinto em meu abraço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "Só eu sei o que é que eu passo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Nessa falta de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 8
+      }
+     ],
+     "lyric": "Vai amanhecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "E desta vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Eu quero acordar sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "Vai ser melhor pra nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Vai ser melhor pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Vai ser melhor assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": "Vai, vou te esquecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Se você já não me quer mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "Na sua vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu vou lembrar você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Mas tenho que esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Nossos caminhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Já não tem outra saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "O beijo não é mais gostoso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Fazer amor não dá prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Já não te sinto em meu abraço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "Só eu sei o que é que eu passo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Nessa falta de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 8
+      }
+     ],
+     "lyric": "Vai amanhecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "E desta vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Eu quero acordar sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "Vai ser melhor pra nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Vai ser melhor pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Vai ser melhor assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": "Vai, vou te esquecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Se você já não me quer mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "Na sua vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu vou lembrar você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Mas tenho que esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Nossos caminhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Já não tem outra saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 8
+      }
+     ],
+     "lyric": "Vai amanhecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "E desta vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Eu quero acordar sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "Vai ser melhor pra nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Vai ser melhor pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Vai ser melhor assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": "Vai, vou te esquecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Se você já não me quer mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "Na sua vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu vou lembrar você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Mas tenho que esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Nossos caminhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Já não tem outra saída"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

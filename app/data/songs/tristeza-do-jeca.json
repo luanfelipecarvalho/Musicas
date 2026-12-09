@@ -1,0 +1,502 @@
+{
+ "id": "tristeza-do-jeca",
+ "title": "Tristeza do Jeca",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Nesta viola eu canto",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/tristeza-do-jeca/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:38:29.007Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Nestes versos tão singelos",
+    "Minha bela, meu amor",
+    "Pra você quero contar",
+    "O meu sofrer a minha dor",
+    "",
+    "Eu sou igual o sabiá que",
+    "Quando canta é só tristeza",
+    "Desde o galho onde ele está"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D7",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Nestes versos tão singelos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Minha bela, meu amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Pra você quero contar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "O meu sofrer a minha dor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      },
+      {
+       "chord": "Bm",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu sou igual o sabiá que",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "Quando canta é só tristeza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Desde o galho onde ele está"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Nesta viola eu canto",
+    "E gemo de verdade",
+    "Cada toada representa",
+    "Uma saudade",
+    "",
+    "Eu nasci naquela serra",
+    "Num ranchinho a beira-chão",
+    "Todo cheio de buraco",
+    "Onde a lua faz clarão",
+    "",
+    "Quando chega a madrugada",
+    "Lá no mato a passarada",
+    "Principia o barulhão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 1
+      }
+     ],
+     "lyric": "Nesta viola eu canto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "E gemo de verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Cada toada representa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Uma saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu nasci naquela serra",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Num ranchinho a beira-chão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Todo cheio de buraco"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "Onde a lua faz clarão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      },
+      {
+       "chord": "Bm",
+       "col": 21
+      }
+     ],
+     "lyric": "Quando chega a madrugada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "Lá no mato a passarada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Principia o barulhão"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Nesta viola eu canto",
+    "E gemo de verdade",
+    "Cada toada representa",
+    "Uma saudade",
+    "",
+    "Lá no mato tudo é triste",
+    "Desde o jeito de falar",
+    "Pois o jeca quando canta",
+    "Dá vontade de chorar",
+    "",
+    "E o choro que vai caindo",
+    "Devagar, vai se sumindo",
+    "Como as águas vão pro mar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 1
+      }
+     ],
+     "lyric": "Nesta viola eu canto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "E gemo de verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Cada toada representa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Uma saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Lá no mato tudo é triste",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Desde o jeito de falar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Pois o jeca quando canta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Dá vontade de chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 7
+      },
+      {
+       "chord": "Bm",
+       "col": 22
+      }
+     ],
+     "lyric": "E o choro que vai caindo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "Devagar, vai se sumindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Como as águas vão pro mar"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "id": "telefone-mudo",
+ "title": "Telefone Mudo",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Eu quero que risque meu nome da sua agenda",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/telefone-mudo/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:24:16.906Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Eu quero que risque meu nome da sua agenda",
+    "Esqueça meu telefone, não me ligue mais",
+    "Porque já estou cansado de ser o remédio",
+    "Pra curar seu tédio",
+    "Quando seus amores não lhe satisfaz",
+    "",
+    "Cansei de ser o seu palhaço",
+    "Fazer o que sempre quis",
+    "Cansei de curar sua fossa",
+    "Quando você não se sentia feliz",
+    "Por isso é que decidi",
+    "O meu telefone cortar",
+    "Você vai discar várias vezes",
+    "Telefone mudo não pode chamar",
+    "",
+    "Eu quero que risque meu nome da sua agenda",
+    "Esqueça meu telefone, não me ligue mais",
+    "Porque já estou cansado de ser o remédio",
+    "Pra curar seu tédio",
+    "Quando seus amores não lhe satisfaz",
+    "",
+    "Cansei de ser o seu palhaço",
+    "Fazer o que sempre quis",
+    "Cansei de curar sua fossa",
+    "Quando você não se sentia feliz",
+    "Por isso é que decidi",
+    "O meu telefone cortar",
+    "Você vai discar várias vezes",
+    "Telefone mudo não pode chamar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "G/B",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "G/B",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 37
+      }
+     ],
+     "lyric": "Eu quero que risque meu nome da sua agenda",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 33
+      },
+      {
+       "chord": "G",
+       "col": 39
+      },
+      {
+       "chord": "Am",
+       "col": 42
+      },
+      {
+       "chord": "G/B",
+       "col": 46
+      }
+     ],
+     "lyric": "Esqueça meu telefone, não me ligue mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 36
+      }
+     ],
+     "lyric": "Porque já estou cansado de ser o remédio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "Pra curar seu tédio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 33
+      },
+      {
+       "chord": "F#",
+       "col": 36
+      },
+      {
+       "chord": "Em",
+       "col": 40
+      }
+     ],
+     "lyric": "Quando seus amores não lhe satisfaz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": "Cansei de ser o seu palhaço",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Fazer o que sempre quis"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Cansei de curar sua fossa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 28
+      },
+      {
+       "chord": "F#",
+       "col": 32
+      },
+      {
+       "chord": "Em",
+       "col": 36
+      }
+     ],
+     "lyric": "Quando você não se sentia feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Por isso é que decidi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "O meu telefone cortar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Você vai discar várias vezes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Telefone mudo não pode chamar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "G/B",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "G/B",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 37
+      }
+     ],
+     "lyric": "Eu quero que risque meu nome da sua agenda",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 33
+      },
+      {
+       "chord": "G",
+       "col": 39
+      },
+      {
+       "chord": "Am",
+       "col": 42
+      },
+      {
+       "chord": "G/B",
+       "col": 46
+      }
+     ],
+     "lyric": "Esqueça meu telefone, não me ligue mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 36
+      }
+     ],
+     "lyric": "Porque já estou cansado de ser o remédio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "Pra curar seu tédio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 33
+      },
+      {
+       "chord": "F#",
+       "col": 37
+      },
+      {
+       "chord": "Em",
+       "col": 41
+      }
+     ],
+     "lyric": "Quando seus amores não lhe satisfaz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": "Cansei de ser o seu palhaço",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Fazer o que sempre quis"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Cansei de curar sua fossa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 28
+      },
+      {
+       "chord": "F#",
+       "col": 32
+      },
+      {
+       "chord": "Em",
+       "col": 36
+      }
+     ],
+     "lyric": "Quando você não se sentia feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Por isso é que decidi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "O meu telefone cortar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Você vai discar várias vezes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Telefone mudo não pode chamar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "G/B",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "G/B",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

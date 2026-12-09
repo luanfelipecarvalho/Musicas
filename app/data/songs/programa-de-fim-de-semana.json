@@ -1,0 +1,831 @@
+{
+ "id": "programa-de-fim-de-semana",
+ "title": "Programa de Fim de Semana",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Não me deixe fora da sua agenda do fim de semana",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/programa-de-fim-de-semana/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:22:22.641Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Não me deixe fora da sua agenda do fim de semana",
+    "Não esconda, telefona, não fuja de mim",
+    "Invente uma desculpa pro seus pais",
+    "Que vai na casa de uma amiga ou coisa assim",
+    "Que eu já pensei num programa pra gente sair",
+    "",
+    "Entre um sorvete e outro, um beijo na mão",
+    "E eu no seu coração",
+    "Já tenho as entradas de uma matinê",
+    "Que eu quero ver com você",
+    "",
+    "E quando a noite chegar, a gente vai a outro lugar",
+    "Matar o desejo de se amar",
+    "Felicidade outra vez volta a sorrir",
+    "Diga que vai dormir na sua amiga, é natural",
+    "E que seus pais não leve a mal",
+    "Eu quero é ter você pra mim",
+    "",
+    "Não me deixe fora da sua agenda do fim de semana",
+    "Não esconda, telefona, não fuja de mim",
+    "Invente uma desculpa pro seus pais",
+    "Que vai na casa de uma amiga ou coisa assim",
+    "Que eu já pensei num programa pra gente sair",
+    "",
+    "Entre um sorvete e outro, um beijo na mão",
+    "E eu no seu coração",
+    "Já tenho as entradas de uma matinê",
+    "Que eu quero ver com você",
+    "",
+    "E quando a noite chegar, a gente vai a outro lugar",
+    "Matar o desejo de se amar",
+    "Felicidade outra vez volta a sorrir",
+    "Diga que vai dormir na sua amiga, é natural",
+    "E que seus pais não leve a mal",
+    "Eu quero é ter você pra mim",
+    "",
+    "E quando a noite chegar, a gente vai a outro lugar",
+    "Matar o desejo de se amar",
+    "Felicidade outra vez volta a sorrir",
+    "Diga que vai dormir na sua amiga, é natural",
+    "E que seus pais não leve a mal",
+    "Eu quero é ter você pra mim",
+    "",
+    "Aqui, assim, pra mim, uô uô uô",
+    "Eu quero é ter você pra mim",
+    "Aqui, assim, pra mim, uô uô uô",
+    "Eu quero é ter você pra mim",
+    "Aqui, assim, pra mim, uô uô uô",
+    "Eu quero é ter você pra mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "G7",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 27
+      },
+      {
+       "chord": "C",
+       "col": 45
+      }
+     ],
+     "lyric": "Não me deixe fora da sua agenda do fim de semana",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 36
+      }
+     ],
+     "lyric": "Não esconda, telefona, não fuja de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 23
+      }
+     ],
+     "lyric": "Invente uma desculpa pro seus pais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "Que vai na casa de uma amiga ou coisa assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Que eu já pensei num programa pra gente sair"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 13
+      },
+      {
+       "chord": "Em",
+       "col": 31
+      }
+     ],
+     "lyric": "Entre um sorvete e outro, um beijo na mão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "E eu no seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 4
+      },
+      {
+       "chord": "Em",
+       "col": 26
+      }
+     ],
+     "lyric": "Já tenho as entradas de uma matinê"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "G7",
+       "col": 26
+      }
+     ],
+     "lyric": "Que eu quero ver com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 34
+      },
+      {
+       "chord": "Am",
+       "col": 48
+      }
+     ],
+     "lyric": "E quando a noite chegar, a gente vai a outro lugar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 11
+      },
+      {
+       "chord": "F",
+       "col": 23
+      }
+     ],
+     "lyric": "Matar o desejo de se amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "G7",
+       "col": 33
+      }
+     ],
+     "lyric": "Felicidade outra vez volta a sorrir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 29
+      },
+      {
+       "chord": "Am",
+       "col": 41
+      }
+     ],
+     "lyric": "Diga que vai dormir na sua amiga, é natural"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "F",
+       "col": 28
+      }
+     ],
+     "lyric": "E que seus pais não leve a mal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G7",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu quero é ter você pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "G7",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 30
+      },
+      {
+       "chord": "D",
+       "col": 48
+      }
+     ],
+     "lyric": "Não me deixe fora da sua agenda do fim de semana",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 36
+      }
+     ],
+     "lyric": "Não esconda, telefona, não fuja de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 3
+      },
+      {
+       "chord": "F#m",
+       "col": 23
+      }
+     ],
+     "lyric": "Invente uma desculpa pro seus pais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 33
+      }
+     ],
+     "lyric": "Que vai na casa de uma amiga ou coisa assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 42
+      }
+     ],
+     "lyric": "Que eu já pensei num programa pra gente sair"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 13
+      },
+      {
+       "chord": "F#m",
+       "col": 30
+      }
+     ],
+     "lyric": "Entre um sorvete e outro, um beijo na mão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "E eu no seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 4
+      },
+      {
+       "chord": "F#m",
+       "col": 26
+      }
+     ],
+     "lyric": "Já tenho as entradas de uma matinê"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 22
+      },
+      {
+       "chord": "A7",
+       "col": 26
+      }
+     ],
+     "lyric": "Que eu quero ver com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "A",
+       "col": 34
+      },
+      {
+       "chord": "Bm",
+       "col": 48
+      }
+     ],
+     "lyric": "E quando a noite chegar, a gente vai a outro lugar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Matar o desejo de se amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 18
+      },
+      {
+       "chord": "A7",
+       "col": 33
+      }
+     ],
+     "lyric": "Felicidade outra vez volta a sorrir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 29
+      },
+      {
+       "chord": "Bm",
+       "col": 41
+      }
+     ],
+     "lyric": "Diga que vai dormir na sua amiga, é natural"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "E que seus pais não leve a mal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu quero é ter você pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "A",
+       "col": 34
+      },
+      {
+       "chord": "Bm",
+       "col": 48
+      }
+     ],
+     "lyric": "E quando a noite chegar, a gente vai a outro lugar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Matar o desejo de se amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 18
+      },
+      {
+       "chord": "A7",
+       "col": 33
+      }
+     ],
+     "lyric": "Felicidade outra vez volta a sorrir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 29
+      },
+      {
+       "chord": "Bm",
+       "col": 41
+      }
+     ],
+     "lyric": "Diga que vai dormir na sua amiga, é natural"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "E que seus pais não leve a mal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu quero é ter você pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "Bm",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Aqui, assim, pra mim, uô uô uô",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu quero é ter você pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "Bm",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Aqui, assim, pra mim, uô uô uô"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu quero é ter você pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Aqui, assim, pra mim, uô uô uô"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu quero é ter você pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 3
+      },
+      {
+       "chord": "F#m",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "A7",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

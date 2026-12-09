@@ -1,0 +1,882 @@
+{
+ "id": "mentes-tao-bem",
+ "title": "Mentes Tão Bem",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Mentes tão bem",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/mentes-tao-bem/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:37:04.051Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D11/F#",
+       "col": 3
+      },
+      {
+       "chord": "D/F#",
+       "col": 11
+      },
+      {
+       "chord": "D9/F#",
+       "col": 17
+      },
+      {
+       "chord": "D/F#",
+       "col": 24
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 9
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "(Variação)",
+    "",
+    "Me promete amor sincero",
+    "Uma vida inteira",
+    "Que com você o meu inverno",
+    "Vira primavera",
+    "Vive me jurando estar apaixonada",
+    "Prometeu o mundo e nunca me deu nada",
+    "Você não cumpre nada",
+    "",
+    "Que se eu seguir o seu",
+    "Caminho eu chegarei ao céu",
+    "Eu vou provando o gosto amargo",
+    "Do seu doce  mel",
+    "Na mentira das palavras",
+    "entro no seu jogo",
+    "Procurando água só encontro fogo",
+    "E queimo nesse fogo"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "(Variação)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D9/F#",
+       "col": 22
+      }
+     ],
+     "lyric": "  Me promete amor sincero",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "D/F#",
+       "col": 17
+      }
+     ],
+     "lyric": "Uma vida inteira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "D5(9)",
+       "col": 26
+      }
+     ],
+     "lyric": "    Que com você o meu inverno"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "D/F#",
+       "col": 18
+      }
+     ],
+     "lyric": "Vira primavera"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "D4(6)",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "   Vive me jurando estar apaixonada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G7M/B",
+       "col": 12
+      },
+      {
+       "chord": "Am",
+       "col": 33
+      }
+     ],
+     "lyric": "Prometeu o mundo e nunca me deu nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am/G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 22
+      }
+     ],
+     "lyric": "     Você não cumpre nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "  Que se eu seguir o seu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9/F#",
+       "col": 1
+      },
+      {
+       "chord": "D/F#",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "D/F#",
+       "col": 29
+      }
+     ],
+     "lyric": "Caminho eu chegarei ao céu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "D5(9)",
+       "col": 30
+      }
+     ],
+     "lyric": "    Eu vou provando o gosto amargo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D/F#",
+       "col": 17
+      }
+     ],
+     "lyric": "Do seu doce  mel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "D4(6)",
+       "col": 21
+      }
+     ],
+     "lyric": "   Na mentira das palavras"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "entro no seu jogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G7M/B",
+       "col": 11
+      },
+      {
+       "chord": "Am",
+       "col": 29
+      }
+     ],
+     "lyric": "Procurando água só encontro fogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am/G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 21
+      }
+     ],
+     "lyric": "     E queimo nesse fogo"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Quando você fala, tão apaixonada",
+    "\"Meu amor eu sempre estarei contigo\"",
+    "Olho nos seus olhos me emociono e choro",
+    "Sei que é mentira mas me sinto vivo",
+    "Mesmo sendo falso o ar, sinto que respiro"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "D5(9)",
+       "col": 29
+      }
+     ],
+     "lyric": "Quando você fala, tão apaixonada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D/F#",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 34
+      }
+     ],
+     "lyric": "\"Meu amor eu sempre estarei contigo\""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "D5(9)",
+       "col": 36
+      }
+     ],
+     "lyric": "Olho nos seus olhos me emociono e choro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D/F#",
+       "col": 26
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      }
+     ],
+     "lyric": "Sei que é mentira mas me sinto vivo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "D4",
+       "col": 35
+      },
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "Mesmo sendo falso o ar, sinto que respiro"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Mentes tão bem",
+    "Que parece verdade",
+    "O que você me fala",
+    "Vou acreditando",
+    "",
+    "Mentes tão bem",
+    "Que até chego a imaginar",
+    "Que não quer me enganar",
+    "Que me ama de verdade",
+    "Mentes tão bem"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D5(9)",
+       "col": 12
+      }
+     ],
+     "lyric": "Mentes tão bem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "D6(11)/F#",
+       "col": 23
+      }
+     ],
+     "lyric": "     Que parece verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 15
+      }
+     ],
+     "lyric": "O que você me fala"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5(9)",
+       "col": 7
+      }
+     ],
+     "lyric": "Vou acreditando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D5(9)",
+       "col": 12
+      }
+     ],
+     "lyric": "Mentes tão bem",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 0
+      },
+      {
+       "chord": "Em7",
+       "col": 27
+      }
+     ],
+     "lyric": "     Que até chego a imaginar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 10
+      },
+      {
+       "chord": "A9/C#",
+       "col": 21
+      }
+     ],
+     "lyric": "Que não quer me enganar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 18
+      }
+     ],
+     "lyric": "Que me ama de verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      }
+     ],
+     "lyric": "      Mentes tão bem"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Quando você fala, tão apaixonada",
+    "\"Meu amor eu sempre estarei contigo\"",
+    "Olho nos seus olhos me emociono e choro",
+    "Sei que é mentira mas me sinto vivo",
+    "Mesmo sendo falso o ar, sinto que respiro"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "D5(9)",
+       "col": 29
+      }
+     ],
+     "lyric": "Quando você fala, tão apaixonada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D/F#",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 34
+      }
+     ],
+     "lyric": "\"Meu amor eu sempre estarei contigo\""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "D5(9)",
+       "col": 36
+      }
+     ],
+     "lyric": "Olho nos seus olhos me emociono e choro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D/F#",
+       "col": 26
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      }
+     ],
+     "lyric": "Sei que é mentira mas me sinto vivo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "D4",
+       "col": 35
+      },
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "Mesmo sendo falso o ar, sinto que respiro"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Mentes tão bem",
+    "Que parece verdade",
+    "O que você me fala",
+    "Vou acreditando",
+    "",
+    "Mentes tão bem",
+    "Que até chego a imaginar",
+    "Que não quer me enganar",
+    "Que me ama de verdade",
+    "Você mente tão bem",
+    "",
+    "Não me ama de verdade",
+    "",
+    "Você mente tão bem"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D5(9)",
+       "col": 12
+      }
+     ],
+     "lyric": "Mentes tão bem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "D6(11)/F#",
+       "col": 24
+      }
+     ],
+     "lyric": "     Que parece verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 15
+      }
+     ],
+     "lyric": "O que você me fala"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5(9)",
+       "col": 7
+      }
+     ],
+     "lyric": "Vou acreditando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D5(9)",
+       "col": 12
+      }
+     ],
+     "lyric": "Mentes tão bem",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 0
+      },
+      {
+       "chord": "Em7",
+       "col": 27
+      }
+     ],
+     "lyric": "     Que até chego a imaginar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 10
+      },
+      {
+       "chord": "A9/C#",
+       "col": 21
+      }
+     ],
+     "lyric": "Que não quer me enganar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 18
+      }
+     ],
+     "lyric": "Que me ama de verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      }
+     ],
+     "lyric": "      Você mente tão bem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "A5(9)",
+       "col": 4
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "D4",
+       "col": 22
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Não me ama de verdade",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Você mente tão bem",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D11/F#",
+       "col": 3
+      },
+      {
+       "chord": "D/F#",
+       "col": 11
+      },
+      {
+       "chord": "D9/F#",
+       "col": 17
+      },
+      {
+       "chord": "D/F#",
+       "col": 24
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

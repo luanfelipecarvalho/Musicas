@@ -1,0 +1,572 @@
+{
+ "id": "vai-dar-namoro",
+ "title": "Vai Dar Namoro",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Do jeito que você me olha, vai dar namoro!",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/vai-dar-namoro/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:25:01.307Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "Do jeito que você me olha, vai dar namoro!",
+    "Do jeito que você me olha, vai dar namoro!",
+    "Do jeito que você me olha, vai dar namoro!",
+    "Do jeito que você me olha, vai dar namoro!",
+    "Vai dar namoro, pousou um avião no meu aeroporto.",
+    "É como uma embarcação que chegou no meu porto",
+    "Distribuindo charme e muita sedução",
+    "Tem jeito não, to gamadão que Deus me ajude",
+    "Ela é mais que linda ta me dando bola",
+    "Ta parecendo grude ta na minha cola",
+    "Ta bombeando amor esse meu coração",
+    "É, vai da praia e namoro, já deu muito carinho",
+    "Jóia rara tesouro, já não estou sozinho.",
+    "Já tenho a chave do seu coração.",
+    "É, já pos fogo em mim me deixa de perna bamba.",
+    "É de arrancar suspiro, nosso namoro deu samba.",
+    "Já é a dona da minha paixão",
+    "Do jeito que você me olha, vai dar namoro!",
+    "Do jeito que você me olha, vai dar namoro!",
+    "Do jeito que você me olha, vai dar namoro!",
+    "Do jeito que você me olha, vai dar namoro!",
+    "",
+    "É, vai da praia e namoro, já deu muito carinho...",
+    "Jóia rara tesouro, já não estou sozinho.",
+    "Já tenho a chave do seu coração.",
+    "É, já pos fogo em mim me deixa de perna bamba.",
+    "É de arrancar suspiro, nosso namoro deu samba.",
+    "Já é a dona da minha paixão",
+    "Do jeito que você me olha, vai dar namoro!",
+    "Do jeito que você me olha, vai dar namoro!",
+    "Vai dar namoro vai",
+    "Do jeito que você me olha, vai dar namoro!",
+    "Do jeito que você me olha, vai dar namoro!",
+    "Se vai."
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 35
+      }
+     ],
+     "lyric": "Do jeito que você me olha, vai dar namoro!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 39
+      },
+      {
+       "chord": "D",
+       "col": 48
+      }
+     ],
+     "lyric": "Do jeito que você me olha, vai dar namoro!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "Am7",
+       "col": 41
+      }
+     ],
+     "lyric": "Do jeito que você me olha, vai dar namoro!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 37
+      },
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "Do jeito que você me olha, vai dar namoro!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 27
+      },
+      {
+       "chord": "G",
+       "col": 44
+      }
+     ],
+     "lyric": "Vai dar namoro, pousou um avião no meu aeroporto."
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 16
+      },
+      {
+       "chord": "Am",
+       "col": 40
+      }
+     ],
+     "lyric": "É como uma embarcação que chegou no meu porto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Distribuindo charme e muita sedução"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 21
+      },
+      {
+       "chord": "Am",
+       "col": 39
+      }
+     ],
+     "lyric": "Tem jeito não, to gamadão que Deus me ajude"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "Ela é mais que linda ta me dando bola"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 17
+      },
+      {
+       "chord": "Am",
+       "col": 32
+      }
+     ],
+     "lyric": "Ta parecendo grude ta na minha cola"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 37
+      }
+     ],
+     "lyric": "Ta bombeando amor esse meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 40
+      }
+     ],
+     "lyric": "É, vai da praia e namoro, já deu muito carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 15
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "Jóia rara tesouro, já não estou sozinho."
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Já tenho a chave do seu coração."
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 40
+      }
+     ],
+     "lyric": "É, já pos fogo em mim me deixa de perna bamba."
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 17
+      },
+      {
+       "chord": "Am",
+       "col": 40
+      }
+     ],
+     "lyric": "É de arrancar suspiro, nosso namoro deu samba."
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "Já é a dona da minha paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 39
+      }
+     ],
+     "lyric": "Do jeito que você me olha, vai dar namoro!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 39
+      },
+      {
+       "chord": "D",
+       "col": 48
+      }
+     ],
+     "lyric": "Do jeito que você me olha, vai dar namoro!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 39
+      }
+     ],
+     "lyric": "Do jeito que você me olha, vai dar namoro!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 39
+      }
+     ],
+     "lyric": "Do jeito que você me olha, vai dar namoro!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "Bm7",
+       "col": 7
+      },
+      {
+       "chord": "Am7",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "G/C",
+       "col": 20
+      },
+      {
+       "chord": "D#",
+       "col": 25
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 40
+      }
+     ],
+     "lyric": "É, vai da praia e namoro, já deu muito carinho...",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 15
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "Jóia rara tesouro, já não estou sozinho."
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Já tenho a chave do seu coração."
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 40
+      }
+     ],
+     "lyric": "É, já pos fogo em mim me deixa de perna bamba."
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 17
+      },
+      {
+       "chord": "Am",
+       "col": 40
+      }
+     ],
+     "lyric": "É de arrancar suspiro, nosso namoro deu samba."
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "Já é a dona da minha paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 37
+      }
+     ],
+     "lyric": "Do jeito que você me olha, vai dar namoro!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      },
+      {
+       "chord": "D",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 38
+      }
+     ],
+     "lyric": "Do jeito que você me olha, vai dar namoro!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": "Vai dar namoro vai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 37
+      }
+     ],
+     "lyric": "Do jeito que você me olha, vai dar namoro!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 38
+      },
+      {
+       "chord": "G/B",
+       "col": 40
+      },
+      {
+       "chord": "Am",
+       "col": 44
+      }
+     ],
+     "lyric": "Do jeito que você me olha, vai dar namoro!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Se vai."
+    }
+   ]
+  }
+ ]
+}

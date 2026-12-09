@@ -1,0 +1,101 @@
+{
+ "version": "2026-12-09T18:23:19.731Z",
+ "songs": [
+  {
+   "id": "boate-azul",
+   "title": "Boate Azul",
+   "artist": "Bruno & Marrone",
+   "style": "raiz",
+   "originalKey": "Cm",
+   "chorusFirstLine": "Sair de que jeito",
+   "placeholder": false,
+   "hasChords": true,
+   "spotifyUrl": null,
+   "file": "songs/boate-azul.json"
+  },
+  {
+   "id": "borboletas",
+   "title": "Borboletas",
+   "artist": "Victor & Leo",
+   "style": "universitario",
+   "originalKey": "C",
+   "chorusFirstLine": "",
+   "placeholder": true,
+   "hasChords": false,
+   "spotifyUrl": null,
+   "file": "songs/borboletas.json"
+  },
+  {
+   "id": "chalana",
+   "title": "Chalana",
+   "artist": "Almir Sater",
+   "style": "raiz",
+   "originalKey": "D",
+   "chorusFirstLine": "",
+   "placeholder": true,
+   "hasChords": false,
+   "spotifyUrl": null,
+   "file": "songs/chalana.json"
+  },
+  {
+   "id": "e-o-amor",
+   "title": "É o Amor",
+   "artist": "Zezé Di Camargo & Luciano",
+   "style": "raiz",
+   "originalKey": "G",
+   "chorusFirstLine": "",
+   "placeholder": true,
+   "hasChords": false,
+   "spotifyUrl": null,
+   "file": "songs/e-o-amor.json"
+  },
+  {
+   "id": "evidencias",
+   "title": "Evidências",
+   "artist": "Chitãozinho & Xororó",
+   "style": "raiz",
+   "originalKey": "E",
+   "chorusFirstLine": "",
+   "placeholder": true,
+   "hasChords": false,
+   "spotifyUrl": null,
+   "file": "songs/evidencias.json"
+  },
+  {
+   "id": "fio-de-cabelo",
+   "title": "Fio de Cabelo",
+   "artist": "Chitãozinho & Xororó",
+   "style": "raiz",
+   "originalKey": "D",
+   "chorusFirstLine": "",
+   "placeholder": true,
+   "hasChords": false,
+   "spotifyUrl": null,
+   "file": "songs/fio-de-cabelo.json"
+  },
+  {
+   "id": "pense-em-mim",
+   "title": "Pense em Mim",
+   "artist": "Leandro & Leonardo",
+   "style": "raiz",
+   "originalKey": "A",
+   "chorusFirstLine": "",
+   "placeholder": true,
+   "hasChords": false,
+   "spotifyUrl": null,
+   "file": "songs/pense-em-mim.json"
+  },
+  {
+   "id": "temporal-de-amor",
+   "title": "Temporal de Amor",
+   "artist": "Leandro & Leonardo",
+   "style": "universitario",
+   "originalKey": "G",
+   "chorusFirstLine": "",
+   "placeholder": true,
+   "hasChords": false,
+   "spotifyUrl": null,
+   "file": "songs/temporal-de-amor.json"
+  }
+ ]
+}

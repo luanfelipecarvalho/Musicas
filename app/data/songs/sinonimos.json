@@ -1,0 +1,1051 @@
+{
+ "id": "sinonimos",
+ "title": "Sinônimos (part. Zé Ramalho)",
+ "artist": "Chitãozinho & Xororó",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "O amor é feito de paixões",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/chitaozinho-e-xororo/sinonimos/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:49:33.738Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "Dm7",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "Dm7",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Quanto tempo o coração",
+    "Leva pra saber",
+    "Que o sinônimo de amar",
+    "É sofrer",
+    "Num aroma de amores",
+    "Pode haver espinhos",
+    "É como ter mulheres em milhões",
+    "E ser sozinho"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      }
+     ],
+     "lyric": "  Quanto tempo o coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 24
+      }
+     ],
+     "lyric": "Leva pra saber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      }
+     ],
+     "lyric": "  Que o sinônimo de amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 20
+      }
+     ],
+     "lyric": "É sofrer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 17
+      }
+     ],
+     "lyric": "  Num aroma de amores"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 11
+      },
+      {
+       "chord": "F",
+       "col": 26
+      }
+     ],
+     "lyric": "Pode haver espinhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      }
+     ],
+     "lyric": "  É como ter mulheres em milhões"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 24
+      }
+     ],
+     "lyric": "E ser sozinho"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão 1",
+   "lyricsLines": [
+    "Na solidão de casa",
+    "Descansar",
+    "O sentido da vida, encontrar",
+    "Quem pode dizer onde",
+    "A felicidade, está?"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 17
+      }
+     ],
+     "lyric": "  Na solidão de casa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 20
+      }
+     ],
+     "lyric": "Descansar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Dm7",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 28
+      }
+     ],
+     "lyric": "  O sentido da vida, encontrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 6
+      }
+     ],
+     "lyric": "Quem pode dizer onde"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 9
+      },
+      {
+       "chord": "F",
+       "col": 20
+      }
+     ],
+     "lyric": "A felicidade, está?"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "O amor é feito de paixões",
+    "E quando perde a razão",
+    "Não sabe quem vai machucar",
+    "Quem ama nunca sente medo",
+    "De contar o seu segredo",
+    "Sinônimo de amor é amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 24
+      }
+     ],
+     "lyric": "  O amor é feito de paixões"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 20
+      }
+     ],
+     "lyric": "E quando perde a razão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Não sabe quem vai machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 22
+      }
+     ],
+     "lyric": "Quem ama nunca sente medo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 20
+      }
+     ],
+     "lyric": "De contar o seu segredo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Sinônimo de amor é amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Quem revelará o mistério",
+    "Que tenha fé",
+    "E quantos segredos traz",
+    "O coração de uma mulher",
+    "Como é triste a tristeza",
+    "Mendigando um sorriso",
+    "Um cego procurando a luz",
+    "Na imensidão do paraíso"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 22
+      }
+     ],
+     "lyric": "  Quem revelará o mistério"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Que tenha fé"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 23
+      }
+     ],
+     "lyric": "  E quantos segredos traz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 34
+      }
+     ],
+     "lyric": "O coração de uma mulher"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 23
+      }
+     ],
+     "lyric": "  Como é triste a tristeza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "Mendigando um sorriso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 24
+      }
+     ],
+     "lyric": "  Um cego procurando a luz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 20
+      },
+      {
+       "chord": "C",
+       "col": 34
+      }
+     ],
+     "lyric": "Na imensidão do paraíso"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão 2",
+   "lyricsLines": [
+    "Quem tem amor na vida",
+    "Tem sorte",
+    "Quem na fraqueza sabe",
+    "Ser bem mais forte",
+    "Ninguém sabe dizer",
+    "Onde a felicidade, está"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "  Quem tem amor na vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Tem sorte"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "  Quem na fraqueza sabe"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Ser bem mais forte"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 1
+      }
+     ],
+     "lyric": "Ninguém sabe dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 34
+      }
+     ],
+     "lyric": "Onde a felicidade, está"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "O amor é feito de paixões",
+    "E quando perde a razão",
+    "Não sabe quem vai machucar",
+    "Quem ama nunca sente medo",
+    "De contar o seu segredo",
+    "Sinônimo de amor é amar",
+    "",
+    "O amor é feito de paixões",
+    "E quando perde a razão",
+    "Não sabe quem vai machucar",
+    "Quem ama nunca sente medo",
+    "De contar o seu segredo",
+    "Sinônimo de amor é amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 24
+      }
+     ],
+     "lyric": "  O amor é feito de paixões"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "E quando perde a razão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Não sabe quem vai machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 22
+      }
+     ],
+     "lyric": "Quem ama nunca sente medo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "De contar o seu segredo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Sinônimo de amor é amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 22
+      }
+     ],
+     "lyric": "O amor é feito de paixões",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "E quando perde a razão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Não sabe quem vai machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 22
+      }
+     ],
+     "lyric": "Quem ama nunca sente medo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "De contar o seu segredo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Sinônimo de amor é amar"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Dm7",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Terceira Parte",
+   "lyricsLines": [
+    "Quem revelará o mistério",
+    "Que tenha fé",
+    "E quantos segredos traz",
+    "O coração de uma mulher",
+    "Como é triste a tristeza",
+    "Mendigando um sorriso",
+    "Um cego procurando a luz",
+    "Na imensidão do paraíso"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "  Quem revelará o mistério"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 24
+      }
+     ],
+     "lyric": "Que tenha fé"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "  E quantos segredos traz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 21
+      },
+      {
+       "chord": "F",
+       "col": 36
+      }
+     ],
+     "lyric": "O coração de uma mulher"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "  Como é triste a tristeza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 18
+      },
+      {
+       "chord": "F",
+       "col": 33
+      }
+     ],
+     "lyric": "Mendigando um sorriso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "  Um cego procurando a luz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 20
+      },
+      {
+       "chord": "F",
+       "col": 35
+      }
+     ],
+     "lyric": "Na imensidão do paraíso"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "O amor é feito de paixões",
+    "E quando perde a razão",
+    "Não sabe quem vai machucar",
+    "Quem ama nunca sente medo",
+    "De contar o seu segredo",
+    "Sinônimo de amor é amar",
+    "",
+    "O amor é feito de paixões",
+    "E quando perde a razão",
+    "Não sabe quem vai machucar",
+    "Quem ama nunca sente medo",
+    "De contar o seu segredo",
+    "Sinônimo de amor é amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 24
+      }
+     ],
+     "lyric": "  O amor é feito de paixões"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 20
+      }
+     ],
+     "lyric": "E quando perde a razão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Não sabe quem vai machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 22
+      }
+     ],
+     "lyric": "Quem ama nunca sente medo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 20
+      }
+     ],
+     "lyric": "De contar o seu segredo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Sinônimo de amor é amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 22
+      }
+     ],
+     "lyric": "O amor é feito de paixões",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 20
+      }
+     ],
+     "lyric": "E quando perde a razão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Não sabe quem vai machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 22
+      }
+     ],
+     "lyric": "Quem ama nunca sente medo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 20
+      }
+     ],
+     "lyric": "De contar o seu segredo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Sinônimo de amor é amar"
+    }
+   ]
+  }
+ ]
+}

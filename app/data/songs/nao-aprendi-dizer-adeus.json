@@ -1,0 +1,682 @@
+{
+ "id": "nao-aprendi-dizer-adeus",
+ "title": "Não Aprendi a Dizer Adeus",
+ "artist": "Leonardo",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Não aprendi dizer adeus",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/leonardo/nao-aprendi-dizer-adeus/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:42:43.441Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "D7",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Não aprendi dizer adeus",
+    "Não sei se vou me acostumar",
+    "Olhando assim nos olhos teus",
+    "",
+    "Sei que vai ficar nos meus",
+    "A marca desse olhar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Não aprendi dizer adeus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Não sei se vou me acostumar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 25
+      }
+     ],
+     "lyric": "Olhando assim nos olhos teus"
+    },
+    {
+     "chords": [],
+     "lyric": "Sei que vai ficar nos meus",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "A marca desse olhar"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Não tenho nada pra dizer",
+    "Só o silêncio vai falar por mim",
+    "Eu sei guardar a minha dor",
+    "Apesar de tanto amor vai ser",
+    "Melhor assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Não tenho nada pra dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Só o silêncio vai falar por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu sei guardar a minha dor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 17
+      }
+     ],
+     "lyric": "Apesar de tanto amor vai ser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "G7",
+       "col": 13
+      }
+     ],
+     "lyric": "Melhor assim"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Não aprendi dizer adeus",
+    "Mas tenho que aceitar",
+    "Que amores vêm e vão",
+    "São aves de verão",
+    "Se tens que me deixar",
+    "Que seja, então, feliz",
+    "",
+    "Não aprendi dizer adeus",
+    "Mas deixo você ir",
+    "Sem lágrimas no olhar",
+    "Se o adeus me machucar",
+    "O inverno vai passar",
+    "E apaga a cicatriz"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Não aprendi dizer adeus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Mas tenho que aceitar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 18
+      }
+     ],
+     "lyric": "Que amores vêm e vão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 15
+      }
+     ],
+     "lyric": "São aves de verão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      },
+      {
+       "chord": "D7",
+       "col": 22
+      }
+     ],
+     "lyric": "Se tens que me deixar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "G7",
+       "col": 23
+      }
+     ],
+     "lyric": "Que seja, então, feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Não aprendi dizer adeus",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "Mas deixo você ir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 19
+      }
+     ],
+     "lyric": "Sem lágrimas no olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 18
+      }
+     ],
+     "lyric": "Se o adeus me machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      },
+      {
+       "chord": "D7",
+       "col": 22
+      }
+     ],
+     "lyric": "O inverno vai passar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "G7",
+       "col": 20
+      }
+     ],
+     "lyric": "E apaga a cicatriz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "D7",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Não tenho nada pra dizer",
+    "Só o silêncio vai falar por mim",
+    "Eu sei guardar a minha dor",
+    "Apesar de tanto amor vai ser",
+    "Melhor assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Não tenho nada pra dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Só o silêncio vai falar por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu sei guardar a minha dor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 17
+      }
+     ],
+     "lyric": "Apesar de tanto amor vai ser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "G7",
+       "col": 13
+      }
+     ],
+     "lyric": "Melhor assim"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Não aprendi dizer adeus",
+    "Mas tenho que aceitar",
+    "Que amores vêm e vão",
+    "São aves de verão",
+    "Se tens que me deixar",
+    "Que seja, então, feliz",
+    "",
+    "Não aprendi dizer adeus",
+    "Mas deixo você ir",
+    "Sem lágrimas no olhar",
+    "Se adeus me machucar",
+    "O inverno vai passar",
+    "E apaga a cicatriz",
+    "",
+    "Não aprendi dizer adeus",
+    "Mas tenho que aceitar",
+    "Que amores vêm e vão",
+    "São aves de verão",
+    "Se tens que me deixar",
+    "Que seja, então, feliz",
+    "",
+    "Não aprendi dizer adeus",
+    "Mas deixo você ir",
+    "Sem lágrimas no olhar",
+    "Se adeus me machucar",
+    "O inverno vai passar",
+    "E apaga a cicatriz"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Não aprendi dizer adeus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Mas tenho que aceitar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 18
+      }
+     ],
+     "lyric": "Que amores vêm e vão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 13
+      }
+     ],
+     "lyric": "São aves de verão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 19
+      },
+      {
+       "chord": "D7",
+       "col": 22
+      }
+     ],
+     "lyric": "Se tens que me deixar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "G7",
+       "col": 23
+      }
+     ],
+     "lyric": "Que seja, então, feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Não aprendi dizer adeus",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "Mas deixo você ir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 19
+      }
+     ],
+     "lyric": "Sem lágrimas no olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 16
+      }
+     ],
+     "lyric": "Se adeus me machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      },
+      {
+       "chord": "D7",
+       "col": 21
+      }
+     ],
+     "lyric": "O inverno vai passar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "G7",
+       "col": 20
+      }
+     ],
+     "lyric": "E apaga a cicatriz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Não aprendi dizer adeus",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Mas tenho que aceitar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 18
+      }
+     ],
+     "lyric": "Que amores vêm e vão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 13
+      }
+     ],
+     "lyric": "São aves de verão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 19
+      },
+      {
+       "chord": "D7",
+       "col": 22
+      }
+     ],
+     "lyric": "Se tens que me deixar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "G7",
+       "col": 23
+      }
+     ],
+     "lyric": "Que seja, então, feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Não aprendi dizer adeus",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "Mas deixo você ir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 19
+      }
+     ],
+     "lyric": "Sem lágrimas no olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 16
+      }
+     ],
+     "lyric": "Se adeus me machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      },
+      {
+       "chord": "D7",
+       "col": 21
+      }
+     ],
+     "lyric": "O inverno vai passar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "D7",
+       "col": 22
+      },
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "E apaga a cicatriz"
+    }
+   ]
+  }
+ ]
+}

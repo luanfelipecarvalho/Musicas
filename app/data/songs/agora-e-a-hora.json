@@ -1,0 +1,1035 @@
+{
+ "id": "agora-e-a-hora",
+ "title": "A Hora É Agora",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Paz e amor",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/agora-e-a-hora/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:45:05.941Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Intro 2",
+   "lyricsLines": [
+    "Oh oh,   na na",
+    "Na na na na   na na na",
+    "Oh oh,   na na",
+    "Na na na na   na na na",
+    "Oh oh,   na na",
+    "Na na na na   na na na"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Oh oh,   na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "  Na na na na   na na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Oh oh,   na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "  Na na na na   na na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Oh oh,   na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "  Na na na na   na na na"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Aumente o som",
+    "Pra ficar bom a nossa festa",
+    "Não tem hora pra acabar",
+    "",
+    "O teu sorriso",
+    "Abre as portas do paraíso",
+    "Vem comigo pra gente dançar",
+    "",
+    "A melhor hora,   sempre é agora",
+    "E o melhor lugar é sempre",
+    "Onde você está",
+    "",
+    "E a luz nunca se apaga",
+    "Juízo sempre acaba",
+    "E a nossa música vai começar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": "   Aumente o som"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "  Pra ficar bom a nossa festa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Não tem hora pra acabar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": "   O teu sorriso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "  Abre as portas do paraíso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Vem comigo pra gente dançar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 18
+      }
+     ],
+     "lyric": "   A melhor hora,   sempre é agora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "E o melhor lugar é sempre"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "Onde você está"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": "   E a luz nunca se apaga",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "  Juízo sempre acaba"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "   E a nossa música vai começar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Paz e amor",
+    "É o que eu quero pra nós",
+    "E que nada nesse mundo",
+    "Cale a nossa voz",
+    "Céu e mar e alguém para amar",
+    "E o arrepio toda vez",
+    "Que a gente se encontrar",
+    "",
+    "E nunca vai passar",
+    "Mesmo quando o sol chegar oh oh"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Paz e amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "É o que eu quero pra nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "E que nada nesse mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Cale a nossa voz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Céu e mar e alguém para amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "E o arrepio toda vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": "Que a gente se encontrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 9
+      }
+     ],
+     "lyric": "E nunca vai passar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Mesmo quando o sol chegar oh oh"
+    }
+   ]
+  },
+  {
+   "name": "Pós-Refrão",
+   "lyricsLines": [
+    "Oh oh,   na na",
+    "Na na na na   na na na",
+    "Oh oh,   na na"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Oh oh,   na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "  Na na na na   na na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Oh oh,   na na"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Aumente o som",
+    "Pra ficar bom a nossa festa",
+    "Não tem hora pra acabar",
+    "",
+    "O teu sorriso",
+    "Abre as portas do paraíso",
+    "Vem comigo pra gente dançar",
+    "",
+    "A melhor hora,   sempre é agora",
+    "E o melhor lugar é sempre",
+    "Onde você está",
+    "",
+    "E a luz nunca se apaga",
+    "Juízo sempre acaba",
+    "E a nossa música vai começar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": "   Aumente o som"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "  Pra ficar bom a nossa festa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Não tem hora pra acabar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": "   O teu sorriso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "  Abre as portas do paraíso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Vem comigo pra gente dançar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 18
+      }
+     ],
+     "lyric": "   A melhor hora,   sempre é agora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "E o melhor lugar é sempre"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "Onde você está"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": "   E a luz nunca se apaga",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "  Juízo sempre acaba"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "   E a nossa música vai começar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Paz e amor",
+    "É o que eu quero pra nós",
+    "E que nada nesse mundo",
+    "Cale a nossa voz",
+    "Céu e mar e alguém para amar",
+    "E o arrepio toda vez",
+    "Que a gente se encontrar",
+    "",
+    "Paz e amor",
+    "É o que eu quero pra nós",
+    "E que nada nesse mundo",
+    "Cale a nossa voz",
+    "Céu e mar e alguém para amar",
+    "E o arrepio toda vez",
+    "Que a gente se encontrar",
+    "",
+    "E nunca vai passar",
+    "Mesmo quando o sol chegar oh oh"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Paz e amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "É o que eu quero pra nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "E que nada nesse mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Cale a nossa voz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Céu e mar e alguém para amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "E o arrepio toda vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": "Que a gente se encontrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Paz e amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "É o que eu quero pra nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "E que nada nesse mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Cale a nossa voz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Céu e mar e alguém para amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "E o arrepio toda vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": "Que a gente se encontrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 9
+      }
+     ],
+     "lyric": "E nunca vai passar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Mesmo quando o sol chegar oh oh"
+    }
+   ]
+  },
+  {
+   "name": "Pós-Refrão 2",
+   "lyricsLines": [
+    "Na Na,   na na",
+    "Na na na na   na na na",
+    "",
+    "Na Na,   na na",
+    "Na na na na   na na na",
+    "",
+    "Oh oh,   na na",
+    "Na na na na   na na na",
+    "Oh oh,   na na",
+    "Na na na na   na na na",
+    "Oh oh,   na na",
+    "Na na na na   na na na"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Na Na,   na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "  Na na na na   na na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Na Na,   na na",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "  Na na na na   na na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Oh oh,   na na",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "  Na na na na   na na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Oh oh,   na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "  Na na na na   na na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Oh oh,   na na"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "  Na na na na   na na na"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

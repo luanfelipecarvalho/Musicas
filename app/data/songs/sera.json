@@ -1,0 +1,728 @@
+{
+ "id": "sera",
+ "title": "Será",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Sou primeiro homem da lua",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/sera/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:26:17.940Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "Sou primeiro homem da lua",
+    "fazendo o que ninguém já fez",
+    "sou aquele homem na rua",
+    "amando pela décima vez",
+    "sou apenas um ser humano que precisa sonhar",
+    "antes de ir trabalhar.",
+    "",
+    "O que será? será,Quem viver verá",
+    "",
+    "ouço o que dizem as palavras",
+    "mesmo quando não dizem nada,",
+    "só que a vida não teria sentido",
+    "se você não estivesse comigo",
+    "juntos não há nada a temer pois",
+    "todo aquele que da mas mais terá o que receber,",
+    "é inútil nadar contra corrente afinal quem decide",
+    "é o coração.",
+    "",
+    "O que será será,quem viver verá.O que será",
+    "será, quem viver verá,",
+    "há uma noite que não sé acaba",
+    "onde toda estrela é você",
+    "24 horas por dia",
+    "no céu que já não cabe em mim",
+    "",
+    "E juntos não há nada a temer pois",
+    "todo aquele que da mas mais terá o que receber,",
+    "é inútil nadar contra corrente afinal quem decide",
+    "é o coração.",
+    "",
+    "O que será? será,Quem viver verá,O que será ah,ah,ah?",
+    "será,Quem viver verá,O que será? será,Quem viver verá,",
+    "O que será,ah,ah,ah? será,Quem viver verá,uhuhuhuhuhuhuhuh,",
+    "uhuhuhuhuhuhuh."
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "Am7",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      },
+      {
+       "chord": "Am7",
+       "col": 24
+      }
+     ],
+     "lyric": " Sou primeiro homem da lua",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": " fazendo o que ninguém já fez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "Am7",
+       "col": 22
+      }
+     ],
+     "lyric": " sou aquele homem na rua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 2
+      },
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": " amando pela décima vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "Em",
+       "col": 33
+      },
+      {
+       "chord": "Am",
+       "col": 44
+      }
+     ],
+     "lyric": " sou apenas um ser humano que precisa sonhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": " antes de ir trabalhar."
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "Dm",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 25
+      },
+      {
+       "chord": "Dm",
+       "col": 29
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": " O que será? será,Quem viver verá",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "Am7",
+       "col": 28
+      }
+     ],
+     "lyric": " ouço o que dizem as palavras",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 2
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": " mesmo quando não dizem nada,"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      },
+      {
+       "chord": "Dm",
+       "col": 20
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      },
+      {
+       "chord": "F",
+       "col": 30
+      }
+     ],
+     "lyric": " só que a vida não teria sentido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": " se você não estivesse comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 2
+      },
+      {
+       "chord": "F",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": " juntos não há nada a temer pois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 36
+      },
+      {
+       "chord": "G",
+       "col": 45
+      }
+     ],
+     "lyric": "todo aquele que da mas mais terá o que receber,"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 2
+      },
+      {
+       "chord": "F",
+       "col": 18
+      },
+      {
+       "chord": "G",
+       "col": 28
+      },
+      {
+       "chord": "Em",
+       "col": 35
+      },
+      {
+       "chord": "Am",
+       "col": 46
+      }
+     ],
+     "lyric": "é inútil nadar contra corrente afinal quem decide"
+    },
+    {
+     "chords": [],
+     "lyric": "  é o coração."
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "Dm",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 23
+      },
+      {
+       "chord": "Dm",
+       "col": 27
+      },
+      {
+       "chord": "G",
+       "col": 30
+      },
+      {
+       "chord": "C",
+       "col": 40
+      }
+     ],
+     "lyric": "O que será será,quem viver verá.O que será",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "Dm",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "será, quem viver verá,"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "Am",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "F",
+       "col": 32
+      }
+     ],
+     "lyric": "    há uma noite que não sé acaba"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      }
+     ],
+     "lyric": "onde toda estrela é você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "Am",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "F",
+       "col": 20
+      }
+     ],
+     "lyric": "    24 horas por dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "Am",
+       "col": 27
+      }
+     ],
+     "lyric": "no céu que já não cabe em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "Dm",
+       "col": 7
+      },
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "F",
+       "col": 17
+      },
+      {
+       "chord": "Dm",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 22
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "E juntos não há nada a temer pois",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 36
+      },
+      {
+       "chord": "G",
+       "col": 45
+      }
+     ],
+     "lyric": "todo aquele que da mas mais terá o que receber,"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 2
+      },
+      {
+       "chord": "F",
+       "col": 18
+      },
+      {
+       "chord": "G",
+       "col": 28
+      },
+      {
+       "chord": "Em",
+       "col": 35
+      },
+      {
+       "chord": "Am",
+       "col": 46
+      }
+     ],
+     "lyric": "é inútil nadar contra corrente afinal quem decide"
+    },
+    {
+     "chords": [],
+     "lyric": "  é o coração."
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 24
+      },
+      {
+       "chord": "Em",
+       "col": 28
+      },
+      {
+       "chord": "A",
+       "col": 31
+      },
+      {
+       "chord": "D",
+       "col": 41
+      }
+     ],
+     "lyric": "O que será? será,Quem viver verá,O que será ah,ah,ah?",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "Em",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 20
+      },
+      {
+       "chord": "D",
+       "col": 30
+      },
+      {
+       "chord": "Em",
+       "col": 34
+      },
+      {
+       "chord": "A",
+       "col": 37
+      },
+      {
+       "chord": "D",
+       "col": 45
+      },
+      {
+       "chord": "Em",
+       "col": 50
+      },
+      {
+       "chord": "A",
+       "col": 53
+      }
+     ],
+     "lyric": "será,Quem viver verá,O que será? será,Quem viver verá,"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "Em",
+       "col": 21
+      },
+      {
+       "chord": "A",
+       "col": 24
+      },
+      {
+       "chord": "D",
+       "col": 33
+      },
+      {
+       "chord": "Em",
+       "col": 37
+      },
+      {
+       "chord": "A",
+       "col": 40
+      },
+      {
+       "chord": "G",
+       "col": 44
+      }
+     ],
+     "lyric": "O que será,ah,ah,ah? será,Quem viver verá,uhuhuhuhuhuhuhuh,"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      }
+     ],
+     "lyric": "uhuhuhuhuhuhuh."
+    }
+   ]
+  }
+ ]
+}

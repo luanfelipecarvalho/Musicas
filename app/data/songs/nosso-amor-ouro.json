@@ -1,0 +1,585 @@
+{
+ "id": "nosso-amor-ouro",
+ "title": "Nosso Amor É Ouro",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Ab",
+ "chorusFirstLine": "Nosso amor é sangue e coração",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/nosso-amor-ouro/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:40:53.772Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 0
+      },
+      {
+       "chord": "D#",
+       "col": 4
+      },
+      {
+       "chord": "C#",
+       "col": 8
+      },
+      {
+       "chord": "G#",
+       "col": 12
+      },
+      {
+       "chord": "D#",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 0
+      },
+      {
+       "chord": "D#",
+       "col": 4
+      },
+      {
+       "chord": "C#",
+       "col": 8
+      },
+      {
+       "chord": "D#",
+       "col": 12
+      },
+      {
+       "chord": "G#",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Nosso amor é ouro, joia rara de se ver",
+    "É chuva de sonhos coloridos com prazer",
+    "Somos o desejo e a paixão",
+    "Nós somos um querer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 0
+      }
+     ],
+     "lyric": "Nosso amor é ouro, joia rara de se ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 0
+      }
+     ],
+     "lyric": "É chuva de sonhos coloridos com prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 0
+      },
+      {
+       "chord": "C#",
+       "col": 22
+      }
+     ],
+     "lyric": "Somos o desejo e a paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 17
+      }
+     ],
+     "lyric": "Nós somos um querer"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Coração na boca e um sorriso no olhar",
+    "O suor na pele e a música no ar",
+    "Nós dois em nosso ninho",
+    "Entregues ao sabor de amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 0
+      }
+     ],
+     "lyric": "Coração na boca e um sorriso no olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 0
+      }
+     ],
+     "lyric": "O suor na pele e a música no ar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 6
+      }
+     ],
+     "lyric": "Nós dois em nosso ninho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 6
+      },
+      {
+       "chord": "G#",
+       "col": 24
+      }
+     ],
+     "lyric": "Entregues ao sabor de amar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Nosso amor é sangue e coração",
+    "É sonho que eu jamais quero acordar",
+    "Apaixonadamente apaixonados",
+    "Como o peixe e o mar",
+    "",
+    "Somos a semente e o chão",
+    "Somos como a arca e o tesouro",
+    "Nosso amor é forte, é diamante",
+    "Nosso amor é ouro"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 1
+      }
+     ],
+     "lyric": "Nosso amor é sangue e coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 4
+      }
+     ],
+     "lyric": "É sonho que eu jamais quero acordar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 2
+      }
+     ],
+     "lyric": "Apaixonadamente apaixonados"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 18
+      }
+     ],
+     "lyric": "Como o peixe e o mar"
+    },
+    {
+     "chords": [],
+     "lyric": "Somos a semente e o chão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 1
+      }
+     ],
+     "lyric": "Somos como a arca e o tesouro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 3
+      },
+      {
+       "chord": "D#",
+       "col": 28
+      }
+     ],
+     "lyric": "Nosso amor é forte, é diamante"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 7
+      },
+      {
+       "chord": "G#",
+       "col": 16
+      }
+     ],
+     "lyric": "Nosso amor é ouro"
+    }
+   ]
+  },
+  {
+   "name": "Solo Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 0
+      },
+      {
+       "chord": "D#",
+       "col": 4
+      },
+      {
+       "chord": "C#",
+       "col": 8
+      },
+      {
+       "chord": "G#",
+       "col": 12
+      },
+      {
+       "chord": "D#",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 0
+      },
+      {
+       "chord": "D#",
+       "col": 4
+      },
+      {
+       "chord": "C#",
+       "col": 8
+      },
+      {
+       "chord": "D#",
+       "col": 12
+      },
+      {
+       "chord": "G#",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Coração na boca e um sorriso no olhar",
+    "O suor na pele e a música no ar",
+    "Nós dois em nosso ninho",
+    "Entregues ao sabor de amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 0
+      }
+     ],
+     "lyric": "Coração na boca e um sorriso no olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 0
+      }
+     ],
+     "lyric": "O suor na pele e a música no ar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 6
+      }
+     ],
+     "lyric": "Nós dois em nosso ninho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 6
+      },
+      {
+       "chord": "G#",
+       "col": 24
+      }
+     ],
+     "lyric": "Entregues ao sabor de amar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Nosso amor é sangue e coração",
+    "É sonho que eu jamais quero acordar",
+    "Apaixonadamente apaixonados",
+    "Como o peixe e o mar",
+    "",
+    "Somos a semente e o chão",
+    "Somos como a arca e o tesouro",
+    "Nosso amor é forte, é diamante",
+    "Nosso amor é ouro",
+    "",
+    "Nosso amor é sangue e coração",
+    "É sonho que eu jamais quero acordar",
+    "Apaixonadamente apaixonados",
+    "Como o peixe e o mar",
+    "",
+    "Somos a semente e o chão",
+    "Somos como a arca e o tesouro",
+    "Nosso amor é forte, é diamante",
+    "Nosso amor é ouro",
+    "",
+    "Nosso amor é forte é diamante",
+    "Nosso amor é ouro"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 1
+      }
+     ],
+     "lyric": "Nosso amor é sangue e coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 4
+      }
+     ],
+     "lyric": "É sonho que eu jamais quero acordar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 2
+      }
+     ],
+     "lyric": "Apaixonadamente apaixonados"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 18
+      }
+     ],
+     "lyric": "Como o peixe e o mar"
+    },
+    {
+     "chords": [],
+     "lyric": "Somos a semente e o chão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 1
+      }
+     ],
+     "lyric": "Somos como a arca e o tesouro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 3
+      },
+      {
+       "chord": "D#",
+       "col": 28
+      }
+     ],
+     "lyric": "Nosso amor é forte, é diamante"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 7
+      },
+      {
+       "chord": "G#",
+       "col": 16
+      }
+     ],
+     "lyric": "Nosso amor é ouro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 0
+      }
+     ],
+     "lyric": "Nosso amor é sangue e coração",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 4
+      }
+     ],
+     "lyric": "É sonho que eu jamais quero acordar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 2
+      }
+     ],
+     "lyric": "Apaixonadamente apaixonados"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 18
+      }
+     ],
+     "lyric": "Como o peixe e o mar"
+    },
+    {
+     "chords": [],
+     "lyric": "Somos a semente e o chão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 1
+      }
+     ],
+     "lyric": "Somos como a arca e o tesouro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 3
+      },
+      {
+       "chord": "D#",
+       "col": 28
+      }
+     ],
+     "lyric": "Nosso amor é forte, é diamante"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 7
+      },
+      {
+       "chord": "G#",
+       "col": 16
+      }
+     ],
+     "lyric": "Nosso amor é ouro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 4
+      },
+      {
+       "chord": "C#",
+       "col": 24
+      }
+     ],
+     "lyric": "Nosso amor é forte é diamante",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 7
+      },
+      {
+       "chord": "G#",
+       "col": 15
+      }
+     ],
+     "lyric": "Nosso amor é ouro"
+    }
+   ]
+  }
+ ]
+}

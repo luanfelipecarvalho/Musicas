@@ -1,0 +1,617 @@
+{
+ "id": "saudade-bandida",
+ "title": "Saudade Bandida",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "Preciso",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/saudade-bandida/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:38:07.739Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Outra vez",
+    "Meu coração te procura",
+    "Outra vez",
+    "A solidão me tortura",
+    "",
+    "E eu aqui",
+    "Com essa saudade bandida",
+    "Falta amor",
+    "Falta você, minha vida",
+    "",
+    "Vem, viaja no meu corpo",
+    "Traga os sonhos meus",
+    "Traz de volta meu sorriso",
+    "Pelo amor de Deus",
+    "",
+    "Estou perdido de desejo, estou apaixonado",
+    "Aborrecido, coração magoado",
+    "Mas não tem jeito, eu quero ter você",
+    "",
+    "Estou perdido de amor, estou de mal com o mundo",
+    "Obsessão, amor de vagabundo",
+    "Mas não tem jeito, eu quero ter você",
+    "Preciso de você",
+    "",
+    "Preciso",
+    "Preciso de você aqui",
+    "Amor, eu sou seu dependente",
+    "Coração carente vai me enlouquecer",
+    "",
+    "Preciso",
+    "Preciso de você aqui",
+    "Sem seu amor, tudo é saudade",
+    "Faz minha vontade, vem me dar prazer",
+    "",
+    "Preciso",
+    "Preciso de você aqui",
+    "Amor, eu sou seu dependente",
+    "Coração carente vai me enlouquecer",
+    "",
+    "Preciso",
+    "Preciso de você aqui",
+    "Sem seu amor, tudo é saudade",
+    "Faz minha vontade, vem me dar prazer",
+    "",
+    "Preciso",
+    "Preciso de você aqui",
+    "Amor, eu sou seu dependente",
+    "Coração carente, vai me enlouquecer",
+    "",
+    "Preciso",
+    "Preciso de você aqui",
+    "Sem seu amor, tudo é saudade",
+    "Faz minha vontade, vem me dar prazer",
+    "",
+    "Sem seu amor, tudo é saudade",
+    "Faz minha vontade, vem me dar prazer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Outra vez",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 23
+      }
+     ],
+     "lyric": "Meu coração te procura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 7
+      }
+     ],
+     "lyric": "Outra vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "A solidão me tortura"
+    },
+    {
+     "chords": [],
+     "lyric": "E eu aqui",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 21
+      }
+     ],
+     "lyric": "Com essa saudade bandida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 8
+      }
+     ],
+     "lyric": "Falta amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "Falta você, minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      }
+     ],
+     "lyric": "Vem, viaja no meu corpo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Traga os sonhos meus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      }
+     ],
+     "lyric": "Traz de volta meu sorriso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      }
+     ],
+     "lyric": "Pelo amor de Deus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 40
+      }
+     ],
+     "lyric": "Estou perdido de desejo, estou apaixonado",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Aborrecido, coração magoado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Mas não tem jeito, eu quero ter você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 46
+      }
+     ],
+     "lyric": "Estou perdido de amor, estou de mal com o mundo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Obsessão, amor de vagabundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 35
+      }
+     ],
+     "lyric": "Mas não tem jeito, eu quero ter você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 17
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "Preciso de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 4
+      }
+     ],
+     "lyric": "Preciso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Preciso de você aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 26
+      }
+     ],
+     "lyric": "Amor, eu sou seu dependente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      },
+      {
+       "chord": "E",
+       "col": 32
+      },
+      {
+       "chord": "A",
+       "col": 35
+      },
+      {
+       "chord": "E",
+       "col": 38
+      }
+     ],
+     "lyric": "Coração carente vai me enlouquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 6
+      }
+     ],
+     "lyric": "Preciso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Preciso de você aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Sem seu amor, tudo é saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "B7",
+       "col": 27
+      },
+      {
+       "chord": "E",
+       "col": 35
+      },
+      {
+       "chord": "F#",
+       "col": 38
+      }
+     ],
+     "lyric": "Faz minha vontade, vem me dar prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 0
+      }
+     ],
+     "lyric": "Preciso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Preciso de você aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 26
+      }
+     ],
+     "lyric": "Amor, eu sou seu dependente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      },
+      {
+       "chord": "E",
+       "col": 32
+      },
+      {
+       "chord": "A",
+       "col": 35
+      },
+      {
+       "chord": "E",
+       "col": 38
+      }
+     ],
+     "lyric": "Coração carente vai me enlouquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 6
+      }
+     ],
+     "lyric": "Preciso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Preciso de você aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Sem seu amor, tudo é saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "B7",
+       "col": 27
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Faz minha vontade, vem me dar prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 0
+      }
+     ],
+     "lyric": "Preciso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Preciso de você aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 26
+      }
+     ],
+     "lyric": "Amor, eu sou seu dependente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      },
+      {
+       "chord": "E",
+       "col": 32
+      },
+      {
+       "chord": "A",
+       "col": 36
+      },
+      {
+       "chord": "E",
+       "col": 39
+      }
+     ],
+     "lyric": "Coração carente, vai me enlouquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 6
+      }
+     ],
+     "lyric": "Preciso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Preciso de você aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Sem seu amor, tudo é saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "B7",
+       "col": 27
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Faz minha vontade, vem me dar prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Sem seu amor, tudo é saudade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "B7",
+       "col": 27
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Faz minha vontade, vem me dar prazer"
+    }
+   ]
+  }
+ ]
+}

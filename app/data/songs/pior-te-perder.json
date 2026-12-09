@@ -1,0 +1,1181 @@
+{
+ "id": "pior-te-perder",
+ "title": "Pior É Te Perder",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Pior que tudo isso é te perder",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/pior-te-perder/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:39:21.808Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 3
+      },
+      {
+       "chord": "D/F#",
+       "col": 9
+      },
+      {
+       "chord": "E/G#",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 3
+      },
+      {
+       "chord": "D/F#",
+       "col": 9
+      },
+      {
+       "chord": "E/G#",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 3
+      },
+      {
+       "chord": "D/F#",
+       "col": 9
+      },
+      {
+       "chord": "E/G#",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 3
+      },
+      {
+       "chord": "D/F#",
+       "col": 9
+      },
+      {
+       "chord": "E/G#",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Parte 4 De 4",
+   "lyricsLines": [
+    "Quanta gente a gente vive",
+    "Deixando pra trás",
+    "Mas têm coisas nesta",
+    "Vida      que não",
+    "Voltam mais",
+    "Quanta gente a gente vive",
+    "Deixando prá    trás",
+    "Mas têm coisas nesta",
+    "Vida      que não",
+    "Voltam mais",
+    "A primeira namorada",
+    "A professora do jardim",
+    "Companheiros de estrada",
+    "Não se lembram mais de mim",
+    "Amizade abandonada",
+    "Só colegas de profissão",
+    "A  família separada",
+    "Meus vizinhos eu nem sei quem são"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 22
+      },
+      {
+       "chord": "D/F#",
+       "col": 28
+      }
+     ],
+     "lyric": " Quanta gente a gente vive"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": "Deixando pra trás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 16
+      }
+     ],
+     "lyric": "Mas têm coisas nesta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 6
+      },
+      {
+       "chord": "E/G#",
+       "col": 17
+      }
+     ],
+     "lyric": "Vida      que não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 13
+      }
+     ],
+     "lyric": "Voltam mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 20
+      },
+      {
+       "chord": "D/F#",
+       "col": 27
+      }
+     ],
+     "lyric": "Quanta gente a gente vive"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 18
+      }
+     ],
+     "lyric": "Deixando prá    trás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 17
+      }
+     ],
+     "lyric": "Mas têm coisas nesta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 4
+      },
+      {
+       "chord": "E/G#",
+       "col": 17
+      }
+     ],
+     "lyric": "Vida      que não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "Voltam mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 11
+      }
+     ],
+     "lyric": "A primeira namorada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 4
+      },
+      {
+       "chord": "F#m",
+       "col": 14
+      }
+     ],
+     "lyric": "A professora do jardim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "Companheiros de estrada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      }
+     ],
+     "lyric": "Não se lembram mais de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Amizade abandonada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 15
+      }
+     ],
+     "lyric": "Só colegas de profissão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "A  família separada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 34
+      }
+     ],
+     "lyric": "Meus vizinhos eu nem sei quem são"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Pior que tudo isso é te perder",
+    "Ter que chorar ter que sofrer",
+    "Pra aprender então a dar valor",
+    "A um grande amor",
+    "Pior que tudo isso é te perder",
+    "Ter que chorar ter que sofrer",
+    "Pra aprender então a dar valor",
+    "Ao nosso amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 15
+      },
+      {
+       "chord": "F#m",
+       "col": 28
+      }
+     ],
+     "lyric": " Pior que tudo isso é te perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Ter que chorar ter que sofrer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "Bm7",
+       "col": 27
+      }
+     ],
+     "lyric": "Pra aprender então a dar valor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "A um grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 14
+      },
+      {
+       "chord": "F#m",
+       "col": 27
+      }
+     ],
+     "lyric": "Pior que tudo isso é te perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Ter que chorar ter que sofrer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "Bm7",
+       "col": 27
+      }
+     ],
+     "lyric": "Pra aprender então a dar valor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "   Ao nosso amor"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 3
+      },
+      {
+       "chord": "D/F#",
+       "col": 9
+      },
+      {
+       "chord": "E/G#",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 3
+      },
+      {
+       "chord": "D/F#",
+       "col": 9
+      },
+      {
+       "chord": "E/G#",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Parte 2 De 2",
+   "lyricsLines": [
+    "Quanta gente a gente vive",
+    "Deixando pra trás",
+    "Mas têm coisas nesta",
+    "Vida      que não",
+    "Voltam mais",
+    "Quanta gente a gente vive",
+    "Deixando prá    trás",
+    "Mas têm coisas nesta",
+    "Vida      que não",
+    "Voltam mais",
+    "A primeira namorada",
+    "A professora do jardim",
+    "Companheiros de estrada",
+    "Não se lembram mais de mim",
+    "Amizade abandonada",
+    "Só colegas de profissão",
+    "A  família separada",
+    "Meus vizinhos eu nem sei quem são"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 22
+      },
+      {
+       "chord": "D/F#",
+       "col": 28
+      }
+     ],
+     "lyric": " Quanta gente a gente vive"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": "Deixando pra trás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 16
+      }
+     ],
+     "lyric": "Mas têm coisas nesta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 6
+      },
+      {
+       "chord": "E/G#",
+       "col": 17
+      }
+     ],
+     "lyric": "Vida      que não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 13
+      }
+     ],
+     "lyric": "Voltam mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 20
+      },
+      {
+       "chord": "D/F#",
+       "col": 27
+      }
+     ],
+     "lyric": "Quanta gente a gente vive"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 18
+      }
+     ],
+     "lyric": "Deixando prá    trás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 17
+      }
+     ],
+     "lyric": "Mas têm coisas nesta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 4
+      },
+      {
+       "chord": "E/G#",
+       "col": 17
+      }
+     ],
+     "lyric": "Vida      que não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "Voltam mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 11
+      }
+     ],
+     "lyric": "A primeira namorada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 4
+      },
+      {
+       "chord": "F#m",
+       "col": 14
+      }
+     ],
+     "lyric": "A professora do jardim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "Companheiros de estrada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      }
+     ],
+     "lyric": "Não se lembram mais de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Amizade abandonada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 15
+      }
+     ],
+     "lyric": "Só colegas de profissão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "A  família separada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 34
+      }
+     ],
+     "lyric": "Meus vizinhos eu nem sei quem são"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Pior que tudo isso é te perder",
+    "Ter que chorar ter que sofrer",
+    "Pra aprender então a dar valor",
+    "A um grande amor",
+    "Pior que tudo isso é te perder",
+    "Ter que chorar ter que sofrer",
+    "Pra aprender então a dar valor",
+    "Ao nosso amor",
+    "",
+    "Pior que tudo isso é te perder",
+    "Ter que chorar ter que sofrer",
+    "Pra aprender então a dar valor",
+    "A um grande amor",
+    "Pior que tudo isso é te perder",
+    "Ter que chorar ter que sofrer",
+    "Pra aprender então a dar valor",
+    "Ao nosso amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 15
+      },
+      {
+       "chord": "F#m",
+       "col": 28
+      }
+     ],
+     "lyric": " Pior que tudo isso é te perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Ter que chorar ter que sofrer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "Bm7",
+       "col": 27
+      }
+     ],
+     "lyric": "Pra aprender então a dar valor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "A um grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 14
+      },
+      {
+       "chord": "F#m",
+       "col": 27
+      }
+     ],
+     "lyric": "Pior que tudo isso é te perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Ter que chorar ter que sofrer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "Bm7",
+       "col": 27
+      }
+     ],
+     "lyric": "Pra aprender então a dar valor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "   Ao nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 15
+      },
+      {
+       "chord": "F#m",
+       "col": 28
+      }
+     ],
+     "lyric": " Pior que tudo isso é te perder",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Ter que chorar ter que sofrer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "Bm7",
+       "col": 27
+      }
+     ],
+     "lyric": "Pra aprender então a dar valor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "A um grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 14
+      },
+      {
+       "chord": "F#m",
+       "col": 27
+      }
+     ],
+     "lyric": "Pior que tudo isso é te perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Ter que chorar ter que sofrer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "Bm7",
+       "col": 27
+      }
+     ],
+     "lyric": "Pra aprender então a dar valor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "   Ao nosso amor"
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "Não vá, não sei",
+    "Viver sem o teu amor",
+    "Não vá,  não sei",
+    "Viver sem o teu amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 9
+      },
+      {
+       "chord": "D/F#",
+       "col": 20
+      }
+     ],
+     "lyric": "   Não vá, não sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 2
+      },
+      {
+       "chord": "A",
+       "col": 18
+      }
+     ],
+     "lyric": "Viver sem o teu amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 7
+      },
+      {
+       "chord": "D/F#",
+       "col": 17
+      }
+     ],
+     "lyric": "Não vá,  não sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 2
+      },
+      {
+       "chord": "A",
+       "col": 18
+      }
+     ],
+     "lyric": "Viver sem o teu amor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Pior que tudo isso é te perder",
+    "Ter que chorar ter que sofrer",
+    "Pra aprender então a dar valor",
+    "A um grande amor",
+    "Pior que tudo isso é te perder",
+    "Ter que chorar ter que sofrer",
+    "Pra aprender então a dar valor",
+    "Ao nosso amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 15
+      },
+      {
+       "chord": "F#m",
+       "col": 28
+      }
+     ],
+     "lyric": " Pior que tudo isso é te perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Ter que chorar ter que sofrer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "Bm7",
+       "col": 27
+      }
+     ],
+     "lyric": "Pra aprender então a dar valor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "A um grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 14
+      },
+      {
+       "chord": "F#m",
+       "col": 27
+      }
+     ],
+     "lyric": "Pior que tudo isso é te perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Ter que chorar ter que sofrer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "Bm7",
+       "col": 27
+      }
+     ],
+     "lyric": "Pra aprender então a dar valor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "   Ao nosso amor"
+    }
+   ]
+  }
+ ]
+}

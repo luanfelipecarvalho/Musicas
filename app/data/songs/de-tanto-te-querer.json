@@ -1,0 +1,813 @@
+{
+ "id": "de-tanto-te-querer",
+ "title": "De Tanto Te Querer",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Ficar sozinho não rola",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/de-tanto-te-querer/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:43:59.402Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D5",
+       "col": 0
+      },
+      {
+       "chord": "D7M",
+       "col": 4
+      },
+      {
+       "chord": "Bm7",
+       "col": 9
+      },
+      {
+       "chord": "D5",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5",
+       "col": 0
+      },
+      {
+       "chord": "D7M",
+       "col": 4
+      },
+      {
+       "chord": "Bm7",
+       "col": 9
+      },
+      {
+       "chord": "D5",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Larga tudo e vem correndo",
+    "Vem matar minha vontade",
+    "Já faz tempo que eu tô sofren_do",
+    "Mereço um pouco de felicidade",
+    "",
+    "Larga tudo e vem correndo",
+    "Pra eu mergulhar no teu sorriso",
+    "Me arranca desse infer__no",
+    "Me leva pro seu paraí__so"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 23
+      }
+     ],
+     "lyric": "  Larga tudo e vem correndo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 23
+      }
+     ],
+     "lyric": "   Vem matar minha vontade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 29
+      },
+      {
+       "chord": "A",
+       "col": 33
+      }
+     ],
+     "lyric": "  Já faz tempo que eu tô sofren_do"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      },
+      {
+       "chord": "A4",
+       "col": 25
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "   Mereço um pouco de felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 23
+      }
+     ],
+     "lyric": "  Larga tudo e vem correndo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 31
+      }
+     ],
+     "lyric": "   Pra eu mergulhar no teu sorriso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm7",
+       "col": 22
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "  Me arranca desse infer__no"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      },
+      {
+       "chord": "A4",
+       "col": 23
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "   Me leva pro seu paraí__so"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu não desisto do que eu quero",
+    "Mas não me desespero",
+    "Te espero",
+    "Na tarde quente ou madrugada fria",
+    "Na tristeza ou na alegria"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm7",
+       "col": 29
+      }
+     ],
+     "lyric": "  Eu não desisto do que eu quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 17
+      }
+     ],
+     "lyric": "Mas não me desespero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Te espero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 27
+      }
+     ],
+     "lyric": "  Na tarde quente ou madrugada fria"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "Na tristeza ou na alegria"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Ficar sozinho não rola",
+    "Mas amor não se implora",
+    "Nem se joga fora",
+    "O amor a gente conquista",
+    "E não há quem desista",
+    "Se e o coração chora",
+    "",
+    "Chora com vontade de te ver",
+    "Chora com saudade de você",
+    "Chora às vezes eu nem sei por que",
+    "Deve ser te tanto te querer",
+    "Iê    iê, de tanto amar você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "  Ficar sozinho não rola"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Mas amor não se implora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Nem se joga fora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 20
+      }
+     ],
+     "lyric": "O amor a gente conquista"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "E não há quem desista"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Se e o coração chora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 14
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      }
+     ],
+     "lyric": "Chora com vontade de te ver",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Chora com saudade de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 15
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      }
+     ],
+     "lyric": "Chora às vezes eu nem sei por que"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Deve ser te tanto te querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 1
+      },
+      {
+       "chord": "E7",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 21
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Iê    iê, de tanto amar você"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu não desisto do que eu quero",
+    "Mas não me desespero",
+    "Te espero",
+    "Na tarde quente ou madrugada fria",
+    "Na tristeza ou na alegria"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm7",
+       "col": 29
+      }
+     ],
+     "lyric": "  Eu não desisto do que eu quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 17
+      }
+     ],
+     "lyric": "Mas não me desespero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Te espero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 27
+      }
+     ],
+     "lyric": "  Na tarde quente ou madrugada fria"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "Na tristeza ou na alegria"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Ficar sozinho não rola",
+    "Mas amor não se implora",
+    "Nem se joga fora",
+    "O amor a gente conquista",
+    "E não há quem desista",
+    "Se e o coração chora",
+    "",
+    "Ficar sozinho não rola",
+    "Mas amor não se implora",
+    "Nem se joga fora",
+    "O amor a gente conquista",
+    "E não há quem desista",
+    "Se e o coração chora",
+    "",
+    "Chora com vontade de te ver",
+    "Chora com saudade de você",
+    "Chora às vezes eu nem sei por que",
+    "Deve ser te tanto te querer",
+    "Iê    iê",
+    "De tanto amar você",
+    "Iê    iê"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "  Ficar sozinho não rola"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Mas amor não se implora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Nem se joga fora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 20
+      }
+     ],
+     "lyric": "O amor a gente conquista"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "E não há quem desista"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Se e o coração chora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "  Ficar sozinho não rola",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Mas amor não se implora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Nem se joga fora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 20
+      }
+     ],
+     "lyric": "O amor a gente conquista"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "E não há quem desista"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Se e o coração chora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 14
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      }
+     ],
+     "lyric": "Chora com vontade de te ver",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "A9",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Chora com saudade de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 15
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      }
+     ],
+     "lyric": "Chora às vezes eu nem sei por que"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "A9",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Deve ser te tanto te querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 1
+      },
+      {
+       "chord": "E7",
+       "col": 7
+      }
+     ],
+     "lyric": "Iê    iê"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "A9",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "De tanto amar você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 1
+      },
+      {
+       "chord": "E7",
+       "col": 7
+      }
+     ],
+     "lyric": "Iê    iê"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,705 @@
+{
+ "id": "inevitavel",
+ "title": "Inevitável",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "É inevitável te amar assim",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/inevitavel/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:21:49.740Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Bb9",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "É animal",
+    "",
+    "É tão voraz",
+    "Essa paixão",
+    "É vendaval",
+    "",
+    "Me tira a paz",
+    "Faz confusão",
+    "Chega a dar medo",
+    "Sabe o segredo do meu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      }
+     ],
+     "lyric": "É animal"
+    },
+    {
+     "chords": [],
+     "lyric": "É tão voraz",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "F4",
+       "col": 13
+      },
+      {
+       "chord": "F",
+       "col": 17
+      }
+     ],
+     "lyric": "Essa paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "É vendaval"
+    },
+    {
+     "chords": [],
+     "lyric": "Me tira a paz",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "F4",
+       "col": 13
+      },
+      {
+       "chord": "F",
+       "col": 17
+      }
+     ],
+     "lyric": "Faz confusão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Chega a dar medo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 27
+      },
+      {
+       "chord": "Bb9",
+       "col": 31
+      },
+      {
+       "chord": "F",
+       "col": 36
+      },
+      {
+       "chord": "G",
+       "col": 39
+      }
+     ],
+     "lyric": "Sabe o segredo do meu coração"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "É sempre assim",
+    "",
+    "Sem avisar",
+    "Me surpreende",
+    "Demais pra mim",
+    "Quando, sei lá",
+    "Chega e me rende",
+    "Me devora, depois some, a alma chora"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "É sempre assim"
+    },
+    {
+     "chords": [],
+     "lyric": "Sem avisar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": "Me surpreende"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "Demais pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 2
+      },
+      {
+       "chord": "Am",
+       "col": 13
+      }
+     ],
+     "lyric": "Quando, sei lá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am/G",
+       "col": 2
+      },
+      {
+       "chord": "F",
+       "col": 12
+      },
+      {
+       "chord": "F4",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Chega e me rende"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "Me devora, depois some, a alma chora"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "É inevitável te amar assim",
+    "Quantas vezes digo não, mas lá no fim",
+    "Sempre me entrego",
+    "",
+    "É inevitável o poder da paixão",
+    "Se tento esquecer lá dentro o coração",
+    "Fica surdo, fica mudo, fica cego"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "É inevitável te amar assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 35
+      }
+     ],
+     "lyric": "Quantas vezes digo não, mas lá no fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Sempre me entrego"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "É inevitável o poder da paixão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 35
+      },
+      {
+       "chord": "G",
+       "col": 39
+      }
+     ],
+     "lyric": "Se tento esquecer lá dentro o coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 29
+      }
+     ],
+     "lyric": "Fica surdo, fica mudo, fica cego"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "Ab",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 20
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "É sempre assim",
+    "",
+    "Sem avisar",
+    "Me surpreende",
+    "Demais pra mim",
+    "Quando, sei lá",
+    "Chega e me rende",
+    "Me devora, depois some, a alma chora"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "É sempre assim"
+    },
+    {
+     "chords": [],
+     "lyric": "Sem avisar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 12
+      },
+      {
+       "chord": "F4",
+       "col": 14
+      },
+      {
+       "chord": "F",
+       "col": 17
+      }
+     ],
+     "lyric": "Me surpreende"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "Demais pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 2
+      },
+      {
+       "chord": "Am",
+       "col": 13
+      }
+     ],
+     "lyric": "Quando, sei lá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am/G",
+       "col": 2
+      },
+      {
+       "chord": "F",
+       "col": 12
+      },
+      {
+       "chord": "F4",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Chega e me rende"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "Me devora, depois some, a alma chora"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "É inevitável te amar assim",
+    "Quantas vezes digo não, mas lá no fim",
+    "Sempre me entrego",
+    "",
+    "É inevitável o poder da paixão",
+    "Se tento esquecer lá dentro o coração",
+    "Fica surdo, fica mudo, fica cego",
+    "",
+    "É inevitável te amar assim",
+    "Quantas vezes digo não, mas lá no fim",
+    "Sempre me entrego",
+    "",
+    "É inevitável o poder da paixão",
+    "Se tento esquecer lá dentro o coração, ah",
+    "Fica surdo, fica mudo, fica cego"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "É inevitável te amar assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 35
+      }
+     ],
+     "lyric": "Quantas vezes digo não, mas lá no fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Sempre me entrego"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "É inevitável o poder da paixão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 35
+      },
+      {
+       "chord": "G",
+       "col": 39
+      }
+     ],
+     "lyric": "Se tento esquecer lá dentro o coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 29
+      }
+     ],
+     "lyric": "Fica surdo, fica mudo, fica cego"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "É inevitável te amar assim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 35
+      }
+     ],
+     "lyric": "Quantas vezes digo não, mas lá no fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Sempre me entrego"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "É inevitável o poder da paixão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 35
+      },
+      {
+       "chord": "Fm",
+       "col": 42
+      }
+     ],
+     "lyric": "Se tento esquecer lá dentro o coração, ah"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "F",
+       "col": 29
+      },
+      {
+       "chord": "Fm",
+       "col": 33
+      },
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "Fica surdo, fica mudo, fica cego"
+    }
+   ]
+  }
+ ]
+}

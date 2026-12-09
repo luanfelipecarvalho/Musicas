@@ -1,0 +1,722 @@
+{
+ "id": "fruto-especial",
+ "title": "Fruto Especial",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Dm",
+ "chorusFirstLine": "Só sei que você faz, de um jeito assim",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/fruto-especial/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:21:58.126Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 4
+      },
+      {
+       "chord": "F#m",
+       "col": 8
+      },
+      {
+       "chord": "Bm",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Gosto quando sua mão,   vem passear no meu corpo",
+    "Atrevida me assanha, me atiça me arranha",
+    "Me deixando quase louco"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Ebº",
+       "col": 4
+      },
+      {
+       "chord": "Em",
+       "col": 18
+      },
+      {
+       "chord": "A7",
+       "col": 22
+      },
+      {
+       "chord": "F#m",
+       "col": 40
+      },
+      {
+       "chord": "Bm",
+       "col": 49
+      }
+     ],
+     "lyric": "Gosto quando sua mão,   vem passear no meu corpo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 15
+      },
+      {
+       "chord": "A7",
+       "col": 36
+      }
+     ],
+     "lyric": "Atrevida me assanha, me atiça me arranha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "D7",
+       "col": 23
+      }
+     ],
+     "lyric": "Me deixando quase louco"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Gosto quando seu olhar,   quer te ver dentro do meu",
+    "Minha pupila dilata, num segundo ela relata",
+    "Que o meu amor é seu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Ebº",
+       "col": 4
+      },
+      {
+       "chord": "Em",
+       "col": 20
+      },
+      {
+       "chord": "A7",
+       "col": 24
+      },
+      {
+       "chord": "F#m",
+       "col": 49
+      }
+     ],
+     "lyric": "Gosto quando seu olhar,   quer te ver dentro do meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 19
+      },
+      {
+       "chord": "A7",
+       "col": 43
+      }
+     ],
+     "lyric": "   Minha pupila dilata, num segundo ela relata"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      },
+      {
+       "chord": "D7",
+       "col": 22
+      },
+      {
+       "chord": "Ebº",
+       "col": 26
+      }
+     ],
+     "lyric": "Que o meu amor é seu"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Só sei que você faz, de um jeito assim",
+    "Que alguém jamais, tirou de mim",
+    "O puro mel, que eu guardei",
+    "Para adoçar o fruto especial",
+    "Só sei que você dá, tudo que tem",
+    "Igual a você, não há ninguém",
+    "Um alto astral, te amar é um bem",
+    "Que apaga qualquer mal"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "A7",
+       "col": 28
+      }
+     ],
+     "lyric": "Só sei que você faz, de um jeito assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 8
+      },
+      {
+       "chord": "Bm",
+       "col": 22
+      }
+     ],
+     "lyric": "Que alguém jamais, tirou de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "A7",
+       "col": 24
+      }
+     ],
+     "lyric": "O puro mel, que eu guardei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 26
+      },
+      {
+       "chord": "D7",
+       "col": 29
+      },
+      {
+       "chord": "Ebº",
+       "col": 33
+      }
+     ],
+     "lyric": "Para adoçar o fruto especial"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "A7",
+       "col": 21
+      }
+     ],
+     "lyric": "Só sei que você dá, tudo que tem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Igual a você, não há ninguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "A7",
+       "col": 21
+      }
+     ],
+     "lyric": "Um alto astral, te amar é um bem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      },
+      {
+       "chord": "D7",
+       "col": 23
+      },
+      {
+       "chord": "Ebº",
+       "col": 27
+      }
+     ],
+     "lyric": "Que apaga qualquer mal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 4
+      },
+      {
+       "chord": "F#m",
+       "col": 8
+      },
+      {
+       "chord": "Bm",
+       "col": 13
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Gosto quando sua mão,   vem passear no meu corpo",
+    "Atrevida me assanha, me atiça me arranha",
+    "Me deixando quase louco"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Ebº",
+       "col": 4
+      },
+      {
+       "chord": "Em",
+       "col": 18
+      },
+      {
+       "chord": "A7",
+       "col": 22
+      },
+      {
+       "chord": "F#m",
+       "col": 40
+      },
+      {
+       "chord": "Bm",
+       "col": 49
+      }
+     ],
+     "lyric": "Gosto quando sua mão,   vem passear no meu corpo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 15
+      },
+      {
+       "chord": "A7",
+       "col": 36
+      }
+     ],
+     "lyric": "Atrevida me assanha, me atiça me arranha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "D7",
+       "col": 23
+      }
+     ],
+     "lyric": "Me deixando quase louco"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Gosto quando seu olhar,   quer te ver dentro do meu",
+    "Minha pupila dilata, num segundo ela relata",
+    "Que o meu amor é seu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Ebº",
+       "col": 4
+      },
+      {
+       "chord": "Em",
+       "col": 20
+      },
+      {
+       "chord": "A7",
+       "col": 24
+      },
+      {
+       "chord": "F#m",
+       "col": 49
+      }
+     ],
+     "lyric": "Gosto quando seu olhar,   quer te ver dentro do meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 19
+      },
+      {
+       "chord": "A7",
+       "col": 43
+      }
+     ],
+     "lyric": "   Minha pupila dilata, num segundo ela relata"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      },
+      {
+       "chord": "D7",
+       "col": 22
+      },
+      {
+       "chord": "Ebº",
+       "col": 26
+      }
+     ],
+     "lyric": "Que o meu amor é seu"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Só sei que você faz, de um jeito assim",
+    "Que alguém jamais, tirou de mim",
+    "O puro mel, que eu guardei",
+    "Para adoçar o fruto especial",
+    "Só sei que você dá, tudo que tem",
+    "Igual a você, não há ninguém",
+    "Um alto astral, te amar é um bem",
+    "Que apaga qualquer mal",
+    "",
+    "Só sei que você faz, de um jeito assim",
+    "Que alguém jamais, tirou de mim",
+    "O puro mel, que eu guardei",
+    "Para adoçar o fruto especial",
+    "Só sei que você dá, tudo que tem",
+    "Igual a você, não há ninguém",
+    "Um alto astral, te amar é um bem",
+    "Que apaga qualquer mal"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "A7",
+       "col": 28
+      }
+     ],
+     "lyric": "Só sei que você faz, de um jeito assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 8
+      },
+      {
+       "chord": "Bm",
+       "col": 22
+      }
+     ],
+     "lyric": "Que alguém jamais, tirou de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "A7",
+       "col": 24
+      }
+     ],
+     "lyric": "O puro mel, que eu guardei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 26
+      },
+      {
+       "chord": "D7",
+       "col": 29
+      },
+      {
+       "chord": "Ebº",
+       "col": 33
+      }
+     ],
+     "lyric": "Para adoçar o fruto especial"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "A7",
+       "col": 21
+      }
+     ],
+     "lyric": "Só sei que você dá, tudo que tem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Igual a você, não há ninguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "A7",
+       "col": 21
+      }
+     ],
+     "lyric": "Um alto astral, te amar é um bem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      },
+      {
+       "chord": "D7",
+       "col": 23
+      },
+      {
+       "chord": "Ebº",
+       "col": 27
+      }
+     ],
+     "lyric": "Que apaga qualquer mal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "A7",
+       "col": 28
+      }
+     ],
+     "lyric": "Só sei que você faz, de um jeito assim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 8
+      },
+      {
+       "chord": "Bm",
+       "col": 22
+      }
+     ],
+     "lyric": "Que alguém jamais, tirou de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "A7",
+       "col": 24
+      }
+     ],
+     "lyric": "O puro mel, que eu guardei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 26
+      },
+      {
+       "chord": "D7",
+       "col": 29
+      },
+      {
+       "chord": "Ebº",
+       "col": 33
+      }
+     ],
+     "lyric": "Para adoçar o fruto especial"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "A7",
+       "col": 21
+      }
+     ],
+     "lyric": "Só sei que você dá, tudo que tem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Igual a você, não há ninguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "A7",
+       "col": 21
+      }
+     ],
+     "lyric": "Um alto astral, te amar é um bem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Que apaga qualquer mal"
+    }
+   ]
+  }
+ ]
+}

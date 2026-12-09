@@ -1,0 +1,989 @@
+{
+ "id": "ligacao-urbana",
+ "title": "Ligação Urbana",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Um beijo pra você",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/ligacao-urbana/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:21:40.761Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 3
+      },
+      {
+       "chord": "F#m",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 3
+      },
+      {
+       "chord": "F#m",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Alô, amor",
+    "Tô te ligando de um orelhão",
+    "Tá um barulho, uma confusão",
+    "Mas eu preciso tanto te falar",
+    "",
+    "Depois da seis",
+    "Tô te esperando no mesmo lugar",
+    "Pois estou louco pra te encontrar",
+    "Pra outra noite de aventura"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 2
+      }
+     ],
+     "lyric": "Alô, amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Tô te ligando de um orelhão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Tá um barulho, uma confusão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 22
+      },
+      {
+       "chord": "D/F#",
+       "col": 30
+      },
+      {
+       "chord": "E",
+       "col": 36
+      }
+     ],
+     "lyric": "Mas eu preciso tanto te falar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 3
+      }
+     ],
+     "lyric": "Depois da seis",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 23
+      }
+     ],
+     "lyric": "Tô te esperando no mesmo lugar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Pois estou louco pra te encontrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "Pra outra noite de aventura"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Fui eu que fiz amor por brincadeira",
+    "E acabei me apaixonando",
+    "Meu amor, eu me rendo à você",
+    "Pois estou te amando",
+    "",
+    "Você deixou em mim uma saudade",
+    "Com seu jeito de fazer paixão",
+    "Você fez maravilhas",
+    "Loucuras, no meu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 4
+      }
+     ],
+     "lyric": "Fui eu que fiz amor por brincadeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 14
+      }
+     ],
+     "lyric": "E acabei me apaixonando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 27
+      }
+     ],
+     "lyric": "Meu amor, eu me rendo à você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "Pois estou te amando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 3
+      }
+     ],
+     "lyric": "Você deixou em mim uma saudade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 18
+      }
+     ],
+     "lyric": "Com seu jeito de fazer paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "Você fez maravilhas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "A2",
+       "col": 18
+      }
+     ],
+     "lyric": "Loucuras, no meu coração"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Um beijo pra você",
+    "Não posso demorar",
+    "Tô numa ligação urbana",
+    "Tem mais gente pra ligar",
+    "",
+    "Um beijo pra você",
+    "Não posso demorar",
+    "Tô numa ligação urbana",
+    "Vem correndo me encontrar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": "Um beijo pra você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 15
+      }
+     ],
+     "lyric": "    Não posso demorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Tô numa ligação urbana"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 17
+      },
+      {
+       "chord": "A2",
+       "col": 22
+      }
+     ],
+     "lyric": "Tem mais gente pra ligar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 11
+      }
+     ],
+     "lyric": "Um beijo pra você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 11
+      }
+     ],
+     "lyric": "Não posso demorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Tô numa ligação urbana"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "A2",
+       "col": 19
+      }
+     ],
+     "lyric": "Vem correndo me encontrar"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Alô, amor",
+    "Tô te ligando de um orelhão",
+    "Tá um barulho, uma confusão",
+    "Mas eu preciso tanto te falar",
+    "",
+    "Depois da seis",
+    "Tô te esperando no mesmo lugar",
+    "Pois estou louco pra te encontrar",
+    "Pra outra noite de aventura"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 2
+      }
+     ],
+     "lyric": "Alô, amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Tô te ligando de um orelhão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Tá um barulho, uma confusão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 22
+      },
+      {
+       "chord": "D/F#",
+       "col": 30
+      },
+      {
+       "chord": "E",
+       "col": 36
+      }
+     ],
+     "lyric": "Mas eu preciso tanto te falar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 3
+      }
+     ],
+     "lyric": "Depois da seis",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 23
+      }
+     ],
+     "lyric": "Tô te esperando no mesmo lugar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Pois estou louco pra te encontrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "Pra outra noite de aventura"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Fui eu que fiz amor por brincadeira",
+    "E acabei me apaixonando",
+    "Meu amor, eu me rendo à você",
+    "Pois estou te amando",
+    "",
+    "Você deixou em mim uma saudade",
+    "Com seu jeito de fazer paixão",
+    "Você fez maravilhas",
+    "Loucuras, no meu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 4
+      }
+     ],
+     "lyric": "Fui eu que fiz amor por brincadeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 14
+      }
+     ],
+     "lyric": "E acabei me apaixonando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 27
+      }
+     ],
+     "lyric": "Meu amor, eu me rendo à você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "Pois estou te amando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 3
+      }
+     ],
+     "lyric": "Você deixou em mim uma saudade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 18
+      }
+     ],
+     "lyric": "Com seu jeito de fazer paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "Você fez maravilhas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "A2",
+       "col": 18
+      }
+     ],
+     "lyric": "Loucuras, no meu coração"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Um beijo pra você",
+    "Não posso demorar",
+    "Tô numa ligação urbana",
+    "Tem mais gente pra ligar",
+    "",
+    "Um beijo pra você",
+    "Não posso demorar",
+    "Tô numa ligação urbana",
+    "Vem correndo me encontrar",
+    "",
+    "Um beijo pra você",
+    "Não posso demorar",
+    "Tô numa ligação urbana",
+    "Tem mais gente pra ligar",
+    "",
+    "Um beijo pra você",
+    "Não posso demorar",
+    "Tô numa ligação urbana",
+    "Vem correndo me encontrar",
+    "",
+    "Eu tô louco pra te amar",
+    "",
+    "Vem correndo me encontrar",
+    "",
+    "Eu tô louco pra te amar",
+    "",
+    "Vem correndo me encontrar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": "Um beijo pra você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 15
+      }
+     ],
+     "lyric": "    Não posso demorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Tô numa ligação urbana"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 17
+      },
+      {
+       "chord": "A2",
+       "col": 22
+      }
+     ],
+     "lyric": "Tem mais gente pra ligar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 11
+      }
+     ],
+     "lyric": "Um beijo pra você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 11
+      }
+     ],
+     "lyric": "Não posso demorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Tô numa ligação urbana"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "B",
+       "col": 23
+      }
+     ],
+     "lyric": "Vem correndo me encontrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 11
+      }
+     ],
+     "lyric": "Um beijo pra você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#7",
+       "col": 0
+      },
+      {
+       "chord": "G#m",
+       "col": 15
+      }
+     ],
+     "lyric": "    Não posso demorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "F#",
+       "col": 19
+      }
+     ],
+     "lyric": "Tô numa ligação urbana"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 10
+      },
+      {
+       "chord": "F#",
+       "col": 17
+      },
+      {
+       "chord": "B",
+       "col": 22
+      }
+     ],
+     "lyric": "Tem mais gente pra ligar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#7",
+       "col": 11
+      }
+     ],
+     "lyric": "Um beijo pra você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 11
+      }
+     ],
+     "lyric": "Não posso demorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "F#",
+       "col": 19
+      }
+     ],
+     "lyric": "Tô numa ligação urbana"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      },
+      {
+       "chord": "F#",
+       "col": 14
+      },
+      {
+       "chord": "B",
+       "col": 23
+      }
+     ],
+     "lyric": "Vem correndo me encontrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 5
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 7
+      },
+      {
+       "chord": "B",
+       "col": 21
+      }
+     ],
+     "lyric": "Eu tô louco pra te amar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 5
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 8
+      },
+      {
+       "chord": "B",
+       "col": 23
+      }
+     ],
+     "lyric": "Vem correndo me encontrar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 5
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 7
+      },
+      {
+       "chord": "B",
+       "col": 21
+      }
+     ],
+     "lyric": "Eu tô louco pra te amar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 5
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 8
+      },
+      {
+       "chord": "E",
+       "col": 19
+      },
+      {
+       "chord": "A",
+       "col": 26
+      },
+      {
+       "chord": "B2",
+       "col": 29
+      }
+     ],
+     "lyric": "Vem correndo me encontrar",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

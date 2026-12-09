@@ -1,0 +1,469 @@
+{
+ "id": "na-hora-h",
+ "title": "Na Hora H",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Eu preciso de dizer que ainda te quero",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/na-hora-h/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:38:42.117Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Eu preciso de dizer que ainda te quero",
+    "Que preciso que te espero",
+    "Não consigo nem dormir",
+    "Pois a cada sonho eu sinto a sua volta",
+    "Ouço até bater a porta e vou correndo te encontrar",
+    "Eu preciso te dizer e tudo um pouco",
+    "Do ciúme, do sufoco e da solidão em mim",
+    "Eu viajo nas lembranças dos seus beijos",
+    "Sinto na pele o desejo do seu toque doce em mim",
+    "Eu quero sentir o sabor da sua boca me morder",
+    "Sentir seu corpo estremecer num gemido meu",
+    "Eu quero sentir, sua mão tocar meu corpo, me apertar",
+    "Ouvir você na hora h dizer que sou seu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D/F#",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu preciso de dizer que ainda te quero",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm/F",
+       "col": 22
+      }
+     ],
+     "lyric": "Que preciso que te espero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "Não consigo nem dormir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 9
+      }
+     ],
+     "lyric": "Pois a cada sonho eu sinto a sua volta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 32
+      },
+      {
+       "chord": "G",
+       "col": 43
+      },
+      {
+       "chord": "D",
+       "col": 53
+      }
+     ],
+     "lyric": "Ouço até bater a porta e vou correndo te encontrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D/F#",
+       "col": 33
+      }
+     ],
+     "lyric": "Eu preciso te dizer e tudo um pouco"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm/F",
+       "col": 17
+      },
+      {
+       "chord": "G7",
+       "col": 30
+      },
+      {
+       "chord": "C",
+       "col": 38
+      }
+     ],
+     "lyric": "Do ciúme, do sufoco e da solidão em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 37
+      }
+     ],
+     "lyric": "Eu viajo nas lembranças dos seus beijos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 33
+      },
+      {
+       "chord": "G",
+       "col": 46
+      },
+      {
+       "chord": "D",
+       "col": 49
+      }
+     ],
+     "lyric": "Sinto na pele o desejo do seu toque doce em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu quero sentir o sabor da sua boca me morder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 40
+      },
+      {
+       "chord": "D",
+       "col": 43
+      }
+     ],
+     "lyric": "Sentir seu corpo estremecer num gemido meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "Eu quero sentir, sua mão tocar meu corpo, me apertar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "Cm",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Ouvir você na hora h dizer que sou seu"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [
+    "Eu preciso te dizer e tudo um pouco",
+    "Do ciúme, do sufoco e da solidão em mim",
+    "Eu viajo nas lembranças dos seus beijos",
+    "Sinto na pele o desejo do seu toque doce em mim",
+    "Eu quero sentir o sabor da sua boca me morder",
+    "Sentir seu corpo estremecer num gemido meu",
+    "Eu quero sentir sua mão tocar meu corpo, me apertar",
+    "Ouvir você na hora h dizer que sou seu",
+    "Eu quero sentir o sabor da sua boca me morder",
+    "Sentir seu corpo estremecer num gemido meu",
+    "Eu quero sentir, sua mão tocar meu corpo, me apertar",
+    "Ouvir você na hora h dizer que sou seu",
+    "Dizer que sou seu",
+    "Dizer que sou seu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D/F#",
+       "col": 33
+      }
+     ],
+     "lyric": "Eu preciso te dizer e tudo um pouco"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm/F",
+       "col": 17
+      },
+      {
+       "chord": "G7",
+       "col": 30
+      },
+      {
+       "chord": "C",
+       "col": 38
+      }
+     ],
+     "lyric": "Do ciúme, do sufoco e da solidão em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 37
+      }
+     ],
+     "lyric": "Eu viajo nas lembranças dos seus beijos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 45
+      },
+      {
+       "chord": "D",
+       "col": 49
+      }
+     ],
+     "lyric": "Sinto na pele o desejo do seu toque doce em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "Eu quero sentir o sabor da sua boca me morder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 41
+      },
+      {
+       "chord": "D",
+       "col": 44
+      }
+     ],
+     "lyric": "Sentir seu corpo estremecer num gemido meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "Eu quero sentir sua mão tocar meu corpo, me apertar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "Cm",
+       "col": 18
+      },
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "Ouvir você na hora h dizer que sou seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 41
+      }
+     ],
+     "lyric": "Eu quero sentir o sabor da sua boca me morder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 41
+      },
+      {
+       "chord": "D",
+       "col": 44
+      }
+     ],
+     "lyric": "Sentir seu corpo estremecer num gemido meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "Eu quero sentir, sua mão tocar meu corpo, me apertar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "Cm",
+       "col": 18
+      },
+      {
+       "chord": "G",
+       "col": 32
+      },
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "Ouvir você na hora h dizer que sou seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Dizer que sou seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Dizer que sou seu"
+    }
+   ]
+  }
+ ]
+}

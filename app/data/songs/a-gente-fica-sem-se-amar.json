@@ -1,0 +1,785 @@
+{
+ "id": "a-gente-fica-sem-se-amar",
+ "title": "A Gente Fica Sem Se Amar",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Quando eu acordar de manhã e tomar meu café na rua",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/a-gente-fica-sem-se-amar/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:40:29.868Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Quando acordar de manhã e tomar seu café, sozinha",
+    "Pergunte pra sua tristeza se ela também é minha",
+    "Escreve meu nome com a ponta do dedo",
+    "Nas sobras de pão sobre a mesa",
+    "Acende um cigarro, dispensa o café",
+    "E pensa na minha tristeza",
+    "",
+    "Quando eu acordar de manhã e tomar meu café na rua",
+    "Pergunto pra minha tristeza se ela também é sua",
+    "Amigos perguntam como eu estou",
+    "Se a gente ainda não se viu",
+    "Brincam comigo e dizem que estou com cara de quem não dormiu",
+    "",
+    "Não ligo pra ela e ela não liga",
+    "E a gente fica sem se falar",
+    "Se ela não procura, também não procuro",
+    "E a gente fica sem se amar",
+    "",
+    "Não ligo pra ela e ela não liga",
+    "E a gente fica sem se falar",
+    "Se ela não procura, também não procuro",
+    "E a gente fica sem se amar",
+    "",
+    "Quando eu acordar de manhã e tomar meu café na rua",
+    "Pergunto pra minha tristeza se ela também é sua",
+    "Amigos perguntam como eu estou",
+    "Se a gente ainda não se viu",
+    "Brincam comigo e dizem que estou com cara de quem não dormiu",
+    "",
+    "Não ligo pra ela e ela não liga",
+    "E a gente fica sem se falar",
+    "Se ela não procura, também não procuro",
+    "E a gente fica sem se amar",
+    "",
+    "Não ligo pra ela e ela não liga",
+    "E a gente fica sem se falar",
+    "Se ela não procura, também não procuro",
+    "E a gente fica sem se amar",
+    "",
+    "Não ligo pra ela e ela não liga",
+    "E a gente fica sem se falar",
+    "Se ela não procura, também não procuro",
+    "E a gente fica sem se amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 21
+      },
+      {
+       "chord": "F",
+       "col": 38
+      },
+      {
+       "chord": "C",
+       "col": 44
+      }
+     ],
+     "lyric": "Quando acordar de manhã e tomar seu café, sozinha",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 21
+      },
+      {
+       "chord": "F",
+       "col": 36
+      },
+      {
+       "chord": "C",
+       "col": 42
+      }
+     ],
+     "lyric": "Pergunte pra sua tristeza se ela também é minha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 2
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "Escreve meu nome com a ponta do dedo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Nas sobras de pão sobre a mesa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 22
+      }
+     ],
+     "lyric": "Acende um cigarro, dispensa o café"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "E pensa na minha tristeza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "F",
+       "col": 42
+      },
+      {
+       "chord": "C",
+       "col": 47
+      }
+     ],
+     "lyric": "Quando eu acordar de manhã e tomar meu café na rua",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 23
+      },
+      {
+       "chord": "F",
+       "col": 38
+      },
+      {
+       "chord": "C",
+       "col": 44
+      }
+     ],
+     "lyric": "Pergunto pra minha tristeza se ela também é sua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 17
+      }
+     ],
+     "lyric": "Amigos perguntam como eu estou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Se a gente ainda não se viu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 37
+      },
+      {
+       "chord": "G",
+       "col": 57
+      }
+     ],
+     "lyric": "Brincam comigo e dizem que estou com cara de quem não dormiu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Não ligo pra ela e ela não liga",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "E a gente fica sem se falar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Se ela não procura, também não procuro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 23
+      },
+      {
+       "chord": "F",
+       "col": 28
+      },
+      {
+       "chord": "C",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 34
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "E a gente fica sem se amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Não ligo pra ela e ela não liga",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "E a gente fica sem se falar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Se ela não procura, também não procuro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 23
+      },
+      {
+       "chord": "F",
+       "col": 28
+      },
+      {
+       "chord": "C",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 34
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "E a gente fica sem se amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "F",
+       "col": 41
+      },
+      {
+       "chord": "C",
+       "col": 47
+      }
+     ],
+     "lyric": "Quando eu acordar de manhã e tomar meu café na rua",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 23
+      },
+      {
+       "chord": "F",
+       "col": 38
+      },
+      {
+       "chord": "C",
+       "col": 44
+      }
+     ],
+     "lyric": "Pergunto pra minha tristeza se ela também é sua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "Em",
+       "col": 17
+      }
+     ],
+     "lyric": "Amigos perguntam como eu estou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Se a gente ainda não se viu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 37
+      },
+      {
+       "chord": "G",
+       "col": 57
+      }
+     ],
+     "lyric": "Brincam comigo e dizem que estou com cara de quem não dormiu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Não ligo pra ela e ela não liga",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "E a gente fica sem se falar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Se ela não procura, também não procuro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 23
+      },
+      {
+       "chord": "F",
+       "col": 28
+      },
+      {
+       "chord": "C",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 34
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "E a gente fica sem se amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Não ligo pra ela e ela não liga",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "E a gente fica sem se falar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Se ela não procura, também não procuro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 23
+      },
+      {
+       "chord": "F",
+       "col": 28
+      },
+      {
+       "chord": "C",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 34
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "E a gente fica sem se amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Não ligo pra ela e ela não liga",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "E a gente fica sem se falar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Se ela não procura, também não procuro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "E a gente fica sem se amar"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

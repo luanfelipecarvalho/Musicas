@@ -1,0 +1,494 @@
+{
+ "id": "meu-segredo",
+ "title": "Meu Segredo",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Eu vou te jurar, que não há mais sentimento",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/meu-segredo/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:26:11.069Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Eu não vou te olhar nos olhos, tenho medo",
+    "Eles podem revelar o meu segredo",
+    "Eu pensava estar curado, foi engano, tudo errado",
+    "Pois bastou te ver de novo, pra eu não resistir",
+    "Vou fingir, num esforço sobre-humano",
+    "Que faz tempo eu te esqueci e não te amo",
+    "",
+    "Vou levar essa mentira até o fim Até não restar em mim,",
+    "Nem um traço desse amor     Eu não posso me entregar a tentação",
+    "Que ao meu pobre coração trouxe tanto dissabor",
+    "",
+    "Eu vou te jurar, que não há mais sentimento",
+    "Se preciso for invento, que tenho outra em minha vida",
+    "Eu vou te dizer que não és mais minha amada",
+    "Mas que não me oponho em nada, se quiser ser minha amiga",
+    "",
+    "É melhor te evitar, reprimir o meu desejo",
+    "Um adeus, nada mais, sem o gosto do seu beijo",
+    "",
+    "Eu vou te jurar, que não há mais sentimento",
+    "Se preciso for invento, que tenho outra em minha vida",
+    "Eu vou te dizer que não és mais minha amada",
+    "Mas que não me oponho em nada, se quiser ser minha amiga",
+    "",
+    "Eu vou te jurar, que não há mais sentimento",
+    "Se preciso for invento, que tenho outra em minha vida",
+    "Eu vou te dizer que não és mais minha amada",
+    "Mas que não me oponho em nada, se quiser ser minha amiga",
+    "",
+    "É melhor te evitar, reprimir o meu desejo",
+    "Um adeus, nada mais, sem o gosto do seu beijo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D6",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 37
+      }
+     ],
+     "lyric": "Eu não vou te olhar nos olhos, tenho medo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D6",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 28
+      }
+     ],
+     "lyric": "Eles podem revelar o meu segredo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D6",
+       "col": 31
+      },
+      {
+       "chord": "Bm",
+       "col": 44
+      }
+     ],
+     "lyric": "Eu pensava estar curado, foi engano, tudo errado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em/B",
+       "col": 9
+      },
+      {
+       "chord": "A/C#",
+       "col": 39
+      }
+     ],
+     "lyric": "Pois bastou te ver de novo, pra eu não resistir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D6",
+       "col": 7
+      },
+      {
+       "chord": "Bm",
+       "col": 36
+      }
+     ],
+     "lyric": "Vou fingir, num esforço sobre-humano"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D6",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 37
+      }
+     ],
+     "lyric": "Que faz tempo eu te esqueci e não te amo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D6",
+       "col": 30
+      },
+      {
+       "chord": "Bm",
+       "col": 36
+      },
+      {
+       "chord": "Em/B",
+       "col": 50
+      }
+     ],
+     "lyric": "Vou levar essa mentira até o fim Até não restar em mim,",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "D7",
+       "col": 27
+      },
+      {
+       "chord": "G",
+       "col": 39
+      },
+      {
+       "chord": "D6",
+       "col": 61
+      }
+     ],
+     "lyric": "Nem um traço desse amor     Eu não posso me entregar a tentação"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 12
+      },
+      {
+       "chord": "E/B",
+       "col": 21
+      },
+      {
+       "chord": "A/C#",
+       "col": 32
+      },
+      {
+       "chord": "D6",
+       "col": 44
+      },
+      {
+       "chord": "A/C#",
+       "col": 51
+      }
+     ],
+     "lyric": "Que ao meu pobre coração trouxe tanto dissabor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "Em",
+       "col": 39
+      }
+     ],
+     "lyric": "Eu vou te jurar, que não há mais sentimento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 50
+      }
+     ],
+     "lyric": "Se preciso for invento, que tenho outra em minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "Em",
+       "col": 40
+      }
+     ],
+     "lyric": "Eu vou te dizer que não és mais minha amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      },
+      {
+       "chord": "A",
+       "col": 54
+      }
+     ],
+     "lyric": "Mas que não me oponho em nada, se quiser ser minha amiga"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "A/C#",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 26
+      },
+      {
+       "chord": "D6",
+       "col": 37
+      }
+     ],
+     "lyric": "É melhor te evitar, reprimir o meu desejo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "A/C#",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 30
+      },
+      {
+       "chord": "A",
+       "col": 35
+      },
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "Um adeus, nada mais, sem o gosto do seu beijo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "Em",
+       "col": 39
+      }
+     ],
+     "lyric": "Eu vou te jurar, que não há mais sentimento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 50
+      }
+     ],
+     "lyric": "Se preciso for invento, que tenho outra em minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "Em",
+       "col": 40
+      }
+     ],
+     "lyric": "Eu vou te dizer que não és mais minha amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      },
+      {
+       "chord": "A",
+       "col": 54
+      }
+     ],
+     "lyric": "Mas que não me oponho em nada, se quiser ser minha amiga"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "Em",
+       "col": 39
+      }
+     ],
+     "lyric": "Eu vou te jurar, que não há mais sentimento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 50
+      }
+     ],
+     "lyric": "Se preciso for invento, que tenho outra em minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "Em",
+       "col": 40
+      }
+     ],
+     "lyric": "Eu vou te dizer que não és mais minha amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      },
+      {
+       "chord": "A",
+       "col": 54
+      }
+     ],
+     "lyric": "Mas que não me oponho em nada, se quiser ser minha amiga"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "A/C#",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 26
+      },
+      {
+       "chord": "D6",
+       "col": 37
+      }
+     ],
+     "lyric": "É melhor te evitar, reprimir o meu desejo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "A/C#",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 31
+      },
+      {
+       "chord": "A",
+       "col": 35
+      },
+      {
+       "chord": "D",
+       "col": 41
+      }
+     ],
+     "lyric": "Um adeus, nada mais, sem o gosto do seu beijo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

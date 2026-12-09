@@ -1,0 +1,534 @@
+{
+ "id": "galopeira",
+ "title": "Galopeira",
+ "artist": "Chitãozinho & Xororó",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Galopeeeeeeeeeeeira",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/chitaozinho-e-xororo/galopeira/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:30:20.028Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Foi num baile em Assunción",
+    "",
+    "Capital do Paraguai",
+    "",
+    "Onde eu vi as paraguaias",
+    "Sorridentes a bailar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Foi num baile em Assunción"
+    },
+    {
+     "chords": [],
+     "lyric": "Capital do Paraguai",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Onde eu vi as paraguaias",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Sorridentes a bailar"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "E ao som de suas guitarras",
+    "Quatro guapos a cantar",
+    "Galopeira, galopeira",
+    "Eu também entrei a dançar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      }
+     ],
+     "lyric": "E ao som de suas guitarras"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Quatro guapos a cantar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": "Galopeira, galopeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Eu também entrei a dançar"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Foi num baile em Assunción",
+    "",
+    "Capital do Paraguai",
+    "",
+    "Onde eu vi as paraguaias",
+    "Sorridentes a bailar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Foi num baile em Assunción"
+    },
+    {
+     "chords": [],
+     "lyric": "Capital do Paraguai",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Onde eu vi as paraguaias",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Sorridentes a bailar"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "E ao som de suas guitarras",
+    "Quatro guapos a cantar",
+    "Galopeira, galopeira",
+    "Eu também entrei a dançar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      }
+     ],
+     "lyric": "E ao som de suas guitarras"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Quatro guapos a cantar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": "Galopeira, galopeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 23
+      },
+      {
+       "chord": "G",
+       "col": 27
+      },
+      {
+       "chord": "D/F#",
+       "col": 30
+      },
+      {
+       "chord": "Em",
+       "col": 36
+      }
+     ],
+     "lyric": "Eu também entrei a dançar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Galopeeeeeeeeeeeira",
+    "Nunca mais te esquecereeeeeeeeei",
+    "Galopeeeeeeeeeeira",
+    "Pra matar minha saudade",
+    "Pra minha felicidade",
+    "Paraguai, eu voltarei",
+    "Pra minha felicidade",
+    "Paraguai, eu voltarei"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Galopeeeeeeeeeeeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 22
+      }
+     ],
+     "lyric": "Nunca mais te esquecereeeeeeeeei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Galopeeeeeeeeeeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Pra matar minha saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Pra minha felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "Paraguai, eu voltarei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Pra minha felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "Paraguai, eu voltarei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 9
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Galopeeeeeeeeeeeira",
+    "Nunca mais te esquecereeeeeeeeei",
+    "Galopeeeeeeeeeeira",
+    "Pra matar minha saudade",
+    "Pra minha felicidade",
+    "Paraguai, eu voltarei",
+    "Pra minha felicidade",
+    "Paraguai, eu voltare__e__ei"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Galopeeeeeeeeeeeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 22
+      }
+     ],
+     "lyric": "Nunca mais te esquecereeeeeeeeei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Galopeeeeeeeeeeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Pra matar minha saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Pra minha felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "Paraguai, eu voltarei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Pra minha felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 22
+      },
+      {
+       "chord": "G",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 29
+      },
+      {
+       "chord": "D",
+       "col": 32
+      },
+      {
+       "chord": "G",
+       "col": 35
+      }
+     ],
+     "lyric": "Paraguai, eu voltare__e__ei"
+    }
+   ]
+  }
+ ]
+}

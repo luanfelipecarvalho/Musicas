@@ -1,0 +1,597 @@
+{
+ "id": "eu-sosseguei",
+ "title": "Sosseguei",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Se quer cinema eu sou par perfeito",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/eu-sosseguei/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:44:50.417Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Em7",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Tô virado já tem uns três dias",
+    "Tô bebendo o que eu jamais bebi",
+    "Vou falar o que eu nunca falei",
+    "É a primeira e a última vez"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Tô virado já tem uns três dias"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "Tô bebendo o que eu jamais bebi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 7
+      }
+     ],
+     "lyric": "Vou falar o que eu nunca falei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "É a primeira e a última vez"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu sosseguei",
+    "Ontem foi a despedida",
+    "",
+    "Da balada, dessa vida de solteiro",
+    "Eu sosseguei",
+    "Mudei a rota e meus planos",
+    "E o que eu tava procurando, eu achei",
+    "Em vo___cê"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu sosseguei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Ontem foi a despedida"
+    },
+    {
+     "chords": [],
+     "lyric": "Da balada, dessa vida de solteiro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      }
+     ],
+     "lyric": "   Eu sosseguei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": "Mudei a rota e meus planos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "E o que eu tava procurando, eu achei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "Em vo___cê"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Se quer cinema eu sou par perfeito",
+    "Quer curtir balada, já tem seu parceiro",
+    "Ou ficar em casa amando o dia inteiro",
+    "Dividir comigo o seu brigadeiro",
+    "",
+    "E nessa vida agora somos dois",
+    "",
+    "Três, quatro",
+    "Quantos você quiser",
+    "A partir de hoje eu sou",
+    "O homem de uma só mulher"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Se quer cinema eu sou par perfeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Quer curtir balada, já tem seu parceiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 19
+      }
+     ],
+     "lyric": "Ou ficar em casa amando o dia inteiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Dividir comigo o seu brigadeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "E nessa vida agora somos dois",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Três, quatro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Quantos você quiser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 13
+      }
+     ],
+     "lyric": "A partir de hoje eu sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "O homem de uma só mulher"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu sosseguei",
+    "Ontem foi a despedida",
+    "",
+    "Da balada, dessa vida de solteiro",
+    "Eu sosseguei",
+    "Mudei a rota e meus planos",
+    "E o que eu tava procurando, eu achei",
+    "Em vo___cê"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu sosseguei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Ontem foi a despedida"
+    },
+    {
+     "chords": [],
+     "lyric": "Da balada, dessa vida de solteiro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      }
+     ],
+     "lyric": "   Eu sosseguei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": "Mudei a rota e meus planos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "E o que eu tava procurando, eu achei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "Em vo___cê"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Se quer cinema eu sou par perfeito",
+    "Quer curtir balada, já tem seu parceiro",
+    "Ou ficar em casa amando o dia inteiro",
+    "Dividir comigo o seu brigadeiro",
+    "",
+    "E nessa vida agora somos dois",
+    "",
+    "Três, quatro",
+    "Quantos você quiser",
+    "A partir de hoje eu sou",
+    "O homem de uma só mulher",
+    "",
+    "Se quer cinema eu sou par perfeito",
+    "Quer curtir balada, já tem seu parceiro",
+    "Ou ficar em casa amando o dia inteiro",
+    "Dividir comigo o seu brigadeiro",
+    "",
+    "E nessa vida agora somos dois",
+    "",
+    "Três, quatro",
+    "Quantos você quiser",
+    "A partir de hoje eu sou",
+    "O homem de uma só mulher",
+    "",
+    "Eu sosseguei",
+    "Eu sosseguei",
+    "Eu sosseguei",
+    "Sosseguei"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Se quer cinema eu sou par perfeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Quer curtir balada, já tem seu parceiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 19
+      }
+     ],
+     "lyric": "Ou ficar em casa amando o dia inteiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Dividir comigo o seu brigadeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "E nessa vida agora somos dois",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Três, quatro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Quantos você quiser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 13
+      }
+     ],
+     "lyric": "A partir de hoje eu sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "O homem de uma só mulher"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Se quer cinema eu sou par perfeito",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Quer curtir balada, já tem seu parceiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 19
+      }
+     ],
+     "lyric": "Ou ficar em casa amando o dia inteiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Dividir comigo o seu brigadeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "E nessa vida agora somos dois",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Três, quatro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Quantos você quiser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 13
+      }
+     ],
+     "lyric": "A partir de hoje eu sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "O homem de uma só mulher"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Eu sosseguei",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu sosseguei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      }
+     ],
+     "lyric": "    Eu sosseguei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": "  Sosseguei"
+    }
+   ]
+  }
+ ]
+}

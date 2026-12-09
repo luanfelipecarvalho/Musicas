@@ -1,0 +1,462 @@
+{
+ "id": "meu-disfarce",
+ "title": "Meu Disfarce",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Fm",
+ "chorusFirstLine": "Cada vez que eu sinto um beijo seu na minha face",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/meu-disfarce/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:23:28.983Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Você vê esse meu jeito de pessoa liberada",
+    "Mas não sabe que por dentro não é isso,eu não sou nada",
+    "Tenho ares de serpente mas em casos de amor",
+    "Sou pequeno sou carente sou tão frágil sonhador"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 1
+      },
+      {
+       "chord": "C7",
+       "col": 25
+      }
+     ],
+     "lyric": "Você vê esse meu jeito de pessoa liberada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "Bbm",
+       "col": 33
+      },
+      {
+       "chord": "Bbm",
+       "col": 51
+      }
+     ],
+     "lyric": "Mas não sabe que por dentro não é isso,eu não sou nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 7
+      },
+      {
+       "chord": "C7",
+       "col": 16
+      },
+      {
+       "chord": "Fm",
+       "col": 30
+      }
+     ],
+     "lyric": "Tenho ares de serpente mas em casos de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C7",
+       "col": 32
+      }
+     ],
+     "lyric": "Sou pequeno sou carente sou tão frágil sonhador"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu me pinto e me disfarço companheiro do perigo",
+    "Eu me solto em sua festa mas sozinho eu não consigo",
+    "Digo coisas que não faço, faço coisas que eu não digo",
+    "Quero ser o seu amado, não somente seu amigo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 6
+      },
+      {
+       "chord": "C7",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu me pinto e me disfarço companheiro do perigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "Bbm",
+       "col": 29
+      },
+      {
+       "chord": "Bbm",
+       "col": 45
+      }
+     ],
+     "lyric": "Eu me solto em sua festa mas sozinho eu não consigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 8
+      },
+      {
+       "chord": "C7",
+       "col": 21
+      },
+      {
+       "chord": "Fm",
+       "col": 30
+      }
+     ],
+     "lyric": "Digo coisas que não faço, faço coisas que eu não digo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "C7",
+       "col": 28
+      },
+      {
+       "chord": "F",
+       "col": 44
+      }
+     ],
+     "lyric": "Quero ser o seu amado, não somente seu amigo"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Cada vez que eu sinto um beijo seu na minha face",
+    "Eu luto pra manter o meu disfarce e não deixar tão claro que te quero",
+    "Cada vez se torna mais difícil o meu teatro, não dá mais pra fugir do seu contato",
+    "Estou apaixonado por você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bbm",
+       "col": 5
+      },
+      {
+       "chord": "D#",
+       "col": 18
+      },
+      {
+       "chord": "G#",
+       "col": 43
+      }
+     ],
+     "lyric": "Cada vez que eu sinto um beijo seu na minha face"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 5
+      },
+      {
+       "chord": "Bbm",
+       "col": 27
+      },
+      {
+       "chord": "C7",
+       "col": 37
+      },
+      {
+       "chord": "Fm",
+       "col": 61
+      },
+      {
+       "chord": "F",
+       "col": 69
+      }
+     ],
+     "lyric": "Eu luto pra manter o meu disfarce e não deixar tão claro que te quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bbm",
+       "col": 6
+      },
+      {
+       "chord": "D#",
+       "col": 14
+      },
+      {
+       "chord": "G#",
+       "col": 37
+      },
+      {
+       "chord": "Fm",
+       "col": 44
+      },
+      {
+       "chord": "Bbm",
+       "col": 71
+      }
+     ],
+     "lyric": "Cada vez se torna mais difícil o meu teatro, não dá mais pra fugir do seu contato"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 2
+      },
+      {
+       "chord": "Fm",
+       "col": 25
+      },
+      {
+       "chord": "C",
+       "col": 29
+      },
+      {
+       "chord": "D#",
+       "col": 32
+      },
+      {
+       "chord": "Bb",
+       "col": 36
+      },
+      {
+       "chord": "C#",
+       "col": 40
+      },
+      {
+       "chord": "D#",
+       "col": 44
+      }
+     ],
+     "lyric": "Estou apaixonado por você"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu me pinto e me disfarço companheiro do perigo",
+    "Eu me solto em sua festa mas sozinho eu não consigo",
+    "Digo coisas que não faço, faço coisas que eu não digo",
+    "Quero ser o seu amado, não somente seu amigo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 6
+      },
+      {
+       "chord": "C7",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu me pinto e me disfarço companheiro do perigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "Bbm",
+       "col": 29
+      },
+      {
+       "chord": "Bbm",
+       "col": 44
+      }
+     ],
+     "lyric": "Eu me solto em sua festa mas sozinho eu não consigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 8
+      },
+      {
+       "chord": "C7",
+       "col": 20
+      },
+      {
+       "chord": "Fm",
+       "col": 30
+      }
+     ],
+     "lyric": "Digo coisas que não faço, faço coisas que eu não digo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "C7",
+       "col": 28
+      },
+      {
+       "chord": "F",
+       "col": 42
+      }
+     ],
+     "lyric": "Quero ser o seu amado, não somente seu amigo"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Cada vez que eu sinto um beijo seu na minha face",
+    "Eu luto pra manter o meu disfarce e não deixar tão claro que te quero",
+    "Cada vez se torna mais difícil o meu teatro, não dá mais pra fugir do seu contato",
+    "Estou apaixonado por você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bbm",
+       "col": 5
+      },
+      {
+       "chord": "D#",
+       "col": 18
+      },
+      {
+       "chord": "G#",
+       "col": 43
+      }
+     ],
+     "lyric": "Cada vez que eu sinto um beijo seu na minha face"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 5
+      },
+      {
+       "chord": "Bbm",
+       "col": 27
+      },
+      {
+       "chord": "C7",
+       "col": 37
+      },
+      {
+       "chord": "Fm",
+       "col": 61
+      },
+      {
+       "chord": "F",
+       "col": 69
+      }
+     ],
+     "lyric": "Eu luto pra manter o meu disfarce e não deixar tão claro que te quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bbm",
+       "col": 6
+      },
+      {
+       "chord": "D#",
+       "col": 14
+      },
+      {
+       "chord": "G#",
+       "col": 38
+      },
+      {
+       "chord": "Fm",
+       "col": 45
+      },
+      {
+       "chord": "Bbm",
+       "col": 72
+      }
+     ],
+     "lyric": "Cada vez se torna mais difícil o meu teatro, não dá mais pra fugir do seu contato"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 2
+      },
+      {
+       "chord": "Fm",
+       "col": 25
+      },
+      {
+       "chord": "C7",
+       "col": 29
+      },
+      {
+       "chord": "C#",
+       "col": 32
+      },
+      {
+       "chord": "C",
+       "col": 36
+      },
+      {
+       "chord": "C",
+       "col": 39
+      },
+      {
+       "chord": "Fm",
+       "col": 42
+      }
+     ],
+     "lyric": "Estou apaixonado por você"
+    }
+   ]
+  }
+ ]
+}

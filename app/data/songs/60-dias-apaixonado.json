@@ -1,0 +1,467 @@
+{
+ "id": "60-dias-apaixonado",
+ "title": "60 Dias Apaixonado",
+ "artist": "Chitãozinho & Xororó",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Viajando pra Mato Grosso, Aparecida do Taboado",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/chitaozinho-e-xororo/60-dias-apaixonado/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:29:44.350Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Viajando pra Mato Grosso, Aparecida do Taboado",
+    "Lá conheci uma morena, que me deixou amarrado",
+    "Deixei a linda pequena, por Deus, confesso, desconsolado",
+    "Mudei o jeito de ser",
+    "Bebendo pra esquecer, 60 dias apaixonado",
+    "",
+    "Dois meses juntinho dela eternamente serão lembrados",
+    "Pedaço da minha vida, lembranças do meu passado",
+    "Jamais será esquecida a imagem bela, de um anjo amado",
+    "Dois meses passaram logo",
+    "É num copo que eu afogo, 60 dias apaixonado",
+    "",
+    "Se alguém fala em Mato Grosso eu sinto o peito despedaçado",
+    "O pranto rola depressa, do meu rosto já cansado",
+    "Jamais eu esquecerei Aparecida do Taboado",
+    "Deixei a minha querida",
+    "Deixei minha própria vida 60 dias apaixonado",
+    "",
+    "Deixei a minha querida",
+    "Deixei minha própria vida 60 dias apaixonado"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G7",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G7",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "F",
+       "col": 32
+      },
+      {
+       "chord": "C",
+       "col": 42
+      }
+     ],
+     "lyric": "Viajando pra Mato Grosso, Aparecida do Taboado",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "F",
+       "col": 34
+      },
+      {
+       "chord": "C",
+       "col": 42
+      }
+     ],
+     "lyric": "Lá conheci uma morena, que me deixou amarrado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "F",
+       "col": 35
+      },
+      {
+       "chord": "C",
+       "col": 51
+      }
+     ],
+     "lyric": "Deixei a linda pequena, por Deus, confesso, desconsolado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 2
+      },
+      {
+       "chord": "F",
+       "col": 17
+      }
+     ],
+     "lyric": "Mudei o jeito de ser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "F",
+       "col": 26
+      },
+      {
+       "chord": "Em",
+       "col": 30
+      },
+      {
+       "chord": "Dm",
+       "col": 34
+      },
+      {
+       "chord": "C",
+       "col": 39
+      }
+     ],
+     "lyric": "Bebendo pra esquecer, 60 dias apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G7",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G7",
+       "col": 10
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 21
+      },
+      {
+       "chord": "F",
+       "col": 32
+      },
+      {
+       "chord": "C",
+       "col": 48
+      }
+     ],
+     "lyric": "Dois meses juntinho dela eternamente serão lembrados",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "F",
+       "col": 28
+      },
+      {
+       "chord": "C",
+       "col": 45
+      }
+     ],
+     "lyric": "Pedaço da minha vida, lembranças do meu passado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "F",
+       "col": 29
+      },
+      {
+       "chord": "C",
+       "col": 49
+      }
+     ],
+     "lyric": "Jamais será esquecida a imagem bela, de um anjo amado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 20
+      }
+     ],
+     "lyric": "Dois meses passaram logo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "F",
+       "col": 29
+      },
+      {
+       "chord": "Em",
+       "col": 33
+      },
+      {
+       "chord": "Dm",
+       "col": 37
+      },
+      {
+       "chord": "C",
+       "col": 42
+      }
+     ],
+     "lyric": "É num copo que eu afogo, 60 dias apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G7",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G7",
+       "col": 10
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 25
+      },
+      {
+       "chord": "F",
+       "col": 42
+      },
+      {
+       "chord": "C",
+       "col": 53
+      }
+     ],
+     "lyric": "Se alguém fala em Mato Grosso eu sinto o peito despedaçado",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "F",
+       "col": 32
+      },
+      {
+       "chord": "C",
+       "col": 44
+      }
+     ],
+     "lyric": "O pranto rola depressa, do meu rosto já cansado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "F",
+       "col": 27
+      },
+      {
+       "chord": "C",
+       "col": 38
+      }
+     ],
+     "lyric": "Jamais eu esquecerei Aparecida do Taboado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "Deixei a minha querida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "F",
+       "col": 31
+      },
+      {
+       "chord": "Em",
+       "col": 34
+      },
+      {
+       "chord": "Dm",
+       "col": 38
+      },
+      {
+       "chord": "C",
+       "col": 41
+      }
+     ],
+     "lyric": "Deixei minha própria vida 60 dias apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "Deixei a minha querida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "F",
+       "col": 31
+      },
+      {
+       "chord": "Em",
+       "col": 34
+      },
+      {
+       "chord": "Dm",
+       "col": 38
+      },
+      {
+       "chord": "C",
+       "col": 41
+      }
+     ],
+     "lyric": "Deixei minha própria vida 60 dias apaixonado"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G7",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G7",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

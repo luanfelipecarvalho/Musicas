@@ -6,7 +6,7 @@
   --text: #f5f3ef; --text-2: #bdb9b1; --text-3: #8a867f;
   --chord: #ff8a1f; --accent: #ff8a1f; --accent-ink: #141414;
   --chip: #1f1f24; --chip-line: #32323a;
-  --univ-bg: #1d2433; --univ-fg: #9cc0ff; --raiz-bg: #2c2218; --raiz-fg: #f2b36b;
+  --univ-bg: #1d2433; --univ-fg: #9cc0ff; --raiz-bg: #2c2218; --raiz-fg: #f2b36b; --rom-bg: #331a2b; --rom-fg: #f59ad0;
   --spotify: #1ed760; --shadow: 0 18px 40px rgba(0,0,0,.55);
   --mono: "JetBrains Mono", ui-monospace, Menlo, "SF Mono", "DejaVu Sans Mono", monospace;
   --sans: "Inter", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
@@ -17,7 +17,7 @@
   --text: #161513; --text-2: #55514b; --text-3: #7d7972;
   --chord: #d95f00; --accent: #d95f00; --accent-ink: #ffffff;
   --chip: #f0ede7; --chip-line: #dcd7cd;
-  --univ-bg: #e6eefc; --univ-fg: #2451a6; --raiz-bg: #f6eadb; --raiz-fg: #8a4d10;
+  --univ-bg: #e6eefc; --univ-fg: #2451a6; --raiz-bg: #f6eadb; --raiz-fg: #8a4d10; --rom-bg: #fbe3f0; --rom-fg: #a3286f;
   --spotify: #1aa34a; --shadow: 0 18px 40px rgba(60,40,10,.18);
 }
 
@@ -47,6 +47,7 @@ svg { display: block; }
 .tag { font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 5px 11px; border-radius: 999px; line-height: 1.2; white-space: nowrap; flex: 0 0 auto; }
 .tag.univ { background: var(--univ-bg); color: var(--univ-fg); }
 .tag.raiz { background: var(--raiz-bg); color: var(--raiz-fg); }
+.tag.romantico { background: var(--rom-bg); color: var(--rom-fg); }
 .tag.exemplo { background: transparent; color: var(--text-3); border: 1px dashed var(--line-strong); letter-spacing: .04em; text-transform: none; font-weight: 600; }
 
 /* ================= TELA INICIAL ================= */

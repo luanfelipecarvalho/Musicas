@@ -1,0 +1,527 @@
+{
+ "id": "fogao-de-lenha",
+ "title": "Fogão de Lenha",
+ "artist": "Chitãozinho & Xororó",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Espera, minha mãe, estou voltando",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/chitaozinho-e-xororo/fogao-de-lenha/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:29:52.824Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Espera, minha mãe, estou voltando",
+    "Que falta faz pra mim um beijo seu",
+    "O orvalho das manhãs cobrindo as flores",
+    "E um raio de luar que era tão meu",
+    "",
+    "O sonho de grandeza, oh mãe querida",
+    "Um dia separou vocês e eu",
+    "Queria tanto ser alguém na vida",
+    "E apenas sou mais um que se perdeu",
+    "",
+    "Pegue a viola, e a sanfona que eu tocava",
+    "Deixe um bule de café em cima do fogão",
+    "Fogão de lenha, e uma rede na varanda",
+    "Arrume tudo mãe querida  o seu filho vai voltar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "Dm",
+       "col": 10
+      },
+      {
+       "chord": "G7",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "E7",
+       "col": 15
+      },
+      {
+       "chord": "F",
+       "col": 29
+      }
+     ],
+     "lyric": "Espera, minha mãe, estou voltando",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 5
+      },
+      {
+       "chord": "Dm",
+       "col": 30
+      }
+     ],
+     "lyric": "Que falta faz pra mim um beijo seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "E7",
+       "col": 18
+      },
+      {
+       "chord": "Am",
+       "col": 32
+      }
+     ],
+     "lyric": "O orvalho das manhãs cobrindo as flores"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 5
+      },
+      {
+       "chord": "G7",
+       "col": 30
+      }
+     ],
+     "lyric": "E um raio de luar que era tão meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "E7",
+       "col": 16
+      },
+      {
+       "chord": "F",
+       "col": 33
+      }
+     ],
+     "lyric": "O sonho de grandeza, oh mãe querida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 4
+      },
+      {
+       "chord": "Dm",
+       "col": 21
+      }
+     ],
+     "lyric": "Um dia separou vocês e eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "E7",
+       "col": 14
+      },
+      {
+       "chord": "Am",
+       "col": 26
+      }
+     ],
+     "lyric": "Queria tanto ser alguém na vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 2
+      },
+      {
+       "chord": "G7",
+       "col": 29
+      }
+     ],
+     "lyric": "E apenas sou mais um que se perdeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "C7",
+       "col": 21
+      },
+      {
+       "chord": "F",
+       "col": 35
+      }
+     ],
+     "lyric": "Pegue a viola, e a sanfona que eu tocava",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 10
+      },
+      {
+       "chord": "G7",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 36
+      },
+      {
+       "chord": "G7",
+       "col": 41
+      }
+     ],
+     "lyric": "Deixe um bule de café em cima do fogão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "C7",
+       "col": 22
+      },
+      {
+       "chord": "F",
+       "col": 33
+      }
+     ],
+     "lyric": "Fogão de lenha, e uma rede na varanda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 8
+      },
+      {
+       "chord": "G7",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 44
+      },
+      {
+       "chord": "G7",
+       "col": 49
+      }
+     ],
+     "lyric": "Arrume tudo mãe querida  o seu filho vai voltar"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [
+    "Mãe, eu lembro tanto a nossa casa",
+    "E as coisas que falou quando eu saí",
+    "Lembro do meu pai, que ficou triste",
+    "E nunca mais cantou depois que eu parti",
+    "",
+    "Hoje eu já sei, oh mãe querida",
+    "Nas lições da vida eu aprendi",
+    "O que eu vim procurar aqui distante?",
+    "Eu sempre tive tudo e tudo está aí",
+    "",
+    "Pegue a viola, e a sanfona que eu tocava",
+    "Deixe um bule de café em cima do fogão",
+    "Fogão de lenha, e uma rede na varanda",
+    "Arrume tudo mãe querida  o seu filho vai voltar",
+    "Espera, minha mãe, estou voltando"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "Dm",
+       "col": 10
+      },
+      {
+       "chord": "G7",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "E7",
+       "col": 16
+      },
+      {
+       "chord": "F",
+       "col": 28
+      }
+     ],
+     "lyric": "Mãe, eu lembro tanto a nossa casa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 6
+      },
+      {
+       "chord": "Dm",
+       "col": 32
+      }
+     ],
+     "lyric": "E as coisas que falou quando eu saí"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "E7",
+       "col": 15
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      }
+     ],
+     "lyric": "Lembro do meu pai, que ficou triste"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 4
+      },
+      {
+       "chord": "G7",
+       "col": 37
+      }
+     ],
+     "lyric": "E nunca mais cantou depois que eu parti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "F",
+       "col": 27
+      }
+     ],
+     "lyric": "Hoje eu já sei, oh mãe querida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 1
+      },
+      {
+       "chord": "Dm",
+       "col": 27
+      }
+     ],
+     "lyric": "Nas lições da vida eu aprendi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "E7",
+       "col": 19
+      },
+      {
+       "chord": "Am",
+       "col": 29
+      }
+     ],
+     "lyric": "O que eu vim procurar aqui distante?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 4
+      },
+      {
+       "chord": "G7",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu sempre tive tudo e tudo está aí"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "C7",
+       "col": 21
+      },
+      {
+       "chord": "F",
+       "col": 35
+      }
+     ],
+     "lyric": "Pegue a viola, e a sanfona que eu tocava",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 10
+      },
+      {
+       "chord": "G7",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 36
+      },
+      {
+       "chord": "G7",
+       "col": 41
+      }
+     ],
+     "lyric": "Deixe um bule de café em cima do fogão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "C7",
+       "col": 22
+      },
+      {
+       "chord": "F",
+       "col": 33
+      }
+     ],
+     "lyric": "Fogão de lenha, e uma rede na varanda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 8
+      },
+      {
+       "chord": "G7",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 44
+      },
+      {
+       "chord": "G7",
+       "col": 49
+      }
+     ],
+     "lyric": "Arrume tudo mãe querida  o seu filho vai voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "E7",
+       "col": 14
+      },
+      {
+       "chord": "F",
+       "col": 29
+      }
+     ],
+     "lyric": "Espera, minha mãe, estou voltando"
+    }
+   ]
+  }
+ ]
+}

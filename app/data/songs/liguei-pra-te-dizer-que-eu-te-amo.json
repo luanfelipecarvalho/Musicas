@@ -1,0 +1,455 @@
+{
+ "id": "liguei-pra-te-dizer-que-eu-te-amo",
+ "title": "Liguei pra te dizer que eu te amo",
+ "artist": "Chico Rey e Paraná",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "defaultKey": "E",
+ "chorusFirstLine": "E ao dormir",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/chico-rey-e-parana/liguei-pra-te-dizer-que-eu-te-amo/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:45:53.181Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Já é tarde",
+    "É quase madrugada, eu não dormi",
+    "Com você no pensamento a insistir",
+    "Que eu não durma sem falar contigo",
+    "",
+    "Só liguei",
+    "Liguei pra te dizer que eu te amo",
+    "Que os momentos que felizes nós passamos",
+    "Se morrer, irá morrer junto comigo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 9
+      },
+      {
+       "chord": "D7(9)",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      }
+     ],
+     "lyric": "Já é tarde",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 24
+      }
+     ],
+     "lyric": "É quase madrugada, eu não dormi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 26
+      }
+     ],
+     "lyric": "Com você no pensamento a insistir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7(9)",
+       "col": 27
+      }
+     ],
+     "lyric": "Que eu não durma sem falar contigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "Só liguei",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Liguei pra te dizer que eu te amo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "Que os momentos que felizes nós passamos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 34
+      },
+      {
+       "chord": "D7(9)",
+       "col": 36
+      }
+     ],
+     "lyric": "Se morrer, irá morrer junto comigo"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E ao dormir",
+    "Sozinha estiver em seus lençóis",
+    "Abrace o travesseiro e pense em nós",
+    "Na impressão irá sentir o meu calor",
+    "",
+    "Vá!",
+    "Agora já te ouvi, posso sonhar",
+    "Sentir as suas mãos a me afagar",
+    "Vivendo a paz desse amor",
+    "",
+    "Como pode",
+    "Dois seres como nós viver assim?",
+    "Eu louco por você, você por mim",
+    "E agora tão distantes, sem amor?",
+    "",
+    "Vá dormir",
+    "E sonhe com nós dois no paraíso",
+    "De mãos dadas, caminhando no infinito",
+    "E pra sempre desfrutando desse amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      }
+     ],
+     "lyric": "E ao dormir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Sozinha estiver em seus lençóis"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Abrace o travesseiro e pense em nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "D7(9)",
+       "col": 31
+      }
+     ],
+     "lyric": "Na impressão irá sentir o meu calor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Vá!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Agora já te ouvi, posso sonhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Sentir as suas mãos a me afagar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Vivendo a paz desse amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 9
+      },
+      {
+       "chord": "D7(9)",
+       "col": 13
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Como pode",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 32
+      }
+     ],
+     "lyric": "Dois seres como nós viver assim?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu louco por você, você por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7(9)",
+       "col": 28
+      }
+     ],
+     "lyric": "E agora tão distantes, sem amor?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "Vá dormir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "E sonhe com nós dois no paraíso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "De mãos dadas, caminhando no infinito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 34
+      },
+      {
+       "chord": "D9",
+       "col": 37
+      }
+     ],
+     "lyric": "E pra sempre desfrutando desse amor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E ao dormir",
+    "Sozinha estiver em seus lençóis",
+    "Abrace o travesseiro e pense em nós",
+    "Na impressão irá sentir o meu calor",
+    "",
+    "Vá!",
+    "Agora já te ouvi, posso sonhar",
+    "Sentir as suas mãos a me afagar",
+    "Vivendo a paz desse amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "E ao dormir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Sozinha estiver em seus lençóis"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Abrace o travesseiro e pense em nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "D7(9)",
+       "col": 31
+      }
+     ],
+     "lyric": "Na impressão irá sentir o meu calor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Vá!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Agora já te ouvi, posso sonhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Sentir as suas mãos a me afagar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Vivendo a paz desse amor"
+    }
+   ]
+  }
+ ]
+}

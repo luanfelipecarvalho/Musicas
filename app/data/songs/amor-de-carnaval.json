@@ -1,0 +1,281 @@
+{
+ "id": "amor-de-carnaval",
+ "title": "Amor de Carnaval",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Te amei demais, você nem viu, e eu chorei chorei",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/amor-de-carnaval/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:22:39.609Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "Primavera chegou seu amor me pegou, e eu te amei te amei",
+    "Quantas flores colhi nos jardins dos meus sonhos, e te dei",
+    "Flores folhas e frutos caindo esse amor consumindo,",
+    "Eu me entreguei",
+    "Foi loucura paixão foi amor sedução, o que foi não sei",
+    "Te amei demais, você nem viu e eu chorei",
+    "Te amei demais, você sorriu e eu chorei",
+    "Você foi o verão vendaval de ilusão, foi o temporal",
+    "Foi o frio no inverno o amor mais eterno, o bem e o mal",
+    "Eu te quis como a mãe quer um filho a luz quer o brilho",
+    "Tão natural",
+    "Meu amor seu amor o espinho da flor, amor de carnaval",
+    "",
+    "(refrão 4x)",
+    "Te amei demais, você nem viu, e eu chorei chorei",
+    "Te amei demais, você sorriu e eu chorei",
+    "La la la la la la la la la la la la",
+    "La la la la la la la la la la la la"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "D7+",
+       "col": 22
+      },
+      {
+       "chord": "Em",
+       "col": 54
+      }
+     ],
+     "lyric": "Primavera chegou seu amor me pegou, e eu te amei te amei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 56
+      }
+     ],
+     "lyric": "Quantas flores colhi nos jardins dos meus sonhos, e te dei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7+",
+       "col": 26
+      },
+      {
+       "chord": "D6",
+       "col": 48
+      }
+     ],
+     "lyric": "Flores folhas e frutos caindo esse amor consumindo,"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 13
+      }
+     ],
+     "lyric": "Eu me entreguei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 46
+      }
+     ],
+     "lyric": "Foi loucura paixão foi amor sedução, o que foi não sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A7",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 37
+      }
+     ],
+     "lyric": "Te amei demais, você nem viu e eu chorei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "A7",
+       "col": 20
+      },
+      {
+       "chord": "D",
+       "col": 36
+      },
+      {
+       "chord": "B7",
+       "col": 39
+      }
+     ],
+     "lyric": "Te amei demais, você sorriu e eu chorei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "E7+",
+       "col": 21
+      },
+      {
+       "chord": "F#m",
+       "col": 47
+      }
+     ],
+     "lyric": "Você foi o verão vendaval de ilusão, foi o temporal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 45
+      }
+     ],
+     "lyric": "Foi o frio no inverno o amor mais eterno, o bem e o mal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7+",
+       "col": 32
+      },
+      {
+       "chord": "E6",
+       "col": 52
+      }
+     ],
+     "lyric": "Eu te quis como a mãe quer um filho a luz quer o brilho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 8
+      }
+     ],
+     "lyric": "Tão natural"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 39
+      }
+     ],
+     "lyric": "Meu amor seu amor o espinho da flor, amor de carnaval"
+    },
+    {
+     "chords": [],
+     "lyric": "(refrão 4x)",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "B7",
+       "col": 18
+      },
+      {
+       "chord": "E",
+       "col": 37
+      }
+     ],
+     "lyric": "Te amei demais, você nem viu, e eu chorei chorei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "B7",
+       "col": 24
+      },
+      {
+       "chord": "E",
+       "col": 37
+      }
+     ],
+     "lyric": "Te amei demais, você sorriu e eu chorei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "E7+",
+       "col": 17
+      },
+      {
+       "chord": "F#m",
+       "col": 34
+      }
+     ],
+     "lyric": "La la la la la la la la la la la la"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 34
+      }
+     ],
+     "lyric": "La la la la la la la la la la la la"
+    }
+   ]
+  }
+ ]
+}

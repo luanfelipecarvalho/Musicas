@@ -1,0 +1,552 @@
+{
+ "id": "no-dia-em-que-eu-sai-de-casa",
+ "title": "No Dia Em Que Eu Saí De Casa",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Eu sei que ela nunca compreendeu",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/no-dia-em-que-eu-sai-de-casa/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:36:43.619Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "No dia em que eu saí de casa",
+    "",
+    "Minha mãe me disse",
+    "Filho, vem cá",
+    "Passou a mão em meus cabelos",
+    "",
+    "Olhou em meus olhos",
+    "Começou falar",
+    "",
+    "Por onde você for eu sigo",
+    "Com meu pensamento",
+    "Sempre onde estiver",
+    "",
+    "Em minhas orações",
+    "Eu vou pedir a Deus",
+    "Que ilumine os passos seus"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      }
+     ],
+     "lyric": "No dia em que eu saí de casa"
+    },
+    {
+     "chords": [],
+     "lyric": "Minha mãe me disse",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      }
+     ],
+     "lyric": "Filho, vem cá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      }
+     ],
+     "lyric": "Passou a mão em meus cabelos"
+    },
+    {
+     "chords": [],
+     "lyric": "Olhou em meus olhos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "Começou falar"
+    },
+    {
+     "chords": [],
+     "lyric": "Por onde você for eu sigo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 14
+      }
+     ],
+     "lyric": "Com meu pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Sempre onde estiver"
+    },
+    {
+     "chords": [],
+     "lyric": "Em minhas orações",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu vou pedir a Deus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "Que ilumine os passos seus"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu sei que ela nunca compreendeu",
+    "Os meus motivos de sair de lá",
+    "Mas ela sabe que depois que cresce",
+    "O filho vira passarinho",
+    "E quer voar",
+    "",
+    "Eu bem queria continuar ali",
+    "Mas o destino quis me contrariar",
+    "E o olhar de minha mãe na porta",
+    "",
+    "Eu deixei chorando",
+    "A me abençoar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Eu sei que ela nunca compreendeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 28
+      }
+     ],
+     "lyric": "Os meus motivos de sair de lá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 30
+      }
+     ],
+     "lyric": "Mas ela sabe que depois que cresce"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "O filho vira passarinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "E quer voar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Eu bem queria continuar ali",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "Mas o destino quis me contrariar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 27
+      }
+     ],
+     "lyric": "E o olhar de minha mãe na porta"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu deixei chorando",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "A me abençoar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 13
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "A minha mãe naquele dia",
+    "Me falou do mundo como ele é",
+    "Parece que ela conhecia",
+    "Cada pedra que eu iria por o pé",
+    "",
+    "E sempre ao lado do meu pai",
+    "Da pequena cidade ela jamais saiu",
+    "",
+    "Ela me disse assim:",
+    "Meu filho, vá com Deus",
+    "Que esse mundo inteiro é seu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      }
+     ],
+     "lyric": "A minha mãe naquele dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Me falou do mundo como ele é"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      }
+     ],
+     "lyric": "Parece que ela conhecia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "Cada pedra que eu iria por o pé"
+    },
+    {
+     "chords": [],
+     "lyric": "E sempre ao lado do meu pai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 31
+      }
+     ],
+     "lyric": "Da pequena cidade ela jamais saiu"
+    },
+    {
+     "chords": [],
+     "lyric": "Ela me disse assim:",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      }
+     ],
+     "lyric": "Meu filho, vá com Deus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Que esse mundo inteiro é seu"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu sei que ela nunca compreendeu",
+    "Os meus motivos de sair de lá",
+    "Mas ela sabe que depois que cresce",
+    "O filho vira passarinho",
+    "E quer voar",
+    "",
+    "Eu bem queria continuar ali",
+    "Mas o destino quis me contrariar",
+    "E o olhar de minha mãe na porta",
+    "Eu deixei chorando a me abençoar",
+    "",
+    "E o olhar de minha mãe na porta",
+    "Eu deixei chorando a me abençoar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Eu sei que ela nunca compreendeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 28
+      }
+     ],
+     "lyric": "Os meus motivos de sair de lá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 30
+      }
+     ],
+     "lyric": "Mas ela sabe que depois que cresce"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "O filho vira passarinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "E quer voar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Eu bem queria continuar ali",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "Mas o destino quis me contrariar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 27
+      }
+     ],
+     "lyric": "E o olhar de minha mãe na porta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu deixei chorando a me abençoar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 27
+      }
+     ],
+     "lyric": "E o olhar de minha mãe na porta",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "Eu deixei chorando a me abençoar"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "D/A",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

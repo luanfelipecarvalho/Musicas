@@ -1,0 +1,966 @@
+{
+ "id": "sera-que-foi-saudade",
+ "title": "Será Que Foi Saudade?",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Será que foi saudade",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/sera-que-foi-saudade/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:37:11.970Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "Am7",
+       "col": 8
+      },
+      {
+       "chord": "F9",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "F9",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Diga logo o que te trouxe aqui",
+    "Fala que eu tô louco para saber",
+    "",
+    "O que fez você mudar tão de repente",
+    "O que te fez pensar na gente",
+    "Por que voltou aqui?"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "F9",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 29
+      },
+      {
+       "chord": "F9",
+       "col": 32
+      }
+     ],
+     "lyric": "Diga logo o que te trouxe aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "F9",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Fala que eu tô louco para saber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "A#°",
+       "col": 5
+      },
+      {
+       "chord": "G/B",
+       "col": 10
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "O que fez você mudar tão de repente",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 10
+      },
+      {
+       "chord": "Am",
+       "col": 24
+      }
+     ],
+     "lyric": "O que te fez pensar na gente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "G4",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Por que voltou aqui?"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Fala que você não me esqueceu",
+    "Que a solidão não doeu só em mim",
+    "",
+    "O que fez você mudar seu pensamento",
+    "O que tocou seu sentimento",
+    "Por que voltou aqui?"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "F9",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 27
+      },
+      {
+       "chord": "F9",
+       "col": 30
+      }
+     ],
+     "lyric": "Fala que você não me esqueceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "F9",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Que a solidão não doeu só em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "A#°",
+       "col": 5
+      },
+      {
+       "chord": "G/B",
+       "col": 10
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "O que fez você mudar seu pensamento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 9
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "O que tocou seu sentimento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "G4",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Por que voltou aqui?"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Eu não posso acreditar nessa mudança",
+    "Onde a fera vira santa",
+    "E quer voltar pra mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "G/F",
+       "col": 20
+      },
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu não posso acreditar nessa mudança"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "Onde a fera vira santa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "E quer voltar pra mim"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Será que foi saudade",
+    "Que te machucou por dentro",
+    "Que te fez por um momento",
+    "Entender de solidão?",
+    "",
+    "Será que foi saudade",
+    "Que te fez que quebrar a cara?",
+    "Sou doença que não sara",
+    "Dentro do seu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Será que foi saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Que te machucou por dentro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Que te fez por um momento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Entender de solidão?"
+    },
+    {
+     "chords": [],
+     "lyric": "Será que foi saudade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 26
+      }
+     ],
+     "lyric": "Que te fez que quebrar a cara?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Sou doença que não sara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "Dentro do seu coração"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "Am7",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Fala que você não me esqueceu",
+    "Que a solidão não doeu só em mim",
+    "",
+    "O que fez você mudar seu pensamento",
+    "O que tocou seu sentimento",
+    "Por que voltou aqui?"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "F9",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 27
+      },
+      {
+       "chord": "F9",
+       "col": 30
+      }
+     ],
+     "lyric": "Fala que você não me esqueceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "F9",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Que a solidão não doeu só em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "A#°",
+       "col": 5
+      },
+      {
+       "chord": "G/B",
+       "col": 10
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "O que fez você mudar seu pensamento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 9
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "O que tocou seu sentimento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "G4",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Por que voltou aqui?"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Eu não posso acreditar nessa mudança",
+    "Onde a fera vira santa",
+    "E quer voltar pra mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "G/F",
+       "col": 20
+      },
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu não posso acreditar nessa mudança"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "Onde a fera vira santa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "E quer voltar pra mim"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Será que foi saudade",
+    "Que te machucou por dentro",
+    "Que te fez por um momento",
+    "Entender de solidão?",
+    "",
+    "Será que foi saudade",
+    "Que te fez que quebrar a cara?",
+    "Sou doença que não sara",
+    "Dentro do seu coração",
+    "",
+    "Será que foi saudade",
+    "Que te machucou por dentro",
+    "Que te fez por um momento",
+    "Entender de solidão?",
+    "",
+    "Será que foi saudade",
+    "Que te fez que quebrar a cara?",
+    "Sou doença que não sara",
+    "Dentro do seu coração",
+    "",
+    "Será que foi saudade",
+    "Que te machucou por dentro",
+    "Que te fez por um momento",
+    "Entender de solidão?",
+    "",
+    "Será que foi saudade",
+    "Que te fez que quebrar a cara?",
+    "Sou doença que não sara",
+    "Dentro do seu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Será que foi saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Que te machucou por dentro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Que te fez por um momento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Entender de solidão?"
+    },
+    {
+     "chords": [],
+     "lyric": "Será que foi saudade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 26
+      }
+     ],
+     "lyric": "Que te fez que quebrar a cara?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Sou doença que não sara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Dentro do seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Será que foi saudade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Que te machucou por dentro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Que te fez por um momento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Entender de solidão?"
+    },
+    {
+     "chords": [],
+     "lyric": "Será que foi saudade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 26
+      }
+     ],
+     "lyric": "Que te fez que quebrar a cara?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Sou doença que não sara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Dentro do seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Será que foi saudade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Que te machucou por dentro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Que te fez por um momento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Entender de solidão?"
+    },
+    {
+     "chords": [],
+     "lyric": "Será que foi saudade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 26
+      }
+     ],
+     "lyric": "Que te fez que quebrar a cara?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Sou doença que não sara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Dentro do seu coração"
+    }
+   ]
+  }
+ ]
+}

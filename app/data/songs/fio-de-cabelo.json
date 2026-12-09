@@ -1,16 +1,428 @@
 {
  "id": "fio-de-cabelo",
  "title": "Fio de Cabelo",
- "artist": "Chitãozinho & Xororó",
- "style": "raiz",
- "styleConfirmed": false,
- "originalKey": "D",
- "chorusFirstLine": "",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "E hoje, o que encontrei me deixou mais triste",
  "spotifyUrl": null,
- "sourceUrls": {},
- "hasChords": false,
- "hasLyrics": false,
- "placeholder": true,
- "note": "Música de exemplo (placeholder): título, cantor, tom e estilo ilustrativos; sem letra nem cifra.",
- "parts": []
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/fio-de-cabelo/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:24:43.198Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Quando a gente ama",
+    "Qualquer coisa serve para relembrar",
+    "Um vestido velho da mulher amada",
+    "Tem muito valor",
+    "",
+    "Aquele restinho do perfume dela",
+    "Que ficou no frasco",
+    "",
+    "Sobre a penteadeira",
+    "Mostrando que o quarto",
+    "Já foi o cenário de um grande amor",
+    "",
+    "E hoje, o que encontrei me deixou mais triste",
+    "Um pedacinho dela que existe",
+    "Um fio de cabelo no meu paletó",
+    "Lembrei de tudo entre nós",
+    "O amor vivido",
+    "Aquele fio de cabelo comprido",
+    "Já esteve grudado em nosso suor",
+    "",
+    "Quando a gente ama",
+    "E não vive junto da mulher amada",
+    "",
+    "Qualquer coisa à toa",
+    "É um bom motivo pra gente chorar",
+    "",
+    "Apagam-se as luzes ao chegar a hora",
+    "De ir para a cama",
+    "A gente começa a esperar por quem ama",
+    "Na impressão de que ela venha se deitar",
+    "",
+    "E hoje, o que encontrei me deixou mais triste",
+    "Um pedacinho dela que existe",
+    "Um fio de cabelo no meu paletó",
+    "Lembrei de tudo entre nós",
+    "O amor vivido",
+    "Aquele fio de cabelo comprido",
+    "Já esteve grudado em nosso suor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Quando a gente ama",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 30
+      }
+     ],
+     "lyric": "Qualquer coisa serve para relembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 29
+      }
+     ],
+     "lyric": "Um vestido velho da mulher amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 13
+      }
+     ],
+     "lyric": "Tem muito valor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 28
+      }
+     ],
+     "lyric": "Aquele restinho do perfume dela",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 15
+      }
+     ],
+     "lyric": "Que ficou no frasco"
+    },
+    {
+     "chords": [],
+     "lyric": "Sobre a penteadeira",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 17
+      }
+     ],
+     "lyric": "Mostrando que o quarto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 30
+      }
+     ],
+     "lyric": "Já foi o cenário de um grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 41
+      }
+     ],
+     "lyric": "E hoje, o que encontrei me deixou mais triste",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 24
+      }
+     ],
+     "lyric": "Um pedacinho dela que existe"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 13
+      },
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "Um fio de cabelo no meu paletó"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 5
+      }
+     ],
+     "lyric": "Lembrei de tudo entre nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 9
+      }
+     ],
+     "lyric": "O amor vivido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 25
+      }
+     ],
+     "lyric": "Aquele fio de cabelo comprido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 13
+      },
+      {
+       "chord": "B7",
+       "col": 22
+      },
+      {
+       "chord": "E",
+       "col": 27
+      }
+     ],
+     "lyric": "Já esteve grudado em nosso suor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 15
+      }
+     ],
+     "lyric": "Quando a gente ama",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 29
+      }
+     ],
+     "lyric": "E não vive junto da mulher amada"
+    },
+    {
+     "chords": [],
+     "lyric": "Qualquer coisa à toa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "É um bom motivo pra gente chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 31
+      }
+     ],
+     "lyric": "Apagam-se as luzes ao chegar a hora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      }
+     ],
+     "lyric": "De ir para a cama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 35
+      }
+     ],
+     "lyric": "A gente começa a esperar por quem ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 34
+      }
+     ],
+     "lyric": "Na impressão de que ela venha se deitar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 41
+      }
+     ],
+     "lyric": "E hoje, o que encontrei me deixou mais triste",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 24
+      }
+     ],
+     "lyric": "Um pedacinho dela que existe"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 13
+      },
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "Um fio de cabelo no meu paletó"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 5
+      }
+     ],
+     "lyric": "Lembrei de tudo entre nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 9
+      }
+     ],
+     "lyric": "O amor vivido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 25
+      }
+     ],
+     "lyric": "Aquele fio de cabelo comprido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "B7",
+       "col": 23
+      },
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "Já esteve grudado em nosso suor"
+    }
+   ]
+  }
+ ]
 }

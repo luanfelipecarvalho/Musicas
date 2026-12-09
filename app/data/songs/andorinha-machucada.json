@@ -1,0 +1,655 @@
+{
+ "id": "andorinha-machucada",
+ "title": "Andorinha Machucada",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Dei a ela minha vida",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/andorinha-machucada/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:40:14.712Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "Outra vez",
+    "Ela buscou o meu abraço",
+    "Encontrou em meus braços",
+    "Forças pra sobreviver",
+    "Outra vez",
+    "Eu fui seu ponto de equilíbrio",
+    "Seu refúgio, seu abrigo",
+    "Sua forma pra esquecer",
+    "Ela estava",
+    "Tão carente de carinho",
+    "Foi chegando de mansinho",
+    "E me abriu seu coração",
+    "Ela estava infeliz e magoada",
+    "Feito fera machucada",
+    "E esquecida na prisão",
+    "Ela estava deprimida",
+    "E arrasada",
+    "Andorinha machucada",
+    "Procurando salvação"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "Outra vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 19
+      }
+     ],
+     "lyric": "Ela buscou o meu abraço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 19
+      }
+     ],
+     "lyric": "Encontrou em meus braços"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 17
+      }
+     ],
+     "lyric": "Forças pra sobreviver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": "Outra vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu fui seu ponto de equilíbrio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Seu refúgio, seu abrigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 20
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Sua forma pra esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Ela estava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 17
+      }
+     ],
+     "lyric": "Tão carente de carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm/F",
+       "col": 18
+      }
+     ],
+     "lyric": "Foi chegando de mansinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 18
+      }
+     ],
+     "lyric": "E me abriu seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "Bm",
+       "col": 25
+      }
+     ],
+     "lyric": "Ela estava infeliz e magoada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 16
+      }
+     ],
+     "lyric": "Feito fera machucada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "G7",
+       "col": 22
+      }
+     ],
+     "lyric": "E esquecida na prisão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "D/C",
+       "col": 16
+      }
+     ],
+     "lyric": "Ela estava deprimida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      }
+     ],
+     "lyric": "E arrasada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "Am",
+       "col": 13
+      }
+     ],
+     "lyric": "Andorinha machucada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "Procurando salvação"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Dei a ela minha vida",
+    "Fui afeto fui saída",
+    "Fui amante fui amigo",
+    "Ela fez isso comigo",
+    "Foi embora sem razão",
+    "Bateu asas e voou",
+    "Na saudade me deixou",
+    "E hoje eu sou a andorinha",
+    "Que chegou aqui sozinha",
+    "Procurando salvação"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "D7",
+       "col": 21
+      }
+     ],
+     "lyric": "Dei a ela minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "Fui afeto fui saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Fui amante fui amigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Ela fez isso comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "G4",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Foi embora sem razão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 14
+      },
+      {
+       "chord": "D7",
+       "col": 18
+      }
+     ],
+     "lyric": "Bateu asas e voou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Na saudade me deixou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "E hoje eu sou a andorinha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 18
+      }
+     ],
+     "lyric": "Que chegou aqui sozinha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Procurando salvação"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Ela estava",
+    "Tão carente de carinho",
+    "Foi chegando de mansinho",
+    "E me abriu seu coração",
+    "Ela estava infeliz e magoada",
+    "Feito fera machucada",
+    "E esquecida na prisão",
+    "Ela estava deprimida",
+    "E arrasada",
+    "Andorinha machucada",
+    "Procurando salvação"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Ela estava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 17
+      }
+     ],
+     "lyric": "Tão carente de carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm/F",
+       "col": 18
+      }
+     ],
+     "lyric": "Foi chegando de mansinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 18
+      }
+     ],
+     "lyric": "E me abriu seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "Bm",
+       "col": 25
+      }
+     ],
+     "lyric": "Ela estava infeliz e magoada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 16
+      }
+     ],
+     "lyric": "Feito fera machucada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "G7",
+       "col": 22
+      }
+     ],
+     "lyric": "E esquecida na prisão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "D/C",
+       "col": 16
+      }
+     ],
+     "lyric": "Ela estava deprimida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      }
+     ],
+     "lyric": "E arrasada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "Am",
+       "col": 13
+      }
+     ],
+     "lyric": "Andorinha machucada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "Procurando salvação"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Dei a ela minha vida",
+    "Fui afeto fui saída",
+    "Fui amante fui amigo",
+    "Ela fez isso comigo",
+    "Foi embora sem razão",
+    "Bateu asas e voou",
+    "Na saudade me deixou",
+    "E hoje eu sou a andorinha",
+    "Que chegou aqui sozinha",
+    "Procurando salvação"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "D7",
+       "col": 21
+      }
+     ],
+     "lyric": "Dei a ela minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "Fui afeto fui saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Fui amante fui amigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Ela fez isso comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "G4",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Foi embora sem razão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 14
+      },
+      {
+       "chord": "D7",
+       "col": 18
+      }
+     ],
+     "lyric": "Bateu asas e voou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Na saudade me deixou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "E hoje eu sou a andorinha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 18
+      }
+     ],
+     "lyric": "Que chegou aqui sozinha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Procurando salvação"
+    }
+   ]
+  }
+ ]
+}

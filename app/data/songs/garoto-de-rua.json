@@ -1,0 +1,336 @@
+{
+ "id": "garoto-de-rua",
+ "title": "Garoto de Rua",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Voce que fica ai parado vendo televisão",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/garoto-de-rua/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:41:00.450Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Voce que fica ai parado vendo televisão",
+    "De repente uma noticia forte te chama atenção",
+    "Uma cena estupida brutal e cruel",
+    "Mais ainda parece tão pouco pra mudar seu coração",
+    "Eu sou o personagem central de toda essa história",
+    "História que voce ignora e faz que não ve",
+    "E exclui do seu cosciente a vontade de um povo",
+    "Um povo que luta e que sofre pra sobreviver",
+    "Voce tem em suas mãos a força e o poder",
+    "Mas não tem a sabedoria pra entender",
+    "Que o brasil é a sua patria acima de tudo",
+    "E o povo precisa de luz pra sair desse escuro",
+    "Eu sou muito pequeno perante voce",
+    "Eu sou apenas pedaço de alguém tão comum",
+    "Eu sou a ignorancia da cabeça sua",
+    "Simplesmente sou mais um garoto de rua"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 3
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 37
+      }
+     ],
+     "lyric": "Voce que fica ai parado vendo televisão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 40
+      }
+     ],
+     "lyric": "De repente uma noticia forte te chama atenção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "D7",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 27
+      },
+      {
+       "chord": "Em",
+       "col": 33
+      }
+     ],
+     "lyric": "Uma cena estupida brutal e cruel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "Am",
+       "col": 24
+      },
+      {
+       "chord": "D7",
+       "col": 48
+      }
+     ],
+     "lyric": "Mais ainda parece tão pouco pra mudar seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D7",
+       "col": 22
+      },
+      {
+       "chord": "Em",
+       "col": 45
+      }
+     ],
+     "lyric": "Eu sou o personagem central de toda essa história"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "D7",
+       "col": 38
+      }
+     ],
+     "lyric": "História que voce ignora e faz que não ve"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "D7",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 41
+      },
+      {
+       "chord": "Em",
+       "col": 47
+      }
+     ],
+     "lyric": "E exclui do seu cosciente a vontade de um povo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "D7",
+       "col": 38
+      }
+     ],
+     "lyric": "Um povo que luta e que sofre pra sobreviver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "D7",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 34
+      },
+      {
+       "chord": "Em",
+       "col": 40
+      }
+     ],
+     "lyric": "Voce tem em suas mãos a força e o poder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "D7",
+       "col": 18
+      },
+      {
+       "chord": "Em",
+       "col": 33
+      }
+     ],
+     "lyric": "Mas não tem a sabedoria pra entender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "D7",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 37
+      },
+      {
+       "chord": "Em",
+       "col": 41
+      }
+     ],
+     "lyric": "Que o brasil é a sua patria acima de tudo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "D7",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 41
+      },
+      {
+       "chord": "C",
+       "col": 46
+      }
+     ],
+     "lyric": "E o povo precisa de luz pra sair desse escuro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "B7",
+       "col": 17
+      },
+      {
+       "chord": "Em",
+       "col": 30
+      }
+     ],
+     "lyric": "  Eu sou muito pequeno perante voce"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "D7",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 35
+      },
+      {
+       "chord": "D7",
+       "col": 41
+      }
+     ],
+     "lyric": "Eu sou apenas pedaço de alguém tão comum"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "B7",
+       "col": 15
+      },
+      {
+       "chord": "Em",
+       "col": 31
+      },
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "Eu sou a ignorancia da cabeça sua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D7",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "Simplesmente sou mais um garoto de rua"
+    }
+   ]
+  }
+ ]
+}

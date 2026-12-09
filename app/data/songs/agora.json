@@ -1,0 +1,826 @@
+{
+ "id": "agora",
+ "title": "Agora",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Agora, agora fala que me ama",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/agora/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:23:04.527Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Agora fala que me ama",
+    "Agora que não tem mais nada",
+    "Diz que morre de amor por mim",
+    "Agora      Depois de ter chorado rios",
+    "Depois de tanto ter sofrido",
+    "Agora por fim",
+    "Vai saber o que um dia eu vivi",
+    "",
+    "Como dizer que não",
+    "Que nunca me fez nada?",
+    "Depois de tanta dor, que causou pro meu coração",
+    "Eu quis até morrer depois que foi embora",
+    "E volta tão tranquila, depois que ja não tem mais amor",
+    "",
+    "Sem você ficou mais frio o meu inverno",
+    "Parecia frio eterno",
+    "Você é minha dor"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": " Agora fala que me ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 26
+      },
+      {
+       "chord": "Em",
+       "col": 33
+      },
+      {
+       "chord": "D/F#",
+       "col": 38
+      }
+     ],
+     "lyric": "  Agora que não tem mais nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "D5/B",
+       "col": 32
+      },
+      {
+       "chord": "Bm9/C#",
+       "col": 39
+      }
+     ],
+     "lyric": "Diz que morre de amor por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A6/C#",
+       "col": 27
+      },
+      {
+       "chord": "Bm",
+       "col": 34
+      }
+     ],
+     "lyric": "Agora      Depois de ter chorado rios"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "   Depois de tanto ter sofrido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 2
+      }
+     ],
+     "lyric": "Agora por fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "Vai saber o que um dia eu vivi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      }
+     ],
+     "lyric": "Como dizer que não",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 18
+      }
+     ],
+     "lyric": "Que nunca me fez nada?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 41
+      },
+      {
+       "chord": "D5/B",
+       "col": 45
+      },
+      {
+       "chord": "Bm9/C#",
+       "col": 51
+      }
+     ],
+     "lyric": "Depois de tanta dor, que causou pro meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu quis até morrer depois que foi embora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 38
+      }
+     ],
+     "lyric": "E volta tão tranquila, depois que ja não tem mais amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "Bm",
+       "col": 28
+      }
+     ],
+     "lyric": "Sem você ficou mais frio o meu inverno",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Parecia frio eterno"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 14
+      }
+     ],
+     "lyric": "Você é minha dor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Agora, agora fala que me ama",
+    "Agora que não tem mais nada",
+    "Diz que morre de amor por mim",
+    "Agora      Depois de ter chorado rios",
+    "Depois de tanto ter sofrido",
+    "Agora por fim",
+    "Vai saber o que um dia eu vivi",
+    "",
+    "Eu quis até morrer depois que foi embora",
+    "E volta tão tranquila, depois que ja não tem mais amor",
+    "Sem você, ficou mais frio o meu inverno",
+    "Parecia frio eterno",
+    "Você é minha dor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "A6/C#",
+       "col": 16
+      },
+      {
+       "chord": "Bm",
+       "col": 24
+      }
+     ],
+     "lyric": "Agora, agora fala que me ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      },
+      {
+       "chord": "D/F#",
+       "col": 37
+      }
+     ],
+     "lyric": "  Agora que não tem mais nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "D5/B",
+       "col": 32
+      },
+      {
+       "chord": "Bm9/C#",
+       "col": 39
+      }
+     ],
+     "lyric": "Diz que morre de amor por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A6/C#",
+       "col": 27
+      },
+      {
+       "chord": "Bm",
+       "col": 34
+      }
+     ],
+     "lyric": "Agora      Depois de ter chorado rios"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "   Depois de tanto ter sofrido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 2
+      }
+     ],
+     "lyric": "Agora por fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Vai saber o que um dia eu vivi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu quis até morrer depois que foi embora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 42
+      },
+      {
+       "chord": "D5/B",
+       "col": 49
+      },
+      {
+       "chord": "Bm9/C#",
+       "col": 56
+      }
+     ],
+     "lyric": "E volta tão tranquila, depois que ja não tem mais amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 18
+      },
+      {
+       "chord": "Bm",
+       "col": 35
+      }
+     ],
+     "lyric": "Sem você, ficou mais frio o meu inverno"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Parecia frio eterno"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "Você é minha dor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Agora, agora fala que me ama",
+    "Agora que não tem mais nada",
+    "Diz que morre de amor por mim",
+    "Agora      Depois de ter chorado rios",
+    "Depois de tanto ter sofrido",
+    "Agora por fim",
+    "Vai saber o que um dia eu vivi"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "A6/C#",
+       "col": 16
+      },
+      {
+       "chord": "Bm",
+       "col": 24
+      }
+     ],
+     "lyric": "Agora, agora fala que me ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      },
+      {
+       "chord": "D/F#",
+       "col": 37
+      }
+     ],
+     "lyric": "  Agora que não tem mais nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "D5/B",
+       "col": 32
+      },
+      {
+       "chord": "Bm9/C#",
+       "col": 39
+      }
+     ],
+     "lyric": "Diz que morre de amor por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A6/C#",
+       "col": 27
+      },
+      {
+       "chord": "Bm",
+       "col": 34
+      }
+     ],
+     "lyric": "Agora      Depois de ter chorado rios"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "   Depois de tanto ter sofrido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 2
+      }
+     ],
+     "lyric": "Agora por fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Vai saber o que um dia eu vivi"
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "E quando a chuva, não batia na minha janela",
+    "Não podia dormir, te esperava, buscava",
+    "",
+    "Teu corpo, teu cheiro, sumiu em um mar de dor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "E quando a chuva, não batia na minha janela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 41
+      }
+     ],
+     "lyric": "Não podia dormir, te esperava, buscava"
+    },
+    {
+     "chords": [],
+     "lyric": "Teu corpo, teu cheiro, sumiu em um mar de dor",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Agora, agora fala que me ama",
+    "Agora que não tem mais nada",
+    "Diz que morre de amor por mim",
+    "Agora      Depois de ter chorado rios",
+    "Depois de tanto ter sofrido",
+    "Agora por fim",
+    "Vai saber o que um dia eu vivi",
+    "",
+    "Agora"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "A6/C#",
+       "col": 16
+      },
+      {
+       "chord": "Bm",
+       "col": 24
+      }
+     ],
+     "lyric": "Agora, agora fala que me ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      },
+      {
+       "chord": "D/F#",
+       "col": 37
+      }
+     ],
+     "lyric": "  Agora que não tem mais nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "D5/B",
+       "col": 32
+      },
+      {
+       "chord": "Bm9/C#",
+       "col": 39
+      }
+     ],
+     "lyric": "Diz que morre de amor por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A6/C#",
+       "col": 27
+      },
+      {
+       "chord": "Bm",
+       "col": 34
+      }
+     ],
+     "lyric": "Agora      Depois de ter chorado rios"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7/A",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "   Depois de tanto ter sofrido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 2
+      }
+     ],
+     "lyric": "Agora por fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Vai saber o que um dia eu vivi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      }
+     ],
+     "lyric": "Agora",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

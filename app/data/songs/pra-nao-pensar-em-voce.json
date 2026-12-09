@@ -1,0 +1,958 @@
+{
+ "id": "pra-nao-pensar-em-voce",
+ "title": "Pra Não Pensar Em Você",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Mas eu me engano, me desespero",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/pra-nao-pensar-em-voce/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:36:50.076Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 0
+      },
+      {
+       "chord": "C#m7/E",
+       "col": 4
+      },
+      {
+       "chord": "A9",
+       "col": 12
+      },
+      {
+       "chord": "C#m7/E",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Quando a saudade doer",
+    "E a solidão machucar",
+    "Pra não pensar em você",
+    "Nem procurar seu olhar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "  Quando a saudade doer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7/E",
+       "col": 18
+      }
+     ],
+     "lyric": "E a solidão machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "  Pra não pensar em você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7/E",
+       "col": 20
+      }
+     ],
+     "lyric": "Nem procurar seu olhar"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Vou enganar a paixão",
+    "Mentir pro meu coração",
+    "Que já deixei de te amar",
+    "Ah, ah,  ah ah",
+    "Eu vou fingir que esqueci",
+    "Que não chorei, nem sofri",
+    "Vendo você me deixar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Vou enganar a paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "     Mentir pro meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "   Que já deixei de te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 8
+      },
+      {
+       "chord": "A/C#",
+       "col": 12
+      }
+     ],
+     "lyric": "Ah, ah,  ah ah"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu vou fingir que esqueci"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "     Que não chorei, nem sofri"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "   Vendo você me deixar"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda parte",
+   "lyricsLines": [
+    "E se a lembrança insistir",
+    "Em procurar por nós dois",
+    "Vai encontrar seu adeus",
+    "Dizendo: Volto depois"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "  E se a lembrança insistir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7/E",
+       "col": 21
+      },
+      {
+       "chord": "E",
+       "col": 29
+      }
+     ],
+     "lyric": "Em procurar por nós dois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "  Vai encontrar seu adeus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7/E",
+       "col": 18
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Dizendo: Volto depois"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "É impossível, eu sei",
+    "Mentir que nunca te amei",
+    "Que foi um sonho e acabou",
+    "Oh, Oh, Oh Oh",
+    "Mas tenho que aceitar",
+    "Cuidar de mim e tentar",
+    "Me encontrar noutro amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  É impossível, eu sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "     Mentir que nunca te amei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "   Que foi um sonho e acabou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 4
+      },
+      {
+       "chord": "A/C#",
+       "col": 8
+      }
+     ],
+     "lyric": "Oh, Oh, Oh Oh"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Mas tenho que aceitar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "     Cuidar de mim e tentar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "   Me encontrar noutro amor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Mas eu me engano, me desespero",
+    "Porque te amo, porque te quero",
+    "E a minha vida",
+    "É só pensar em você (em você)",
+    "O tempo todo,",
+    "O dia inteiro",
+    "Sinto seu corpo, sinto seu cheiro",
+    "E a minha vida",
+    "É só pensar em você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 22
+      }
+     ],
+     "lyric": "   Mas eu me engano, me desespero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    Porque te amo, porque te quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      }
+     ],
+     "lyric": "   E a minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "  É só pensar em você (em você)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  O tempo todo,"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      }
+     ],
+     "lyric": "   O dia inteiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    Sinto seu corpo, sinto seu cheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      }
+     ],
+     "lyric": "   E a minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "  É só pensar em você"
+    }
+   ]
+  },
+  {
+   "name": "Terceira Parte",
+   "lyricsLines": [
+    "E se a lembrança insistir",
+    "Em procurar por nós dois",
+    "Vai encontrar seu adeus",
+    "Dizendo: Volto depois",
+    "",
+    "É impossível, eu sei",
+    "Mentir que nunca te amei",
+    "Que foi um sonho e acabou",
+    "Oh, Oh, Oh Oh",
+    "Mas tenho que aceitar",
+    "Cuidar de mim e tentar",
+    "Me encontrar noutro amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "  E se a lembrança insistir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#m7",
+       "col": 21
+      }
+     ],
+     "lyric": "Em procurar por nós dois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "  Vai encontrar seu adeus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#m7",
+       "col": 18
+      }
+     ],
+     "lyric": "Dizendo: Volto depois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  É impossível, eu sei",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B/D#",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 17
+      }
+     ],
+     "lyric": "     Mentir que nunca te amei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "F#7",
+       "col": 16
+      },
+      {
+       "chord": "B",
+       "col": 27
+      }
+     ],
+     "lyric": "    Que foi um sonho e acabou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 3
+      },
+      {
+       "chord": "B/D#",
+       "col": 8
+      }
+     ],
+     "lyric": "Oh, Oh, Oh Oh"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Mas tenho que aceitar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B/D#",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 16
+      }
+     ],
+     "lyric": "     Cuidar de mim e tentar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "F#7",
+       "col": 14
+      },
+      {
+       "chord": "B",
+       "col": 26
+      }
+     ],
+     "lyric": "    Me encontrar noutro amor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Mas eu me engano, me desespero",
+    "Porque te amo, porque te quero",
+    "E a minha vida",
+    "É só pensar em você (em você)",
+    "O tempo todo,",
+    "O dia inteiro",
+    "Sinto seu corpo, sinto seu cheiro",
+    "E a minha vida",
+    "É só pensar em você",
+    "",
+    "Mas eu me engano, me desespero",
+    "Porque te amo, porque te quero",
+    "E a minha vida",
+    "É só pensar em você (em você)",
+    "O tempo todo,",
+    "O dia inteiro",
+    "Sinto seu corpo, sinto seu cheiro",
+    "E a minha vida",
+    "É só pensar em você",
+    "",
+    "Mas eu me engano, me desespero",
+    "Porque te amo, porque te quero",
+    "E a minha vida",
+    "É só pensar em você (em você)",
+    "O tempo todo,",
+    "O dia inteiro",
+    "Sinto seu corpo, sinto seu cheiro",
+    "E a minha vida",
+    "É só pensar em você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 21
+      }
+     ],
+     "lyric": "  Mas eu me engano, me desespero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    Porque te amo, porque te quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    E a minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "  É só pensar em você (em você)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  O tempo todo,"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    O dia inteiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    Sinto seu corpo, sinto seu cheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    E a minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "  É só pensar em você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 21
+      }
+     ],
+     "lyric": "  Mas eu me engano, me desespero",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    Porque te amo, porque te quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    E a minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "  É só pensar em você (em você)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  O tempo todo,"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    O dia inteiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    Sinto seu corpo, sinto seu cheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    E a minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "  É só pensar em você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 21
+      }
+     ],
+     "lyric": "  Mas eu me engano, me desespero",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    Porque te amo, porque te quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    E a minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "  É só pensar em você (em você)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  O tempo todo,"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    O dia inteiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    Sinto seu corpo, sinto seu cheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    E a minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "  É só pensar em você"
+    }
+   ]
+  }
+ ]
+}

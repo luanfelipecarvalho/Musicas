@@ -1,0 +1,495 @@
+{
+ "id": "estrada-da-vida",
+ "title": "Estrada da Vida",
+ "artist": "Milionário & José Rico",
+ "style": "raiz",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Nesta longa estrada da vida",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/milionario-e-jose-rico/estrada-da-vida/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:28:05.426Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "Dm",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "C7",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Nesta longa estrada da vida",
+    "Vou correndo e não posso parar",
+    "Na esperança de ser campeão",
+    "Alcançando o primeiro lugar",
+    "Na esperança de ser campeão",
+    "Alcançando o primeiro lugar",
+    "",
+    "Mas o tempo cercou minha estrada",
+    "E o cansaço me dominou",
+    "Minhas vistas se escureceram",
+    "E o final da corrida chegou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Nesta longa estrada da vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Vou correndo e não posso parar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Na esperança de ser campeão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Alcançando o primeiro lugar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Na esperança de ser campeão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 25
+      },
+      {
+       "chord": "C7",
+       "col": 28
+      }
+     ],
+     "lyric": "Alcançando o primeiro lugar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      }
+     ],
+     "lyric": "Mas o tempo cercou minha estrada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "E o cansaço me dominou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Minhas vistas se escureceram"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "E o final da corrida chegou"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "Dm",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "C7",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Este é o exemplo da vida",
+    "Para quem não quer compreender",
+    "Nós devemos ser o que somos",
+    "Ter aquilo que bem merecer",
+    "Nós devemos ser o que somos",
+    "Ter aquilo que bem merecer",
+    "",
+    "Mas o tempo cercou minha estrada",
+    "E o cansaço me dominou",
+    "Minhas vistas se escureceram",
+    "E o final desta vida chegou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Este é o exemplo da vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Para quem não quer compreender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Nós devemos ser o que somos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Ter aquilo que bem merecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Nós devemos ser o que somos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 24
+      },
+      {
+       "chord": "C7",
+       "col": 27
+      }
+     ],
+     "lyric": "Ter aquilo que bem merecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      }
+     ],
+     "lyric": "Mas o tempo cercou minha estrada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "E o cansaço me dominou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Minhas vistas se escureceram"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 28
+      },
+      {
+       "chord": "C",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 34
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "E o final desta vida chegou"
+    }
+   ]
+  }
+ ]
+}

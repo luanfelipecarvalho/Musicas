@@ -1,0 +1,639 @@
+{
+ "id": "nocaute",
+ "title": "Nocaute",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "Am",
+ "chorusFirstLine": "Ainda sou o mesmo",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/nocaute/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:44:43.852Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "Am7",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Olha aí, o mundo girando",
+    "E a gente se esbarrando outra vez",
+    "Olha aí,     o meu coração",
+    "Indo contra a razão sentimento"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 6
+      }
+     ],
+     "lyric": "Olha aí, o mundo girando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "E a gente se esbarrando outra vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 9
+      }
+     ],
+     "lyric": "Olha aí,     o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Indo contra a razão sentimento"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Não se desfez, recaí",
+    "Quando te vi",
+    "A paixão veio a tona",
+    "Fui a nocaute, beijei a lona",
+    "O meu corpo tremeu",
+    "O tempo passou, a vida mudou",
+    "Mas eu continuo seu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 11
+      }
+     ],
+     "lyric": "Não se desfez, recaí"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 11
+      }
+     ],
+     "lyric": "Quando te vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G9",
+       "col": 17
+      }
+     ],
+     "lyric": "A paixão veio a tona"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      }
+     ],
+     "lyric": "Fui a nocaute, beijei a lona"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 7
+      },
+      {
+       "chord": "G9",
+       "col": 16
+      }
+     ],
+     "lyric": "O meu corpo tremeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 3
+      },
+      {
+       "chord": "G9",
+       "col": 19
+      }
+     ],
+     "lyric": "O tempo passou, a vida mudou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 0
+      },
+      {
+       "chord": "G9",
+       "col": 16
+      }
+     ],
+     "lyric": "   Mas eu continuo seu"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Ainda sou o mesmo",
+    "Bobo apaixonado",
+    "Se eu estou errado",
+    "Não quero nem saber",
+    "Eu só sei que a vida",
+    "É mais colorida",
+    "Com você, com você, iê iê"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 13
+      }
+     ],
+     "lyric": "Ainda sou o mesmo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7M/C",
+       "col": 12
+      }
+     ],
+     "lyric": "Bobo apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Se eu estou errado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Não quero nem saber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 17
+      }
+     ],
+     "lyric": "Eu só sei que a vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7M/C",
+       "col": 12
+      }
+     ],
+     "lyric": "É mais colorida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Com você, com você, iê iê"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "Am7",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Olha aí, o mundo girando",
+    "E a gente se esbarrando outra vez",
+    "Olha aí,     o meu coração",
+    "Indo contra a razão sentimento"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 6
+      }
+     ],
+     "lyric": "Olha aí, o mundo girando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "E a gente se esbarrando outra vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 9
+      }
+     ],
+     "lyric": "Olha aí,     o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Indo contra a razão sentimento"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Não se desfez, recaí",
+    "Quando te vi",
+    "A paixão veio a tona",
+    "Fui a nocaute, beijei a lona",
+    "O meu corpo tremeu",
+    "O tempo passou, a vida mudou",
+    "Mas eu continuo seu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 11
+      }
+     ],
+     "lyric": "Não se desfez, recaí"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 11
+      }
+     ],
+     "lyric": "Quando te vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G9",
+       "col": 17
+      }
+     ],
+     "lyric": "A paixão veio a tona"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      }
+     ],
+     "lyric": "Fui a nocaute, beijei a lona"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 7
+      },
+      {
+       "chord": "G9",
+       "col": 16
+      }
+     ],
+     "lyric": "O meu corpo tremeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 3
+      },
+      {
+       "chord": "G9",
+       "col": 19
+      }
+     ],
+     "lyric": "O tempo passou, a vida mudou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "   Mas eu continuo seu"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Ainda sou o mesmo",
+    "Bobo apaixonado",
+    "Se eu estou errado",
+    "Não quero nem saber",
+    "Eu só sei que a vida",
+    "É mais colorida",
+    "Com você, com você",
+    "",
+    "Ainda sou o mesmo",
+    "Bobo apaixonado",
+    "Se eu estou errado",
+    "Não quero nem saber",
+    "Eu só sei que a vida",
+    "É mais colorida",
+    "Com você, com você",
+    "",
+    "Com você, com você",
+    "Com você",
+    "Com você, com você, com você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 13
+      }
+     ],
+     "lyric": "Ainda sou o mesmo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7M/C",
+       "col": 12
+      }
+     ],
+     "lyric": "Bobo apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Se eu estou errado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Não quero nem saber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 17
+      }
+     ],
+     "lyric": "Eu só sei que a vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7M/C",
+       "col": 12
+      }
+     ],
+     "lyric": "É mais colorida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Com você, com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 13
+      }
+     ],
+     "lyric": "Ainda sou o mesmo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7M/C",
+       "col": 12
+      }
+     ],
+     "lyric": "Bobo apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Se eu estou errado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Não quero nem saber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 17
+      }
+     ],
+     "lyric": "Eu só sei que a vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7M/C",
+       "col": 12
+      }
+     ],
+     "lyric": "É mais colorida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Com você, com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 7
+      },
+      {
+       "chord": "F7M/C",
+       "col": 17
+      }
+     ],
+     "lyric": "Com você, com você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Dm",
+       "col": 6
+      },
+      {
+       "chord": "F7M/C",
+       "col": 15
+      }
+     ],
+     "lyric": "         Com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "Am7",
+       "col": 27
+      }
+     ],
+     "lyric": "Com você, com você, com você"
+    }
+   ]
+  }
+ ]
+}

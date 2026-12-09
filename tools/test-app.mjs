@@ -10,9 +10,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SHOTS = path.join(ROOT, "screenshots");
 fs.mkdirSync(SHOTS, { recursive: true });
 
+// Dados fixos para os testes (Boate Azul real + 7 exemplos), independentes do repertório importado.
 // O site publicado fica em https://<user>.github.io/Musicas/ — os testes usam o mesmo prefixo.
 const BASE_PATH = "/Musicas";
-const srv = createServer({ base: BASE_PATH });
+const srv = createServer({ base: BASE_PATH, dataDir: path.join(ROOT, "tools", "test-fixtures", "data") });
 await new Promise((r) => srv.listen(0, "127.0.0.1", r));
 const BASE = "http://127.0.0.1:" + srv.address().port + BASE_PATH + "/";
 const swText = fs.readFileSync(path.join(ROOT, "app", "sw.js"), "utf8");
@@ -343,6 +344,39 @@ await test("tema: escuro por padrão, alterna e persiste (home e música)", asyn
   await ctx.close();
 });
 
+
+/* ------------------------------------------------------------ tom padrão por música (defaultKey) e estilo Romântico */
+await test("defaultKey: abre a CIFRA no tom padrão, lista/ordenar/filtrar usam esse tom, original visível no dropdown", async () => {
+  const { ctx, page } = await newPage();
+  const patch = (j) => { j.defaultKey = "Dm"; j.style = "romantico"; return j; };
+  await page.route("**/data/songs/boate-azul.json", async (route) => { const r = await route.fetch(); await route.fulfill({ response: r, json: patch(await r.json()) }); });
+  await page.route("**/data/index.json", async (route) => { const r = await route.fetch(); const j = await r.json(); patch(j.songs.find((s) => s.id === "boate-azul")); await route.fulfill({ response: r, json: j }); });
+  await page.goto(BASE); await waitHome(page);
+  eq(await page.$eval('.row[data-id="boate-azul"] .badge', (e) => e.textContent), "Dm", "badge da lista");
+  eq(await page.$eval('.row[data-id="boate-azul"] .tag', (e) => e.textContent), "Romântico");
+  ok(await page.$eval('.row[data-id="boate-azul"] .tag', (e) => e.classList.contains("romantico")), "cor própria do Romântico");
+  ok((await page.$$eval(".group-head .g-v", (e) => e.map((x) => x.textContent))).includes("Dm"), "grupo Dm ao ordenar por tom");
+  await setFilter(page, "tom", "Dm");
+  eq(await titles(page), ["Boate Azul"]);
+  await setFilter(page, "romantico");
+  eq(await titles(page), ["Boate Azul"]);
+  await setFilter(page, "todas");
+  await setSort(page, "romantico");
+  eq((await page.$$eval(".group-head .g-v", (e) => e.map((x) => x.textContent)))[0], "Romântico");
+  await setSort(page, "tom");
+  await page.goto(BASE + "#/song/boate-azul?mode=cifra"); await page.reload(); await waitSong(page, "Boate Azul");
+  eq(await page.$eval("#tom-select", (e) => e.value), "Dm", "abre no tom padrão");
+  eq(await page.$eval('#tom-select option[value="Cm"]', (e) => e.textContent), "Cm (original)");
+  eq(await page.$$eval(".cline .c", (els) => els.map((e) => e.textContent.trim()).find(Boolean)), "Dm", "acordes transpostos");
+  ok(!(await page.$('[data-action="reset-key"]')), "sem botão de voltar quando está no tom padrão");
+  await page.selectOption("#tom-select", "Cm");
+  eq(await page.$eval('[data-action="reset-key"]', (e) => e.textContent.trim()), "Dm", "botão volta ao tom padrão");
+  await page.click('[data-action="reset-key"]');
+  eq(await page.$eval("#tom-select", (e) => e.value), "Dm");
+  await ctx.close();
+});
+
+
 /* ------------------------------------------------------------ cabeçalho robusto */
 async function headerReport(page) {
   return page.evaluate(() => {
@@ -443,7 +477,6 @@ await test("PWA: manifest, meta tags do iPad, ícones", async () => {
   const m = await (await page.request.get(BASE + metas.manifest)).json();
   eq(m.name, "Repertório"); eq(m.display, "standalone"); eq(m.theme_color, "#0b0b0d"); eq(m.background_color, "#0b0b0d");
   eq(m.start_url, "./", "start_url relativo ao manifesto"); eq(m.scope, "./", "scope relativo ao manifesto");
-  ok(!String(m.start_url).startsWith("/") && !String(m.scope).startsWith("/"), "sem caminho absoluto");
   ok(m.icons.some((i) => i.sizes === "512x512") && m.icons.some((i) => i.sizes === "192x192"));
   for (const i of m.icons) ok((await page.request.get(BASE + i.src)).ok(), "ícone " + i.src);
   ok((await page.request.get(BASE + metas.touch)).ok());
@@ -453,9 +486,8 @@ await test("PWA: manifest, meta tags do iPad, ícones", async () => {
 await test("offline: Service Worker guarda app + todas as músicas; recarrega com o servidor desligado", async () => {
   const { ctx, page } = await newPage({ sw: true });
   await page.goto(BASE); await waitHome(page);
-  await page.waitForFunction(async () => { const r = await navigator.serviceWorker.getRegistration(); return Boolean(r && r.active); });
   const swReg = await page.evaluate(async () => {
-    const r = await navigator.serviceWorker.getRegistration();
+    const r = await navigator.serviceWorker.ready;
     return { scope: r.scope, script: r.active.scriptURL };
   });
   ok(swReg.scope.endsWith("/Musicas/"), "escopo do SW: " + swReg.scope);

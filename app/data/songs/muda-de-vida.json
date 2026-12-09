@@ -1,0 +1,424 @@
+{
+ "id": "muda-de-vida",
+ "title": "Muda de Vida",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "O que é que eu vou fazer pra que eu te esqueça",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/muda-de-vida/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:41:20.935Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Não sei aonde eu ando com a cabeça",
+    "",
+    "O que é que eu vou fazer pra que eu te esqueça",
+    "Por mais que você faça não tem jeito",
+    "Eu me sinto um idiota",
+    "Esqueça pois não vai me iludir",
+    "Eu sei da sua vida por aí",
+    "E quando a saudade aperta o peito",
+    "Pede arrego pede volta",
+    "",
+    "Muda de vida ou vai me perder",
+    "E seja comigo o que sou com você",
+    "Você está perdida e não sabe o que quer",
+    "Mu...da de vida",
+    "",
+    "Muda de vida ou vai me perder",
+    "E seja comigo o que sou com você",
+    "Não seja bandida e aprenda a viver",
+    "Mu...da de vi...da",
+    "",
+    "Não sei aonde eu ando com a cabeça",
+    "",
+    "O que é que eu vou fazer pra que eu te esqueça",
+    "Por mais que você faça não tem jeito",
+    "Eu me sinto um idiota",
+    "Esqueça pois não vai me iludir",
+    "Eu sei da sua vida por aí",
+    "E quando a saudade aperta o peito",
+    "Pede arrego pede volta",
+    "",
+    "Muda de vida ou vai me perder",
+    "E seja comigo o que sou com você",
+    "Você está perdida e não sabe o que quer",
+    "Mu...da de vida",
+    "",
+    "Muda de vida ou vai me perder",
+    "E seja comigo o que sou com você",
+    "Não seja bandida e aprenda a viver",
+    "Mu...da de vi...da"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      }
+     ],
+     "lyric": "  Não sei aonde eu ando com a cabeça",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "  O que é que eu vou fazer pra que eu te esqueça",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "  Por mais que você faça não tem jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "  Eu me sinto um idiota"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "  Esqueça pois não vai me iludir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "  Eu sei da sua vida por aí"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "  E quando a saudade aperta o peito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "  Pede arrego pede volta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 10
+      }
+     ],
+     "lyric": "  Muda de vida ou vai me perder",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      }
+     ],
+     "lyric": "  E seja comigo o que sou com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 15
+      }
+     ],
+     "lyric": "  Você está perdida e não sabe o que quer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 13
+      }
+     ],
+     "lyric": "  Mu...da de vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 10
+      }
+     ],
+     "lyric": "  Muda de vida ou vai me perder",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      }
+     ],
+     "lyric": "  E seja comigo o que sou com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 14
+      }
+     ],
+     "lyric": "  Não seja bandida e aprenda a viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "  Mu...da de vi...da"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      }
+     ],
+     "lyric": "  Não sei aonde eu ando com a cabeça",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "  O que é que eu vou fazer pra que eu te esqueça",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "  Por mais que você faça não tem jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "  Eu me sinto um idiota"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "  Esqueça pois não vai me iludir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "  Eu sei da sua vida por aí"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "  E quando a saudade aperta o peito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "  Pede arrego pede volta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 10
+      }
+     ],
+     "lyric": "  Muda de vida ou vai me perder",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      }
+     ],
+     "lyric": "  E seja comigo o que sou com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 15
+      }
+     ],
+     "lyric": "  Você está perdida e não sabe o que quer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 13
+      }
+     ],
+     "lyric": "  Mu...da de vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 10
+      }
+     ],
+     "lyric": "  Muda de vida ou vai me perder",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      }
+     ],
+     "lyric": "  E seja comigo o que sou com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 14
+      }
+     ],
+     "lyric": "  Não seja bandida e aprenda a viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "  Mu...da de vi...da"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

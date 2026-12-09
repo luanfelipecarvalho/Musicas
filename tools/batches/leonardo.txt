@@ -1,0 +1,13 @@
+# Leonardo - top 10 do top de sempre (explorar/musicas?artist=7167&order=trending&period=always)
+# coletado em 2026-12-09, ordem da pagina. Formato: URL  estilo  [tom padrão]
+https://www.cifraclub.com.br/leonardo/coracao-bandido/ romantico
+https://www.cifraclub.com.br/leonardo/pense-em-mim/ romantico
+https://www.cifraclub.com.br/leonardo/deixaria-tudo/ romantico
+https://www.cifraclub.com.br/leonardo/talisma/ romantico
+https://www.cifraclub.com.br/leonardo/te-amo-demais/ romantico
+https://www.cifraclub.com.br/leonardo/nao-aprendi-dizer-adeus/ romantico
+https://www.cifraclub.com.br/leonardo/meu-mel/ romantico
+https://www.cifraclub.com.br/leonardo/liga-la-em-casa/ romantico
+https://www.cifraclub.com.br/leonardo/temporal-de-amor/simplificada.html romantico
+https://www.cifraclub.com.br/leonardo/a-desconhecida/ romantico
+# Obs: a versao principal de temporal-de-amor e uma transcricao em espanhol com letras faltando e desenhos ASCII; usada a versao simplificada (portugues, integra).

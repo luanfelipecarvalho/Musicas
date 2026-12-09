@@ -1,0 +1,687 @@
+{
+ "id": "pedras",
+ "title": "Pedras",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Eu e você por aí outra vez",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/pedras/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:41:28.357Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "Gm",
+       "col": 7
+      },
+      {
+       "chord": "Dm",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 0
+      },
+      {
+       "chord": "Dm",
+       "col": 4
+      },
+      {
+       "chord": "Cm",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Melhor não dizer nada enquanto pensa",
+    "No que vai fazer da vida",
+    "Pode ser que você pegue um caminho sem saída",
+    "E não tenha outro jeito a não ser voltar pra mim",
+    "E lá fora a chuva vai molhar seu rosto",
+    "Desmanchar os seus cabelos",
+    "Madrugada, vento frio, vai ser outro pesadelo",
+    "Quando você se olhar e se encontrar sem mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 4
+      }
+     ],
+     "lyric": "Melhor não dizer nada enquanto pensa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "No que vai fazer da vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 41
+      }
+     ],
+     "lyric": "Pode ser que você pegue um caminho sem saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 46
+      },
+      {
+       "chord": "F7",
+       "col": 49
+      }
+     ],
+     "lyric": "E não tenha outro jeito a não ser voltar pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 6
+      }
+     ],
+     "lyric": "E lá fora a chuva vai molhar seu rosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "Desmanchar os seus cabelos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 42
+      }
+     ],
+     "lyric": "Madrugada, vento frio, vai ser outro pesadelo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 18
+      },
+      {
+       "chord": "F7",
+       "col": 25
+      },
+      {
+       "chord": "Bb",
+       "col": 35
+      },
+      {
+       "chord": "Bb7",
+       "col": 45
+      }
+     ],
+     "lyric": "Quando você se olhar e se encontrar sem mim"
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "Se a gente fica longe um do outro vai pintar tanta saudade",
+    "Feito quanto apaga a luz e o escuro da cidade",
+    "Faz a gente tropeçar nas pedras que estão pelas ruas",
+    "Por isso pare e pense, dá um tempo, se ajeite aqui comigo",
+    "Não caminhe contra o vento para não correr perigo",
+    "Se essa dor doer em mim a metade é sua"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 6
+      },
+      {
+       "chord": "Bb",
+       "col": 55
+      }
+     ],
+     "lyric": "Se a gente fica longe um do outro vai pintar tanta saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 42
+      }
+     ],
+     "lyric": "Feito quanto apaga a luz e o escuro da cidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 18
+      },
+      {
+       "chord": "Bb",
+       "col": 49
+      },
+      {
+       "chord": "Bb7",
+       "col": 54
+      }
+     ],
+     "lyric": "Faz a gente tropeçar nas pedras que estão pelas ruas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 4
+      },
+      {
+       "chord": "Bb",
+       "col": 54
+      }
+     ],
+     "lyric": "Por isso pare e pense, dá um tempo, se ajeite aqui comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 46
+      }
+     ],
+     "lyric": "Não caminhe contra o vento para não correr perigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 21
+      },
+      {
+       "chord": "Bb",
+       "col": 35
+      },
+      {
+       "chord": "Bb7",
+       "col": 40
+      }
+     ],
+     "lyric": "Se essa dor doer em mim a metade é sua"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu e você por aí outra vez",
+    "Eu e você nosso amor",
+    "Não vou deixar você sair de mim",
+    "Não vou deixar você sair assim   da minha vida"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 15
+      },
+      {
+       "chord": "Bb",
+       "col": 24
+      },
+      {
+       "chord": "Bb7",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu e você por aí outra vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu e você nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 29
+      }
+     ],
+     "lyric": "Não vou deixar você sair de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 28
+      },
+      {
+       "chord": "F7",
+       "col": 31
+      },
+      {
+       "chord": "Bb",
+       "col": 39
+      }
+     ],
+     "lyric": "Não vou deixar você sair assim   da minha vida"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "Gm",
+       "col": 7
+      },
+      {
+       "chord": "Dm",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 0
+      },
+      {
+       "chord": "Dm",
+       "col": 4
+      },
+      {
+       "chord": "Cm",
+       "col": 8
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 3
+      },
+      {
+       "chord": "Bb7",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "Se a gente fica longe um do outro vai pintar tanta saudade",
+    "Feito quanto apaga a luz e o escuro da cidade",
+    "Faz a gente tropeçar nas pedras que estão pelas ruas",
+    "Por isso pára e pense, dá um tempo, se ajeite aqui comigo",
+    "Não caminhe contra o vento para não correr perigo",
+    "Se essa dor doer em mim a metade é sua"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 6
+      },
+      {
+       "chord": "Bb",
+       "col": 55
+      }
+     ],
+     "lyric": "Se a gente fica longe um do outro vai pintar tanta saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 42
+      }
+     ],
+     "lyric": "Feito quanto apaga a luz e o escuro da cidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 18
+      },
+      {
+       "chord": "Bb",
+       "col": 49
+      },
+      {
+       "chord": "Bb7",
+       "col": 54
+      }
+     ],
+     "lyric": "Faz a gente tropeçar nas pedras que estão pelas ruas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 4
+      },
+      {
+       "chord": "Bb",
+       "col": 54
+      }
+     ],
+     "lyric": "Por isso pára e pense, dá um tempo, se ajeite aqui comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 46
+      }
+     ],
+     "lyric": "Não caminhe contra o vento para não correr perigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 21
+      },
+      {
+       "chord": "Bb",
+       "col": 30
+      },
+      {
+       "chord": "Bb7",
+       "col": 39
+      }
+     ],
+     "lyric": "Se essa dor doer em mim a metade é sua"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu e você por aí outra vez",
+    "Eu e você nosso amor",
+    "Não vou deixar você sair de mim",
+    "Não vou deixar você sair assim   da minha vida",
+    "Eu e você por aí outra vez",
+    "Eu e você nosso amor",
+    "Não vou deixar você sair de mim",
+    "Não vou deixar você sair assim   da minha vida"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 15
+      },
+      {
+       "chord": "Bb",
+       "col": 24
+      },
+      {
+       "chord": "Bb7",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu e você por aí outra vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu e você nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 29
+      }
+     ],
+     "lyric": "Não vou deixar você sair de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 28
+      },
+      {
+       "chord": "F7",
+       "col": 31
+      },
+      {
+       "chord": "Bb",
+       "col": 39
+      },
+      {
+       "chord": "Bb7",
+       "col": 47
+      }
+     ],
+     "lyric": "Não vou deixar você sair assim   da minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 15
+      },
+      {
+       "chord": "Bb",
+       "col": 24
+      },
+      {
+       "chord": "Bb7",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu e você por aí outra vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu e você nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 29
+      }
+     ],
+     "lyric": "Não vou deixar você sair de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 28
+      },
+      {
+       "chord": "F7",
+       "col": 31
+      },
+      {
+       "chord": "Bb",
+       "col": 39
+      },
+      {
+       "chord": "F",
+       "col": 46
+      },
+      {
+       "chord": "Eb",
+       "col": 49
+      },
+      {
+       "chord": "F",
+       "col": 53
+      },
+      {
+       "chord": "Bb",
+       "col": 56
+      }
+     ],
+     "lyric": "Não vou deixar você sair assim   da minha vida"
+    }
+   ]
+  }
+ ]
+}

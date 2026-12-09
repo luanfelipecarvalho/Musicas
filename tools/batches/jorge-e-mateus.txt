@@ -1,0 +1,23 @@
+# Jorge & Mateus - top 20 do top de sempre (explorar/musicas?artist=42729&order=trending&period=always)
+# Obs: o slug cifraclub.com.br/jorge-e-mateus/ (artist=458133) lista so 4 cifras de outro artista; a dupla Jorge & Mateus esta em cifraclub.com.br/jorge-mateus/ (artist=42729)
+# coletado em 2026-12-09, ordem da pagina. Formato: URL  estilo  [tom padrão]
+https://www.cifraclub.com.br/jorge-mateus/amo-noite-dia/ universitario
+https://www.cifraclub.com.br/jorge-mateus/louca-de-saudade/ universitario
+https://www.cifraclub.com.br/jorge-mateus/ai-ja-era/ universitario
+https://www.cifraclub.com.br/jorge-mateus/o-que-e-que-tem/ universitario
+https://www.cifraclub.com.br/jorge-mateus/o-seu-astral/ universitario
+https://www.cifraclub.com.br/jorge-mateus/logo-eu/ universitario
+https://www.cifraclub.com.br/jorge-mateus/de-tanto-te-querer/ universitario
+https://www.cifraclub.com.br/jorge-mateus/os-anjos-cantam/ universitario
+https://www.cifraclub.com.br/jorge-mateus/a-gente-nem-ficou/ universitario
+https://www.cifraclub.com.br/jorge-mateus/flor/ universitario
+https://www.cifraclub.com.br/jorge-mateus/tem-nada-ver/ universitario
+https://www.cifraclub.com.br/jorge-mateus/duas-metades/ universitario
+https://www.cifraclub.com.br/jorge-mateus/nocaute/ universitario
+https://www.cifraclub.com.br/jorge-mateus/eu-sosseguei/ universitario
+https://www.cifraclub.com.br/jorge-mateus/propaganda/ universitario
+https://www.cifraclub.com.br/jorge-mateus/agora-e-a-hora/ universitario
+https://www.cifraclub.com.br/jorge-mateus/calma/ universitario
+https://www.cifraclub.com.br/jorge-mateus/quando-houver-razoes/ universitario
+https://www.cifraclub.com.br/jorge-mateus/eu-quero-so-voce/ universitario
+https://www.cifraclub.com.br/jorge-mateus/misterios/ universitario

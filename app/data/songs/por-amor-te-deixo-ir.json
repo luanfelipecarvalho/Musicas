@@ -1,0 +1,360 @@
+{
+ "id": "por-amor-te-deixo-ir",
+ "title": "Por Amor Te Deixo Ir",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Não se esqueça que eu te amo",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/por-amor-te-deixo-ir/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:40:01.979Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "Pode ir, não impeço sua viagem",
+    "Vez em quando, dê notícias de você",
+    "Leve tudo que quiser",
+    "Só me deixe te dizer",
+    "Minha vida está partindo com você",
+    "",
+    "Não se esqueça que eu te amo",
+    "Por amor te deixo ir",
+    "Se quiser voltar um dia",
+    "Eu estarei aqui",
+    "E as lembranças dos momentos",
+    "Que vivemos, vou guardar",
+    "Essas eu não deixarei você levar",
+    "",
+    "Quando alguém falar seu nome em minha frente",
+    "Não se importe, eu nem ligo, sei fingir",
+    "Seus carinhos não são meus",
+    "E por isso fico aqui",
+    "Vou mentindo pra mim mesmo que esqueci",
+    "",
+    "Não se esqueça que eu te amo",
+    "Por amor te deixo ir",
+    "Se quiser voltar um dia",
+    "Eu estarei aqui",
+    "E as lembranças dos momentos",
+    "Que vivemos, vou guardar",
+    "Essas eu não deixarei você levar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 0
+      },
+      {
+       "chord": "C#",
+       "col": 11
+      },
+      {
+       "chord": "G#",
+       "col": 23
+      }
+     ],
+     "lyric": "Pode ir, não impeço sua viagem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 32
+      }
+     ],
+     "lyric": "Vez em quando, dê notícias de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 6
+      }
+     ],
+     "lyric": "Leve tudo que quiser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 7
+      }
+     ],
+     "lyric": "Só me deixe te dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 7
+      },
+      {
+       "chord": "C#",
+       "col": 21
+      },
+      {
+       "chord": "D#",
+       "col": 27
+      },
+      {
+       "chord": "G#",
+       "col": 34
+      },
+      {
+       "chord": "G#7",
+       "col": 38
+      }
+     ],
+     "lyric": "Minha vida está partindo com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 11
+      }
+     ],
+     "lyric": "Não se esqueça que eu te amo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 6
+      }
+     ],
+     "lyric": "Por amor te deixo ir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 19
+      }
+     ],
+     "lyric": "Se quiser voltar um dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 8
+      }
+     ],
+     "lyric": "Eu estarei aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 10
+      }
+     ],
+     "lyric": "E as lembranças dos momentos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 7
+      }
+     ],
+     "lyric": "Que vivemos, vou guardar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 6
+      },
+      {
+       "chord": "C#",
+       "col": 20
+      },
+      {
+       "chord": "D#",
+       "col": 27
+      },
+      {
+       "chord": "G#",
+       "col": 33
+      }
+     ],
+     "lyric": "Essas eu não deixarei você levar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 10
+      },
+      {
+       "chord": "C#",
+       "col": 26
+      },
+      {
+       "chord": "G#",
+       "col": 42
+      }
+     ],
+     "lyric": "Quando alguém falar seu nome em minha frente",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 37
+      }
+     ],
+     "lyric": "Não se importe, eu nem ligo, sei fingir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 8
+      }
+     ],
+     "lyric": "Seus carinhos não são meus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 6
+      }
+     ],
+     "lyric": "E por isso fico aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 8
+      },
+      {
+       "chord": "C#",
+       "col": 23
+      },
+      {
+       "chord": "D#",
+       "col": 30
+      },
+      {
+       "chord": "G#",
+       "col": 40
+      },
+      {
+       "chord": "G#7",
+       "col": 44
+      }
+     ],
+     "lyric": "Vou mentindo pra mim mesmo que esqueci"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 9
+      }
+     ],
+     "lyric": "Não se esqueça que eu te amo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 6
+      },
+      {
+       "chord": "Fm",
+       "col": 18
+      }
+     ],
+     "lyric": "Por amor te deixo ir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 5
+      },
+      {
+       "chord": "G#",
+       "col": 20
+      }
+     ],
+     "lyric": "Se quiser voltar um dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 8
+      },
+      {
+       "chord": "D#7",
+       "col": 13
+      }
+     ],
+     "lyric": "Eu estarei aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#",
+       "col": 10
+      }
+     ],
+     "lyric": "E as lembranças dos momentos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#",
+       "col": 7
+      },
+      {
+       "chord": "Fm",
+       "col": 21
+      }
+     ],
+     "lyric": "Que vivemos, vou guardar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#",
+       "col": 6
+      },
+      {
+       "chord": "C#",
+       "col": 18
+      },
+      {
+       "chord": "D#",
+       "col": 24
+      },
+      {
+       "chord": "G#",
+       "col": 29
+      }
+     ],
+     "lyric": "Essas eu não deixarei você levar"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "id": "deixaria-tudo",
+ "title": "Deixaria Tudo",
+ "artist": "Leonardo",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Eu deixaria tudo se você ficasse",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/leonardo/deixaria-tudo/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:42:24.347Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Já tentei te convencer de tudo quanto é jeito",
+    "Antes que o mundo desabasse todo de uma vez",
+    "Fiquei perdido sem você no meio de um deserto",
+    "Me perguntando se ainda sobreviverei",
+    "Meu sentimento sem você ficou tão triste e vazio",
+    "Já percebi que sem o seu amor eu não renascerei",
+    "Porque a saudade está quebrando o que resta da minha ilusão",
+    "Preciso juntar os pedaços dentro do meu coração. Por isso eu juro que",
+    "",
+    "Eu deixaria tudo se você ficasse",
+    "Meus sonhos, meu passado, minha religião",
+    "Depois de tudo estás fugindo dos meus braços",
+    "Deixando o silêncio desta solidão",
+    "Não sei mais o que eu faria, desejos, loucuras, toda fantasia",
+    "Nada tenho a perder, diz pra mim o que mais você quer... da minha vida",
+    "",
+    "Se você me falta tudo é sofrimento",
+    "Sei que é tarde demais pra se remediar",
+    "De nada adianta procurar dez mil desculpas",
+    "Está difícil de fazer você voltar atrás",
+    "Mesmo que eu te diga, estou morrendo um pouco a cada dia",
+    "Mesmo que eu te peça, por favor vamos recomeçar",
+    "",
+    "Porque a saudade está quebrando o que resta da minha ilusão",
+    "Preciso juntar os pedaços dentro do meu coração. Por isso eu juro que",
+    "",
+    "Eu deixaria tudo se você ficasse",
+    "Meus sonhos, meu passado, minha religião",
+    "Depois de tudo estás fugindo dos meus braços",
+    "Deixando o silêncio desta solidão",
+    "Não sei mais o que eu faria, desejos, loucuras, toda fantasia",
+    "Nada tenho a perder, diz pra mim o que mais você quer... da minha vida"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 43
+      }
+     ],
+     "lyric": "  Já tentei te convencer de tudo quanto é jeito",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 42
+      }
+     ],
+     "lyric": " Antes que o mundo desabasse todo de uma vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 43
+      }
+     ],
+     "lyric": "  Fiquei perdido sem você no meio de um deserto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 35
+      }
+     ],
+     "lyric": " Me perguntando se ainda sobreviverei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 45
+      }
+     ],
+     "lyric": "  Meu sentimento sem você ficou tão triste e vazio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 45
+      }
+     ],
+     "lyric": "Já percebi que sem o seu amor eu não renascerei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 51
+      }
+     ],
+     "lyric": "Porque a saudade está quebrando o que resta da minha ilusão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C/E",
+       "col": 21
+      },
+      {
+       "chord": "Dm",
+       "col": 42
+      },
+      {
+       "chord": "G",
+       "col": 62
+      },
+      {
+       "chord": "F/G",
+       "col": 70
+      }
+     ],
+     "lyric": "Preciso juntar os pedaços dentro do meu coração. Por isso eu juro que"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu deixaria tudo se você ficasse",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "Meus sonhos, meu passado, minha religião"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Depois de tudo estás fugindo dos meus braços"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Deixando o silêncio desta solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 49
+      },
+      {
+       "chord": "G/B",
+       "col": 59
+      },
+      {
+       "chord": "Am",
+       "col": 64
+      }
+     ],
+     "lyric": "Não sei mais o que eu faria, desejos, loucuras, toda fantasia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 41
+      },
+      {
+       "chord": "F/G",
+       "col": 54
+      },
+      {
+       "chord": "F",
+       "col": 67
+      },
+      {
+       "chord": "C/E",
+       "col": 70
+      },
+      {
+       "chord": "Dm",
+       "col": 75
+      },
+      {
+       "chord": "C",
+       "col": 79
+      }
+     ],
+     "lyric": "Nada tenho a perder, diz pra mim o que mais você quer... da minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "Dm",
+       "col": 13
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": " Se você me falta tudo é sofrimento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 35
+      }
+     ],
+     "lyric": "Sei que é tarde demais pra se remediar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 38
+      }
+     ],
+     "lyric": " De nada adianta procurar dez mil desculpas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 37
+      }
+     ],
+     "lyric": " Está difícil de fazer você voltar atrás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 54
+      }
+     ],
+     "lyric": "Mesmo que eu te diga, estou morrendo um pouco a cada dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 45
+      }
+     ],
+     "lyric": "Mesmo que eu te peça, por favor vamos recomeçar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 51
+      }
+     ],
+     "lyric": "Porque a saudade está quebrando o que resta da minha ilusão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C/E",
+       "col": 21
+      },
+      {
+       "chord": "Dm",
+       "col": 42
+      },
+      {
+       "chord": "G",
+       "col": 62
+      },
+      {
+       "chord": "F/G",
+       "col": 70
+      }
+     ],
+     "lyric": "Preciso juntar os pedaços dentro do meu coração. Por isso eu juro que"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu deixaria tudo se você ficasse",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "Meus sonhos, meu passado, minha religião"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Depois de tudo estás fugindo dos meus braços"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Deixando o silêncio desta solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 49
+      },
+      {
+       "chord": "G/B",
+       "col": 59
+      },
+      {
+       "chord": "Am",
+       "col": 64
+      }
+     ],
+     "lyric": "Não sei mais o que eu faria, desejos, loucuras, toda fantasia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 41
+      },
+      {
+       "chord": "F/G",
+       "col": 54
+      },
+      {
+       "chord": "F",
+       "col": 67
+      },
+      {
+       "chord": "C/E",
+       "col": 70
+      },
+      {
+       "chord": "Dm",
+       "col": 75
+      },
+      {
+       "chord": "C",
+       "col": 79
+      }
+     ],
+     "lyric": "Nada tenho a perder, diz pra mim o que mais você quer... da minha vida"
+    }
+   ]
+  }
+ ]
+}

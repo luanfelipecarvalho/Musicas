@@ -1,0 +1,712 @@
+{
+ "id": "quando-houver-razoes",
+ "title": "Enquanto Houver Razões",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Eu vou deixar você voar",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/quando-houver-razoes/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:45:18.081Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Passagem Intro"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 6
+      },
+      {
+       "chord": "A5(9)",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 19
+      },
+      {
+       "chord": "D5(9)",
+       "col": 22
+      },
+      {
+       "chord": "A5(9)",
+       "col": 29
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [],
+     "lyric": "Passagem Intro",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Eu já fiz de tudo pra te convencer",
+    "Mandei rosas vermelhas lindas pra você",
+    "Falei de amor, fiz uma canção",
+    "A lua se foi, nem vi o sol chegar",
+    "Acreditei que o tempo não ia passar",
+    "Foi ilusão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu já fiz de tudo pra te convencer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5(9)",
+       "col": 0
+      },
+      {
+       "chord": "A5(9)",
+       "col": 39
+      }
+     ],
+     "lyric": "  Mandei rosas vermelhas lindas pra você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "F#m",
+       "col": 27
+      }
+     ],
+     "lyric": "Falei de amor, fiz uma canção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5(9)",
+       "col": 34
+      }
+     ],
+     "lyric": "A lua se foi, nem vi o sol chegar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 33
+      }
+     ],
+     "lyric": "Acreditei que o tempo não ia passar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": "Foi ilusão"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Enquanto houver razões eu não vou desistir",
+    "Se for pra eu chorar, quero chorar por ti",
+    "Porque não te esqueço",
+    "Vou te esperar passe o tempo que for",
+    "Deixe bem guardado esse nosso amor",
+    "Sei que eu te mereço"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D5(9)",
+       "col": 46
+      }
+     ],
+     "lyric": "   Enquanto houver razões eu não vou desistir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 36
+      }
+     ],
+     "lyric": "Se for pra eu chorar, quero chorar por ti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Porque não te esqueço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D5(9)",
+       "col": 40
+      }
+     ],
+     "lyric": "   Vou te esperar passe o tempo que for"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 32
+      }
+     ],
+     "lyric": "Deixe bem guardado esse nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Sei que eu te mereço"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu vou deixar você voar",
+    "Bater as suas asas pra longe de mim",
+    "Mas só pra ver você voltar",
+    "E toda arrependida me dizer",
+    "Amor, te quero sim",
+    "Eu vou deixar você voar",
+    "Bater as suas asas pra longe de mim",
+    "Mas só pra ver você voltar",
+    "E toda arrependida me dizer",
+    "Amor, te quero sim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "     Eu vou deixar você voar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 14
+      },
+      {
+       "chord": "D5(9)",
+       "col": 31
+      },
+      {
+       "chord": "E5",
+       "col": 38
+      }
+     ],
+     "lyric": "Bater as suas asas pra longe de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "  Mas só pra ver você voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 15
+      }
+     ],
+     "lyric": "E toda arrependida me dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5(9)",
+       "col": 2
+      },
+      {
+       "chord": "E5",
+       "col": 16
+      }
+     ],
+     "lyric": "Amor, te quero sim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "     Eu vou deixar você voar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 14
+      },
+      {
+       "chord": "D5(9)",
+       "col": 31
+      },
+      {
+       "chord": "E5",
+       "col": 38
+      }
+     ],
+     "lyric": "Bater as suas asas pra longe de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "  Mas só pra ver você voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 15
+      }
+     ],
+     "lyric": "E toda arrependida me dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5(9)",
+       "col": 2
+      },
+      {
+       "chord": "E5",
+       "col": 16
+      }
+     ],
+     "lyric": "Amor, te quero sim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "F#m",
+       "col": 10
+      },
+      {
+       "chord": "D5(9)",
+       "col": 15
+      },
+      {
+       "chord": "A5(9)",
+       "col": 22
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Eu já fiz de tudo pra te convencer",
+    "Mandei rosas vermelhas lindas pra você",
+    "Falei de amor, fiz uma canção",
+    "A lua se foi, nem vi o sol chegar",
+    "Acreditei que o tempo não ia passar",
+    "Foi ilusão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu já fiz de tudo pra te convencer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5(9)",
+       "col": 0
+      },
+      {
+       "chord": "A5(9)",
+       "col": 39
+      }
+     ],
+     "lyric": "  Mandei rosas vermelhas lindas pra você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "F#m",
+       "col": 27
+      }
+     ],
+     "lyric": "Falei de amor, fiz uma canção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5(9)",
+       "col": 34
+      }
+     ],
+     "lyric": "A lua se foi, nem vi o sol chegar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 33
+      }
+     ],
+     "lyric": "Acreditei que o tempo não ia passar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": "Foi ilusão"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Enquanto houver razões eu não vou desistir",
+    "Se for pra eu chorar, quero chorar por ti",
+    "Porque não te esqueço",
+    "Vou te esperar passe o tempo que for",
+    "Deixe bem guardado esse nosso amor",
+    "Sei que eu te mereço"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D5(9)",
+       "col": 46
+      }
+     ],
+     "lyric": "   Enquanto houver razões eu não vou desistir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 36
+      }
+     ],
+     "lyric": "Se for pra eu chorar, quero chorar por ti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Porque não te esqueço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D5(9)",
+       "col": 40
+      }
+     ],
+     "lyric": "   Vou te esperar passe o tempo que for"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 32
+      }
+     ],
+     "lyric": "Deixe bem guardado esse nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Sei que eu te mereço"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu vou deixar você voar",
+    "Bater as suas asas pra longe de mim",
+    "Mas só pra ver você voltar",
+    "E toda arrependida me dizer",
+    "Amor, te quero sim",
+    "Eu vou deixar você voar",
+    "Bater as suas asas pra longe de mim",
+    "Mas só pra ver você voltar",
+    "E toda arrependida me dizer",
+    "Amor, te quero sim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "     Eu vou deixar você voar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 14
+      },
+      {
+       "chord": "D5(9)",
+       "col": 31
+      },
+      {
+       "chord": "E5",
+       "col": 38
+      }
+     ],
+     "lyric": "Bater as suas asas pra longe de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "  Mas só pra ver você voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 15
+      }
+     ],
+     "lyric": "E toda arrependida me dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5(9)",
+       "col": 2
+      },
+      {
+       "chord": "E5",
+       "col": 16
+      }
+     ],
+     "lyric": "Amor, te quero sim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "     Eu vou deixar você voar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 14
+      },
+      {
+       "chord": "D5(9)",
+       "col": 31
+      },
+      {
+       "chord": "E5",
+       "col": 38
+      }
+     ],
+     "lyric": "Bater as suas asas pra longe de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 29
+      }
+     ],
+     "lyric": "     Mas só pra ver você voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 15
+      }
+     ],
+     "lyric": "E toda arrependida me dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5(9)",
+       "col": 2
+      },
+      {
+       "chord": "E5",
+       "col": 16
+      }
+     ],
+     "lyric": "Amor, te quero sim"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "F#m",
+       "col": 10
+      },
+      {
+       "chord": "D5(9)",
+       "col": 15
+      },
+      {
+       "chord": "A5(9)",
+       "col": 22
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

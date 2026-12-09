@@ -1,0 +1,1023 @@
+{
+ "id": "por-um-minuto",
+ "title": "Por Um Minuto",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "E assim enquanto eu te beijo",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/por-um-minuto/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:20:30.603Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "C9",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "C9",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "E todos os amantes já adormeceram",
+    "E todas as palavras já se calaram",
+    "Já não vive o mundo",
+    "Em que se perderam",
+    "",
+    "Nem as madrugadas em que se amaram",
+    "Quero sentir",
+    "Quero ouvir"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "C9",
+       "col": 31
+      }
+     ],
+     "lyric": "  E todos os amantes já adormeceram"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "C9",
+       "col": 31
+      }
+     ],
+     "lyric": "  E todas as palavras já se calaram"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "  Já não vive o mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 14
+      }
+     ],
+     "lyric": "Em que se perderam"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "C9",
+       "col": 32
+      }
+     ],
+     "lyric": "  Nem as madrugadas em que se amaram",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "C9",
+       "col": 16
+      }
+     ],
+     "lyric": "Quero sentir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "C9",
+       "col": 15
+      }
+     ],
+     "lyric": "Quero ouvir"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Seus passos de volta a minha porta",
+    "Pra dizer que me amava",
+    "Quando estava longe",
+    "E deixar que amanhã",
+    "Juntos nos encontre",
+    "E que passe a ser vida",
+    "O que hoje é só sonho"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 18
+      },
+      {
+       "chord": "C9",
+       "col": 32
+      }
+     ],
+     "lyric": "  Seus passos de volta a minha porta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "  Pra dizer que me amava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 15
+      }
+     ],
+     "lyric": "Quando estava longe"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "  E deixar que amanhã"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 14
+      }
+     ],
+     "lyric": "Juntos nos encontre"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "  E que passe a ser vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 17
+      }
+     ],
+     "lyric": "O que hoje é só sonho"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E que se acabe os segredos",
+    "E que se aumente os desejos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 13
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "  E que se acabe os segredos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "  E que se aumente os desejos"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E assim enquanto eu te beijo",
+    "Que mude o destino por um minuto",
+    "Que meu corpo encontre o seu corpo",
+    "Num prazer absoluto",
+    "",
+    "E assim enquanto eu te abraço",
+    "Me aperte em seus braços",
+    "Por um minuto",
+    "",
+    "De um jeito que só você sabe",
+    "De um jeito que só eu sei"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 12
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "E assim enquanto eu te beijo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Que mude o destino por um minuto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 2
+      },
+      {
+       "chord": "Am7M",
+       "col": 17
+      },
+      {
+       "chord": "Am7",
+       "col": 30
+      },
+      {
+       "chord": "D",
+       "col": 35
+      }
+     ],
+     "lyric": "Que meu corpo encontre o seu corpo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "C9",
+       "col": 22
+      }
+     ],
+     "lyric": "  Num prazer absoluto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 12
+      },
+      {
+       "chord": "Em",
+       "col": 26
+      }
+     ],
+     "lyric": "E assim enquanto eu te abraço",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "Me aperte em seus braços"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": "Por um minuto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "  De um jeito que só você sabe",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "  De um jeito que só eu sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "C9",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "D/F#",
+       "col": 16
+      },
+      {
+       "chord": "C9",
+       "col": 22
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Terceira Parte",
+   "lyricsLines": [
+    "Já não há razão",
+    "Pra não ser pra sempre",
+    "Dessa vez há de ser",
+    "Tem que ser diferente",
+    "Não me deixe sozinho",
+    "Nem mesmo um pouco",
+    "Que esse pouco me deixa",
+    "Cada vez mais louco"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "  Já não há razão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 17
+      }
+     ],
+     "lyric": "Pra não ser pra sempre"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "  Dessa vez há de ser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 17
+      }
+     ],
+     "lyric": "Tem que ser diferente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "  Não me deixe sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 14
+      }
+     ],
+     "lyric": "Nem mesmo um pouco"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "  Que esse pouco me deixa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 15
+      }
+     ],
+     "lyric": "Cada vez mais louco"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E que se acabe os segredos",
+    "E que se aumente os desejos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 13
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "  E que se acabe os segredos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "  E que se aumente os desejos"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "E assim enquanto eu te beijo",
+    "Que mude o destino por um minuto",
+    "Que meu corpo encontre o seu corpo",
+    "Num prazer absoluto",
+    "",
+    "E assim enquanto eu te abraço",
+    "Me aperte em seus braços",
+    "Por um minuto",
+    "",
+    "De um jeito que só você sabe",
+    "De um jeito que só eu sei",
+    "",
+    "Que meu corpo encontre o seu corpo",
+    "Num prazer absoluto",
+    "",
+    "E assim enquanto eu te abraço",
+    "Me aperte em seus braços por um minuto",
+    "",
+    "De um jeito que só você sabe",
+    "De um jeito que só eu   sei"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 12
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "E assim enquanto eu te beijo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Que mude o destino por um minuto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 2
+      },
+      {
+       "chord": "Am7M",
+       "col": 17
+      },
+      {
+       "chord": "Am7",
+       "col": 30
+      },
+      {
+       "chord": "D",
+       "col": 35
+      }
+     ],
+     "lyric": "Que meu corpo encontre o seu corpo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "C9",
+       "col": 22
+      }
+     ],
+     "lyric": "  Num prazer absoluto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 12
+      },
+      {
+       "chord": "Em",
+       "col": 26
+      }
+     ],
+     "lyric": "E assim enquanto eu te abraço",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "Me aperte em seus braços"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": "Por um minuto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "  De um jeito que só você sabe",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "  De um jeito que só eu sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 3
+      },
+      {
+       "chord": "F#m",
+       "col": 8
+      },
+      {
+       "chord": "C#m",
+       "col": 13
+      },
+      {
+       "chord": "Bm",
+       "col": 18
+      },
+      {
+       "chord": "E",
+       "col": 22
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 2
+      },
+      {
+       "chord": "Bm7M",
+       "col": 17
+      },
+      {
+       "chord": "Bm7",
+       "col": 30
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Que meu corpo encontre o seu corpo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Num prazer absoluto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 12
+      },
+      {
+       "chord": "F#m",
+       "col": 26
+      }
+     ],
+     "lyric": "E assim enquanto eu te abraço",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 5
+      },
+      {
+       "chord": "Bm",
+       "col": 20
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Me aperte em seus braços por um minuto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 19
+      },
+      {
+       "chord": "F#m",
+       "col": 27
+      }
+     ],
+     "lyric": "  De um jeito que só você sabe",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "  De um jeito que só eu   sei"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

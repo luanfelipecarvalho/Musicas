@@ -1,0 +1,732 @@
+{
+ "id": "coracao-bandido",
+ "title": "Coração Bandido",
+ "artist": "Leonardo",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "F",
+ "chorusFirstLine": "Eu não vou mais te esconder",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/leonardo/coracao-bandido/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:42:09.570Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 4
+      },
+      {
+       "chord": "Gm",
+       "col": 8
+      },
+      {
+       "chord": "Bb",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "Bb",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Você me pergunta porque estou assim",
+    "Os olhos chorando tristeza sem fim",
+    "",
+    "Você sempre alegre e eu sem razão",
+    "Estou dividido entre o amor e a paixão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "Você me pergunta porque estou assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 13
+      },
+      {
+       "chord": "F",
+       "col": 32
+      }
+     ],
+     "lyric": "Os olhos chorando tristeza sem fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 29
+      }
+     ],
+     "lyric": "Você sempre alegre e eu sem razão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 23
+      },
+      {
+       "chord": "F",
+       "col": 33
+      }
+     ],
+     "lyric": "Estou dividido entre o amor e a paixão"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Coração bandido esse meu",
+    "Vive traindo você",
+    "Coração ingênuo é o seu",
+    "Todo esse tempo, sem perceber"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "   Coração bandido esse meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 16
+      }
+     ],
+     "lyric": "Vive traindo você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 14
+      }
+     ],
+     "lyric": "   Coração ingênuo é o seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 1
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Todo esse tempo, sem perceber"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu não vou mais te esconder",
+    "Vou contar tudo pra você",
+    "Contar que beijo em outra boca",
+    "",
+    "Dizer que já faz mais de um ano",
+    "Dizer também que eu te amo",
+    "Mas gosto de outra",
+    "",
+    "Mas decidi que assim não dá",
+    "Que é contigo o meu lugar",
+    "Me perdoa, por favor",
+    "",
+    "Paixão é só obsessão",
+    "No fim quem sofre é o coração",
+    "Que perde o verdadeiro amor",
+    "",
+    "Coração tava dormindo e acordou",
+    "Mas tá sujeito a solidão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu não vou mais te esconder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "Vou contar tudo pra você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 27
+      },
+      {
+       "chord": "Bb",
+       "col": 32
+      },
+      {
+       "chord": "F",
+       "col": 35
+      }
+     ],
+     "lyric": "Contar que beijo em outra boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 28
+      }
+     ],
+     "lyric": "Dizer que já faz mais de um ano",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Dizer também que eu te amo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      },
+      {
+       "chord": "F",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Mas gosto de outra"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "F",
+       "col": 26
+      }
+     ],
+     "lyric": "Mas decidi que assim não dá",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "F",
+       "col": 20
+      }
+     ],
+     "lyric": "Que é contigo o meu lugar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 18
+      },
+      {
+       "chord": "Bb",
+       "col": 22
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "Me perdoa, por favor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 18
+      }
+     ],
+     "lyric": "Paixão é só obsessão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "No fim quem sofre é o coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 23
+      }
+     ],
+     "lyric": "Que perde o verdadeiro amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 17
+      }
+     ],
+     "lyric": "Coração tava dormindo e acordou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 11
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "  Mas tá sujeito a solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 8
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Coração bandido esse meu",
+    "Vive traindo você",
+    "Coração ingênuo é o teu",
+    "Todo esse tempo, sem perceber"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 15
+      }
+     ],
+     "lyric": "   Coração bandido esse meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Vive traindo você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 14
+      }
+     ],
+     "lyric": "   Coração ingênuo é o teu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "Dm",
+       "col": 18
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Todo esse tempo, sem perceber"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu não vou mais te esconder",
+    "Vou contar tudo pra você",
+    "Contar que beijo em outra boca",
+    "",
+    "Dizer que já faz mais de um ano",
+    "Dizer também que eu te amo",
+    "Mas gosto de outra",
+    "",
+    "Mas decidi que assim não dá",
+    "Que é contigo o meu lugar",
+    "Me perdoa, por favor",
+    "",
+    "Paixão é só obsessão",
+    "No fim quem sofre é o coração",
+    "Que perde o verdadeiro amor",
+    "",
+    "Coração tava dormindo e acordou",
+    "Mas tá sujeito a solidão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Eu não vou mais te esconder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Vou contar tudo pra você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 27
+      },
+      {
+       "chord": "Bb",
+       "col": 31
+      },
+      {
+       "chord": "F",
+       "col": 34
+      }
+     ],
+     "lyric": "Contar que beijo em outra boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 29
+      }
+     ],
+     "lyric": "Dizer que já faz mais de um ano",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Dizer também que eu te amo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "F",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Mas gosto de outra"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Mas decidi que assim não dá",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Que é contigo o meu lugar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 18
+      },
+      {
+       "chord": "Bb",
+       "col": 22
+      },
+      {
+       "chord": "F",
+       "col": 26
+      }
+     ],
+     "lyric": "Me perdoa, por favor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 13
+      }
+     ],
+     "lyric": "Paixão é só obsessão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "No fim quem sofre é o coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Que perde o verdadeiro amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 17
+      }
+     ],
+     "lyric": "Coração tava dormindo e acordou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "  Mas tá sujeito a solidão"
+    }
+   ]
+  }
+ ]
+}

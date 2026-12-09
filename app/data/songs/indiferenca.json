@@ -1,0 +1,718 @@
+{
+ "id": "indiferenca",
+ "title": "Indiferença",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "B",
+ "chorusFirstLine": "Tá tudo errado, fogo cruzado",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/indiferenca/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:38:56.239Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Fala pra mim, diz a verdade",
+    "O que mudou assim tão de repente",
+    "Quero saber de onde vem",
+    "Esse medo que machuca a gente",
+    "",
+    "Tá tudo errado, fogo cruzado",
+    "E a gente não consegue se entender",
+    "Porque não me telefona",
+    "De notícias de você",
+    "Ligue ao menos pra dizer",
+    "Que o melhor é te esquecer",
+    "",
+    "É a sua indiferença é que me mata",
+    "É uma invasão, um nó dentro de mim",
+    "Coração divide em dois na sua falta",
+    "Uma parte é o começo a outra o fim",
+    "",
+    "É a sua indiferença que me mata",
+    "Que me mata, que me mata",
+    "Coração divide em dois na sua falta",
+    "Na sua falta, na sua falta"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "F#",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 7
+      },
+      {
+       "chord": "F#/Bb",
+       "col": 10
+      },
+      {
+       "chord": "G#m",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "F#",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 10
+      },
+      {
+       "chord": "B",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 10
+      }
+     ],
+     "lyric": "Fala pra mim, diz a verdade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 28
+      }
+     ],
+     "lyric": "O que mudou assim tão de repente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 21
+      }
+     ],
+     "lyric": "Quero saber de onde vem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "F#",
+       "col": 12
+      },
+      {
+       "chord": "B",
+       "col": 28
+      }
+     ],
+     "lyric": "Esse medo que machuca a gente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 11
+      }
+     ],
+     "lyric": "Tá tudo errado, fogo cruzado",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 29
+      }
+     ],
+     "lyric": "E a gente não consegue se entender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 8
+      }
+     ],
+     "lyric": "Porque não me telefona"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 8
+      },
+      {
+       "chord": "G#m",
+       "col": 16
+      }
+     ],
+     "lyric": "De notícias de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 10
+      }
+     ],
+     "lyric": "Ligue ao menos pra dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 10
+      }
+     ],
+     "lyric": "Que o melhor é te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "B",
+       "col": 30
+      }
+     ],
+     "lyric": "É a sua indiferença é que me mata",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 9
+      },
+      {
+       "chord": "F#",
+       "col": 19
+      },
+      {
+       "chord": "B",
+       "col": 32
+      },
+      {
+       "chord": "B7",
+       "col": 35
+      }
+     ],
+     "lyric": "É uma invasão, um nó dentro de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "B",
+       "col": 31
+      },
+      {
+       "chord": "G#m",
+       "col": 37
+      }
+     ],
+     "lyric": "Coração divide em dois na sua falta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 5
+      },
+      {
+       "chord": "F#",
+       "col": 17
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Uma parte é o começo a outra o fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "B",
+       "col": 28
+      }
+     ],
+     "lyric": "É a sua indiferença que me mata",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 8
+      },
+      {
+       "chord": "B",
+       "col": 21
+      },
+      {
+       "chord": "B7",
+       "col": 25
+      }
+     ],
+     "lyric": "Que me mata, que me mata"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "B",
+       "col": 31
+      }
+     ],
+     "lyric": "Coração divide em dois na sua falta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 8
+      },
+      {
+       "chord": "B",
+       "col": 22
+      }
+     ],
+     "lyric": "Na sua falta, na sua falta"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "F#",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 7
+      },
+      {
+       "chord": "F#/Bb",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "F#",
+       "col": 8
+      },
+      {
+       "chord": "B",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Fala pra mim, diz a verdade",
+    "O que mudou assim tão de repente",
+    "Quero saber de onde vem",
+    "Esse medo que machuca a gente",
+    "",
+    "Tá tudo errado, fogo cruzado",
+    "E a gente não consegue se entender",
+    "Porque não me telefona",
+    "De notícias de você",
+    "Ligue ao menos pra dizer",
+    "Que o melhor é te esquecer",
+    "",
+    "É a sua indiferença é que me mata",
+    "É uma invasão, um nó dentro de mim",
+    "Coração divide em dois na sua falta",
+    "Uma parte é o começo a outra o fim",
+    "",
+    "É a sua indiferença que me mata",
+    "Que me mata, que me mata",
+    "Coração divide em dois na sua falta",
+    "Na sua falta, na sua falta",
+    "",
+    "É a sua indiferença é que me mata",
+    "É uma invasão, um nó dentro de mim",
+    "Coração divide em dois na sua falta",
+    "Uma parte é o começo a outra o fim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 7
+      }
+     ],
+     "lyric": "Fala pra mim, diz a verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 28
+      }
+     ],
+     "lyric": "O que mudou assim tão de repente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 21
+      }
+     ],
+     "lyric": "Quero saber de onde vem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "F#",
+       "col": 12
+      },
+      {
+       "chord": "B",
+       "col": 28
+      }
+     ],
+     "lyric": "Esse medo que machuca a gente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 11
+      }
+     ],
+     "lyric": "Tá tudo errado, fogo cruzado",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 29
+      }
+     ],
+     "lyric": "E a gente não consegue se entender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 8
+      }
+     ],
+     "lyric": "Porque não me telefona"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 8
+      },
+      {
+       "chord": "G#m",
+       "col": 16
+      }
+     ],
+     "lyric": "De notícias de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 10
+      }
+     ],
+     "lyric": "Ligue ao menos pra dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 10
+      }
+     ],
+     "lyric": "Que o melhor é te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "B",
+       "col": 30
+      }
+     ],
+     "lyric": "É a sua indiferença é que me mata",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 9
+      },
+      {
+       "chord": "F#",
+       "col": 19
+      },
+      {
+       "chord": "B",
+       "col": 32
+      },
+      {
+       "chord": "B7",
+       "col": 35
+      }
+     ],
+     "lyric": "É uma invasão, um nó dentro de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "B",
+       "col": 31
+      },
+      {
+       "chord": "G#m",
+       "col": 37
+      }
+     ],
+     "lyric": "Coração divide em dois na sua falta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 5
+      },
+      {
+       "chord": "F#",
+       "col": 17
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Uma parte é o começo a outra o fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "B",
+       "col": 28
+      }
+     ],
+     "lyric": "É a sua indiferença que me mata",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 8
+      },
+      {
+       "chord": "B",
+       "col": 21
+      },
+      {
+       "chord": "B7",
+       "col": 25
+      }
+     ],
+     "lyric": "Que me mata, que me mata"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "B",
+       "col": 31
+      }
+     ],
+     "lyric": "Coração divide em dois na sua falta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 8
+      },
+      {
+       "chord": "B",
+       "col": 22
+      }
+     ],
+     "lyric": "Na sua falta, na sua falta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "B",
+       "col": 30
+      }
+     ],
+     "lyric": "É a sua indiferença é que me mata",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 9
+      },
+      {
+       "chord": "F#",
+       "col": 19
+      },
+      {
+       "chord": "B",
+       "col": 32
+      },
+      {
+       "chord": "B7",
+       "col": 35
+      }
+     ],
+     "lyric": "É uma invasão, um nó dentro de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "B",
+       "col": 31
+      },
+      {
+       "chord": "G#m",
+       "col": 37
+      }
+     ],
+     "lyric": "Coração divide em dois na sua falta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 5
+      },
+      {
+       "chord": "F#",
+       "col": 17
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Uma parte é o começo a outra o fim"
+    }
+   ]
+  }
+ ]
+}

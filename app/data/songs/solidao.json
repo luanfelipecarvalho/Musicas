@@ -1,0 +1,738 @@
+{
+ "id": "solidao",
+ "title": "Solidão",
+ "artist": "Milionário & José Rico",
+ "style": "raiz",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Que você me enganou",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/milionario-e-jose-rico/solidao/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:27:40.460Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Alguém me falou",
+    "",
+    "Que você me enganou",
+    "Eu não posso acreditar",
+    "Eu preciso saber",
+    "Se foi mesmo você",
+    "Que mandou me avisar",
+    "",
+    "Eu preciso partir",
+    "Sei que não vou resistir",
+    "Esta solidão do amor",
+    "Para o meu coração",
+    "",
+    "Eu preciso partir",
+    "Sei que não vou resistir",
+    "Esta solidão do amor",
+    "Para o meu coração",
+    "",
+    "Alguém me falou",
+    "",
+    "Que você me enganou",
+    "Eu não posso acreditar",
+    "Eu preciso saber",
+    "Se foi mesmo você",
+    "Que mandou me avisar",
+    "",
+    "Eu preciso partir",
+    "Sei que não vou resistir",
+    "Esta solidão do amor",
+    "Para o meu coração",
+    "",
+    "Eu preciso partir",
+    "Sei que não vou resistir",
+    "Esta solidão do amor",
+    "Para o meu coração",
+    "",
+    "Amor, eu gostaria saber",
+    "Se foi mesmo você",
+    "Que mandou me avisar",
+    "Porque se for verdade",
+    "",
+    "Eu preciso partir",
+    "Sei que não vou resistir",
+    "Esta solidão do amor",
+    "Para o meu coração",
+    "",
+    "Eu preciso partir",
+    "Sei que não vou resistir",
+    "Esta solidão do amor",
+    "Para o meu coração",
+    "",
+    "Para o meu coração",
+    "",
+    "Para o meu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 15
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": "Alguém me falou",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Que você me enganou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 13
+      }
+     ],
+     "lyric": "Eu não posso acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "Eu preciso saber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      }
+     ],
+     "lyric": "Se foi mesmo você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 18
+      },
+      {
+       "chord": "A7",
+       "col": 21
+      }
+     ],
+     "lyric": "Que mandou me avisar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 3
+      },
+      {
+       "chord": "A/C#",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu preciso partir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      },
+      {
+       "chord": "F#m",
+       "col": 23
+      }
+     ],
+     "lyric": "Sei que não vou resistir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Esta solidão do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "A7",
+       "col": 19
+      }
+     ],
+     "lyric": "Para o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 3
+      },
+      {
+       "chord": "A/C#",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu preciso partir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      },
+      {
+       "chord": "F#m",
+       "col": 23
+      }
+     ],
+     "lyric": "Sei que não vou resistir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Esta solidão do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "A7",
+       "col": 19
+      }
+     ],
+     "lyric": "Para o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 15
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": "Alguém me falou",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Que você me enganou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 13
+      }
+     ],
+     "lyric": "Eu não posso acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "Eu preciso saber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      }
+     ],
+     "lyric": "Se foi mesmo você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 18
+      },
+      {
+       "chord": "A7",
+       "col": 21
+      }
+     ],
+     "lyric": "Que mandou me avisar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 3
+      },
+      {
+       "chord": "A/C#",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu preciso partir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      },
+      {
+       "chord": "F#m",
+       "col": 23
+      }
+     ],
+     "lyric": "Sei que não vou resistir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Esta solidão do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "A7",
+       "col": 19
+      }
+     ],
+     "lyric": "Para o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 3
+      },
+      {
+       "chord": "A/C#",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu preciso partir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      },
+      {
+       "chord": "F#m",
+       "col": 23
+      }
+     ],
+     "lyric": "Sei que não vou resistir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Esta solidão do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Para o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 23
+      }
+     ],
+     "lyric": "  Amor, eu gostaria saber",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Se foi mesmo você"
+    },
+    {
+     "chords": [],
+     "lyric": "Que mandou me avisar"
+    },
+    {
+     "chords": [],
+     "lyric": "Porque se for verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 3
+      },
+      {
+       "chord": "A/C#",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu preciso partir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      },
+      {
+       "chord": "F#m",
+       "col": 23
+      }
+     ],
+     "lyric": "Sei que não vou resistir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Esta solidão do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "A7",
+       "col": 19
+      }
+     ],
+     "lyric": "Para o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu preciso partir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      },
+      {
+       "chord": "F#m",
+       "col": 23
+      }
+     ],
+     "lyric": "Sei que não vou resistir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Esta solidão do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Para o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Para o meu coração",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Para o meu coração",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

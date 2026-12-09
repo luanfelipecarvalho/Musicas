@@ -1,0 +1,1331 @@
+{
+ "id": "duas-metades",
+ "title": "Duas Metades",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "É você",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/duas-metades/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:44:37.879Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "G5/F#",
+       "col": 12
+      },
+      {
+       "chord": "C9",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Pra falar do amor de verdade",
+    "Vou começar pela melhor metade",
+    "Te mostrar tudo de bom que tenho",
+    "E se for preciso eu de___senho",
+    "Que eu amo você",
+    "Que eu quero você",
+    "",
+    "A outra metade é defeito",
+    "Você vai saber de qualquer jeito",
+    "Anjo ou animal, suave ou fatal"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "C9",
+       "col": 25
+      }
+     ],
+     "lyric": "Pra falar do amor de verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "C9",
+       "col": 27
+      }
+     ],
+     "lyric": "Vou começar pela melhor metade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "G/B",
+       "col": 20
+      },
+      {
+       "chord": "C9",
+       "col": 28
+      },
+      {
+       "chord": "G/B",
+       "col": 33
+      }
+     ],
+     "lyric": "Te mostrar tudo de bom que tenho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 21
+      },
+      {
+       "chord": "C9",
+       "col": 26
+      }
+     ],
+     "lyric": "E se for preciso eu de___senho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Que eu amo você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 9
+      }
+     ],
+     "lyric": "Que eu quero você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C9",
+       "col": 20
+      }
+     ],
+     "lyric": "A outra metade é defeito",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C9",
+       "col": 28
+      }
+     ],
+     "lyric": "Você vai saber de qualquer jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Anjo ou animal, suave ou fatal"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "O que de um grande amor se espera",
+    "É que tenha fogo",
+    "Que domine o pensamento",
+    "E traga sentido novo",
+    "",
+    "Que tenha paixão, desejo",
+    "Que tenha abraço e beijo",
+    "E seja a melhor sensa___ção",
+    "",
+    "Que preencha a vida vazia",
+    "Mande embora a agonia",
+    "E que traga paz pro cora_ção"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 21
+      },
+      {
+       "chord": "C9",
+       "col": 30
+      }
+     ],
+     "lyric": "O que de um grande amor se espera"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 17
+      }
+     ],
+     "lyric": "É que tenha fogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 2
+      },
+      {
+       "chord": "G/B",
+       "col": 19
+      }
+     ],
+     "lyric": "Que domine o pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "D2",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "D4",
+       "col": 22
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "E traga sentido novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "Que tenha paixão, desejo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 2
+      },
+      {
+       "chord": "C9",
+       "col": 13
+      },
+      {
+       "chord": "G/B",
+       "col": 20
+      }
+     ],
+     "lyric": "Que tenha abraço e beijo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 20
+      },
+      {
+       "chord": "C9",
+       "col": 25
+      }
+     ],
+     "lyric": "E seja a melhor sensa___ção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "D4",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Que preencha a vida vazia",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "C9",
+       "col": 15
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      }
+     ],
+     "lyric": "Mande embora a agonia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 21
+      },
+      {
+       "chord": "C9",
+       "col": 26
+      }
+     ],
+     "lyric": "E que traga paz pro cora_ção"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "É vo__cê",
+    "É você",
+    "Que preenche a vida vazia",
+    "Manda embora a agonia",
+    "E que trouxe paz pro cora_ção",
+    "",
+    "Que preenche a vida vazia",
+    "Manda embora a agonia",
+    "E que é dona do meu cora_ção",
+    "",
+    "É vo__cê",
+    "É você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "D4",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "G7M",
+       "col": 18
+      },
+      {
+       "chord": "G5(6)",
+       "col": 23
+      },
+      {
+       "chord": "G7M",
+       "col": 30
+      }
+     ],
+     "lyric": "        É vo__cê"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "G7M",
+       "col": 8
+      },
+      {
+       "chord": "C9",
+       "col": 13
+      }
+     ],
+     "lyric": "É você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Que preenche a vida vazia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "C9",
+       "col": 15
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      }
+     ],
+     "lyric": "Manda embora a agonia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      },
+      {
+       "chord": "C9",
+       "col": 27
+      }
+     ],
+     "lyric": "E que trouxe paz pro cora_ção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "D4",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Que preenche a vida vazia",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "C9",
+       "col": 15
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      }
+     ],
+     "lyric": "Manda embora a agonia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 21
+      },
+      {
+       "chord": "C9",
+       "col": 26
+      }
+     ],
+     "lyric": "E que é dona do meu cora_ção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "D4",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "G7M",
+       "col": 18
+      },
+      {
+       "chord": "G5(6)",
+       "col": 23
+      },
+      {
+       "chord": "G7M",
+       "col": 30
+      }
+     ],
+     "lyric": "        É vo__cê",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "G7M",
+       "col": 8
+      },
+      {
+       "chord": "C9",
+       "col": 13
+      }
+     ],
+     "lyric": "É você"
+    }
+   ]
+  },
+  {
+   "name": "Terceira Parte",
+   "lyricsLines": [
+    "Pra falar do amor de verdade",
+    "Vou começar pela melhor metade",
+    "Te mostrar tudo de bom que tenho",
+    "E se for preciso eu de___senho",
+    "Que eu amo você",
+    "Que eu quero você",
+    "",
+    "A outra metade é defeito",
+    "Você vai saber de qualquer jeito",
+    "Anjo ou animal, suave ou fatal"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "C9",
+       "col": 25
+      }
+     ],
+     "lyric": "Pra falar do amor de verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "C9",
+       "col": 27
+      }
+     ],
+     "lyric": "Vou começar pela melhor metade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "G/B",
+       "col": 20
+      },
+      {
+       "chord": "C9",
+       "col": 28
+      },
+      {
+       "chord": "G/B",
+       "col": 33
+      }
+     ],
+     "lyric": "Te mostrar tudo de bom que tenho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 21
+      },
+      {
+       "chord": "C9",
+       "col": 26
+      },
+      {
+       "chord": "D",
+       "col": 31
+      }
+     ],
+     "lyric": "E se for preciso eu de___senho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Que eu amo você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 11
+      }
+     ],
+     "lyric": "Que eu quero você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C9",
+       "col": 20
+      }
+     ],
+     "lyric": "A outra metade é defeito",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C9",
+       "col": 28
+      }
+     ],
+     "lyric": "Você vai saber de qualquer jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Anjo ou animal, suave ou fatal"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "O que de um grande amor se espera",
+    "É que tenha fogo",
+    "Que domine o pensamento",
+    "E traga sentido novo",
+    "",
+    "Que tenha paixão, desejo",
+    "Que tenha abraço e beijo",
+    "E seja a melhor sensa___ção",
+    "",
+    "Que preencha a vida vazia",
+    "Mande embora a agonia",
+    "E que traga paz pro cora_ção"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 21
+      },
+      {
+       "chord": "C9",
+       "col": 30
+      }
+     ],
+     "lyric": "O que de um grande amor se espera"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 17
+      }
+     ],
+     "lyric": "É que tenha fogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 2
+      },
+      {
+       "chord": "G/B",
+       "col": 19
+      }
+     ],
+     "lyric": "Que domine o pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      },
+      {
+       "chord": "D2",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "D4",
+       "col": 22
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "E traga sentido novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "Que tenha paixão, desejo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 2
+      },
+      {
+       "chord": "C9",
+       "col": 13
+      },
+      {
+       "chord": "G/B",
+       "col": 20
+      }
+     ],
+     "lyric": "Que tenha abraço e beijo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 20
+      },
+      {
+       "chord": "C9",
+       "col": 25
+      }
+     ],
+     "lyric": "E seja a melhor sensa___ção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "D4",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Que preencha a vida vazia",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "C9",
+       "col": 15
+      },
+      {
+       "chord": "G/B",
+       "col": 19
+      }
+     ],
+     "lyric": "Mande embora a agonia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 21
+      },
+      {
+       "chord": "C9",
+       "col": 26
+      }
+     ],
+     "lyric": "E que traga paz pro cora_ção"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "É vo__cê",
+    "É você",
+    "",
+    "Que preenche a vida vazia",
+    "Manda embora a agonia",
+    "E que trouxe paz pro cora_ção",
+    "",
+    "Que preenche a vida vazia",
+    "Manda embora a agonia",
+    "E que é dona do meu coração",
+    "",
+    "É você",
+    "É você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "D4",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "G7M",
+       "col": 18
+      },
+      {
+       "chord": "G5(6)",
+       "col": 23
+      },
+      {
+       "chord": "G7M",
+       "col": 30
+      }
+     ],
+     "lyric": "        É vo__cê"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "G7M",
+       "col": 8
+      },
+      {
+       "chord": "C9",
+       "col": 13
+      }
+     ],
+     "lyric": "É você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Que preenche a vida vazia",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "C9",
+       "col": 15
+      },
+      {
+       "chord": "G/B",
+       "col": 20
+      }
+     ],
+     "lyric": "Manda embora a agonia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      },
+      {
+       "chord": "C9",
+       "col": 27
+      }
+     ],
+     "lyric": "E que trouxe paz pro cora_ção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D2",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "D4",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Que preenche a vida vazia",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 1
+      },
+      {
+       "chord": "C9",
+       "col": 15
+      },
+      {
+       "chord": "G/B",
+       "col": 21
+      }
+     ],
+     "lyric": "Manda embora a agonia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 21
+      },
+      {
+       "chord": "C9",
+       "col": 25
+      },
+      {
+       "chord": "D",
+       "col": 28
+      }
+     ],
+     "lyric": "E que é dona do meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "G7M",
+       "col": 8
+      },
+      {
+       "chord": "G5(6)",
+       "col": 13
+      },
+      {
+       "chord": "G7M",
+       "col": 20
+      }
+     ],
+     "lyric": "É você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "G7M",
+       "col": 8
+      },
+      {
+       "chord": "C9",
+       "col": 13
+      }
+     ],
+     "lyric": "É você"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [
+    "Pra falar do amor de verdade",
+    "Vou começar pela melhor metade"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "C9",
+       "col": 25
+      }
+     ],
+     "lyric": "Pra falar do amor de verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "C9",
+       "col": 27
+      }
+     ],
+     "lyric": "Vou começar pela melhor metade"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 0
+      },
+      {
+       "chord": "G/A",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "G5/F#",
+       "col": 13
+      },
+      {
+       "chord": "C9",
+       "col": 20
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

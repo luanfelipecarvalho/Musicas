@@ -8,9 +8,11 @@ const asset = (p) => new URL("../" + p, import.meta.url).href;
    Estado
    ===================================================================== */
 const SPEEDS = [8, 14, 20, 26, 32, 40, 50, 62, 76, 92]; // px/s, níveis 1..10
-const STYLE_LABEL = { universitario: "Universitário", raiz: "Raiz" };
-const FILTER_KINDS = ["todas", "cantor", "tom", "universitario", "raiz"];
-const SORT_KINDS = ["cantor", "tom", "universitario", "raiz"];
+const STYLE_LABEL = { universitario: "Universitário", raiz: "Raiz", romantico: "Romântico" };
+const STYLE_CLASS = { universitario: "univ", raiz: "raiz", romantico: "romantico" };
+const STYLE_KINDS = ["universitario", "raiz", "romantico"];
+const FILTER_KINDS = ["todas", "cantor", "tom", ...STYLE_KINDS];
+const SORT_KINDS = ["cantor", "tom", ...STYLE_KINDS];
 const KEY_ORDER = ["C", "C#", "Db", "D", "D#", "Eb", "E", "F", "F#", "Gb", "G", "G#", "Ab", "A", "A#", "Bb", "B"];
 
 function validFilter(f) {
@@ -87,15 +89,15 @@ const keyRank = (k) => {
   return m ? KEY_ORDER.indexOf(m[1]) * 2 + (m[2] ? 1 : 0) : 998;
 };
 const byTitle = (a, b) => a.title.localeCompare(b.title, "pt-BR");
-const byKeyTitle = (a, b) => keyRank(a.originalKey) - keyRank(b.originalKey) || byTitle(a, b);
+const byKeyTitle = (a, b) => keyRank(listKey(a)) - keyRank(listKey(b)) || byTitle(a, b);
 
 function filtered() {
   const q = norm(state.query).trim();
   const f = state.filter;
   return state.index.filter((s) => {
     if (f.kind === "cantor" && s.artist !== f.value) return false;
-    if (f.kind === "tom" && s.originalKey !== f.value) return false;
-    if ((f.kind === "universitario" || f.kind === "raiz") && s.style !== f.kind) return false;
+    if (f.kind === "tom" && listKey(s) !== f.value) return false;
+    if (STYLE_KINDS.includes(f.kind) && s.style !== f.kind) return false;
     if (q && !norm(s.title + " " + s.artist + " " + s.chorusFirstLine).includes(q)) return false;
     return true;
   });
@@ -105,7 +107,7 @@ function grouped(list = filtered(), sort = state.sort) {
   const groups = new Map();
   for (const s of list) {
     let key, label, value, plain = true;
-    if (sort === "tom") { key = s.originalKey || "-"; label = "Tom"; value = s.originalKey || "Sem tom"; plain = !s.originalKey; }
+    if (sort === "tom") { key = listKey(s) || "-"; label = "Tom"; value = listKey(s) || "Sem tom"; plain = !listKey(s); }
     else if (sort === "cantor") { key = s.artist; label = "Cantor"; value = s.artist; }
     else { key = s.style; label = "Estilo"; value = STYLE_LABEL[s.style] || s.style; }
     if (!groups.has(key)) groups.set(key, { key, label, value, plain, items: [] });
@@ -142,15 +144,14 @@ function renderMenu() {
       <button class="menu-item${sel(f.kind === "todas")}" data-action="set-filter" data-kind="todas"><span class="mi-label">Todas</span>${chk(f.kind === "todas")}</button>
       <button class="menu-item${sel(f.kind === "cantor")}" data-action="filter-sub" data-sub="cantor"><span class="mi-label">Cantor${f.kind === "cantor" ? " · " + esc(f.value) : ""}</span>${ICON.chevRight}</button>
       <button class="menu-item${sel(f.kind === "tom")}" data-action="filter-sub" data-sub="tom"><span class="mi-label">Tom${f.kind === "tom" ? " · " + esc(f.value) : ""}</span>${ICON.chevRight}</button>
-      <button class="menu-item${sel(f.kind === "universitario")}" data-action="set-filter" data-kind="universitario"><span class="mi-label">Universitário</span>${chk(f.kind === "universitario")}</button>
-      <button class="menu-item${sel(f.kind === "raiz")}" data-action="set-filter" data-kind="raiz"><span class="mi-label">Raiz</span>${chk(f.kind === "raiz")}</button>
+      ${STYLE_KINDS.map((k) => `<button class="menu-item${sel(f.kind === k)}" data-action="set-filter" data-kind="${k}"><span class="mi-label">${STYLE_LABEL[k]}</span>${chk(f.kind === k)}</button>`).join("")}
     </div>`;
   }
   if (m === "filter-cantor" || m === "filter-tom") {
     const kind = m === "filter-cantor" ? "cantor" : "tom";
     const counts = new Map();
     for (const s of state.index) {
-      const v = kind === "cantor" ? s.artist : s.originalKey;
+      const v = kind === "cantor" ? s.artist : listKey(s);
       if (v) counts.set(v, (counts.get(v) || 0) + 1);
     }
     const values = [...counts.keys()].sort(kind === "cantor" ? (a, b) => a.localeCompare(b, "pt-BR") : (a, b) => keyRank(a) - keyRank(b));
@@ -167,7 +168,7 @@ function renderMenu() {
     const opt = (k, label) => `<button class="menu-item${sel(state.sort === k)}" data-action="set-sort" data-sort="${k}"><span class="mi-label">${label}</span>${chk(state.sort === k)}</button>`;
     return `<div class="menu" role="menu" data-menu="sort">
       <div class="menu-title">Ordenar por</div>
-      ${opt("cantor", "Cantor")}${opt("tom", "Tom")}${opt("universitario", "Universitário")}${opt("raiz", "Raiz")}
+      ${opt("cantor", "Cantor")}${opt("tom", "Tom")}${STYLE_KINDS.map((k) => opt(k, STYLE_LABEL[k])).join("")}
     </div>`;
   }
   return "";
@@ -184,14 +185,14 @@ function renderTools() {
       ${isFilter ? renderMenu() : ""}
     </div>
     <div class="menu-wrap">
-      <button class="pill-btn is-active" data-action="open-menu" data-menu="sort" aria-haspopup="menu" aria-expanded="${open === "sort"}">${ICON.sort}<span class="label-k">Ordenar:</span><span class="label-v">${esc(state.sort === "universitario" ? "Universitário" : state.sort)}</span>${ICON.chevDown}</button>
+      <button class="pill-btn is-active" data-action="open-menu" data-menu="sort" aria-haspopup="menu" aria-expanded="${open === "sort"}">${ICON.sort}<span class="label-k">Ordenar:</span><span class="label-v">${esc(STYLE_LABEL[state.sort] || state.sort)}</span>${ICON.chevDown}</button>
       ${open === "sort" ? renderMenu() : ""}
     </div>
     <span class="spacer"></span>
     <span class="count" id="home-count"></span>`;
 }
 
-const tagFor = (s) => `<span class="tag ${s.style === "universitario" ? "univ" : "raiz"}">${esc(STYLE_LABEL[s.style] || s.style)}</span>`;
+const tagFor = (s) => `<span class="tag ${STYLE_CLASS[s.style] || "raiz"}">${esc(STYLE_LABEL[s.style] || s.style)}</span>`;
 
 function renderList() {
   const list = filtered();
@@ -206,7 +207,7 @@ function renderList() {
         <a class="row${s.id === state.lastOpened ? " is-last" : ""}" href="#/song/${esc(s.id)}" data-action="open-song" data-id="${esc(s.id)}">
           <div class="row-main">
             <div class="row-title">${esc(s.title)}</div>
-            <div class="row-meta"><span class="row-artist">${esc(s.artist)}</span>${s.originalKey ? `<span class="badge">${esc(s.originalKey)}</span>` : ""}${tagFor(s)}</div>
+            <div class="row-meta"><span class="row-artist">${esc(s.artist)}</span>${listKey(s) ? `<span class="badge">${esc(listKey(s))}</span>` : ""}${tagFor(s)}</div>
           </div>
           <div class="row-chorus${s.placeholder ? " placeholder" : ""}">${s.placeholder ? '<span class="dots">…</span><span class="tag exemplo">exemplo</span>' : s.chorusFirstLine ? "“" + esc(s.chorusFirstLine) + "”" : ""}</div>
           <div class="row-go">${ICON.chevRight}</div>
@@ -250,11 +251,17 @@ function renderHome() {
 /* =====================================================================
    Tela da música
    ===================================================================== */
+// Tom em que a música abre: o salvo pelo usuário, senão o defaultKey (definido por música), senão o original.
+const baseKey = (meta) => meta.defaultKey || meta.originalKey || null;
+// Tom mostrado na lista (badge, ordenar, filtrar): defaultKey se houver.
+const listKey = (s) => s.defaultKey || s.originalKey || null;
 function songKey(meta) {
   const orig = meta.originalKey;
   if (!orig) return null;
   const saved = store.get("key." + meta.id);
   try { if (saved && keyList(orig).includes(saved)) return saved; } catch { /* ignora */ }
+  const base = baseKey(meta);
+  try { if (base && keyList(orig).includes(base)) return base; } catch { /* ignora */ }
   return orig;
 }
 
@@ -336,10 +343,10 @@ function songHeader() {
   const canTom = isCifra && song.hasChords && meta.originalKey && !meta.placeholder;
   let tom = "";
   if (canTom) {
-    const isOrig = key === meta.originalKey;
+    const isOrig = key === baseKey(meta);
     tom = `<label class="tom-box${isOrig ? " is-orig" : ""}"><span class="k">Tom</span>
-      <span class="sel-wrap"><select id="tom-select" aria-label="Tom">${keyList(meta.originalKey).map((k) => `<option value="${esc(k)}"${k === key ? " selected" : ""}>${esc(k)}</option>`).join("")}</select><span class="chev">${ICON.chevDown}</span></span>
-      ${isOrig ? "" : `<button type="button" class="reset" data-action="reset-key" aria-label="Voltar ao tom original ${esc(meta.originalKey)}">${ICON.reset}${esc(meta.originalKey)}</button>`}
+      <span class="sel-wrap"><select id="tom-select" aria-label="Tom">${keyList(meta.originalKey).map((k) => `<option value="${esc(k)}"${k === key ? " selected" : ""}>${esc(k)}${k === meta.originalKey && meta.defaultKey && meta.defaultKey !== meta.originalKey ? " (original)" : ""}</option>`).join("")}</select><span class="chev">${ICON.chevDown}</span></span>
+      ${isOrig ? "" : `<button type="button" class="reset" data-action="reset-key" aria-label="Voltar ao tom ${esc(baseKey(meta))}">${ICON.reset}${esc(baseKey(meta))}</button>`}
     </label>`;
   }
   const nextBtn = next
@@ -351,7 +358,7 @@ function songHeader() {
       <button class="icon-btn" data-action="back" aria-label="Voltar para a lista">${ICON.back}</button>
       <div class="sh-title">
         <h1>${esc(meta.title)}</h1>
-        <div class="sh-sub"><span class="sh-artist">${esc(meta.artist)}</span>${meta.originalKey ? `<span class="badge">${esc(isCifra && key ? key : meta.originalKey)}</span>` : ""}${tagFor(meta)}${meta.placeholder ? '<span class="tag exemplo">exemplo</span>' : ""}</div>
+        <div class="sh-sub"><span class="sh-artist">${esc(meta.artist)}</span>${meta.originalKey ? `<span class="badge">${esc(key || meta.originalKey)}</span>` : ""}${tagFor(meta)}${meta.placeholder ? '<span class="tag exemplo">exemplo</span>' : ""}</div>
       </div>
       <a class="spotify-btn" href="${esc(spotifyHref)}" target="_blank" rel="noopener" aria-label="Abrir no Spotify">${ICON.spotify}<span>Spotify</span></a>
       <button class="icon-btn" data-action="toggle-theme" aria-label="Alternar tema claro/escuro">${themeIcon}</button>
@@ -373,7 +380,7 @@ function songFooter() {
     return '<button class="next-card" disabled><span class="nc-body"><div class="nc-k">Fim da lista</div><div class="nc-title">Era a última música</div></span></button>';
   }
   return `<button class="next-card" data-action="next" data-pos="bottom" aria-label="Próxima música: ${esc(next.title)}">
-    <span class="nc-body"><div class="nc-k">Próxima música</div><div class="nc-title">${esc(next.title)}</div><div class="nc-sub">${esc(next.artist)}${next.originalKey ? " · " + esc(next.originalKey) : ""}</div></span>${ICON.next}</button>`;
+    <span class="nc-body"><div class="nc-k">Próxima música</div><div class="nc-title">${esc(next.title)}</div><div class="nc-sub">${esc(next.artist)}${listKey(next) ? " · " + esc(listKey(next)) : ""}</div></span>${ICON.next}</button>`;
 }
 
 function renderSong() {
@@ -541,7 +548,7 @@ function setMode(mode) {
 function setKey(k) {
   const { meta } = state.current;
   state.current.key = k;
-  if (k === meta.originalKey) store.del("key." + meta.id); else store.set("key." + meta.id, k);
+  if (k === baseKey(meta)) store.del("key." + meta.id); else store.set("key." + meta.id, k);
   const y = window.scrollY;
   refreshSong();
   window.scrollTo(0, y);
@@ -565,7 +572,7 @@ app.addEventListener("click", (e) => {
     case "auto-toggle": autoToggle(); break;
     case "speed-up": setSpeed(state.speed + 1); break;
     case "speed-down": setSpeed(state.speed - 1); break;
-    case "reset-key": e.preventDefault(); setKey(state.current.meta.originalKey); break;
+    case "reset-key": e.preventDefault(); setKey(baseKey(state.current.meta)); break;
     case "open-menu": state.menu = state.menu && state.menu.startsWith(el.dataset.menu) ? null : el.dataset.menu; updateHomeParts(); break;
     case "close-menu": state.menu = null; updateHomeParts(); break;
     case "filter-sub": state.menu = el.dataset.sub ? "filter-" + el.dataset.sub : "filter"; updateHomeParts(); break;

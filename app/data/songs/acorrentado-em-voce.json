@@ -1,0 +1,635 @@
+{
+ "id": "acorrentado-em-voce",
+ "title": "Acorrentado Em Você",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Cm",
+ "chorusFirstLine": "Mas na hora que dá vontade",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/acorrentado-em-voce/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:23:12.355Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Eu não sei o que é que eu faço",
+    "Estou num beco sem saída",
+    "Não consigo tirar você da minha vida",
+    "Era só uma brincadeira",
+    "Era só uma aventura",
+    "De repente virou um vício",
+    "De repente virou loucura"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 8
+      }
+     ],
+     "lyric": "Eu não sei o que é que eu faço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 11
+      }
+     ],
+     "lyric": "Estou num beco sem saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 8
+      },
+      {
+       "chord": "Eb7M",
+       "col": 33
+      }
+     ],
+     "lyric": "Não consigo tirar você da minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 5
+      }
+     ],
+     "lyric": "Era só uma brincadeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 5
+      }
+     ],
+     "lyric": "Era só uma aventura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9/F#",
+       "col": 6
+      }
+     ],
+     "lyric": "De repente virou um vício"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G7",
+       "col": 6
+      }
+     ],
+     "lyric": "De repente virou loucura"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu não sei o que é que eu faço",
+    "Por que é que eu fui brincar com fogo",
+    "O meu coração se distraiu",
+    "E entregou o jogo",
+    "Faço tudo que posso eu luto",
+    "Pra quebrar essa corrente",
+    "Eu me viro até do avesso",
+    "Pra parar de pensar na gente"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 8
+      }
+     ],
+     "lyric": "Eu não sei o que é que eu faço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 18
+      }
+     ],
+     "lyric": "Por que é que eu fui brincar com fogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 7
+      }
+     ],
+     "lyric": "O meu coração se distraiu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb7M",
+       "col": 8
+      }
+     ],
+     "lyric": "E entregou o jogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 6
+      }
+     ],
+     "lyric": "Faço tudo que posso eu luto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 9
+      }
+     ],
+     "lyric": "Pra quebrar essa corrente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9/F#",
+       "col": 7
+      }
+     ],
+     "lyric": "Eu me viro até do avesso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "Pra parar de pensar na gente"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Mas na hora que dá vontade",
+    "Não tem jeito eu não me seguro",
+    "Na batalha com a saudade",
+    "Eu me rendo e te procuro",
+    "",
+    "Já cansei de brincar comigo",
+    "E não consigo te esquecer",
+    "Eu me sinto acorrentado em você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "Mas na hora que dá vontade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      }
+     ],
+     "lyric": "Não tem jeito eu não me seguro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Na batalha com a saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Eu me rendo e te procuro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "C7",
+       "col": 24
+      }
+     ],
+     "lyric": "Já cansei de brincar comigo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "Fm",
+       "col": 23
+      }
+     ],
+     "lyric": "E não consigo te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G7",
+       "col": 20
+      },
+      {
+       "chord": "C",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu me sinto acorrentado em você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "C7",
+       "col": 12
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu não sei o que é que eu faço",
+    "Por que é que eu fui brincar com fogo",
+    "O meu coração se distraiu",
+    "E entregou o jogo",
+    "Faço tudo que posso eu luto",
+    "Pra quebrar essa corrente",
+    "Eu me viro até do avesso",
+    "Pra parar de pensar na gente"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 8
+      }
+     ],
+     "lyric": "Eu não sei o que é que eu faço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 18
+      }
+     ],
+     "lyric": "Por que é que eu fui brincar com fogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 7
+      }
+     ],
+     "lyric": "O meu coração se distraiu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb7M",
+       "col": 9
+      }
+     ],
+     "lyric": "E entregou o jogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 6
+      }
+     ],
+     "lyric": "Faço tudo que posso eu luto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 9
+      }
+     ],
+     "lyric": "Pra quebrar essa corrente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D9/F#",
+       "col": 7
+      }
+     ],
+     "lyric": "Eu me viro até do avesso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "Pra parar de pensar na gente"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Mas na hora que dá vontade",
+    "Não tem jeito eu não me seguro",
+    "Na batalha com a saudade",
+    "Eu me rendo e te procuro",
+    "",
+    "Já cansei de brincar comigo",
+    "E não consigo te esquecer",
+    "Eu me sinto acorrentado em você",
+    "",
+    "Mas na hora que dá vontade",
+    "Não tem jeito eu não me seguro",
+    "Na batalha com a saudade",
+    "Eu me rendo e te procuro",
+    "",
+    "Já cansei de brincar comigo",
+    "E não consigo te esquecer",
+    "Eu me sinto acorrentado em você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "Mas na hora que dá vontade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      }
+     ],
+     "lyric": "Não tem jeito eu não me seguro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Na batalha com a saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Eu me rendo e te procuro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "C7",
+       "col": 24
+      }
+     ],
+     "lyric": "Já cansei de brincar comigo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "Fm",
+       "col": 23
+      }
+     ],
+     "lyric": "E não consigo te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G7",
+       "col": 20
+      },
+      {
+       "chord": "C",
+       "col": 29
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu me sinto acorrentado em você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "Mas na hora que dá vontade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      }
+     ],
+     "lyric": "Não tem jeito eu não me seguro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Na batalha com a saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Eu me rendo e te procuro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "C7",
+       "col": 24
+      }
+     ],
+     "lyric": "Já cansei de brincar comigo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "Fm",
+       "col": 23
+      }
+     ],
+     "lyric": "E não consigo te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G7",
+       "col": 20
+      },
+      {
+       "chord": "C",
+       "col": 29
+      },
+      {
+       "chord": "F",
+       "col": 32
+      },
+      {
+       "chord": "Fm",
+       "col": 35
+      },
+      {
+       "chord": "C",
+       "col": 39
+      }
+     ],
+     "lyric": "Eu me sinto acorrentado em você"
+    }
+   ]
+  }
+ ]
+}

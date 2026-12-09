@@ -1,0 +1,802 @@
+{
+ "id": "no-rancho-fundo",
+ "title": "No Rancho Fundo",
+ "artist": "Chitãozinho & Xororó",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "No rancho fundo",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/chitaozinho-e-xororo/no-rancho-fundo/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:29:36.242Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "No rancho fundo",
+    "Bem pra lá do fim do mundo",
+    "Onde a dor e a saudade",
+    "Contam coisas da cidade",
+    "",
+    "No rancho fundo",
+    "De olhar triste e profundo",
+    "Um moreno canta as mágoas",
+    "Tendo os olhos rasos d'água",
+    "",
+    "Pobre moreno",
+    "Que de noite no sereno",
+    "Espera a lua no terreiro",
+    "Tendo um cigarro por companheiro",
+    "",
+    "Sem um aceno",
+    "Ele pega na viola",
+    "E a Lua por esmola",
+    "Vem pro quintal desse moreno",
+    "",
+    "No rancho fundo",
+    "Bem pra lá do fim do mundo",
+    "Nunca mais houve alegria",
+    "Nem de noite, nem de dia",
+    "",
+    "Os arvoredos",
+    "Já não contam mais segredos",
+    "E a última palmeira",
+    "Já morreu na cordilheira",
+    "",
+    "Os passarinhos",
+    "Hiberna..ram-se nos ninhos",
+    "De tão triste esta tristeza",
+    "Enche de trevas a natureza",
+    "",
+    "Tudo porque",
+    "Só por causa do moreno",
+    "Que era grande, hoje é pequeno",
+    "Pra uma casa de sapê",
+    "",
+    "Se Deus soubesse",
+    "Da tristeza lá da serra",
+    "Mandaria lá pra cima",
+    "Todo o amor que há na terra",
+    "",
+    "Porque o moreno",
+    "Vive louco de saudade",
+    "Só por causa do veneno",
+    "Das mulheres da cida_de",
+    "",
+    "Ele que era",
+    "O cantor da primavera",
+    "E que fez do rancho fundo",
+    "O céu melhor que tem no mundo",
+    "",
+    "Se uma flor",
+    "Desabrocha e o sol queima",
+    "A montanha vai gelando",
+    "Lembra o cheiro da morena"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "No rancho fundo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 9
+      },
+      {
+       "chord": "F#m",
+       "col": 22
+      }
+     ],
+     "lyric": "Bem pra lá do fim do mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Onde a dor e a saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 20
+      },
+      {
+       "chord": "E7",
+       "col": 24
+      }
+     ],
+     "lyric": "Contam coisas da cidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "No rancho fundo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 6
+      },
+      {
+       "chord": "F#m",
+       "col": 22
+      }
+     ],
+     "lyric": "De olhar triste e profundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Um moreno canta as mágoas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 24
+      },
+      {
+       "chord": "A4",
+       "col": 28
+      },
+      {
+       "chord": "A",
+       "col": 32
+      }
+     ],
+     "lyric": "Tendo os olhos rasos d'água"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 9
+      }
+     ],
+     "lyric": "Pobre moreno",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 8
+      },
+      {
+       "chord": "F#7",
+       "col": 11
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Que de noite no sereno"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Espera a lua no terreiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 28
+      }
+     ],
+     "lyric": "Tendo um cigarro por companheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 9
+      }
+     ],
+     "lyric": "Sem um aceno",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      },
+      {
+       "chord": "F#7",
+       "col": 10
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      }
+     ],
+     "lyric": "Ele pega na viola"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": "E a Lua por esmola"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "E7",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 23
+      },
+      {
+       "chord": "E7",
+       "col": 29
+      }
+     ],
+     "lyric": "Vem pro quintal desse moreno"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      }
+     ],
+     "lyric": "No rancho fundo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 9
+      },
+      {
+       "chord": "F#m",
+       "col": 22
+      }
+     ],
+     "lyric": "Bem pra lá do fim do mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Nunca mais houve alegria"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 22
+      },
+      {
+       "chord": "E7",
+       "col": 26
+      }
+     ],
+     "lyric": "Nem de noite, nem de dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      }
+     ],
+     "lyric": "Os arvoredos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 8
+      },
+      {
+       "chord": "F#m",
+       "col": 23
+      }
+     ],
+     "lyric": "Já não contam mais segredos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "E a última palmeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 20
+      },
+      {
+       "chord": "A4",
+       "col": 25
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "Já morreu na cordilheira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 9
+      }
+     ],
+     "lyric": "Os passarinhos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 6
+      },
+      {
+       "chord": "F#7",
+       "col": 9
+      },
+      {
+       "chord": "Bm",
+       "col": 20
+      }
+     ],
+     "lyric": "Hiberna..ram-se nos ninhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "De tão triste esta tristeza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 11
+      },
+      {
+       "chord": "A4",
+       "col": 23
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "Enche de trevas a natureza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 10
+      }
+     ],
+     "lyric": "Tudo porque",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 8
+      },
+      {
+       "chord": "F#7",
+       "col": 11
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Só por causa do moreno"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "Que era grande, hoje é pequeno"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "Bm",
+       "col": 9
+      },
+      {
+       "chord": "E7",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "F7",
+       "col": 22
+      }
+     ],
+     "lyric": "Pra uma casa de sapê"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 12
+      }
+     ],
+     "lyric": "Se Deus soubesse",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 8
+      },
+      {
+       "chord": "Gm",
+       "col": 19
+      }
+     ],
+     "lyric": "Da tristeza lá da serra"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 6
+      },
+      {
+       "chord": "Eb",
+       "col": 17
+      }
+     ],
+     "lyric": "Mandaria lá pra cima"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 9
+      },
+      {
+       "chord": "Bb",
+       "col": 23
+      },
+      {
+       "chord": "F7",
+       "col": 28
+      }
+     ],
+     "lyric": "Todo o amor que há na terra"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 12
+      }
+     ],
+     "lyric": "Porque o moreno",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 6
+      },
+      {
+       "chord": "Gm",
+       "col": 18
+      }
+     ],
+     "lyric": "Vive louco de saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 8
+      },
+      {
+       "chord": "Eb",
+       "col": 19
+      }
+     ],
+     "lyric": "Só por causa do veneno"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 8
+      },
+      {
+       "chord": "Bb",
+       "col": 19
+      },
+      {
+       "chord": "Bb4",
+       "col": 24
+      },
+      {
+       "chord": "Bb",
+       "col": 29
+      }
+     ],
+     "lyric": "Das mulheres da cida_de"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G7",
+       "col": 8
+      }
+     ],
+     "lyric": "Ele que era",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 6
+      },
+      {
+       "chord": "G7",
+       "col": 10
+      },
+      {
+       "chord": "Cm",
+       "col": 18
+      }
+     ],
+     "lyric": "O cantor da primavera"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ebm",
+       "col": 7
+      },
+      {
+       "chord": "Bb",
+       "col": 21
+      }
+     ],
+     "lyric": "E que fez do rancho fundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 10
+      },
+      {
+       "chord": "F7",
+       "col": 15
+      },
+      {
+       "chord": "Bb4",
+       "col": 25
+      },
+      {
+       "chord": "Bb",
+       "col": 30
+      },
+      {
+       "chord": "Bb9",
+       "col": 34
+      },
+      {
+       "chord": "B",
+       "col": 39
+      }
+     ],
+     "lyric": "O céu melhor que tem no mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G7",
+       "col": 9
+      }
+     ],
+     "lyric": "Se uma flor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 6
+      },
+      {
+       "chord": "G7",
+       "col": 9
+      },
+      {
+       "chord": "Cm",
+       "col": 21
+      }
+     ],
+     "lyric": "Desabrocha e o sol queima"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ebm",
+       "col": 6
+      },
+      {
+       "chord": "Bb",
+       "col": 18
+      }
+     ],
+     "lyric": "A montanha vai gelando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 1
+      },
+      {
+       "chord": "Cm",
+       "col": 11
+      },
+      {
+       "chord": "F7",
+       "col": 15
+      },
+      {
+       "chord": "Ebm",
+       "col": 22
+      },
+      {
+       "chord": "Bb",
+       "col": 27
+      },
+      {
+       "chord": "Bb4",
+       "col": 30
+      },
+      {
+       "chord": "Bb",
+       "col": 34
+      }
+     ],
+     "lyric": "Lembra o cheiro da morena"
+    }
+   ]
+  }
+ ]
+}

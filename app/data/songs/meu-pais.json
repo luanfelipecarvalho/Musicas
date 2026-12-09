@@ -1,0 +1,407 @@
+{
+ "id": "meu-pais",
+ "title": "Meu País",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Aqui não falta sol, aqui não falta chuva",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/meu-pais/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:41:35.373Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "Aqui não falta sol, aqui não falta chuva",
+    "A terra faz brotar qualquer semente",
+    "Se a mão de Deus protege e molha o nosso chão",
+    "Por que será que ta faltando pão",
+    "",
+    "Se a natureza nunca reclamou da gente",
+    "Do corte do machado, a foice o fogo ardente",
+    "Se nessa terra tudo que se planta dá",
+    "Que que há meu país, que que há",
+    "Se nessa terra tudo que se planta dá",
+    "Que que há meu país, que que há",
+    "",
+    "Tem alguém levando lucro  Tem alguém colhendo frutos",
+    "Sem saber o que é plantar",
+    "Ta faltando consciência        Ta sobrando paciência",
+    "Ta faltando alguém gritar",
+    "Feito trem desgovernado Quem trabalha ta ferrado",
+    "Nas mãos de quem só engana",
+    "Feito mal que não tem cura  Estão levando a loucura",
+    "O País que a gente ama"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 37
+      }
+     ],
+     "lyric": "Aqui não falta sol, aqui não falta chuva"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 31
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "A terra faz brotar qualquer semente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 46
+      }
+     ],
+     "lyric": "Se a mão de Deus protege e molha o nosso chão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 30
+      },
+      {
+       "chord": "C",
+       "col": 37
+      }
+     ],
+     "lyric": "Por que será que ta faltando pão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 33
+      }
+     ],
+     "lyric": "Se a natureza nunca reclamou da gente",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 39
+      },
+      {
+       "chord": "C",
+       "col": 45
+      }
+     ],
+     "lyric": "Do corte do machado, a foice o fogo ardente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 35
+      }
+     ],
+     "lyric": "Se nessa terra tudo que se planta dá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Que que há meu país, que que há"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 34
+      }
+     ],
+     "lyric": "Se nessa terra tudo que se planta dá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 30
+      },
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "Que que há meu país, que que há"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "D7",
+       "col": 35
+      },
+      {
+       "chord": "C",
+       "col": 48
+      }
+     ],
+     "lyric": "Tem alguém levando lucro  Tem alguém colhendo frutos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 23
+      },
+      {
+       "chord": "C",
+       "col": 26
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Sem saber o que é plantar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      },
+      {
+       "chord": "D7",
+       "col": 36
+      },
+      {
+       "chord": "Am7",
+       "col": 46
+      }
+     ],
+     "lyric": "Ta faltando consciência        Ta sobrando paciência"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 23
+      },
+      {
+       "chord": "C",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Ta faltando alguém gritar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "D7",
+       "col": 32
+      },
+      {
+       "chord": "C",
+       "col": 44
+      }
+     ],
+     "lyric": "Feito trem desgovernado Quem trabalha ta ferrado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 23
+      },
+      {
+       "chord": "C",
+       "col": 29
+      },
+      {
+       "chord": "D",
+       "col": 32
+      },
+      {
+       "chord": "C",
+       "col": 35
+      },
+      {
+       "chord": "G",
+       "col": 38
+      }
+     ],
+     "lyric": "Nas mãos de quem só engana"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "D7",
+       "col": 36
+      },
+      {
+       "chord": "C",
+       "col": 48
+      }
+     ],
+     "lyric": "Feito mal que não tem cura  Estão levando a loucura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "O País que a gente ama"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [
+    "Se a natureza nunca reclamou da gente",
+    "",
+    "Feito mal que não tem cura",
+    "Estão levando a loucu  - ra",
+    "O Brasil que a gente ama"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "Se a natureza nunca reclamou da gente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Feito mal que não tem cura",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "D7",
+       "col": 25
+      }
+     ],
+     "lyric": "Estão levando a loucu  - ra"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 28
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "O Brasil que a gente ama"
+    }
+   ]
+  }
+ ]
+}

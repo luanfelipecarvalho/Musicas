@@ -1,0 +1,846 @@
+{
+ "id": "a-desconhecida",
+ "title": "A Desconhecida",
+ "artist": "Leonardo",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "De onde ela veio, pra onde",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/leonardo/a-desconhecida/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:43:12.513Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "G7M",
+       "col": 3
+      },
+      {
+       "chord": "G7",
+       "col": 8
+      },
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "Am",
+       "col": 16
+      },
+      {
+       "chord": "Am7M",
+       "col": 20
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am/G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 6
+      },
+      {
+       "chord": "D4",
+       "col": 12
+      },
+      {
+       "chord": "D7",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Numa tarde tão linda de sol",
+    "Ela me apareceu",
+    "Com sorriso tão triste e o olhar",
+    "Tão profundo, já sofreu",
+    "",
+    "Suas mãos tão pequenas e frias",
+    "Sua voz tropeçava também",
+    "E falava da infância de lágrimas",
+    "Nunca teve ninguém"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 17
+      }
+     ],
+     "lyric": " Numa tarde tão linda de sol"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 14
+      }
+     ],
+     "lyric": " Ela me apareceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 18
+      }
+     ],
+     "lyric": " Com sorriso tão triste e o olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 8
+      },
+      {
+       "chord": "D7",
+       "col": 15
+      }
+     ],
+     "lyric": "Tão profundo, já sofreu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": " Suas mãos tão pequenas e frias",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 14
+      }
+     ],
+     "lyric": " Sua voz tropeçava também"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 16
+      }
+     ],
+     "lyric": " E falava da infância de lágrimas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 17
+      }
+     ],
+     "lyric": " Nunca teve ninguém"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Nunca teve amor",
+    "Não sentiu calor por alguém",
+    "Nem sequer ouviu palavra carinho",
+    "Seu ninho não existiu",
+    "Sinceramente, eu chorei de tristeza",
+    "Ao ouvir",
+    "Tanta coisa que a vida oferece",
+    "E a agente padece sem querer",
+    "Depois de tudo que eu vi",
+    "Eu não consigo esquecer",
+    "Ela me disse adeus e se foi",
+    "Nem seu nome eu sei dizer",
+    "De onde ela veio, pra onde",
+    "Ela vai"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "Nunca teve amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      },
+      {
+       "chord": "D7",
+       "col": 29
+      }
+     ],
+     "lyric": "Não sentiu calor por alguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "Bm",
+       "col": 20
+      }
+     ],
+     "lyric": "Nem sequer ouviu palavra carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "D7",
+       "col": 14
+      }
+     ],
+     "lyric": "Seu ninho não existiu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 9
+      },
+      {
+       "chord": "C/E",
+       "col": 33
+      }
+     ],
+     "lyric": " Sinceramente, eu chorei de tristeza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      }
+     ],
+     "lyric": "Ao ouvir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D/F#",
+       "col": 27
+      }
+     ],
+     "lyric": "Tanta coisa que a vida oferece"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 12
+      },
+      {
+       "chord": "D7",
+       "col": 19
+      }
+     ],
+     "lyric": "E a agente padece sem querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 12
+      }
+     ],
+     "lyric": " Depois de tudo que eu vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 22
+      }
+     ],
+     "lyric": " Eu não consigo esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 16
+      }
+     ],
+     "lyric": " Ela me disse adeus e se foi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 18
+      }
+     ],
+     "lyric": " Nem seu nome eu sei dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      }
+     ],
+     "lyric": " De onde ela veio, pra onde"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "D7",
+       "col": 10
+      }
+     ],
+     "lyric": "Ela vai"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "De onde ela veio, pra onde",
+    "Ela vai",
+    "Não sei dizer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      }
+     ],
+     "lyric": " De onde ela veio, pra onde"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      }
+     ],
+     "lyric": "Ela vai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Não sei dizer"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 0
+      },
+      {
+       "chord": "C/E",
+       "col": 6
+      },
+      {
+       "chord": "D7",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 0
+      },
+      {
+       "chord": "C/E",
+       "col": 6
+      },
+      {
+       "chord": "D7",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Nunca teve amor",
+    "Não sentiu calor por alguém",
+    "Nem sequer ouviu palavra carinho",
+    "Seu ninho não existiu",
+    "Sinceramente, eu chorei de tristeza",
+    "Ao ouvir",
+    "Tanta coisa que a vida oferece",
+    "E a agente padece sem querer",
+    "Depois de tudo que eu vi",
+    "Eu não consigo esquecer",
+    "Ela me disse adeus e se foi",
+    "Nem seu nome eu sei dizer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "Nunca teve amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      },
+      {
+       "chord": "D7",
+       "col": 29
+      }
+     ],
+     "lyric": "Não sentiu calor por alguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "Bm",
+       "col": 20
+      }
+     ],
+     "lyric": "Nem sequer ouviu palavra carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "D7",
+       "col": 14
+      }
+     ],
+     "lyric": "Seu ninho não existiu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 9
+      },
+      {
+       "chord": "C/E",
+       "col": 33
+      }
+     ],
+     "lyric": " Sinceramente, eu chorei de tristeza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      }
+     ],
+     "lyric": "Ao ouvir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D/F#",
+       "col": 27
+      }
+     ],
+     "lyric": "Tanta coisa que a vida oferece"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 12
+      },
+      {
+       "chord": "D7",
+       "col": 19
+      }
+     ],
+     "lyric": "E a agente padece sem querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 12
+      }
+     ],
+     "lyric": " Depois de tudo que eu vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 22
+      }
+     ],
+     "lyric": " Eu não consigo esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 16
+      }
+     ],
+     "lyric": " Ela me disse adeus e se foi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 18
+      }
+     ],
+     "lyric": " Nem seu nome eu sei dizer"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "De onde ela veio, pra onde",
+    "Ela vai",
+    "",
+    "De onde ela veio, pra onde",
+    "Ela vai",
+    "Não sei dizer",
+    "",
+    "De onde ela veio, pra onde",
+    "Ela vai",
+    "Não sei dizer",
+    "",
+    "De onde ela veio, pra onde",
+    "Ela vai",
+    "Não sei dizer",
+    "",
+    "De onde ela veio, pra onde",
+    "Ela vai",
+    "Não sei dizer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      }
+     ],
+     "lyric": " De onde ela veio, pra onde"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      }
+     ],
+     "lyric": "Ela vai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      }
+     ],
+     "lyric": " De onde ela veio, pra onde",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "D7",
+       "col": 10
+      }
+     ],
+     "lyric": "Ela vai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Não sei dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 13
+      }
+     ],
+     "lyric": "De onde ela veio, pra onde",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      }
+     ],
+     "lyric": "Ela vai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Não sei dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 13
+      }
+     ],
+     "lyric": "De onde ela veio, pra onde",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      }
+     ],
+     "lyric": "Ela vai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Não sei dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 13
+      }
+     ],
+     "lyric": "De onde ela veio, pra onde",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      }
+     ],
+     "lyric": "Ela vai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Não sei dizer"
+    }
+   ]
+  }
+ ]
+}

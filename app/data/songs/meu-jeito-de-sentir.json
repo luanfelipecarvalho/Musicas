@@ -1,0 +1,636 @@
+{
+ "id": "meu-jeito-de-sentir",
+ "title": "Meu Jeito de Sentir",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Só você,só você que conhece meu jeito de sentir",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/meu-jeito-de-sentir/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:24:26.194Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Toda vez que vai sair o sol eu estou",
+    "Esperando por você aqui, meu amor",
+    "A distância não consegue nunca afastar",
+    "A esperança de mais uma vez, poder te amar",
+    "Só você, só você que conhece meu jeito de sentir",
+    "Meu jeito de sorrir e até meu jeito de chorar",
+    "Só você,  me conhece amor",
+    "Só você,  sabe bem quem sou",
+    "",
+    "Quando estou sozinho em casa, fico a pensar",
+    "Se existe um outro alguém tomando meu lugar",
+    "Se um dia alguma coisa triste acontecer",
+    "O que existe em nós, só Deus consegue desfazer",
+    "",
+    "Só você,só você que conhece meu jeito de sentir",
+    "Meu jeito de sorrir e até meu jeito de chorar",
+    "Só você,  me conhece amor",
+    "Só você,  sabe bem quem sou",
+    "",
+    "Quando o fim do dia chega, só penso em te ver",
+    "O meu coração sozinho grita por você",
+    "Nada nesse mundo vai fazer-me te esquecer",
+    "Mesmo se um dia por outro amor eu me perder",
+    "",
+    "Só você,só você que conhece meu jeito de sentir",
+    "Meu jeito de sorrir e até meu jeito de chorar",
+    "Só você,  me conhece amor",
+    "Só você,  sabe bem quem sou",
+    "",
+    "Só você,  meu amor",
+    "Só você,  sabe bem quem sou",
+    "Só você,  meu amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      },
+      {
+       "chord": "Bm",
+       "col": 38
+      }
+     ],
+     "lyric": "   Toda vez que vai sair o sol eu estou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "D7",
+       "col": 32
+      },
+      {
+       "chord": "D7/F#",
+       "col": 36
+      }
+     ],
+     "lyric": "   Esperando por você aqui, meu amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D/F#",
+       "col": 15
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      },
+      {
+       "chord": "Bm",
+       "col": 40
+      }
+     ],
+     "lyric": "   A distância não consegue nunca afastar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 29
+      },
+      {
+       "chord": "D7",
+       "col": 44
+      }
+     ],
+     "lyric": "   A esperança de mais uma vez, poder te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D/F#",
+       "col": 14
+      },
+      {
+       "chord": "Em",
+       "col": 35
+      }
+     ],
+     "lyric": "Só você, só você que conhece meu jeito de sentir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Meu jeito de sorrir e até meu jeito de chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Só você,  me conhece amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "D7",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Só você,  sabe bem quem sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D/F#",
+       "col": 24
+      },
+      {
+       "chord": "Em",
+       "col": 33
+      },
+      {
+       "chord": "Bm",
+       "col": 42
+      }
+     ],
+     "lyric": "   Quando estou sozinho em casa, fico a pensar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "D7",
+       "col": 47
+      },
+      {
+       "chord": "D7/F#",
+       "col": 51
+      }
+     ],
+     "lyric": "   Se existe um outro alguém tomando meu lugar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D/F#",
+       "col": 16
+      },
+      {
+       "chord": "Em",
+       "col": 22
+      },
+      {
+       "chord": "Bm",
+       "col": 39
+      }
+     ],
+     "lyric": "   Se um dia alguma coisa triste acontecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 31
+      },
+      {
+       "chord": "D7",
+       "col": 48
+      }
+     ],
+     "lyric": "   O que existe em nós, só Deus consegue desfazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "D/F#",
+       "col": 12
+      },
+      {
+       "chord": "Em",
+       "col": 33
+      }
+     ],
+     "lyric": "Só você,só você que conhece meu jeito de sentir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "Meu jeito de sorrir e até meu jeito de chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Só você,  me conhece amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "D7",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Só você,  sabe bem quem sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D/F#",
+       "col": 12
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      },
+      {
+       "chord": "Bm",
+       "col": 45
+      }
+     ],
+     "lyric": "   Quando o fim do dia chega, só penso em te ver",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "D7",
+       "col": 36
+      }
+     ],
+     "lyric": "   O meu coração sozinho grita por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D/F#",
+       "col": 14
+      },
+      {
+       "chord": "Em",
+       "col": 29
+      },
+      {
+       "chord": "Bm",
+       "col": 41
+      }
+     ],
+     "lyric": "   Nada nesse mundo vai fazer-me te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "Am",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 31
+      }
+     ],
+     "lyric": "   Mesmo se um dia por outro amor eu me perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 12
+      },
+      {
+       "chord": "Em",
+       "col": 33
+      }
+     ],
+     "lyric": "Só você,só você que conhece meu jeito de sentir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "Meu jeito de sorrir e até meu jeito de chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Só você,  me conhece amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "D7",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "D7",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Só você,  sabe bem quem sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "D7",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": " Só você,  meu amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "D7",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": " Só você,  sabe bem quem sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "D7",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": " Só você,  meu amor"
+    }
+   ]
+  }
+ ]
+}

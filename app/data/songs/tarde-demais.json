@@ -1,0 +1,812 @@
+{
+ "id": "tarde-demais",
+ "title": "Tarde Demais",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Tarde demais",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/tarde-demais/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:39:16.000Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Sei que ficou no seu quarto",
+    "Pedaços do meu coração",
+    "Lembro que ele estava inteiro, direito",
+    "Enquanto existia ilusão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Sei que ficou no seu quarto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      },
+      {
+       "chord": "F",
+       "col": 18
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "Pedaços do meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Lembro que ele estava inteiro, direito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 20
+      },
+      {
+       "chord": "F",
+       "col": 24
+      },
+      {
+       "chord": "Em",
+       "col": 26
+      }
+     ],
+     "lyric": "Enquanto existia ilusão"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Tô ligando agora só pra te avisar",
+    "Que por seu amor, eu não vou mais chorar",
+    "Estou apaixonado por um outro alguém",
+    "Você sentirá que eu posso ser de outra pessoa"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Tô ligando agora só pra te avisar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Que por seu amor, eu não vou mais chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Estou apaixonado por um outro alguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 2
+      },
+      {
+       "chord": "Dm",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Você sentirá que eu posso ser de outra pessoa"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Tarde demais",
+    "Eu já refiz meu caminho",
+    "Tarde demais",
+    "Você já perdeu meu carinho",
+    "Por isso, estou passando só pra te dizer",
+    "Que é tarde demais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "Tarde demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 16
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu já refiz meu caminho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Tarde demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 19
+      },
+      {
+       "chord": "F",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "Você já perdeu meu carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "Por isso, estou passando só pra te dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "Que é tarde demais"
+    }
+   ]
+  },
+  {
+   "name": "Pós-Refrão",
+   "lyricsLines": [
+    "Chalalá lalalalá",
+    "Chalalá lalalalá",
+    "Chalalá lalá",
+    "Uoh uoh"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Chalalá lalalalá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Chalalá lalalalá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Chalalá lalá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": "Uoh uoh"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Sei que ficou no seu quarto",
+    "Pedaços do meu coração",
+    "Lembro que ele estava inteiro, direito",
+    "Enquanto existia ilusão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Sei que ficou no seu quarto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      },
+      {
+       "chord": "F",
+       "col": 18
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "Pedaços do meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Lembro que ele estava inteiro, direito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 20
+      },
+      {
+       "chord": "F",
+       "col": 24
+      },
+      {
+       "chord": "Em",
+       "col": 26
+      }
+     ],
+     "lyric": "Enquanto existia ilusão"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Tô ligando agora só pra te avisar",
+    "Que por seu amor, eu não vou mais chorar",
+    "Estou apaixonado por um outro alguém",
+    "Você sentirá que eu posso ser de outra pessoa"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Tô ligando agora só pra te avisar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Que por seu amor, eu não vou mais chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Estou apaixonado por um outro alguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "Dm",
+       "col": 18
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Você sentirá que eu posso ser de outra pessoa"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Tarde demais",
+    "Eu já refiz meu caminho",
+    "Tarde demais",
+    "Você já perdeu meu carinho",
+    "Por isso, estou passando só pra te dizer",
+    "Que é tarde demais",
+    "",
+    "Tarde demais",
+    "Eu já refiz meu caminho",
+    "Tarde demais",
+    "Você já perdeu meu carinho",
+    "Por isso, estou passando só pra te dizer",
+    "Que é tarde demais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "Tarde demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 16
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu já refiz meu caminho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Tarde demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 19
+      },
+      {
+       "chord": "F",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "Você já perdeu meu carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "Por isso, estou passando só pra te dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "Que é tarde demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "Tarde demais",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 16
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "Em",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu já refiz meu caminho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Tarde demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 19
+      },
+      {
+       "chord": "F",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "Você já perdeu meu carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "Por isso, estou passando só pra te dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "Que é tarde demais"
+    }
+   ]
+  },
+  {
+   "name": "Pós-Refrão",
+   "lyricsLines": [
+    "Chalalá lalalalá",
+    "Chalalá lalalalá",
+    "Chalalá lalá",
+    "Uoh uoh",
+    "",
+    "Chalalá lalalalá",
+    "Chalalá lalalalá",
+    "Chalalá lalá",
+    "Uoh uoh"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Chalalá lalalalá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Chalalá lalalalá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Chalalá lalá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": "Uoh uoh"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Chalalá lalalalá",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Chalalá lalalalá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Chalalá lalá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": "Uoh uoh"
+    }
+   ]
+  }
+ ]
+}

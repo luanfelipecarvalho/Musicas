@@ -1,0 +1,814 @@
+{
+ "id": "se-nao-tivesse-ido",
+ "title": "Se Não Tivesse Ido",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Bm",
+ "chorusFirstLine": "E nada é mais difícil",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/se-nao-tivesse-ido/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:22:13.170Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 4
+      },
+      {
+       "chord": "Bm",
+       "col": 10
+      },
+      {
+       "chord": "D/F#",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "E eu pensei que nunca ia te perder",
+    "Mas tudo que vejo faz lembrar você",
+    "Espero outro dia, pra te ver aqui",
+    "De um jeito tão carente",
+    "Sorriso transparente",
+    "Se agarrando em mim",
+    "",
+    "A vida vai passando",
+    "E tudo é tão igual",
+    "Um pranto no meu rosto",
+    "É feito um temporal",
+    "É o vinho que embriaga",
+    "É o pão de cada dia",
+    "Eu era tão feliz",
+    "E juro eu não   sabia"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "A",
+       "col": 29
+      },
+      {
+       "chord": "D",
+       "col": 35
+      },
+      {
+       "chord": "F#7",
+       "col": 38
+      }
+     ],
+     "lyric": "   E eu pensei que nunca ia te perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 30
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "   Mas tudo que vejo faz lembrar você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 34
+      }
+     ],
+     "lyric": "  Espero outro dia, pra te ver aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 21
+      }
+     ],
+     "lyric": "    De um jeito tão carente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": "Sorriso transparente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "D2",
+       "col": 22
+      },
+      {
+       "chord": "D",
+       "col": 26
+      },
+      {
+       "chord": "D2",
+       "col": 29
+      },
+      {
+       "chord": "D",
+       "col": 33
+      },
+      {
+       "chord": "F#7",
+       "col": 36
+      }
+     ],
+     "lyric": "  Se agarrando em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "   A vida vai passando",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "D2",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "D2",
+       "col": 26
+      },
+      {
+       "chord": "D",
+       "col": 30
+      },
+      {
+       "chord": "F#7",
+       "col": 33
+      }
+     ],
+     "lyric": "E tudo é tão igual"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "   Um pranto no meu rosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "É feito um temporal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "  É o vinho que embriaga"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "F#7",
+       "col": 20
+      },
+      {
+       "chord": "Bm",
+       "col": 25
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "É o pão de cada dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "  Eu era tão feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "D2",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "E juro eu não   sabia"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E nada é mais difícil",
+    "Que viver sem ti",
+    "Sofrendo pela espera de te ver voltar",
+    "O frio do meu corpo pergunta por ti",
+    "E não sei aonde está",
+    "Se não tivesse ido eu era tão feliz"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "  E nada é mais difícil"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "Bm",
+       "col": 24
+      }
+     ],
+     "lyric": "Que viver sem ti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 37
+      },
+      {
+       "chord": "G",
+       "col": 40
+      },
+      {
+       "chord": "D",
+       "col": 43
+      },
+      {
+       "chord": "G",
+       "col": 46
+      },
+      {
+       "chord": "D",
+       "col": 49
+      }
+     ],
+     "lyric": "  Sofrendo pela espera de te ver voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "  O frio do meu corpo pergunta por ti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "E não sei aonde está"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 35
+      },
+      {
+       "chord": "F#7",
+       "col": 38
+      }
+     ],
+     "lyric": "  Se não tivesse ido eu era tão feliz"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "A vida vai passando",
+    "E tudo é tão igual",
+    "Um pranto no meu rosto",
+    "É feito um temporal",
+    "É o vinho que embriaga",
+    "É o pão de cada dia",
+    "Eu era tão feliz",
+    "E juro eu não  sabia"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "   A vida vai passando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "F#7",
+       "col": 20
+      }
+     ],
+     "lyric": "E tudo é tão igual"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "   Um pranto no meu rosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "Bm",
+       "col": 20
+      }
+     ],
+     "lyric": "É feito um temporal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "  É o vinho que embriaga"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "F#7",
+       "col": 20
+      },
+      {
+       "chord": "Bm",
+       "col": 25
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "É o pão de cada dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "  Eu era tão feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "E juro eu não  sabia"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E nada é mais difícil",
+    "Que viver sem ti",
+    "Sofrendo pela espera de te ver voltar",
+    "O frio do meu corpo pergunta por ti",
+    "E não sei aonde está",
+    "Se não tivesse ido eu era tão feliz",
+    "",
+    "E nada é mais difícil",
+    "Que viver sem ti",
+    "Sofrendo pela espera de te ver voltar",
+    "O frio do meu corpo pergunta por ti",
+    "E não sei aonde está",
+    "Se não tivesse ido eu era tão   feliz"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "  E nada é mais difícil"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "Bm",
+       "col": 24
+      }
+     ],
+     "lyric": "Que viver sem ti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 37
+      },
+      {
+       "chord": "G",
+       "col": 40
+      },
+      {
+       "chord": "D",
+       "col": 43
+      },
+      {
+       "chord": "G",
+       "col": 46
+      },
+      {
+       "chord": "D",
+       "col": 49
+      }
+     ],
+     "lyric": "  Sofrendo pela espera de te ver voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "  O frio do meu corpo pergunta por ti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "E não sei aonde está"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 35
+      }
+     ],
+     "lyric": "  Se não tivesse ido eu era tão feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "  E nada é mais difícil",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "Bm",
+       "col": 24
+      }
+     ],
+     "lyric": "Que viver sem ti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 37
+      },
+      {
+       "chord": "G",
+       "col": 40
+      },
+      {
+       "chord": "D",
+       "col": 43
+      },
+      {
+       "chord": "G",
+       "col": 46
+      },
+      {
+       "chord": "D",
+       "col": 49
+      }
+     ],
+     "lyric": "  Sofrendo pela espera de te ver voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "  O frio do meu corpo pergunta por ti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "E não sei aonde está"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 32
+      },
+      {
+       "chord": "F#m",
+       "col": 37
+      },
+      {
+       "chord": "Em",
+       "col": 42
+      },
+      {
+       "chord": "Bm",
+       "col": 46
+      }
+     ],
+     "lyric": "  Se não tivesse ido eu era tão   feliz"
+    }
+   ]
+  }
+ ]
+}

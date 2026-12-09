@@ -1,0 +1,778 @@
+{
+ "id": "nuvem-de-lagrimas",
+ "title": "Nuvem de Lágrimas",
+ "artist": "Chitãozinho & Xororó",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "defaultKey": "D",
+ "chorusFirstLine": "Ah, jeito triste de ter você",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/chitaozinho-e-xororo/nuvem-de-lagrimas/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:30:01.797Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 3
+      },
+      {
+       "chord": "G#m",
+       "col": 8
+      },
+      {
+       "chord": "F#",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 17
+      },
+      {
+       "chord": "E",
+       "col": 20
+      },
+      {
+       "chord": "A",
+       "col": 23
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Há uma nuvem de lágrimas sobre meus olhos",
+    "Dizendo pra mim que você foi embora",
+    "E que não demora meu pranto rolar",
+    "",
+    "Eu tenho feito de tudo pra me convencer",
+    "E provar que a vida é melhor sem você",
+    "Mas meu coração não se deixa enganar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 1
+      },
+      {
+       "chord": "G#m",
+       "col": 36
+      }
+     ],
+     "lyric": "Há uma nuvem de lágrimas sobre meus olhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 32
+      }
+     ],
+     "lyric": "Dizendo pra mim que você foi embora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 31
+      }
+     ],
+     "lyric": "E que não demora meu pranto rolar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 19
+      },
+      {
+       "chord": "F#m",
+       "col": 25
+      },
+      {
+       "chord": "E",
+       "col": 37
+      }
+     ],
+     "lyric": "Eu tenho feito de tudo pra me convencer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 36
+      }
+     ],
+     "lyric": "E provar que a vida é melhor sem você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 11
+      },
+      {
+       "chord": "B",
+       "col": 34
+      },
+      {
+       "chord": "B7",
+       "col": 38
+      }
+     ],
+     "lyric": "Mas meu coração não se deixa enganar"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Vivo inventando paixões pra fugir da saudade",
+    "Mas depois da cama, a realidade",
+    "É só sua ausência doendo demais",
+    "",
+    "Dá um vazio no peito, uma coisa ruim",
+    "O meu corpo querendo seu corpo em mim",
+    "Vou sobrevivendo num mundo sem paz"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 1
+      },
+      {
+       "chord": "G#m",
+       "col": 41
+      }
+     ],
+     "lyric": "Vivo inventando paixões pra fugir da saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 28
+      }
+     ],
+     "lyric": "Mas depois da cama, a realidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "É só sua ausência doendo demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 24
+      },
+      {
+       "chord": "F#m",
+       "col": 30
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Dá um vazio no peito, uma coisa ruim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 35
+      }
+     ],
+     "lyric": "O meu corpo querendo seu corpo em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 12
+      },
+      {
+       "chord": "B",
+       "col": 32
+      },
+      {
+       "chord": "B7",
+       "col": 35
+      }
+     ],
+     "lyric": "Vou sobrevivendo num mundo sem paz"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Ah, jeito triste de ter você",
+    "Longe dos olhos e dentro do meu coração",
+    "Me ensina a te esquecer",
+    "Ou venha logo e me tire desta solidão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "F#",
+       "col": 21
+      }
+     ],
+     "lyric": "Ah, jeito triste de ter você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 37
+      }
+     ],
+     "lyric": "Longe dos olhos e dentro do meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 1
+      },
+      {
+       "chord": "F#m",
+       "col": 6
+      },
+      {
+       "chord": "G#m",
+       "col": 12
+      },
+      {
+       "chord": "F#",
+       "col": 18
+      }
+     ],
+     "lyric": "Me ensina a te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "B",
+       "col": 20
+      },
+      {
+       "chord": "E",
+       "col": 33
+      }
+     ],
+     "lyric": "Ou venha logo e me tire desta solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 3
+      },
+      {
+       "chord": "G#m",
+       "col": 8
+      },
+      {
+       "chord": "F#",
+       "col": 13
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Há uma nuvem de lágrimas sobre meus olhos",
+    "Dizendo pra mim que você foi embora",
+    "E que não demora meu pranto rolar",
+    "",
+    "Eu tenho feito de tudo pra me convencer",
+    "E provar que a vida é melhor sem você",
+    "Mas meu coração não se deixa enganar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 1
+      },
+      {
+       "chord": "G#m",
+       "col": 36
+      }
+     ],
+     "lyric": "Há uma nuvem de lágrimas sobre meus olhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 32
+      }
+     ],
+     "lyric": "Dizendo pra mim que você foi embora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 31
+      }
+     ],
+     "lyric": "E que não demora meu pranto rolar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 19
+      },
+      {
+       "chord": "F#m",
+       "col": 25
+      },
+      {
+       "chord": "E",
+       "col": 37
+      }
+     ],
+     "lyric": "Eu tenho feito de tudo pra me convencer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 36
+      }
+     ],
+     "lyric": "E provar que a vida é melhor sem você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 11
+      },
+      {
+       "chord": "B",
+       "col": 34
+      },
+      {
+       "chord": "B7",
+       "col": 38
+      }
+     ],
+     "lyric": "Mas meu coração não se deixa enganar"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Vivo inventando paixões pra fugir da saudade",
+    "Mas depois da cama, a realidade",
+    "É só sua ausência doendo demais",
+    "",
+    "Dá um vazio no peito, uma coisa ruim",
+    "O meu corpo querendo seu corpo em mim",
+    "Vou sobrevivendo num mundo sem paz"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 1
+      },
+      {
+       "chord": "G#m",
+       "col": 41
+      }
+     ],
+     "lyric": "Vivo inventando paixões pra fugir da saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 28
+      }
+     ],
+     "lyric": "Mas depois da cama, a realidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "É só sua ausência doendo demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 24
+      },
+      {
+       "chord": "F#m",
+       "col": 30
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Dá um vazio no peito, uma coisa ruim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 35
+      }
+     ],
+     "lyric": "O meu corpo querendo seu corpo em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 12
+      },
+      {
+       "chord": "B",
+       "col": 32
+      },
+      {
+       "chord": "B7",
+       "col": 35
+      }
+     ],
+     "lyric": "Vou sobrevivendo num mundo sem paz"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Ah, jeito triste de ter você",
+    "Longe dos olhos e dentro do meu coração",
+    "Me ensina a te esquecer",
+    "Ou venha logo e me tire desta solidão",
+    "",
+    "Ah, jeito triste de ter você",
+    "Longe dos olhos e dentro do meu coração",
+    "Me ensina a te esquecer",
+    "Ou venha logo e me tire desta solidão",
+    "",
+    "Ah",
+    "",
+    "Ou venha logo e me tire desta solidão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "F#",
+       "col": 21
+      }
+     ],
+     "lyric": "Ah, jeito triste de ter você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 37
+      }
+     ],
+     "lyric": "Longe dos olhos e dentro do meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 1
+      },
+      {
+       "chord": "F#m",
+       "col": 6
+      },
+      {
+       "chord": "G#m",
+       "col": 12
+      },
+      {
+       "chord": "F#",
+       "col": 18
+      }
+     ],
+     "lyric": "Me ensina a te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "B",
+       "col": 20
+      },
+      {
+       "chord": "E",
+       "col": 33
+      }
+     ],
+     "lyric": "Ou venha logo e me tire desta solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "F#",
+       "col": 21
+      }
+     ],
+     "lyric": "Ah, jeito triste de ter você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 37
+      }
+     ],
+     "lyric": "Longe dos olhos e dentro do meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 1
+      },
+      {
+       "chord": "F#m",
+       "col": 6
+      },
+      {
+       "chord": "G#m",
+       "col": 12
+      },
+      {
+       "chord": "F#",
+       "col": 18
+      }
+     ],
+     "lyric": "Me ensina a te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "B",
+       "col": 20
+      },
+      {
+       "chord": "E",
+       "col": 33
+      }
+     ],
+     "lyric": "Ou venha logo e me tire desta solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 0
+      }
+     ],
+     "lyric": "Ah",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 19
+      },
+      {
+       "chord": "E",
+       "col": 32
+      }
+     ],
+     "lyric": "Ou venha logo e me tire desta solidão",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 3
+      },
+      {
+       "chord": "G#m",
+       "col": 8
+      },
+      {
+       "chord": "F#",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

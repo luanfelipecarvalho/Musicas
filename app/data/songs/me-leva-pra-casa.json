@@ -1,0 +1,556 @@
+{
+ "id": "me-leva-pra-casa",
+ "title": "Me Leva Pra Casa",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Hoje eu sei, que achei, quem eu tanto procurava",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/me-leva-pra-casa/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:38:20.859Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Cansei de ficar sozinho, na rua não tem carinho",
+    "Ouou, me leva pra casa",
+    "No amor sempre fui bandido",
+    "E agora que estou perdido",
+    "Ouou, me leva pra casa"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 23
+      },
+      {
+       "chord": "F#m",
+       "col": 36
+      },
+      {
+       "chord": "D",
+       "col": 48
+      }
+     ],
+     "lyric": "Cansei de ficar sozinho, na rua não tem carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "A",
+       "col": 18
+      },
+      {
+       "chord": "E",
+       "col": 23
+      },
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Ouou, me leva pra casa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 28
+      }
+     ],
+     "lyric": "No amor sempre fui bandido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "E agora que estou perdido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "A",
+       "col": 18
+      },
+      {
+       "chord": "E/G#",
+       "col": 23
+      }
+     ],
+     "lyric": "Ouou, me leva pra casa"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Tive que perder você, pra ver que estava errado",
+    "Cansei de ver o sol nascer, sem ter você do lado",
+    "Hoje eu sei, que me dei, sempre a pessoa errada",
+    "E o amor que ganhei só eu sei... não valeu nada"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 26
+      },
+      {
+       "chord": "A",
+       "col": 43
+      }
+     ],
+     "lyric": "Tive que perder você, pra ver que estava errado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 32
+      },
+      {
+       "chord": "E",
+       "col": 44
+      }
+     ],
+     "lyric": "Cansei de ver o sol nascer, sem ter você do lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "C#m",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 30
+      },
+      {
+       "chord": "A",
+       "col": 41
+      }
+     ],
+     "lyric": "Hoje eu sei, que me dei, sempre a pessoa errada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 26
+      },
+      {
+       "chord": "A",
+       "col": 43
+      },
+      {
+       "chord": "E",
+       "col": 48
+      }
+     ],
+     "lyric": "E o amor que ganhei só eu sei... não valeu nada"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Hoje eu sei, que achei, quem eu tanto procurava",
+    "Meu amor é você ouou me leva pra casa"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "C#m",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 32
+      },
+      {
+       "chord": "A",
+       "col": 43
+      }
+     ],
+     "lyric": "Hoje eu sei, que achei, quem eu tanto procurava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "E",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 32
+      },
+      {
+       "chord": "F#m",
+       "col": 36
+      },
+      {
+       "chord": "D",
+       "col": 41
+      },
+      {
+       "chord": "E",
+       "col": 44
+      },
+      {
+       "chord": "A",
+       "col": 47
+      }
+     ],
+     "lyric": "Meu amor é você ouou me leva pra casa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 11
+      },
+      {
+       "chord": "E/G#",
+       "col": 14
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Tive que perder você, pra ver que estava errado",
+    "Cansei de ver o sol nascer , sem ter você do lado"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 26
+      },
+      {
+       "chord": "A",
+       "col": 43
+      }
+     ],
+     "lyric": "Tive que perder você, pra ver que estava errado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 33
+      },
+      {
+       "chord": "E",
+       "col": 45
+      }
+     ],
+     "lyric": "Cansei de ver o sol nascer , sem ter você do lado"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Hoje eu sei, que me dei, sempre a pessoa errada",
+    "E o amor que ganhei só eu sei... não valeu nada",
+    "Hoje eu sei, que achei, quem eu tanto procurava",
+    "Meu amor é você ouou... me leva pra casa",
+    "Me leva pra casa",
+    "Me leva pra casa",
+    "Me leva pra casa"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "C#m",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 30
+      },
+      {
+       "chord": "A",
+       "col": 41
+      }
+     ],
+     "lyric": "Hoje eu sei, que me dei, sempre a pessoa errada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 26
+      },
+      {
+       "chord": "A",
+       "col": 43
+      },
+      {
+       "chord": "E",
+       "col": 48
+      }
+     ],
+     "lyric": "E o amor que ganhei só eu sei... não valeu nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "C#m",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 32
+      },
+      {
+       "chord": "A",
+       "col": 43
+      }
+     ],
+     "lyric": "Hoje eu sei, que achei, quem eu tanto procurava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "E",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 38
+      },
+      {
+       "chord": "E",
+       "col": 43
+      }
+     ],
+     "lyric": "Meu amor é você ouou... me leva pra casa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Me leva pra casa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Me leva pra casa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Me leva pra casa"
+    }
+   ]
+  }
+ ]
+}

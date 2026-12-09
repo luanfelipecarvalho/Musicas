@@ -1,0 +1,1571 @@
+{
+ "id": "tem-nada-ver",
+ "title": "Tem Nada a Ver / Te Cuida Coração",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "Tem nada a ver",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/tem-nada-ver/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:44:29.960Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "G#",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 5
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Alguém me disse que você falou",
+    "Que acha graça e tem pena de mim",
+    "Que não me ama que o nosso caso",
+    "Já chegou ao fim",
+    "",
+    "Ao telefone não atende mais",
+    "Que pra você agora tanto faz",
+    "Se é verdade que você não quer",
+    "Responda se puder"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "E4",
+       "col": 28
+      },
+      {
+       "chord": "E",
+       "col": 32
+      }
+     ],
+     "lyric": "Alguém me disse que você falou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 11
+      }
+     ],
+     "lyric": "Que acha graça e tem pena de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 11
+      }
+     ],
+     "lyric": "Que não me ama que o nosso caso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 14
+      }
+     ],
+     "lyric": "Já chegou ao fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      },
+      {
+       "chord": "E4",
+       "col": 24
+      },
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "Ao telefone não atende mais",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 11
+      }
+     ],
+     "lyric": "Que pra você agora tanto faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 9
+      }
+     ],
+     "lyric": "Se é verdade que você não quer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 10
+      }
+     ],
+     "lyric": "Responda se puder"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão 1",
+   "lyricsLines": [
+    "Quem é que liga no meio da noite",
+    "Diz que está sozinha",
+    "Quem é que nos meus braços fala",
+    "Que é só minha",
+    "E chora de emoção",
+    "Na hora do prazer",
+    "",
+    "Porque será que você não assume",
+    "Que eu sou seu homem",
+    "Porque o tempo todo",
+    "Fala no meu nome",
+    "Confessa que você não",
+    "Sabe me esquecer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 12
+      },
+      {
+       "chord": "G#7",
+       "col": 28
+      }
+     ],
+     "lyric": "Quem é que liga no meio da noite"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      }
+     ],
+     "lyric": "Diz que está sozinha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 22
+      }
+     ],
+     "lyric": "Quem é que nos meus braços fala"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Que é só minha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 15
+      }
+     ],
+     "lyric": "E chora de emoção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 15
+      },
+      {
+       "chord": "B7",
+       "col": 18
+      }
+     ],
+     "lyric": "Na hora do prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 10
+      },
+      {
+       "chord": "G#7",
+       "col": 28
+      }
+     ],
+     "lyric": "Porque será que você não assume",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      }
+     ],
+     "lyric": "Que eu sou seu homem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 16
+      }
+     ],
+     "lyric": "Porque o tempo todo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": "Fala no meu nome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 16
+      }
+     ],
+     "lyric": "Confessa que você não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "E7",
+       "col": 17
+      }
+     ],
+     "lyric": "Sabe me esquecer"
+    }
+   ]
+  },
+  {
+   "name": "Refrão 1",
+   "lyricsLines": [
+    "Tem nada a ver",
+    "Você é quem está",
+    "Fugindo da verdade",
+    "Parece que tem medo da felicidade",
+    "Você diz que não",
+    "Teu corpo diz que sim",
+    "Tem nada a ver a boca que me beija",
+    "A mão que me apedreja",
+    "Se deita em minha cama depois me difama",
+    "Diz que não me quer",
+    "Mas vive atrás de mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Tem nada a ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 15
+      }
+     ],
+     "lyric": "Você é quem está"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 17
+      }
+     ],
+     "lyric": "Fugindo da verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "Parece que tem medo da felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 17
+      }
+     ],
+     "lyric": "Você diz que não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      },
+      {
+       "chord": "E7",
+       "col": 22
+      }
+     ],
+     "lyric": "Teu corpo diz que sim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "B7",
+       "col": 30
+      }
+     ],
+     "lyric": "Tem nada a ver a boca que me beija"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#7",
+       "col": 8
+      },
+      {
+       "chord": "C#m",
+       "col": 20
+      }
+     ],
+     "lyric": "A mão que me apedreja"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 19
+      },
+      {
+       "chord": "A",
+       "col": 36
+      }
+     ],
+     "lyric": "Se deita em minha cama depois me difama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 17
+      }
+     ],
+     "lyric": "Diz que não me quer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      },
+      {
+       "chord": "B7",
+       "col": 22
+      }
+     ],
+     "lyric": "Mas vive atrás de mim"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "G#",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 5
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Alguém me disse que você falou",
+    "Que acha graça e tem pena de mim",
+    "Que não me ama que o nosso caso",
+    "Já chegou ao fim",
+    "",
+    "Ao telefone não atende mais",
+    "Que pra você agora tanto faz",
+    "Se é verdade que você não quer",
+    "Responda se puder"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "E4",
+       "col": 28
+      },
+      {
+       "chord": "E",
+       "col": 32
+      }
+     ],
+     "lyric": "Alguém me disse que você falou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 11
+      }
+     ],
+     "lyric": "Que acha graça e tem pena de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 11
+      }
+     ],
+     "lyric": "Que não me ama que o nosso caso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 14
+      }
+     ],
+     "lyric": "Já chegou ao fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      },
+      {
+       "chord": "E4",
+       "col": 24
+      },
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "Ao telefone não atende mais",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 11
+      }
+     ],
+     "lyric": "Que pra você agora tanto faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 9
+      }
+     ],
+     "lyric": "Se é verdade que você não quer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 10
+      }
+     ],
+     "lyric": "Responda se puder"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão 1",
+   "lyricsLines": [
+    "Quem é que liga no meio da noite",
+    "Diz que está sozinha",
+    "Quem é que nos meus braços fala",
+    "Que é só minha",
+    "E chora de emoção",
+    "Na hora do prazer",
+    "",
+    "Porque será que você não assume",
+    "Que eu sou seu homem",
+    "Porque o tempo todo",
+    "Fala no meu nome",
+    "Confessa que você não",
+    "Sabe me esquecer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 12
+      },
+      {
+       "chord": "G#7",
+       "col": 28
+      }
+     ],
+     "lyric": "Quem é que liga no meio da noite"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      }
+     ],
+     "lyric": "Diz que está sozinha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 22
+      }
+     ],
+     "lyric": "Quem é que nos meus braços fala"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Que é só minha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 15
+      }
+     ],
+     "lyric": "E chora de emoção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 15
+      },
+      {
+       "chord": "B7",
+       "col": 18
+      }
+     ],
+     "lyric": "Na hora do prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 10
+      },
+      {
+       "chord": "G#7",
+       "col": 28
+      }
+     ],
+     "lyric": "Porque será que você não assume",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      }
+     ],
+     "lyric": "Que eu sou seu homem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 16
+      }
+     ],
+     "lyric": "Porque o tempo todo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": "Fala no meu nome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 16
+      }
+     ],
+     "lyric": "Confessa que você não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "E7",
+       "col": 17
+      }
+     ],
+     "lyric": "Sabe me esquecer"
+    }
+   ]
+  },
+  {
+   "name": "Refrão 1",
+   "lyricsLines": [
+    "Tem nada a ver",
+    "Você é quem está",
+    "Fugindo da verdade",
+    "Parece que tem medo da felicidade",
+    "Você diz que não",
+    "Teu corpo diz que sim",
+    "Tem nada a ver a boca que me beija",
+    "A mão que me apedreja",
+    "Se deita em minha cama depois me difama",
+    "Diz que não me quer",
+    "Mas vive atrás de mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Tem nada a ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 15
+      }
+     ],
+     "lyric": "Você é quem está"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 17
+      }
+     ],
+     "lyric": "Fugindo da verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "Parece que tem medo da felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 17
+      }
+     ],
+     "lyric": "Você diz que não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      },
+      {
+       "chord": "E7",
+       "col": 22
+      }
+     ],
+     "lyric": "Teu corpo diz que sim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "B7",
+       "col": 30
+      }
+     ],
+     "lyric": "Tem nada a ver a boca que me beija"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#7",
+       "col": 8
+      },
+      {
+       "chord": "C#m",
+       "col": 20
+      }
+     ],
+     "lyric": "A mão que me apedreja"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 19
+      },
+      {
+       "chord": "A",
+       "col": 36
+      }
+     ],
+     "lyric": "Se deita em minha cama depois me difama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 17
+      }
+     ],
+     "lyric": "Diz que não me quer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Mas vive atrás de mim"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E4",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "E4",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "E4",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 3
+      },
+      {
+       "chord": "F#m",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Já cansei de avisar",
+    "Pro meu coração",
+    "Pra ele tomar cuidado",
+    "Com essa paixão",
+    "",
+    "Amor quando é demais",
+    "É um campo minado",
+    "Se explodir um adeus",
+    "Coração sai machucado"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Já cansei de avisar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B/D#",
+       "col": 0
+      }
+     ],
+     "lyric": "     Pro meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 0
+      }
+     ],
+     "lyric": "     Pra ele tomar cuidado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Com essa paixão"
+    },
+    {
+     "chords": [],
+     "lyric": "Amor quando é demais",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B/D#",
+       "col": 0
+      }
+     ],
+     "lyric": "     É um campo minado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 0
+      }
+     ],
+     "lyric": "     Se explodir um adeus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Coração sai machucado"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão 2",
+   "lyricsLines": [
+    "O amor é bonito é gostoso",
+    "Mas é perigoso",
+    "Tem que saber amar",
+    "Ficar sem amor não consigo",
+    "Sei que é um perigo posso me machucar",
+    "",
+    "E vai com calma coração",
+    "Te cuida com essa paixão",
+    "O amor é lindo e gostoso",
+    "Mas é perigoso",
+    "Te cuida coração",
+    "",
+    "O amor é lindo e gostoso",
+    "Mas é perigoso",
+    "Te cuida coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G#7",
+       "col": 4
+      },
+      {
+       "chord": "C#m",
+       "col": 22
+      }
+     ],
+     "lyric": "O amor é bonito é gostoso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#7",
+       "col": 11
+      }
+     ],
+     "lyric": "Mas é perigoso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      }
+     ],
+     "lyric": "Tem que saber amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 3
+      },
+      {
+       "chord": "B2",
+       "col": 23
+      }
+     ],
+     "lyric": "Ficar sem amor não consigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 16
+      },
+      {
+       "chord": "B2",
+       "col": 35
+      }
+     ],
+     "lyric": "Sei que é um perigo posso me machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 3
+      },
+      {
+       "chord": "B2",
+       "col": 21
+      }
+     ],
+     "lyric": "E vai com calma coração",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Te cuida com essa paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      }
+     ],
+     "lyric": "O amor é lindo e gostoso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 11
+      }
+     ],
+     "lyric": "Mas é perigoso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "Te cuida coração"
+    },
+    {
+     "chords": [],
+     "lyric": "O amor é lindo e gostoso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 11
+      }
+     ],
+     "lyric": "Mas é perigoso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": "Te cuida coração"
+    }
+   ]
+  },
+  {
+   "name": "Refrão 2",
+   "lyricsLines": [
+    "Coração apaixonado só quer amor",
+    "Não tem medo de nada",
+    "",
+    "Não sabe o que é certo",
+    "Não sabe o que é errado",
+    "Só quer amor, coração apaixonado",
+    "",
+    "Coração apaixonado só quer amor",
+    "Não tem medo de nada",
+    "",
+    "Não sabe o que é certo",
+    "Não sabe o que é errado",
+    "Só quer amor, coração apaixonado"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "Coração apaixonado só quer amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Não tem medo de nada"
+    },
+    {
+     "chords": [],
+     "lyric": "Não sabe o que é certo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 20
+      }
+     ],
+     "lyric": "Não sabe o que é errado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 29
+      }
+     ],
+     "lyric": "Só quer amor, coração apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "Coração apaixonado só quer amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Não tem medo de nada"
+    },
+    {
+     "chords": [],
+     "lyric": "Não sabe o que é certo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 20
+      }
+     ],
+     "lyric": "Não sabe o que é errado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 29
+      }
+     ],
+     "lyric": "Só quer amor, coração apaixonado"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão 2",
+   "lyricsLines": [
+    "O amor é bonito é gostoso",
+    "Mas é perigoso",
+    "Tem que saber amar",
+    "Ficar sem amor não consigo",
+    "Sei que é um perigo posso me machucar",
+    "",
+    "E vai com calma coração",
+    "Te cuida com essa paixão",
+    "O amor é lindo e gostoso",
+    "Mas é perigoso",
+    "Te cuida coração",
+    "",
+    "O amor é lindo e gostoso",
+    "Mas é perigoso",
+    "Te cuida coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G#7",
+       "col": 4
+      },
+      {
+       "chord": "C#m",
+       "col": 22
+      }
+     ],
+     "lyric": "O amor é bonito é gostoso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#7",
+       "col": 11
+      }
+     ],
+     "lyric": "Mas é perigoso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      }
+     ],
+     "lyric": "Tem que saber amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 3
+      },
+      {
+       "chord": "B2",
+       "col": 23
+      }
+     ],
+     "lyric": "Ficar sem amor não consigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 16
+      },
+      {
+       "chord": "B2",
+       "col": 35
+      }
+     ],
+     "lyric": "Sei que é um perigo posso me machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 3
+      },
+      {
+       "chord": "B2",
+       "col": 21
+      }
+     ],
+     "lyric": "E vai com calma coração",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Te cuida com essa paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      }
+     ],
+     "lyric": "O amor é lindo e gostoso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 11
+      }
+     ],
+     "lyric": "Mas é perigoso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "Te cuida coração"
+    },
+    {
+     "chords": [],
+     "lyric": "O amor é lindo e gostoso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 11
+      }
+     ],
+     "lyric": "Mas é perigoso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": "Te cuida coração"
+    }
+   ]
+  },
+  {
+   "name": "Refrão 2",
+   "lyricsLines": [
+    "Coração apaixonado só quer amor",
+    "Não tem medo de nada",
+    "",
+    "Não sabe o que é certo",
+    "Não sabe o que é errado",
+    "Só quer amor, coração apaixonado",
+    "",
+    "Coração apaixonado só quer amor",
+    "Não tem medo de nada",
+    "",
+    "Não sabe o que é certo",
+    "Não sabe o que é errado",
+    "Só quer amor, coração apaixonado"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "Coração apaixonado só quer amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Não tem medo de nada"
+    },
+    {
+     "chords": [],
+     "lyric": "Não sabe o que é certo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 20
+      }
+     ],
+     "lyric": "Não sabe o que é errado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 29
+      }
+     ],
+     "lyric": "Só quer amor, coração apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "Coração apaixonado só quer amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Não tem medo de nada"
+    },
+    {
+     "chords": [],
+     "lyric": "Não sabe o que é certo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 20
+      }
+     ],
+     "lyric": "Não sabe o que é errado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "Só quer amor, coração apaixonado"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

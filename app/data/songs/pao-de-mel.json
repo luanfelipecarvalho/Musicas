@@ -1,0 +1,575 @@
+{
+ "id": "pao-de-mel",
+ "title": "Pão de Mel",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "Ai, ai, ai, ai, ai, esse amor é bom demais",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/pao-de-mel/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:37:55.679Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "B7",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Você é minha luz, estrada, meu caminho",
+    "Sem você não sei andar sozinho",
+    "Sou tão dependente de você",
+    "Chama que alimenta o fogo da paixão",
+    "Chuva que molhou meu coração",
+    "Sou tão dependente de você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B7",
+       "col": 34
+      }
+     ],
+     "lyric": "Você é minha luz, estrada, meu caminho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Sem você não sei andar sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 25
+      }
+     ],
+     "lyric": "Sou tão dependente de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "B7",
+       "col": 33
+      }
+     ],
+     "lyric": "Chama que alimenta o fogo da paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Chuva que molhou meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 25
+      }
+     ],
+     "lyric": "Sou tão dependente de você"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Vem meu céu, meu pão de mel",
+    "Meu bem, querer",
+    "Vem meu céu, meu pão de mel",
+    "Meu bem querer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Vem meu céu, meu pão de mel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 13
+      }
+     ],
+     "lyric": "Meu bem, querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Vem meu céu, meu pão de mel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 12
+      },
+      {
+       "chord": "B7",
+       "col": 16
+      }
+     ],
+     "lyric": "Meu bem querer"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Ai, ai, ai, ai, ai, esse amor é bom demais",
+    "Ai, ai, ai, ai, ai, esse amor marcou demais",
+    "Ai, ai, ai, ai, ai, esse amor ficou em mim",
+    "Ai, ai, ai, ai, ai, esse amor não vai ter fim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 33
+      }
+     ],
+     "lyric": "Ai, ai, ai, ai, ai, esse amor é bom demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 34
+      }
+     ],
+     "lyric": "Ai, ai, ai, ai, ai, esse amor marcou demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 33
+      }
+     ],
+     "lyric": "Ai, ai, ai, ai, ai, esse amor ficou em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Ai, ai, ai, ai, ai, esse amor não vai ter fim"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "B7",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Você é minha luz, estrada, meu caminho",
+    "Sem você não sei andar sozinho",
+    "Sou tão dependente de você",
+    "Chama que alimenta o fogo da paixão",
+    "Chuva que molhou meu coração",
+    "Sou tão dependente de você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B7",
+       "col": 34
+      }
+     ],
+     "lyric": "Você é minha luz, estrada, meu caminho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Sem você não sei andar sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 25
+      }
+     ],
+     "lyric": "Sou tão dependente de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "B7",
+       "col": 33
+      }
+     ],
+     "lyric": "Chama que alimenta o fogo da paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Chuva que molhou meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 25
+      }
+     ],
+     "lyric": "Sou tão dependente de você"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Vem meu céu, meu pão de mel",
+    "Meu bem, querer",
+    "Vem meu céu, meu pão de mel",
+    "Meu bem querer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Vem meu céu, meu pão de mel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 13
+      }
+     ],
+     "lyric": "Meu bem, querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Vem meu céu, meu pão de mel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 12
+      },
+      {
+       "chord": "B7",
+       "col": 16
+      }
+     ],
+     "lyric": "Meu bem querer"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Ai, ai, ai, ai, ai, esse amor é bom demais",
+    "Ai, ai, ai, ai, ai, esse amor marcou demais",
+    "Ai, ai, ai, ai, ai, esse amor ficou em mim",
+    "Ai, ai, ai, ai, ai, esse amor não vai ter fim",
+    "",
+    "Ai, ai, ai, ai, ai, esse amor ficou em mim",
+    "Ai, ai, ai, ai, ai, esse amor não vai ter fim",
+    "Ai, ai, ai, ai, ai, esse amor ficou em mim",
+    "Ai, ai, ai, ai, ai, esse amor não vai ter fim",
+    "",
+    "Esse amor não vai ter fim",
+    "Esse amor não vai ter fim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 33
+      }
+     ],
+     "lyric": "Ai, ai, ai, ai, ai, esse amor é bom demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 34
+      }
+     ],
+     "lyric": "Ai, ai, ai, ai, ai, esse amor marcou demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 33
+      }
+     ],
+     "lyric": "Ai, ai, ai, ai, ai, esse amor ficou em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Ai, ai, ai, ai, ai, esse amor não vai ter fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 33
+      }
+     ],
+     "lyric": "Ai, ai, ai, ai, ai, esse amor ficou em mim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Ai, ai, ai, ai, ai, esse amor não vai ter fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 33
+      }
+     ],
+     "lyric": "Ai, ai, ai, ai, ai, esse amor ficou em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Ai, ai, ai, ai, ai, esse amor não vai ter fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "B7",
+       "col": 15
+      },
+      {
+       "chord": "E",
+       "col": 23
+      },
+      {
+       "chord": "E7",
+       "col": 26
+      }
+     ],
+     "lyric": "Esse amor não vai ter fim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "B7",
+       "col": 15
+      },
+      {
+       "chord": "E",
+       "col": 23
+      }
+     ],
+     "lyric": "Esse amor não vai ter fim"
+    }
+   ]
+  }
+ ]
+}

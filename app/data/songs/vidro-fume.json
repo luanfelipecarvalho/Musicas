@@ -1,0 +1,596 @@
+{
+ "id": "vidro-fume",
+ "title": "Vidro Fumê",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Bm",
+ "chorusFirstLine": "No calor de um momento",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/vidro-fume/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:24:01.786Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Foi num telefonema anônimo",
+    "Uma voz disfarçada",
+    "Me falou que eu estava sendo traído",
+    "Eu nem quis acreditar",
+    "Pensei que era só um trote",
+    "Mas no fundo do meu peito",
+    "Já desconfiava dessa minha sorte",
+    "",
+    "No calor de um momento",
+    "Na loucura do meu pensamento eu fui atrás",
+    "Em busca da verdade de um segredo",
+    "Senti o amor estremecer",
+    "Na hora em que eu te vi entrando",
+    "Num carro importado de vidro fumê",
+    "",
+    "Quando você chegou em casa",
+    "Eu te tratei naturalmente",
+    "E quando fiz amor contigo",
+    "A noite inteira, lentamente",
+    "Foi a canção da despedida",
+    "Foi de verdade diferente",
+    "Foi última noite de amor da gente",
+    "",
+    "No calor de um momento",
+    "Na loucura do meu pensamento eu fui atrás",
+    "Em busca da verdade de um segredo",
+    "Senti o amor estremecer",
+    "Na hora em que eu te vi entrando",
+    "Num carro importado de vidro fumê",
+    "",
+    "Quando você chegou em casa",
+    "Eu te tratei naturalmente",
+    "E quando fiz amor contigo",
+    "A noite inteira, lentamente",
+    "Foi a canção da despedida",
+    "Foi de verdade diferente",
+    "Foi última noite de amor da gente",
+    "",
+    "Quando você chegou em casa",
+    "Eu te tratei naturalmente",
+    "E quando fiz amor contigo",
+    "A noite inteira, lentamente",
+    "Foi a canção da despedida",
+    "Foi de verdade diferente",
+    "Foi última noite de amor da gente",
+    "Foi última noite de amor da gente"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "F#",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Foi num telefonema anônimo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7M",
+       "col": 0
+      }
+     ],
+     "lyric": "Uma voz disfarçada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "D7M",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 32
+      }
+     ],
+     "lyric": "Me falou que eu estava sendo traído"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu nem quis acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      }
+     ],
+     "lyric": "Pensei que era só um trote"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      }
+     ],
+     "lyric": "Mas no fundo do meu peito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 26
+      },
+      {
+       "chord": "G",
+       "col": 33
+      },
+      {
+       "chord": "A",
+       "col": 36
+      }
+     ],
+     "lyric": "Já desconfiava dessa minha sorte"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "No calor de um momento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7M",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 39
+      }
+     ],
+     "lyric": "Na loucura do meu pensamento eu fui atrás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      }
+     ],
+     "lyric": "Em busca da verdade de um segredo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 3
+      }
+     ],
+     "lyric": "Senti o amor estremecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Na hora em que eu te vi entrando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 25
+      },
+      {
+       "chord": "D",
+       "col": 34
+      }
+     ],
+     "lyric": "Num carro importado de vidro fumê"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 23
+      }
+     ],
+     "lyric": "Quando você chegou em casa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 20
+      }
+     ],
+     "lyric": "Eu te tratei naturalmente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 19
+      }
+     ],
+     "lyric": "E quando fiz amor contigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 23
+      }
+     ],
+     "lyric": "A noite inteira, lentamente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 21
+      },
+      {
+       "chord": "F#",
+       "col": 26
+      }
+     ],
+     "lyric": "Foi a canção da despedida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Foi de verdade diferente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "F#",
+       "col": 22
+      },
+      {
+       "chord": "Bm",
+       "col": 29
+      },
+      {
+       "chord": "G",
+       "col": 34
+      },
+      {
+       "chord": "A",
+       "col": 37
+      }
+     ],
+     "lyric": "Foi última noite de amor da gente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "No calor de um momento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7M",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 39
+      }
+     ],
+     "lyric": "Na loucura do meu pensamento eu fui atrás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      }
+     ],
+     "lyric": "Em busca da verdade de um segredo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 3
+      }
+     ],
+     "lyric": "Senti o amor estremecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Na hora em que eu te vi entrando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 24
+      },
+      {
+       "chord": "D",
+       "col": 32
+      }
+     ],
+     "lyric": "Num carro importado de vidro fumê"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 23
+      }
+     ],
+     "lyric": "Quando você chegou em casa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 20
+      }
+     ],
+     "lyric": "Eu te tratei naturalmente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 19
+      }
+     ],
+     "lyric": "E quando fiz amor contigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 23
+      }
+     ],
+     "lyric": "A noite inteira, lentamente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 21
+      },
+      {
+       "chord": "F#",
+       "col": 26
+      }
+     ],
+     "lyric": "Foi a canção da despedida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Foi de verdade diferente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "F#",
+       "col": 22
+      },
+      {
+       "chord": "Bm",
+       "col": 29
+      },
+      {
+       "chord": "G",
+       "col": 34
+      },
+      {
+       "chord": "A",
+       "col": 37
+      }
+     ],
+     "lyric": "Foi última noite de amor da gente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 23
+      }
+     ],
+     "lyric": "Quando você chegou em casa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 20
+      }
+     ],
+     "lyric": "Eu te tratei naturalmente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 19
+      }
+     ],
+     "lyric": "E quando fiz amor contigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 23
+      }
+     ],
+     "lyric": "A noite inteira, lentamente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 21
+      },
+      {
+       "chord": "F#",
+       "col": 26
+      }
+     ],
+     "lyric": "Foi a canção da despedida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Foi de verdade diferente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "F#",
+       "col": 22
+      },
+      {
+       "chord": "Bm",
+       "col": 29
+      },
+      {
+       "chord": "G",
+       "col": 34
+      },
+      {
+       "chord": "A",
+       "col": 37
+      }
+     ],
+     "lyric": "Foi última noite de amor da gente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "F#",
+       "col": 22
+      },
+      {
+       "chord": "Bm",
+       "col": 29
+      }
+     ],
+     "lyric": "Foi última noite de amor da gente"
+    }
+   ]
+  }
+ ]
+}

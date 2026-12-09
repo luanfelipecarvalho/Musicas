@@ -1,0 +1,843 @@
+{
+ "id": "a-carta",
+ "title": "A Carta",
+ "artist": "Milionário & José Rico",
+ "style": "raiz",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "Como eu poderia dar a ela esta carta?",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/milionario-e-jose-rico/a-carta/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:27:30.653Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "Bbm7(5-)",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "B7(4)",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Estou escrevendo esta carta meio aos prantos",
+    "Ando meio pelos cantos",
+    "Pois não encontrei coragem",
+    "De encarar o teu olhar",
+    "Está fazendo algum tempo",
+    "Que uma coisa aqui por dentro",
+    "Despertou e é tão forte",
+    "Que não pude te contar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 39
+      }
+     ],
+     "lyric": "Estou escrevendo esta carta meio aos prantos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 17
+      }
+     ],
+     "lyric": "Ando meio pelos cantos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7",
+       "col": 22
+      }
+     ],
+     "lyric": "Pois não encontrei coragem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B4",
+       "col": 8
+      },
+      {
+       "chord": "E9",
+       "col": 20
+      }
+     ],
+     "lyric": "De encarar o teu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 20
+      }
+     ],
+     "lyric": "Está fazendo algum tempo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 24
+      }
+     ],
+     "lyric": "Que uma coisa aqui por dentro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7",
+       "col": 19
+      }
+     ],
+     "lyric": "Despertou e é tão forte"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B4",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "Que não pude te contar"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Quando você ler eu vou estar bem longe",
+    "Não me julgue tão covarde",
+    "Só não quis te ver chorar",
+    "Perdão, amiga, são coisas que acontecem",
+    "Dê um beijo nos meninos",
+    "Pois eu não vou mais voltar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 2
+      },
+      {
+       "chord": "E/G#",
+       "col": 34
+      }
+     ],
+     "lyric": "Quando você ler eu vou estar bem longe"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7",
+       "col": 21
+      }
+     ],
+     "lyric": "Não me julgue tão covarde"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B/A",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "Só não quis te ver chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 1
+      },
+      {
+       "chord": "E/G#",
+       "col": 35
+      }
+     ],
+     "lyric": "Perdão, amiga, são coisas que acontecem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 7
+      },
+      {
+       "chord": "E/G#",
+       "col": 13
+      },
+      {
+       "chord": "F#m7",
+       "col": 19
+      }
+     ],
+     "lyric": "Dê um beijo nos meninos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7(4)",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 25
+      },
+      {
+       "chord": "A2",
+       "col": 28
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Pois eu não vou mais voltar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Como eu poderia dar a ela esta carta?",
+    "",
+    "Como eu vou deixar",
+    "Pra sempre aquela casa?",
+    "Se eu já sou feliz",
+    "Se eu já tenho amor",
+    "Se eu já vivo em paz?",
+    "E por isso decidi",
+    "Que vou ficar com ela",
+    "A minha passagem, por favor, cancela",
+    "Vá sozinha, não vou mais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 1
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Como eu poderia dar a ela esta carta?"
+    },
+    {
+     "chords": [],
+     "lyric": "Como eu vou deixar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 19
+      }
+     ],
+     "lyric": "Pra sempre aquela casa?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7",
+       "col": 19
+      }
+     ],
+     "lyric": "Se eu já sou feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7(4)",
+       "col": 20
+      }
+     ],
+     "lyric": "Se eu já tenho amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 18
+      }
+     ],
+     "lyric": "Se eu já vivo em paz?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "E por isso decidi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 18
+      }
+     ],
+     "lyric": "Que vou ficar com ela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 33
+      },
+      {
+       "chord": "F#m7",
+       "col": 37
+      }
+     ],
+     "lyric": "A minha passagem, por favor, cancela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 13
+      }
+     ],
+     "lyric": "Vá sozinha, não vou mais"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Quando cheguei no portão da minha casa",
+    "Como se eu tivesse asas",
+    "Me senti igual criança",
+    "Deu vontade de voar",
+    "Quase entrei pela janela",
+    "Minha esposa ali tão bela",
+    "Dei um forte e longo abraço",
+    "E comecei a chorar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 35
+      }
+     ],
+     "lyric": "Quando cheguei no portão da minha casa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 19
+      }
+     ],
+     "lyric": "Como se eu tivesse asas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7",
+       "col": 18
+      }
+     ],
+     "lyric": "Me senti igual criança"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7(4)",
+       "col": 8
+      },
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Deu vontade de voar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 21
+      }
+     ],
+     "lyric": "Quase entrei pela janela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 22
+      }
+     ],
+     "lyric": "Minha esposa ali tão bela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7",
+       "col": 24
+      }
+     ],
+     "lyric": "Dei um forte e longo abraço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7(4)",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "E comecei a chorar"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E com as lágrimas as palavras vinham",
+    "E rolavam como pedras",
+    "E ela só a me escutar",
+    "Ao enxugar minhas lágrimas com beijos",
+    "Revelou que já  sabia",
+    "Mas iria   perdoar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 31
+      }
+     ],
+     "lyric": "E com as lágrimas as palavras vinham"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7",
+       "col": 16
+      }
+     ],
+     "lyric": "E rolavam como pedras"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B/A",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "E ela só a me escutar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 32
+      }
+     ],
+     "lyric": "Ao enxugar minhas lágrimas com beijos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 5
+      },
+      {
+       "chord": "E/G#",
+       "col": 13
+      },
+      {
+       "chord": "F#m7",
+       "col": 19
+      }
+     ],
+     "lyric": "Revelou que já  sabia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7(4)",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 12
+      },
+      {
+       "chord": "F#m7",
+       "col": 19
+      },
+      {
+       "chord": "B7(4)",
+       "col": 25
+      }
+     ],
+     "lyric": "Mas iria   perdoar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Como eu poderia dar a ela esta carta?",
+    "",
+    "Como eu vou deixar",
+    "Pra sempre aquela casa?",
+    "Se eu já sou feliz",
+    "Se eu já tenho amor",
+    "Se eu já vivo em paz?",
+    "E por isso decidi",
+    "Que vou ficar com ela",
+    "A minha passagem, por favor, cancela",
+    "Vá sozinha, não vou mais",
+    "",
+    "Como eu poderia dar a ela esta carta?",
+    "",
+    "Como eu vou deixar",
+    "Pra sempre aquela casa?",
+    "Se eu já sou feliz",
+    "Se eu já tenho amor",
+    "Se eu já vivo em paz?",
+    "E por isso decidi",
+    "Que vou ficar com ela",
+    "A minha passagem, por favor, cancela",
+    "Vá sozinha, não vou mais",
+    "Vá sozinha, não vou mais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 1
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Como eu poderia dar a ela esta carta?"
+    },
+    {
+     "chords": [],
+     "lyric": "Como eu vou deixar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 19
+      }
+     ],
+     "lyric": "Pra sempre aquela casa?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m7",
+       "col": 19
+      }
+     ],
+     "lyric": "Se eu já sou feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7(4)",
+       "col": 20
+      }
+     ],
+     "lyric": "Se eu já tenho amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 18
+      }
+     ],
+     "lyric": "Se eu já vivo em paz?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "E por isso decidi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 18
+      }
+     ],
+     "lyric": "Que vou ficar com ela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 33
+      },
+      {
+       "chord": "F#m7",
+       "col": 37
+      }
+     ],
+     "lyric": "A minha passagem, por favor, cancela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "Vá sozinha, não vou mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Como eu poderia dar a ela esta carta?",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Como eu vou deixar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 19
+      }
+     ],
+     "lyric": "Pra sempre aquela casa?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm7",
+       "col": 19
+      }
+     ],
+     "lyric": "Se eu já sou feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7(4)",
+       "col": 20
+      }
+     ],
+     "lyric": "Se eu já tenho amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 18
+      }
+     ],
+     "lyric": "Se eu já vivo em paz?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      }
+     ],
+     "lyric": "E por isso decidi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 18
+      }
+     ],
+     "lyric": "Que vou ficar com ela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 33
+      },
+      {
+       "chord": "Gm7",
+       "col": 38
+      }
+     ],
+     "lyric": "A minha passagem, por favor, cancela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": "Vá sozinha, não vou mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm7",
+       "col": 0
+      }
+     ],
+     "lyric": "    Vá sozinha, não vou mais"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "F/A",
+       "col": 3
+      },
+      {
+       "chord": "Bb2",
+       "col": 8
+      },
+      {
+       "chord": "Bbm",
+       "col": 13
+      },
+      {
+       "chord": "F",
+       "col": 18
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

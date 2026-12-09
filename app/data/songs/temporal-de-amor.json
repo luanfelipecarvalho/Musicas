@@ -1,16 +1,813 @@
 {
  "id": "temporal-de-amor",
  "title": "Temporal de Amor",
- "artist": "Leandro & Leonardo",
- "style": "universitario",
- "styleConfirmed": false,
- "originalKey": "G",
- "chorusFirstLine": "",
+ "artist": "Leonardo",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Quando você chegar",
  "spotifyUrl": null,
- "sourceUrls": {},
- "hasChords": false,
- "hasLyrics": false,
- "placeholder": true,
- "note": "Música de exemplo (placeholder): título, cantor, tom e estilo ilustrativos; sem letra nem cifra.",
- "parts": []
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/leonardo/temporal-de-amor/simplificada.html"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:48:52.336Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Chuva no telhado, vento no portão",
+    "E eu aqui nesta solidão",
+    "Fecho a janela, tá frio o nosso quarto",
+    "E eu aqui sem o teu abraço"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "A",
+       "col": 32
+      }
+     ],
+     "lyric": "Chuva no telhado, vento no portão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 20
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "E eu aqui nesta solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 33
+      }
+     ],
+     "lyric": "Fecho a janela, tá frio o nosso quarto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 22
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "E eu aqui sem o teu abraço"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Doido pra sentir seu cheiro",
+    "Doido pra sentir seu gosto",
+    "Louco pra beijar seu beijo matar a saudade",
+    "E esse meu desejo",
+    "",
+    "Vê se não demora muito",
+    "Coração tá reclamando",
+    "Traga logo o seu carinho, tô aqui sozinho",
+    "Tô te esperando"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "Doido pra sentir seu cheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A#º",
+       "col": 1
+      },
+      {
+       "chord": "Bm",
+       "col": 22
+      }
+     ],
+     "lyric": "Doido pra sentir seu gosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 38
+      }
+     ],
+     "lyric": "Louco pra beijar seu beijo matar a saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "E esse meu desejo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "Vê se não demora muito",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Aº",
+       "col": 1
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      }
+     ],
+     "lyric": "Coração tá reclamando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "A",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 37
+      }
+     ],
+     "lyric": "Traga logo o seu carinho, tô aqui sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "Tô te esperando"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Quando você chegar",
+    "Tire essa roupa molhada",
+    "Quero ser a toalha",
+    "E o seu cobertor",
+    "",
+    "Quando você chegar",
+    "Mando a saudade sair",
+    "Vai trovejar vai cair",
+    "Um temporal de amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "Quando você chegar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Tire essa roupa molhada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 18
+      }
+     ],
+     "lyric": "Quero ser a toalha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "E o seu cobertor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "Quando você chegar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Mando a saudade sair"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Vai trovejar vai cair"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Um temporal de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Terceira Parte",
+   "lyricsLines": [
+    "Doido pra sentir seu cheiro",
+    "Doido pra sentir seu gosto",
+    "Louco pra beijar seu beijo matar a saudade",
+    "E esse meu desejo",
+    "",
+    "Vê se não demora muito",
+    "Coração tá reclamando",
+    "Traga logo o seu carinho, tô aqui sozinho",
+    "Tô te esperando"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Doido pra sentir seu cheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A#º",
+       "col": 1
+      },
+      {
+       "chord": "Bm",
+       "col": 22
+      }
+     ],
+     "lyric": "Doido pra sentir seu gosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 38
+      }
+     ],
+     "lyric": "Louco pra beijar seu beijo matar a saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "E esse meu desejo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "Vê se não demora muito",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A#º",
+       "col": 1
+      },
+      {
+       "chord": "Bm",
+       "col": 15
+      }
+     ],
+     "lyric": "Coração tá reclamando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "A",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 37
+      }
+     ],
+     "lyric": "Traga logo o seu carinho, tô aqui sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Tô te esperando"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Quando você chegar",
+    "Tire essa roupa molhada",
+    "Quero ser a toalha",
+    "E o seu cobertor",
+    "",
+    "Quando você chegar",
+    "Mando a saudade sair",
+    "Vai trovejar vai cair",
+    "Um temporal de amor",
+    "",
+    "Quando você chegar",
+    "Tire essa roupa molhada",
+    "Quero ser a toalha",
+    "E o seu cobertor",
+    "",
+    "Quando você chegar",
+    "Mando a saudade sair",
+    "Vai trovejar vai cair",
+    "Um temporal de amor",
+    "",
+    "Um temporal de amor",
+    "Um temporal de amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      }
+     ],
+     "lyric": "Quando você chegar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "A#º",
+       "col": 2
+      },
+      {
+       "chord": "Bm",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Tire essa roupa molhada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": "Quero ser a toalha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "E o seu cobertor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "Quando você chegar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Mando a saudade sair"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Vai trovejar vai cair"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Um temporal de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Quando você chegar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Tire essa roupa molhada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": "Quero ser a toalha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 17
+      }
+     ],
+     "lyric": "E o seu cobertor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "Quando você chegar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Mando a saudade sair"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Vai trovejar vai cair"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Um temporal de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "Um temporal de amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "Um temporal de amor"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
 }

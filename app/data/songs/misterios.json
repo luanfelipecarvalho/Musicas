@@ -1,0 +1,308 @@
+{
+ "id": "misterios",
+ "title": "Mistérios",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Seu olhar foi de encontro ao meu",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/misterios/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:45:31.088Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E6",
+       "col": 3
+      },
+      {
+       "chord": "Bm7",
+       "col": 7
+      },
+      {
+       "chord": "Bm",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E6",
+       "col": 3
+      },
+      {
+       "chord": "Bm7",
+       "col": 7
+      },
+      {
+       "chord": "Bm",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Não há disfarce nesse seu olhar",
+    "Que incendeia o meu coração",
+    "Esse desejo te revelará",
+    "Em um simples gesto qual será sua intenção"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      },
+      {
+       "chord": "E",
+       "col": 23
+      }
+     ],
+     "lyric": "Não há disfarce nesse seu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Que incendeia o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Esse desejo te revelará"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 40
+      }
+     ],
+     "lyric": "Em um simples gesto qual será sua intenção"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu só quero que você entenda",
+    "Que o meu sentimento é verdadeiro",
+    "Não há segredos quando o amor chegar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "  Eu só quero que você entenda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 28
+      }
+     ],
+     "lyric": "    Que o meu sentimento é verdadeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 13
+      },
+      {
+       "chord": "F#m",
+       "col": 29
+      },
+      {
+       "chord": "D",
+       "col": 39
+      }
+     ],
+     "lyric": "  Não há segredos quando o amor chegar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Seu olhar foi de encontro ao meu",
+    "E o meu destino está junto ao teu",
+    "Meu vício, mania",
+    "Eu desvendei os mistérios do seu coração",
+    "",
+    "Seu olhar foi de encontro ao meu",
+    "E o meu destino está junto ao teu",
+    "Meu vício, mania",
+    "Eu desvendei os mistérios do seu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 22
+      }
+     ],
+     "lyric": "  Seu olhar foi de encontro ao meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "   E o meu destino está junto ao teu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "  Meu vício, mania"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "   Eu desvendei os mistérios do seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 22
+      }
+     ],
+     "lyric": "  Seu olhar foi de encontro ao meu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "   E o meu destino está junto ao teu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "  Meu vício, mania"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "   Eu desvendei os mistérios do seu coração"
+    }
+   ]
+  }
+ ]
+}

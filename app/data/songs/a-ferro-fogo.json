@@ -1,0 +1,689 @@
+{
+ "id": "a-ferro-fogo",
+ "title": "A Ferro e Fogo",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "A ferro e fogo não dá",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/a-ferro-fogo/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:38:49.434Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "A ferro e fogo não dá",
+    "Com tanta indiferença vendo a vida passar",
+    "Tropeços e tropeços, pedras no meu caminho",
+    "",
+    "Foi só um jogo de azar",
+    "Palavras e palavras se perderam no ar",
+    "Tão perto dos seus olhos, longe dos seus carinhos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 22
+      }
+     ],
+     "lyric": "  A ferro e fogo não dá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 39
+      }
+     ],
+     "lyric": "Com tanta indiferença vendo a vida passar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 36
+      },
+      {
+       "chord": "A",
+       "col": 43
+      },
+      {
+       "chord": "E",
+       "col": 46
+      }
+     ],
+     "lyric": "Tropeços e tropeços, pedras no meu caminho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Foi só um jogo de azar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 35
+      }
+     ],
+     "lyric": "Palavras e palavras se perderam no ar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 19
+      },
+      {
+       "chord": "E",
+       "col": 42
+      },
+      {
+       "chord": "A",
+       "col": 50
+      },
+      {
+       "chord": "C#m",
+       "col": 53
+      },
+      {
+       "chord": "B7",
+       "col": 58
+      }
+     ],
+     "lyric": "Tão perto dos seus olhos, longe dos seus carinhos"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Por Deus, tudo acabou",
+    "Eu já não aguentava mais",
+    "Viver como eu vivi,      sofrer como eu sofri",
+    "Foi longe até demais",
+    "",
+    "Sozinho vai ser bem melhor",
+    "Pra que remediar o fim?",
+    "É bem melhor perder, se nada faz doer",
+    "Como está doendo em mim",
+    "",
+    "Uôôh"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Por Deus, tudo acabou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 16
+      }
+     ],
+     "lyric": "Eu já não aguentava mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 23
+      },
+      {
+       "chord": "B7",
+       "col": 43
+      }
+     ],
+     "lyric": "Viver como eu vivi,      sofrer como eu sofri"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 21
+      },
+      {
+       "chord": "B7",
+       "col": 24
+      }
+     ],
+     "lyric": "Foi longe até demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Sozinho vai ser bem melhor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 14
+      }
+     ],
+     "lyric": "Pra que remediar o fim?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 17
+      },
+      {
+       "chord": "B7",
+       "col": 35
+      }
+     ],
+     "lyric": "É bem melhor perder, se nada faz doer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Como está doendo em mim"
+    },
+    {
+     "chords": [],
+     "lyric": "Uôôh",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "A ferro e fogo não  dá",
+    "Com tanta indiferença vendo a vida passar",
+    "Tropeços e tropeços, pedras no meu caminho",
+    "",
+    "Foi só um jogo de azar",
+    "Palavras e palavras se perderam no ar",
+    "Tão perto dos seus olhos, longe dos seus carinhos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      },
+      {
+       "chord": "F#m",
+       "col": 21
+      }
+     ],
+     "lyric": "A ferro e fogo não  dá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 39
+      }
+     ],
+     "lyric": "Com tanta indiferença vendo a vida passar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 36
+      },
+      {
+       "chord": "A",
+       "col": 43
+      },
+      {
+       "chord": "E",
+       "col": 46
+      }
+     ],
+     "lyric": "Tropeços e tropeços, pedras no meu caminho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Foi só um jogo de azar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 29
+      },
+      {
+       "chord": "A",
+       "col": 35
+      }
+     ],
+     "lyric": "Palavras e palavras se perderam no ar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 19
+      },
+      {
+       "chord": "E",
+       "col": 42
+      }
+     ],
+     "lyric": "Tão perto dos seus olhos, longe dos seus carinhos"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "F#m",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 13
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "B/D#",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "B7",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Por Deus, tudo acabou",
+    "Eu já não aguentava mais",
+    "Viver como eu vivi,      sofrer como eu sofri",
+    "Foi longe até demais",
+    "",
+    "Sozinho vai ser bem melhor",
+    "Pra que remediar o fim?",
+    "É bem melhor perder, se nada faz doer",
+    "Como está doendo em mim",
+    "",
+    "Uôôh"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Por Deus, tudo acabou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 16
+      }
+     ],
+     "lyric": "Eu já não aguentava mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 24
+      },
+      {
+       "chord": "B7",
+       "col": 44
+      }
+     ],
+     "lyric": "Viver como eu vivi,      sofrer como eu sofri"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 21
+      },
+      {
+       "chord": "B7",
+       "col": 24
+      }
+     ],
+     "lyric": "Foi longe até demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Sozinho vai ser bem melhor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 14
+      }
+     ],
+     "lyric": "Pra que remediar o fim?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "B7",
+       "col": 34
+      }
+     ],
+     "lyric": "É bem melhor perder, se nada faz doer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Como está doendo em mim"
+    },
+    {
+     "chords": [],
+     "lyric": "Uôôh",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "A ferro e fogo não  dá",
+    "Com tanta indiferença vendo a vida passar",
+    "Tropeços e tropeços, pedras no meu caminho",
+    "",
+    "Foi só um jogo de azar",
+    "Palavras e palavras se perderam no ar",
+    "Tão perto dos seus olhos, longe dos seus carinhos",
+    "",
+    "A ferro e fogo não dá",
+    "Com tanta indiferença vendo a vida passar",
+    "Pedras no meu caminho",
+    "",
+    "Foi só um jogo de azar",
+    "Palavras e palavras se perderam no ar",
+    "Longe dos seus carinhos,     êh-êh"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 16
+      },
+      {
+       "chord": "F#m",
+       "col": 21
+      }
+     ],
+     "lyric": "A ferro e fogo não  dá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 39
+      }
+     ],
+     "lyric": "Com tanta indiferença vendo a vida passar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 36
+      },
+      {
+       "chord": "A",
+       "col": 43
+      },
+      {
+       "chord": "E",
+       "col": 46
+      }
+     ],
+     "lyric": "Tropeços e tropeços, pedras no meu caminho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Foi só um jogo de azar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 29
+      },
+      {
+       "chord": "A",
+       "col": 35
+      }
+     ],
+     "lyric": "Palavras e palavras se perderam no ar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 19
+      },
+      {
+       "chord": "E",
+       "col": 42
+      },
+      {
+       "chord": "A",
+       "col": 50
+      },
+      {
+       "chord": "E",
+       "col": 53
+      }
+     ],
+     "lyric": "Tão perto dos seus olhos, longe dos seus carinhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 20
+      }
+     ],
+     "lyric": "A ferro e fogo não dá",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 39
+      }
+     ],
+     "lyric": "Com tanta indiferença vendo a vida passar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 22
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "Pedras no meu caminho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Foi só um jogo de azar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 29
+      },
+      {
+       "chord": "A",
+       "col": 35
+      }
+     ],
+     "lyric": "Palavras e palavras se perderam no ar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 24
+      },
+      {
+       "chord": "E",
+       "col": 27
+      }
+     ],
+     "lyric": "Longe dos seus carinhos,     êh-êh"
+    }
+   ]
+  }
+ ]
+}

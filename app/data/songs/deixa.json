@@ -1,0 +1,680 @@
+{
+ "id": "deixa",
+ "title": "Deixa",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Vai me ligar",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/deixa/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:21:05.830Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "C9",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 10
+      },
+      {
+       "chord": "C9",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Deixa, eu pelo menos falar de nós",
+    "Por um minuto ouvir tua voz",
+    "Nem precisa me perdoar",
+    "",
+    "Sabe, ja não consigo entender",
+    "Se quem amou pra valer",
+    "Diz que agora tanto faz",
+    "Que já não me quer mais",
+    "E diz que nunca, nunca"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 18
+      }
+     ],
+     "lyric": "  Deixa, eu pelo menos falar de nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 10
+      }
+     ],
+     "lyric": "Por um minuto ouvir tua voz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "F",
+       "col": 24
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "Nem precisa me perdoar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D/F#",
+       "col": 17
+      }
+     ],
+     "lyric": "Sabe, ja não consigo entender",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 10
+      }
+     ],
+     "lyric": "Se quem amou pra valer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Diz que agora tanto faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 8
+      }
+     ],
+     "lyric": "Que já não me quer mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": "E diz que nunca, nunca"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Vai me ligar",
+    "Na hora que a saudade a vontade apertar",
+    "Na busca incessante de outro amor encontrar",
+    "Tentando achar a saída",
+    "",
+    "Quero esquecer",
+    "Como se fosse fácil apagar tudo assim",
+    "Matando nossa história a metade de mim",
+    "",
+    "Deixa"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Vai me ligar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 28
+      }
+     ],
+     "lyric": "Na hora que a saudade a vontade apertar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 31
+      }
+     ],
+     "lyric": "Na busca incessante de outro amor encontrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 19
+      }
+     ],
+     "lyric": "Tentando achar a saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      }
+     ],
+     "lyric": "Quero esquecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 24
+      }
+     ],
+     "lyric": "Como se fosse fácil apagar tudo assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 28
+      },
+      {
+       "chord": "Cm",
+       "col": 39
+      }
+     ],
+     "lyric": "Matando nossa história a metade de mim"
+    },
+    {
+     "chords": [],
+     "lyric": "Deixa",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "C9",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 10
+      },
+      {
+       "chord": "C9",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Deixa, eu pelo menos falar de nós",
+    "Por um minuto ouvir tua voz",
+    "Nem precisa me perdoar",
+    "",
+    "Sabe, ja não consigo entender",
+    "Se quem amou pra valer",
+    "Diz que agora tanto faz",
+    "Que já não me quer mais",
+    "E diz que nunca, nunca"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 18
+      }
+     ],
+     "lyric": "  Deixa, eu pelo menos falar de nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 10
+      }
+     ],
+     "lyric": "Por um minuto ouvir tua voz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "F",
+       "col": 24
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "Nem precisa me perdoar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D/F#",
+       "col": 17
+      }
+     ],
+     "lyric": "Sabe, ja não consigo entender",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 10
+      }
+     ],
+     "lyric": "Se quem amou pra valer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Diz que agora tanto faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 8
+      }
+     ],
+     "lyric": "Que já não me quer mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": "E diz que nunca, nunca"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Vai me ligar",
+    "Na hora que a saudade a vontade apertar",
+    "Na busca incessante de outro amor encontrar",
+    "Tentando achar a saída",
+    "",
+    "Quero esquecer",
+    "Como se fosse fácil apagar tudo assim",
+    "Matando nossa história a metade de mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Vai me ligar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 28
+      }
+     ],
+     "lyric": "Na hora que a saudade a vontade apertar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 31
+      }
+     ],
+     "lyric": "Na busca incessante de outro amor encontrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 19
+      }
+     ],
+     "lyric": "Tentando achar a saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      }
+     ],
+     "lyric": "Quero esquecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 24
+      }
+     ],
+     "lyric": "Como se fosse fácil apagar tudo assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 28
+      }
+     ],
+     "lyric": "Matando nossa história a metade de mim"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "Dm",
+       "col": 12
+      },
+      {
+       "chord": "F#",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 24
+      },
+      {
+       "chord": "D",
+       "col": 43
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "F#",
+       "col": 12
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Vai me ligar",
+    "Na hora que a saudade a vontade apertar",
+    "Na busca incessante de outro amor encontrar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 1
+      }
+     ],
+     "lyric": "Vai me ligar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#/A#",
+       "col": 28
+      }
+     ],
+     "lyric": "Na hora que a saudade a vontade apertar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 31
+      }
+     ],
+     "lyric": "Na busca incessante de outro amor encontrar"
+    }
+   ]
+  },
+  {
+   "name": "Riff",
+   "lyricsLines": [
+    "Tentando achar a saída",
+    "",
+    "Quero esquecer",
+    "Como se fosse fácil apagar tudo assim",
+    "Matando nossa história a metade de mim",
+    "",
+    "Ooh! Deixa",
+    "Oh, oh! Deixa",
+    "Hum, hum, hum! Deixa"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "Tentando achar a saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 2
+      }
+     ],
+     "lyric": "Quero esquecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#/A#",
+       "col": 24
+      }
+     ],
+     "lyric": "Como se fosse fácil apagar tudo assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 28
+      },
+      {
+       "chord": "Em",
+       "col": 39
+      }
+     ],
+     "lyric": "Matando nossa história a metade de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 6
+      }
+     ],
+     "lyric": "Ooh! Deixa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#/A#",
+       "col": 9
+      }
+     ],
+     "lyric": "Oh, oh! Deixa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "B",
+       "col": 16
+      }
+     ],
+     "lyric": "Hum, hum, hum! Deixa"
+    }
+   ]
+  }
+ ]
+}

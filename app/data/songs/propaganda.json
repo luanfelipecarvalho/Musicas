@@ -1,0 +1,538 @@
+{
+ "id": "propaganda",
+ "title": "Propaganda",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Tá doido que eu vou",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/propaganda/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:44:58.384Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Ela queima o arroz",
+    "Quebra copo na pia",
+    "Tropeça no sofá, machuca o dedinho",
+    "E a culpa ainda é minha",
+    "",
+    "Ela ronca demais",
+    "Mancha às minhas camisas",
+    "Dá até medo de olhar",
+    "Quando ela tá naqueles dias"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": "Ela queima o arroz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Quebra copo na pia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 14
+      }
+     ],
+     "lyric": "Tropeça no sofá, machuca o dedinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G9",
+       "col": 19
+      }
+     ],
+     "lyric": "E a culpa ainda é minha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Ela ronca demais",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Mancha às minhas camisas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 18
+      }
+     ],
+     "lyric": "Dá até medo de olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G9",
+       "col": 24
+      }
+     ],
+     "lyric": "Quando ela tá naqueles dias"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "É isso que eu falo pros outros",
+    "Mas você sabe que o esquema é outro",
+    "Só faço isso pra malandro",
+    "Não querer crescer o olho"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "D/F#",
+       "col": 15
+      },
+      {
+       "chord": "Em7",
+       "col": 21
+      }
+     ],
+     "lyric": "É isso que eu falo pros outros"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Mas você sabe que o esquema é outro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "Só faço isso pra malandro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "Não querer crescer o olho"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Tá doido que eu vou",
+    "Fazer propaganda de você",
+    "Isso não é medo de te perder, amor",
+    "É pavor, é pavor",
+    "",
+    "Tá doido que eu vou",
+    "Fazer propaganda de você",
+    "Isso não é medo de te perder, amor",
+    "É pavor",
+    "É minha cuido mesmo, pronto e acabou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Tá doido que eu vou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "Fazer propaganda de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 26
+      }
+     ],
+     "lyric": "Isso não é medo de te perder, amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "É pavor, é pavor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Tá doido que eu vou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "Fazer propaganda de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 26
+      }
+     ],
+     "lyric": "Isso não é medo de te perder, amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "É pavor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 34
+      }
+     ],
+     "lyric": "É minha cuido mesmo, pronto e acabou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Ela queima o arroz",
+    "Quebra copo na pia",
+    "Tropeça no sofá, machuca o dedinho",
+    "E a culpa ainda é minha",
+    "",
+    "Ela ronca demais",
+    "Mancha às minhas camisas",
+    "Dá até medo de olhar",
+    "Quando ela tá naqueles dias"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": "Ela queima o arroz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Quebra copo na pia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 14
+      }
+     ],
+     "lyric": "Tropeça no sofá, machuca o dedinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G9",
+       "col": 19
+      }
+     ],
+     "lyric": "E a culpa ainda é minha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Ela ronca demais",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Mancha às minhas camisas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 18
+      }
+     ],
+     "lyric": "Dá até medo de olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G9",
+       "col": 24
+      }
+     ],
+     "lyric": "Quando ela tá naqueles dias"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "É isso que eu falo pros outros",
+    "Mas você sabe que o esquema é outro",
+    "Só faço isso pra malandro",
+    "Não querer crescer o olho"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 2
+      },
+      {
+       "chord": "D/F#",
+       "col": 15
+      },
+      {
+       "chord": "Em7",
+       "col": 21
+      }
+     ],
+     "lyric": "É isso que eu falo pros outros"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Mas você sabe que o esquema é outro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "Só faço isso pra malandro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "Não querer crescer o olho"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Tá doido que eu vou",
+    "Fazer propaganda de você",
+    "Isso não é medo de te perder, amor",
+    "É pavor, é pavor",
+    "",
+    "Tá doido que eu vou",
+    "Fazer propaganda de você",
+    "Isso não é medo de te perder, amor",
+    "É pavor",
+    "É minha cuido mesmo, pronto e acabou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Tá doido que eu vou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "Fazer propaganda de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 26
+      }
+     ],
+     "lyric": "Isso não é medo de te perder, amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "É pavor, é pavor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Tá doido que eu vou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "Fazer propaganda de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 26
+      }
+     ],
+     "lyric": "Isso não é medo de te perder, amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "É pavor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 34
+      }
+     ],
+     "lyric": "É minha cuido mesmo, pronto e acabou"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,856 @@
+{
+ "id": "sonhei-com-voce",
+ "title": "Sonhei Com Você",
+ "artist": "Milionário & José Rico",
+ "style": "raiz",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "De repente, em menos de minuto",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/milionario-e-jose-rico/sonhei-com-voce/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:27:48.999Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A7M",
+       "col": 9
+      },
+      {
+       "chord": "A6",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A7M",
+       "col": 9
+      },
+      {
+       "chord": "A6",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A7M",
+       "col": 9
+      },
+      {
+       "chord": "A9",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Depois de muito tempo acordado",
+    "Já cansado    de tanto sofrer",
+    "Esta noite dormi um pouquinho",
+    "Sonhei com você",
+    "",
+    "Você apareceu em meu quarto",
+    "E sorrindo me estendeu a mão",
+    "Se atirou em meus braços e beijou-me",
+    "Com emoção"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "E7",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "Depois de muito tempo acordado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "Já cansado    de tanto sofrer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Esta noite dormi um pouquinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 12
+      }
+     ],
+     "lyric": "Sonhei com você"
+    },
+    {
+     "chords": [],
+     "lyric": "Você apareceu em meu quarto",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "E sorrindo me estendeu a mão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 31
+      }
+     ],
+     "lyric": "Se atirou em meus braços e beijou-me"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      }
+     ],
+     "lyric": "Com emoção"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E matando a paixão recolhida",
+    "Num delírio de felicidade",
+    "Em soluço você me dizia",
+    "\"Amor que saudade\""
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "E7",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "E matando a paixão recolhida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Num delírio de felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 21
+      },
+      {
+       "chord": "A7",
+       "col": 24
+      }
+     ],
+     "lyric": "Em soluço você me dizia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "\"Amor que saudade\""
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "De repente, em menos de minuto",
+    "Você se transformou num vulto",
+    "E logo desapareceu",
+    "",
+    "De repente, em menos de minuto",
+    "Você se transformou num vulto",
+    "E logo desapareceu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "De repente, em menos de minuto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 25
+      }
+     ],
+     "lyric": "Você se transformou num vulto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "E7",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "A7",
+       "col": 19
+      }
+     ],
+     "lyric": "E logo desapareceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "E7",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "De repente, em menos de minuto",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "Você se transformou num vulto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "E7",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "E logo desapareceu"
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "Quando acordei não te vi",
+    "Que desespero",
+    "Minhas lágrimas molharam",
+    "A fronha do meu travesseiro",
+    "",
+    "Meu bem, como é maravilhoso",
+    "Sonhar com você",
+    "Amor como é triste",
+    "Acordar e não te ver"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Quando acordei não te vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Que desespero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": "Minhas lágrimas molharam"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "A fronha do meu travesseiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Meu bem, como é maravilhoso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Sonhar com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 2
+      }
+     ],
+     "lyric": "Amor como é triste"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": "Acordar e não te ver"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A7M",
+       "col": 9
+      },
+      {
+       "chord": "A6",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A7M",
+       "col": 9
+      },
+      {
+       "chord": "A6",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "A7M",
+       "col": 9
+      },
+      {
+       "chord": "A9",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E matando a paixão recolhida",
+    "Num delírio de felicidade",
+    "Em soluço você me dizia",
+    "\"Amor que saudade\""
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "E7",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "E matando a paixão recolhida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Num delírio de felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 21
+      }
+     ],
+     "lyric": "Em soluço você me dizia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "\"Amor que saudade\""
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "De repente, em menos de minuto",
+    "Você se transformou num vulto",
+    "E logo desapareceu",
+    "",
+    "De repente, em menos de minuto",
+    "Você se transformou num vulto",
+    "E logo desapareceu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "De repente, em menos de minuto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 25
+      }
+     ],
+     "lyric": "Você se transformou num vulto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "E7",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "A7",
+       "col": 19
+      }
+     ],
+     "lyric": "E logo desapareceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "E7",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "De repente, em menos de minuto",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "Você se transformou num vulto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "E7",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "E logo desapareceu"
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "Quando acordei não te vi",
+    "Que desespero",
+    "Minhas lágrimas molharam",
+    "A fronha do meu travesseiro",
+    "",
+    "Meu bem, como é maravilhoso",
+    "Sonhar com você",
+    "Amor como é triste",
+    "Acordar e não te ver"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "Quando acordei não te vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "Que desespero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": "Minhas lágrimas molharam"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "A fronha do meu travesseiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Meu bem, como é maravilhoso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Sonhar com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 2
+      }
+     ],
+     "lyric": "Amor como é triste"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": "Acordar e não te ver"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

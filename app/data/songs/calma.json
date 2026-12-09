@@ -1,0 +1,620 @@
+{
+ "id": "calma",
+ "title": "Calma",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Calma, a sua insegurança não te leva a nada",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/calma/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:48:58.919Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira parte",
+   "lyricsLines": [
+    "Não chore mais, sorria amor",
+    "Eu trouxe o fim, da sua dor",
+    "Não chore nunca mais, amor ôôô",
+    "",
+    "Eu sou o sol, cercando a chuva",
+    "Do seu olhar, sou eu quem cuida",
+    "E te peço por favor",
+    "Não chore nunca mais, amor ôôô"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Não chore mais, sorria amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu trouxe o fim, da sua dor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 24
+      },
+      {
+       "chord": "F",
+       "col": 27
+      },
+      {
+       "chord": "C",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Não chore nunca mais, amor ôôô"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Eu sou o sol, cercando a chuva",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Do seu olhar, sou eu quem cuida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "E te peço por favor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Não chore nunca mais, amor ôôô"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Calma, a sua insegurança não te leva a nada",
+    "Eu quero ser seu homem te fazer amada",
+    "Amar, amar você até você se amar, e me amar",
+    "",
+    "Calma, a sua insegurança não te leva a nada",
+    "Eu quero ser seu homem te fazer amada",
+    "Amar, amar você até você se amar, e me amar",
+    "Calma",
+    "",
+    "Repete Intro",
+    "",
+    "Repete Primeira Parte:",
+    "",
+    "Eu sou o sol, cercando a chuva",
+    "Do seu olhar, sou eu quem cuida",
+    "E te peço por favor",
+    "Não chore nunca mais, amor ôôô"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Calma, a sua insegurança não te leva a nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu quero ser seu homem te fazer amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "Dm",
+       "col": 30
+      },
+      {
+       "chord": "G",
+       "col": 41
+      }
+     ],
+     "lyric": "Amar, amar você até você se amar, e me amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Calma, a sua insegurança não te leva a nada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu quero ser seu homem te fazer amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "Dm",
+       "col": 30
+      },
+      {
+       "chord": "G",
+       "col": 41
+      }
+     ],
+     "lyric": "Amar, amar você até você se amar, e me amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      }
+     ],
+     "lyric": "Calma"
+    },
+    {
+     "chords": [],
+     "lyric": "Repete Intro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Repete Primeira Parte:",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Eu sou o sol, cercando a chuva",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Do seu olhar, sou eu quem cuida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "E te peço por favor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "Não chore nunca mais, amor ôôô"
+    }
+   ]
+  },
+  {
+   "name": "Refrão final",
+   "lyricsLines": [
+    "Calma, a sua insegurança não te leva a nada",
+    "Eu quero ser seu homem te fazer amada",
+    "Amar, amar você até você se amar, e me amar",
+    "",
+    "Calma, a sua insegurança não te leva a nada",
+    "Eu quero ser seu homem te fazer amada",
+    "Amar, amar você até você se amar, e me amar",
+    "",
+    "Calma, a sua insegurança não te leva a nada",
+    "Eu quero ser seu homem te fazer amada",
+    "Amar, amar você até você se amar, e me amar",
+    "",
+    "Calma, a sua insegurança não te leva a nada",
+    "Eu quero ser seu homem te fazer amada",
+    "Amar, amar você até você se amar, e me amar",
+    "Calma"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Calma, a sua insegurança não te leva a nada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu quero ser seu homem te fazer amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "Dm",
+       "col": 30
+      },
+      {
+       "chord": "G",
+       "col": 41
+      }
+     ],
+     "lyric": "Amar, amar você até você se amar, e me amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Calma, a sua insegurança não te leva a nada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu quero ser seu homem te fazer amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "Dm",
+       "col": 30
+      },
+      {
+       "chord": "G",
+       "col": 41
+      }
+     ],
+     "lyric": "Amar, amar você até você se amar, e me amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Calma, a sua insegurança não te leva a nada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu quero ser seu homem te fazer amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "Dm",
+       "col": 30
+      },
+      {
+       "chord": "G",
+       "col": 41
+      }
+     ],
+     "lyric": "Amar, amar você até você se amar, e me amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Calma, a sua insegurança não te leva a nada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 34
+      }
+     ],
+     "lyric": "Eu quero ser seu homem te fazer amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "Dm",
+       "col": 30
+      },
+      {
+       "chord": "G",
+       "col": 41
+      }
+     ],
+     "lyric": "Amar, amar você até você se amar, e me amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      }
+     ],
+     "lyric": "Calma"
+    }
+   ]
+  },
+  {
+   "name": "Introdução",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

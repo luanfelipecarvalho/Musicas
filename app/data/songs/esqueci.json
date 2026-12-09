@@ -1,0 +1,637 @@
+{
+ "id": "esqueci",
+ "title": "Esqueci",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Am",
+ "chorusFirstLine": "Eu até já esqueci",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/esqueci/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:23:43.627Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "E7",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 11
+      },
+      {
+       "chord": "F",
+       "col": 15
+      },
+      {
+       "chord": "E7",
+       "col": 18
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Não vou impedir você partir",
+    "Nem vou pedir que fique aqui",
+    "Vou me portar com toda classe",
+    "",
+    "Não vou te pedir que volte atrás",
+    "Que pare um pouco pense mais",
+    "Nem te impedir que chame um táxi"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "E7",
+       "col": 25
+      }
+     ],
+     "lyric": "Não vou impedir você partir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 27
+      }
+     ],
+     "lyric": "Nem vou pedir que fique aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 25
+      }
+     ],
+     "lyric": "Vou me portar com toda classe"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "E7",
+       "col": 30
+      }
+     ],
+     "lyric": "Não vou te pedir que volte atrás",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 25
+      }
+     ],
+     "lyric": "Que pare um pouco pense mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "Am",
+       "col": 29
+      },
+      {
+       "chord": "A7",
+       "col": 33
+      }
+     ],
+     "lyric": "Nem te impedir que chame um táxi"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu até já esqueci",
+    "Da cor dos teus olhos castanhos",
+    "Que tem um metro e sessenta",
+    "E que se demora no banho",
+    "Esqueci que o seu sapato",
+    "É do tamanho trinta e seis",
+    "E que adora fazer sexo",
+    "Trinta vezes por mês",
+    "",
+    "Esqueci que me acorda",
+    "Com o café da manhã",
+    "Nos seus braços me apertando",
+    "Se dizendo minha fã",
+    "Esqueci de te dizer",
+    "Que este pranto nos meus olhos",
+    "É que o meu time perdeu",
+    "E por isso então eu choro"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 16
+      }
+     ],
+     "lyric": "Eu até já esqueci"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "Da cor dos teus olhos castanhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Que tem um metro e sessenta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "E que se demora no banho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 21
+      }
+     ],
+     "lyric": "Esqueci que o seu sapato"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 23
+      }
+     ],
+     "lyric": "É do tamanho trinta e seis"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 19
+      }
+     ],
+     "lyric": "E que adora fazer sexo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 18
+      }
+     ],
+     "lyric": "Trinta vezes por mês"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 17
+      }
+     ],
+     "lyric": "Esqueci que me acorda",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Com o café da manhã"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Nos seus braços me apertando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "Se dizendo minha fã"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 17
+      }
+     ],
+     "lyric": "Esqueci de te dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 25
+      }
+     ],
+     "lyric": "Que este pranto nos meus olhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "É que o meu time perdeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 6
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "E por isso então eu choro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G/B",
+       "col": 10
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 4
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 12
+      },
+      {
+       "chord": "E7",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Não vou precisar do seu carinho",
+    "Eu me viro bem sozinho",
+    "Mas antes de ir embora",
+    "",
+    "Faz comigo aquele amor que agride",
+    "Tranque a noite lá de fora",
+    "Amanhã você decide"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "E7",
+       "col": 27
+      }
+     ],
+     "lyric": "Não vou precisar do seu carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu me viro bem sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 19
+      }
+     ],
+     "lyric": "Mas antes de ir embora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "E7",
+       "col": 30
+      }
+     ],
+     "lyric": "Faz comigo aquele amor que agride",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 23
+      }
+     ],
+     "lyric": "Tranque a noite lá de fora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 5
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "A7",
+       "col": 19
+      }
+     ],
+     "lyric": "Amanhã você decide"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu até já esqueci",
+    "Da cor dos teus olhos castanhos",
+    "Que tem um metro e sessenta",
+    "E que se demora no banho",
+    "Esqueci que o seu sapato",
+    "É do tamanho trinta e seis",
+    "E que adora fazer sexo",
+    "Trinta vezes por mês",
+    "",
+    "Esqueci que me acorda",
+    "Com o café da manhã",
+    "Nos seus braços me apertando",
+    "Se dizendo minha fã",
+    "Esqueci de te dizer",
+    "Que este pranto nos meus olhos",
+    "É que o meu time perdeu",
+    "E por isso então eu choro"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 16
+      }
+     ],
+     "lyric": "Eu até já esqueci"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "Da cor dos teus olhos castanhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Que tem um metro e sessenta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "E que se demora no banho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 21
+      }
+     ],
+     "lyric": "Esqueci que o seu sapato"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 23
+      }
+     ],
+     "lyric": "É do tamanho trinta e seis"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 19
+      }
+     ],
+     "lyric": "E que adora fazer sexo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 18
+      }
+     ],
+     "lyric": "Trinta vezes por mês"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 17
+      }
+     ],
+     "lyric": "Esqueci que me acorda",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Com o café da manhã"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Nos seus braços me apertando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 6
+      },
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "Se dizendo minha fã"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 17
+      }
+     ],
+     "lyric": "Esqueci de te dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 25
+      }
+     ],
+     "lyric": "Que este pranto nos meus olhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "É que o meu time perdeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 6
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      },
+      {
+       "chord": "F",
+       "col": 26
+      },
+      {
+       "chord": "E7",
+       "col": 29
+      },
+      {
+       "chord": "Am",
+       "col": 33
+      }
+     ],
+     "lyric": "E por isso então eu choro"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,562 @@
+{
+ "id": "dormi-na-praca",
+ "title": "Dormi Na Praça",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "Seu guarda eu não sou vagabundo",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/dormi-na-praca/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:20:12.641Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Eu caminhei sozinho pela rua",
+    "Falei com as estrelas e com a lua",
+    "Deitei no banco da praça",
+    "Tentando te esquecer",
+    "Adormeci e sonhei com você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "G#m",
+       "col": 15
+      },
+      {
+       "chord": "C#m",
+       "col": 26
+      }
+     ],
+     "lyric": "Eu caminhei sozinho pela rua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "G#",
+       "col": 17
+      },
+      {
+       "chord": "C#m",
+       "col": 31
+      }
+     ],
+     "lyric": "Falei com as estrelas e com a lua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "G#",
+       "col": 21
+      }
+     ],
+     "lyric": "Deitei no banco da praça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 18
+      }
+     ],
+     "lyric": "Tentando te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "B",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 25
+      },
+      {
+       "chord": "B",
+       "col": 28
+      }
+     ],
+     "lyric": "Adormeci e sonhei com você"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "No sonho você veio provocante",
+    "Me deu um beijo doce e me abraçou",
+    "E bem na hora \"H\" no ponto alto do amor",
+    "Já era dia e o guarda me acordou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "G#m",
+       "col": 15
+      },
+      {
+       "chord": "C#m",
+       "col": 25
+      }
+     ],
+     "lyric": "No sonho você veio provocante"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "G#",
+       "col": 17
+      },
+      {
+       "chord": "C#m",
+       "col": 31
+      }
+     ],
+     "lyric": "Me deu um beijo doce e me abraçou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "G#",
+       "col": 15
+      },
+      {
+       "chord": "C#m",
+       "col": 27
+      },
+      {
+       "chord": "A",
+       "col": 37
+      }
+     ],
+     "lyric": "E bem na hora \"H\" no ponto alto do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 17
+      },
+      {
+       "chord": "E",
+       "col": 30
+      },
+      {
+       "chord": "B",
+       "col": 33
+      }
+     ],
+     "lyric": "Já era dia e o guarda me acordou"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Seu guarda eu não sou vagabundo",
+    "Eu não sou delinquente",
+    "",
+    "Sou um cara carente",
+    "Eu dormi na praça pensando nela",
+    "Seu guarda seja meu amigo",
+    "Me bata me prenda faça tudo comigo",
+    "Mas não me deixe, ficar sem ela"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "Seu guarda eu não sou vagabundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu não sou delinquente"
+    },
+    {
+     "chords": [],
+     "lyric": "Sou um cara carente",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "E",
+       "col": 28
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu dormi na praça pensando nela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "Seu guarda seja meu amigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 13
+      }
+     ],
+     "lyric": "Me bata me prenda faça tudo comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 28
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Mas não me deixe, ficar sem ela"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "No sonho você veio provocante",
+    "Me deu um beijo doce e me abraçou",
+    "E bem na hora \"H\" no ponto alto do amor",
+    "Já era dia e o guarda me acordou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "G#m",
+       "col": 15
+      },
+      {
+       "chord": "C#m",
+       "col": 25
+      }
+     ],
+     "lyric": "No sonho você veio provocante"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "G#",
+       "col": 17
+      },
+      {
+       "chord": "C#m",
+       "col": 31
+      }
+     ],
+     "lyric": "Me deu um beijo doce e me abraçou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "G#",
+       "col": 15
+      },
+      {
+       "chord": "C#m",
+       "col": 27
+      },
+      {
+       "chord": "A",
+       "col": 37
+      }
+     ],
+     "lyric": "E bem na hora \"H\" no ponto alto do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 17
+      },
+      {
+       "chord": "E",
+       "col": 30
+      },
+      {
+       "chord": "B",
+       "col": 33
+      }
+     ],
+     "lyric": "Já era dia e o guarda me acordou"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Seu guarda eu não sou vagabundo",
+    "Eu não sou delinquente",
+    "",
+    "Sou um cara carente",
+    "Eu dormi na praça pensando nela",
+    "Seu guarda seja meu amigo",
+    "Me bata me prenda faça tudo comigo",
+    "Mas não me deixe, ficar sem ela",
+    "",
+    "Seu guarda eu não sou vagabundo",
+    "Eu não sou delinquente",
+    "",
+    "Sou um cara carente",
+    "Eu dormi na praça pensando nela",
+    "Seu guarda seja meu amigo",
+    "Me bata me prenda faça tudo comigo",
+    "Mas não me deixe, ficar sem ela"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "Seu guarda eu não sou vagabundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu não sou delinquente"
+    },
+    {
+     "chords": [],
+     "lyric": "Sou um cara carente",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "E",
+       "col": 28
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu dormi na praça pensando nela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "Seu guarda seja meu amigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 13
+      }
+     ],
+     "lyric": "Me bata me prenda faça tudo comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 28
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Mas não me deixe, ficar sem ela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "Seu guarda eu não sou vagabundo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu não sou delinquente"
+    },
+    {
+     "chords": [],
+     "lyric": "Sou um cara carente",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "E",
+       "col": 28
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu dormi na praça pensando nela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "Seu guarda seja meu amigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 13
+      }
+     ],
+     "lyric": "Me bata me prenda faça tudo comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "Mas não me deixe, ficar sem ela"
+    }
+   ]
+  }
+ ]
+}

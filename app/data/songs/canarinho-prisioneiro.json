@@ -1,0 +1,509 @@
+{
+ "id": "canarinho-prisioneiro",
+ "title": "Canarinho Prisioneiro",
+ "artist": "Chico Rey e Paraná",
+ "style": "raiz",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "defaultKey": "E",
+ "chorusFirstLine": "Sou aquele canarinho que cantou em seu terreiro",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/chico-rey-e-parana/canarinho-prisioneiro/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:46:06.197Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Sou aquele canarinho que cantou em seu terreiro",
+    "Em frente sua janela eu cantava o dia inteiro",
+    "Depois fui pruma gaiola e me fizeram prisioneiro",
+    "Me levaram pra cidade, me trocaram por dinheiro",
+    "",
+    "No porão daquele prédio era onde eu morava",
+    "Me insultavam pra cantar mas de tristeza eu não cantava",
+    "Naquele viver de preso muitas vezes imaginava",
+    "Se eu arrombasse essa gaiola, pro meu sertão eu voltava",
+    "",
+    "Um dia de tardezinha veio a filha do patrão",
+    "Me viu naquela tristeza e comoveu seu coração",
+    "Abriu a porta da grade me tirando da prisão",
+    "Vá-se embora canarinho, vá cantar no seu sertão",
+    "",
+    "Hoje estou aqui de volta desde às altas madrugadas",
+    "Anunciando o entardecer e o romper da alvorada",
+    "Sobrevoando a floresta e alegrando minha amada",
+    "Bem feliz por ter voltado, pra minha velha morada"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 43
+      }
+     ],
+     "lyric": "Sou aquele canarinho que cantou em seu terreiro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 43
+      },
+      {
+       "chord": "G",
+       "col": 47
+      }
+     ],
+     "lyric": "Em frente sua janela eu cantava o dia inteiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 39
+      }
+     ],
+     "lyric": "Depois fui pruma gaiola e me fizeram prisioneiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 29
+      },
+      {
+       "chord": "G",
+       "col": 46
+      }
+     ],
+     "lyric": "Me levaram pra cidade, me trocaram por dinheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 35
+      }
+     ],
+     "lyric": "No porão daquele prédio era onde eu morava",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 52
+      },
+      {
+       "chord": "G",
+       "col": 56
+      }
+     ],
+     "lyric": "Me insultavam pra cantar mas de tristeza eu não cantava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "Naquele viver de preso muitas vezes imaginava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 25
+      },
+      {
+       "chord": "D",
+       "col": 36
+      },
+      {
+       "chord": "G",
+       "col": 52
+      }
+     ],
+     "lyric": "Se eu arrombasse essa gaiola, pro meu sertão eu voltava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Um dia de tardezinha veio a filha do patrão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 42
+      },
+      {
+       "chord": "G",
+       "col": 46
+      }
+     ],
+     "lyric": "Me viu naquela tristeza e comoveu seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 30
+      }
+     ],
+     "lyric": "Abriu a porta da grade me tirando da prisão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 29
+      },
+      {
+       "chord": "G",
+       "col": 45
+      }
+     ],
+     "lyric": "Vá-se embora canarinho, vá cantar no seu sertão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 43
+      }
+     ],
+     "lyric": "Hoje estou aqui de volta desde às altas madrugadas",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 43
+      },
+      {
+       "chord": "G",
+       "col": 47
+      }
+     ],
+     "lyric": "Anunciando o entardecer e o romper da alvorada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "Sobrevoando a floresta e alegrando minha amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "D",
+       "col": 38
+      },
+      {
+       "chord": "G",
+       "col": 49
+      }
+     ],
+     "lyric": "Bem feliz por ter voltado, pra minha velha morada"
+    }
+   ]
+  }
+ ]
+}

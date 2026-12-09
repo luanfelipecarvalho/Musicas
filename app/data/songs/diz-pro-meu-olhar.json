@@ -1,0 +1,591 @@
+{
+ "id": "diz-pro-meu-olhar",
+ "title": "Diz Pro Meu Olhar",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Não vou mais deixar",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/diz-pro-meu-olhar/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:38:02.023Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Quantas vezes em silêncio desejei sumir daqui",
+    "Ir buscar meus sonhos em outro caminho",
+    "E ao abrir aquela porta pra sair eu me toquei",
+    "Que nas ruas eu estava mais sozinho",
+    "Já dormi em outros braços mas não pude te esquecer",
+    "O meu coração queimava feito brasa",
+    "Parecia um pesadelo viver longe de você",
+    "E é por isso que voltei pra nossa casa",
+    "De saudade toda noite eu chorava"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "G/B",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "C/D",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 30
+      }
+     ],
+     "lyric": "Quantas vezes em silêncio desejei sumir daqui",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 26
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "Ir buscar meus sonhos em outro caminho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      },
+      {
+       "chord": "Bm",
+       "col": 30
+      }
+     ],
+     "lyric": "E ao abrir aquela porta pra sair eu me toquei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 31
+      }
+     ],
+     "lyric": "Que nas ruas eu estava mais sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 33
+      }
+     ],
+     "lyric": "Já dormi em outros braços mas não pude te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 2
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "O meu coração queimava feito brasa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      },
+      {
+       "chord": "Bm",
+       "col": 27
+      }
+     ],
+     "lyric": "Parecia um pesadelo viver longe de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 2
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "E é por isso que voltei pra nossa casa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "De saudade toda noite eu chorava"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Não vou mais deixar",
+    "Outro amor assim me machucar",
+    "Diz pro meu olhar",
+    "Se vai me perdoar",
+    "",
+    "Quando penso em nós dois",
+    "Eu sinto raiva do que fiz",
+    "As lembranças vêm molhar o meu sorriso",
+    "Tudo que eu mais queria",
+    "Estava perto e eu não vi",
+    "Do inferno é que se vê o paraíso",
+    "Hoje eu sei tudo que eu quero",
+    "E o que eu preciso"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Não vou mais deixar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 18
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Outro amor assim me machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Diz pro meu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 16
+      }
+     ],
+     "lyric": "Se vai me perdoar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Quando penso em nós dois",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu sinto raiva do que fiz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 27
+      },
+      {
+       "chord": "G",
+       "col": 33
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "As lembranças vêm molhar o meu sorriso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 6
+      }
+     ],
+     "lyric": "Tudo que eu mais queria"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 8
+      }
+     ],
+     "lyric": "Estava perto e eu não vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Do inferno é que se vê o paraíso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Hoje eu sei tudo que eu quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "E o que eu preciso"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Não vou mais deixar",
+    "Outro amor assim me machucar",
+    "Diz pro meu olhar",
+    "Se vai me perdoar",
+    "Não vou mais deixar, não vou mais deixar",
+    "Outro amor assim me machucar",
+    "Diz pro meu olhar, pro meu olhar",
+    "Se vai me perdoar",
+    "Diz pro meu olhar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Não vou mais deixar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 19
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Outro amor assim me machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Diz pro meu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Se vai me perdoar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "D",
+       "col": 35
+      }
+     ],
+     "lyric": "Não vou mais deixar, não vou mais deixar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "Bm",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "D",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Outro amor assim me machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 24
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Diz pro meu olhar, pro meu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      },
+      {
+       "chord": "G/B",
+       "col": 14
+      },
+      {
+       "chord": "Am",
+       "col": 19
+      },
+      {
+       "chord": "G/B",
+       "col": 23
+      },
+      {
+       "chord": "C",
+       "col": 28
+      },
+      {
+       "chord": "G/B",
+       "col": 31
+      },
+      {
+       "chord": "A/C#",
+       "col": 36
+      }
+     ],
+     "lyric": "Se vai me perdoar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Diz pro meu olhar"
+    }
+   ]
+  }
+ ]
+}

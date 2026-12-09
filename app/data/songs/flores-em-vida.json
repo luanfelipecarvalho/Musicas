@@ -1,0 +1,639 @@
+{
+ "id": "flores-em-vida",
+ "title": "Flores Em Vida",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Eu quero viver a vida",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/flores-em-vida/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:37:25.632Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Quero seu amor agora",
+    "Não a saudade depois",
+    "Seu carinho pela vida afora",
+    "Antes que o fim pare entre nós dois",
+    "",
+    "Quero sua companhia",
+    "Caminhar na mesma   direção",
+    "É certo que um certo dia",
+    "A vida nos separe em alguma estação"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 17
+      }
+     ],
+     "lyric": "Quero seu amor agora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 23
+      }
+     ],
+     "lyric": "  Não a saudade depois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 24
+      }
+     ],
+     "lyric": "Seu carinho pela vida afora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "Antes que o fim pare entre nós dois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 17
+      }
+     ],
+     "lyric": "Quero sua companhia",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "D",
+       "col": 30
+      }
+     ],
+     "lyric": "  Caminhar na mesma   direção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "É certo que um certo dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 28
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "A vida nos separe em alguma estação"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Quero flores em vida",
+    "Seu sorriso a me iluminar",
+    "As lágrimas de despedida",
+    "Não estarei por perto pra enxugar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Quero flores em vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Seu sorriso a me iluminar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 21
+      }
+     ],
+     "lyric": "As lágrimas de despedida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 26
+      },
+      {
+       "chord": "D",
+       "col": 34
+      }
+     ],
+     "lyric": "Não estarei por perto pra enxugar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu quero viver a vida",
+    "Quero flores em vida",
+    "Colhidas no jardim do amor",
+    "",
+    "Eu quero viver a vida",
+    "Quero flores em vida",
+    "Colhidas no jardim do amor",
+    "",
+    "Do nosso amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu quero viver a vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      }
+     ],
+     "lyric": "Quero flores em vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Colhidas no jardim do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu quero viver a vida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      }
+     ],
+     "lyric": "Quero flores em vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Colhidas no jardim do amor"
+    },
+    {
+     "chords": [],
+     "lyric": "Do nosso amor",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Quero flores em vida",
+    "Seu sorriso a me iluminar",
+    "As lágrimas de despedida",
+    "Não estarei por perto pra enxugar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Quero flores em vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Seu sorriso a me iluminar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 21
+      }
+     ],
+     "lyric": "As lágrimas de despedida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "G",
+       "col": 26
+      },
+      {
+       "chord": "D",
+       "col": 34
+      }
+     ],
+     "lyric": "Não estarei por perto pra enxugar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu quero viver a vida",
+    "Quero flores em vida",
+    "Colhidas no jardim do amor",
+    "",
+    "Eu quero viver a vida",
+    "Quero flores em vida",
+    "Colhidas no jardim do amor",
+    "",
+    "Do nosso amor",
+    "Do nosso amor",
+    "Do nosso amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu quero viver a vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      }
+     ],
+     "lyric": "Quero flores em vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Colhidas no jardim do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu quero viver a vida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      }
+     ],
+     "lyric": "Quero flores em vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Colhidas no jardim do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "Em",
+       "col": 18
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Do nosso amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Do nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Do nosso amor"
+    }
+   ]
+  }
+ ]
+}

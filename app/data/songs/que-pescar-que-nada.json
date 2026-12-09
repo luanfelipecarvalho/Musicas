@@ -1,0 +1,400 @@
+{
+ "id": "que-pescar-que-nada",
+ "title": "Que Pescar Que Nada",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Que pescar que nada vou beijar na boca",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/que-pescar-que-nada/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:24:52.708Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "G7",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Já paguei quem eu devia graças a Deus eu to sossegado",
+    "Eu pus o burro na sombra e to levando até meu cunhado",
+    "Enchi o tanque do carro comprei cigarro e uma pinga boa",
+    "Juntei a traia de pesca vai ser uma festa lá na lagoa",
+    "Falei pra minha patroa que a farra é boa e bem comportada",
+    "Eu vou com alguns amigos, não tem perigo nessa parada",
+    "Não ponho a cara pra fora nem jogar bola ela quer deixar",
+    "O jeito que tem agora é falar pra ela que eu vou pescar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 49
+      }
+     ],
+     "lyric": "Já paguei quem eu devia graças a Deus eu to sossegado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 48
+      }
+     ],
+     "lyric": "Eu pus o burro na sombra e to levando até meu cunhado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 52
+      }
+     ],
+     "lyric": "Enchi o tanque do carro comprei cigarro e uma pinga boa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 50
+      }
+     ],
+     "lyric": "Juntei a traia de pesca vai ser uma festa lá na lagoa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 53
+      }
+     ],
+     "lyric": "Falei pra minha patroa que a farra é boa e bem comportada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 49
+      }
+     ],
+     "lyric": "Eu vou com alguns amigos, não tem perigo nessa parada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 53
+      }
+     ],
+     "lyric": "Não ponho a cara pra fora nem jogar bola ela quer deixar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 52
+      }
+     ],
+     "lyric": "O jeito que tem agora é falar pra ela que eu vou pescar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Que pescar que nada vou beijar na boca",
+    "Ver a mulherada na madrugada ficando louca",
+    "Que pescar que nada vou matar a fome",
+    "Lá ninguém se mete lá vai ter sete pra cada homem"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "Que pescar que nada vou beijar na boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 38
+      }
+     ],
+     "lyric": "Ver a mulherada na madrugada ficando louca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 33
+      }
+     ],
+     "lyric": "Que pescar que nada vou matar a fome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 2
+      },
+      {
+       "chord": "F",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 31
+      },
+      {
+       "chord": "C",
+       "col": 45
+      }
+     ],
+     "lyric": "Lá ninguém se mete lá vai ter sete pra cada homem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "G7",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Que pescar que nada vou beijar na boca",
+    "Ver a mulherada na madrugada ficando louca",
+    "Que pescar que nada vou matar a fome",
+    "",
+    "Lá ninguém se mete lá vai ter sete pra cada homem"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      },
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 35
+      }
+     ],
+     "lyric": "Que pescar que nada vou beijar na boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "Ver a mulherada na madrugada ficando louca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 33
+      }
+     ],
+     "lyric": "Que pescar que nada vou matar a fome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 31
+      },
+      {
+       "chord": "D",
+       "col": 45
+      }
+     ],
+     "lyric": "Lá ninguém se mete lá vai ter sete pra cada homem",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

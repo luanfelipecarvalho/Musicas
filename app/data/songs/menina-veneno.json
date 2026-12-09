@@ -1,0 +1,831 @@
+{
+ "id": "menina-veneno",
+ "title": "Menina Veneno",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Am",
+ "chorusFirstLine": "Menina veneno, o mundo é pequeno demais prá nós dois",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/menina-veneno/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:38:35.844Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Meia-noite no meu quarto, ela vai subir",
+    "Ouço passos na escada, vejo a porta abrir",
+    "",
+    "Um abajur cor de carmim, um lençol azul",
+    "Cortinas de seda, o seu corpo nú"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Em",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      },
+      {
+       "chord": "F",
+       "col": 27
+      },
+      {
+       "chord": "G",
+       "col": 31
+      },
+      {
+       "chord": "Em",
+       "col": 35
+      }
+     ],
+     "lyric": "Meia-noite no meu quarto, ela vai subir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "F",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 28
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "Ouço passos na escada, vejo a porta abrir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "G",
+       "col": 26
+      },
+      {
+       "chord": "Em",
+       "col": 34
+      }
+     ],
+     "lyric": "Um abajur cor de carmim, um lençol azul",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "G",
+       "col": 27
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Cortinas de seda, o seu corpo nú"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Menina veneno, o mundo é pequeno demais prá nós dois",
+    "Em toda cama que eu durmo só dá você",
+    "",
+    "Só dá você, só dá você, iê iê iê iê!",
+    "",
+    "Seus olhos verdes no espelho, brilham para mim",
+    "Seu corpo inteiro é um prazer, do princípio ao sim",
+    "",
+    "Sozinho no meu quarto eu acordo sem você",
+    "Fico falando prás paredes até anoitecer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 28
+      },
+      {
+       "chord": "G",
+       "col": 49
+      }
+     ],
+     "lyric": "Menina veneno, o mundo é pequeno demais prá nós dois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 35
+      }
+     ],
+     "lyric": "Em toda cama que eu durmo só dá você"
+    },
+    {
+     "chords": [],
+     "lyric": "Só dá você, só dá você, iê iê iê iê!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "Am",
+       "col": 24
+      },
+      {
+       "chord": "F",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 37
+      },
+      {
+       "chord": "Em",
+       "col": 42
+      }
+     ],
+     "lyric": "Seus olhos verdes no espelho, brilham para mim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      },
+      {
+       "chord": "F",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 37
+      },
+      {
+       "chord": "Am",
+       "col": 46
+      }
+     ],
+     "lyric": "Seu corpo inteiro é um prazer, do princípio ao sim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 27
+      },
+      {
+       "chord": "G",
+       "col": 32
+      },
+      {
+       "chord": "Em",
+       "col": 39
+      }
+     ],
+     "lyric": "Sozinho no meu quarto eu acordo sem você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 19
+      },
+      {
+       "chord": "F",
+       "col": 26
+      },
+      {
+       "chord": "G",
+       "col": 32
+      },
+      {
+       "chord": "Am",
+       "col": 39
+      }
+     ],
+     "lyric": "Fico falando prás paredes até anoitecer"
+    }
+   ]
+  },
+  {
+   "name": "Refrão 2",
+   "lyricsLines": [
+    "Menina veneno, você tem um jeito sereno de ser",
+    "Toda noite no meu quarto vem me entorpecer",
+    "",
+    "Me entorpecer, me entorpecer, iê iê iê iê!"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 28
+      },
+      {
+       "chord": "G",
+       "col": 44
+      }
+     ],
+     "lyric": "Menina veneno, você tem um jeito sereno de ser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 1
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 35
+      }
+     ],
+     "lyric": "Toda noite no meu quarto vem me entorpecer"
+    },
+    {
+     "chords": [],
+     "lyric": "Me entorpecer, me entorpecer, iê iê iê iê!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "Em",
+       "col": 16
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Menina veneno, o mundo é pequeno demais pra nós dois",
+    "Em toda cama que eu durmo só dá você",
+    "",
+    "Só dá você, só dá você, iê iê iê iê!",
+    "",
+    "Seus olhos verdes no espelho brilham para mim",
+    "Seu corpo inteiro é um prazer do princípio ao sim",
+    "",
+    "Sozinho no meu quarto eu acordo sem você",
+    "Fico falando prás paredes até anoitecer",
+    "",
+    "Meia-noite no meu quarto, ela vai subir",
+    "Ouço passos na escada, vejo a porta abrir",
+    "",
+    "Você vem não sei de onde, eu sei, vem me amar",
+    "Eu não sei qual o seu nome, mas nem preciso chamar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 28
+      },
+      {
+       "chord": "G",
+       "col": 49
+      }
+     ],
+     "lyric": "Menina veneno, o mundo é pequeno demais pra nós dois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 35
+      }
+     ],
+     "lyric": "Em toda cama que eu durmo só dá você"
+    },
+    {
+     "chords": [],
+     "lyric": "Só dá você, só dá você, iê iê iê iê!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "Am",
+       "col": 24
+      },
+      {
+       "chord": "F",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 37
+      },
+      {
+       "chord": "Em",
+       "col": 42
+      }
+     ],
+     "lyric": "Seus olhos verdes no espelho brilham para mim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      },
+      {
+       "chord": "F",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 37
+      },
+      {
+       "chord": "Am",
+       "col": 46
+      }
+     ],
+     "lyric": "Seu corpo inteiro é um prazer do princípio ao sim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 27
+      },
+      {
+       "chord": "G",
+       "col": 32
+      },
+      {
+       "chord": "Em",
+       "col": 39
+      }
+     ],
+     "lyric": "Sozinho no meu quarto eu acordo sem você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "Am",
+       "col": 19
+      },
+      {
+       "chord": "F",
+       "col": 26
+      },
+      {
+       "chord": "G",
+       "col": 32
+      },
+      {
+       "chord": "Am",
+       "col": 39
+      }
+     ],
+     "lyric": "Fico falando prás paredes até anoitecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      },
+      {
+       "chord": "F",
+       "col": 27
+      },
+      {
+       "chord": "G",
+       "col": 31
+      },
+      {
+       "chord": "Em",
+       "col": 35
+      }
+     ],
+     "lyric": "Meia-noite no meu quarto, ela vai subir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "F",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 28
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "Ouço passos na escada, vejo a porta abrir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      },
+      {
+       "chord": "F",
+       "col": 30
+      },
+      {
+       "chord": "G",
+       "col": 38
+      },
+      {
+       "chord": "Em",
+       "col": 42
+      }
+     ],
+     "lyric": "Você vem não sei de onde, eu sei, vem me amar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "Am",
+       "col": 23
+      },
+      {
+       "chord": "F",
+       "col": 32
+      },
+      {
+       "chord": "G",
+       "col": 39
+      },
+      {
+       "chord": "Am",
+       "col": 46
+      }
+     ],
+     "lyric": "Eu não sei qual o seu nome, mas nem preciso chamar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão 2",
+   "lyricsLines": [
+    "Menina veneno, você tem um jeito sereno de ser",
+    "Toda noite no meu quarto vem me entorpecer",
+    "",
+    "Me entorpecer, me entorpecer, iê iê iê iê!",
+    "Menina veneno, menina veneno"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 28
+      },
+      {
+       "chord": "G",
+       "col": 44
+      }
+     ],
+     "lyric": "Menina veneno, você tem um jeito sereno de ser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 1
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 35
+      }
+     ],
+     "lyric": "Toda noite no meu quarto vem me entorpecer"
+    },
+    {
+     "chords": [],
+     "lyric": "Me entorpecer, me entorpecer, iê iê iê iê!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "Am",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 20
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      }
+     ],
+     "lyric": "Menina veneno, menina veneno"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "id": "logo-eu",
+ "title": "Logo Eu",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "Logo eu que nem pensava",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/logo-eu/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:43:52.579Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Eu te vi e já te quis",
+    "Me vi tão feliz",
+    "Um amor que pra mim era sonho",
+    "",
+    "Surpreendente provar   do que eu",
+    "",
+    "Só ouvi falar",
+    "E você resolveu me mostrar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu te vi e já te quis"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "  Me vi tão feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "    Um amor que pra mim era sonho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "  Surpreendente provar   do que eu",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Só ouvi falar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "B2",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "E você resolveu me mostrar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Logo eu que nem pensava",
+    "Eu não   imaginava te merecer",
+    "E agora sou o dono desse amor",
+    "",
+    "Eu     nem quero saber por que",
+    "Eu só preciso viver",
+    "O resto dessa vida com você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 5
+      }
+     ],
+     "lyric": "Logo eu que nem pensava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 23
+      }
+     ],
+     "lyric": "Eu não   imaginava te merecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 4
+      }
+     ],
+     "lyric": "E agora sou o dono desse amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu     nem quero saber por que",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Eu só preciso viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 3
+      },
+      {
+       "chord": "F#m",
+       "col": 26
+      }
+     ],
+     "lyric": "O resto dessa vida com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B2",
+       "col": 6
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Te vi e já te quis",
+    "Me vi tão feliz",
+    "Um amor que pra mim era sonho",
+    "",
+    "Surpreendente provar   do que eu",
+    "",
+    "Só ouvi falar",
+    "E você resolveu me mostrar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Te vi e já te quis"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "  Me vi tão feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "    Um amor que pra mim era sonho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "  Surpreendente provar   do que eu",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Só ouvi falar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "B2",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "E você resolveu me mostrar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Logo eu que nem pensava",
+    "Eu não   imaginava te merecer",
+    "E agora sou o dono desse amor",
+    "",
+    "Eu     nem quero saber por quê",
+    "Eu só preciso viver",
+    "O resto dessa vida com você",
+    "",
+    "Eu que nem pensava",
+    "Não imaginava",
+    "Te merecer",
+    "E agora sou o dono desse amor",
+    "",
+    "Eu nem quero saber por que",
+    "Eu só preciso viver",
+    "O resto dessa vida com você",
+    "",
+    "O resto dessa vida     com você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 5
+      }
+     ],
+     "lyric": "Logo eu que nem pensava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 23
+      }
+     ],
+     "lyric": "Eu não   imaginava te merecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 4
+      }
+     ],
+     "lyric": "E agora sou o dono desse amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu     nem quero saber por quê",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Eu só preciso viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 3
+      }
+     ],
+     "lyric": "O resto dessa vida com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      }
+     ],
+     "lyric": "Eu que nem pensava",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      }
+     ],
+     "lyric": "Não imaginava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      }
+     ],
+     "lyric": "Te merecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 4
+      }
+     ],
+     "lyric": "E agora sou o dono desse amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu nem quero saber por que",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Eu só preciso viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 3
+      },
+      {
+       "chord": "F#m",
+       "col": 26
+      }
+     ],
+     "lyric": "O resto dessa vida com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B2",
+       "col": 6
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B2",
+       "col": 3
+      },
+      {
+       "chord": "F#m",
+       "col": 19
+      }
+     ],
+     "lyric": "O resto dessa vida     com você",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

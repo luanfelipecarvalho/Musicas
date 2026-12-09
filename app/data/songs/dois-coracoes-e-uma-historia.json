@@ -1,0 +1,761 @@
+{
+ "id": "dois-coracoes-e-uma-historia",
+ "title": "Dois Corações e Uma História",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "E longe um do outro",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/dois-coracoes-e-uma-historia/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:36:24.179Z",
+ "parts": [
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "No meio da conversa",
+    "De um caso terminando",
+    "Um fala e o outro escuta",
+    "E os olhos vão chorando",
+    "A lógica de tudo",
+    "É o desamor que chega",
+    "Depois que um descobre",
+    "Que o outro não se entrega"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 15
+      }
+     ],
+     "lyric": "No meio da conversa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "De um caso terminando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 21
+      },
+      {
+       "chord": "A7M",
+       "col": 25
+      }
+     ],
+     "lyric": "Um fala e o outro escuta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A6",
+       "col": 12
+      },
+      {
+       "chord": "F#m",
+       "col": 23
+      }
+     ],
+     "lyric": "E os olhos vão chorando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 7
+      }
+     ],
+     "lyric": "A lógica de tudo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 9
+      }
+     ],
+     "lyric": "É o desamor que chega"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      },
+      {
+       "chord": "A7M",
+       "col": 23
+      }
+     ],
+     "lyric": "Depois que um descobre"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 13
+      },
+      {
+       "chord": "Bm7",
+       "col": 23
+      },
+      {
+       "chord": "A/C#",
+       "col": 28
+      }
+     ],
+     "lyric": "Que o outro não se entrega"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte – Segunda Estrofe",
+   "lyricsLines": [
+    "Quem vai sair arruma",
+    "As coisas põe na mala",
+    "Enquanto o outro fuma",
+    "Um cigarro na sala",
+    "E o coração palhaço",
+    "Começa a bater forte",
+    "Quem fica não deseja",
+    "Que o outro tenha sorte"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 10
+      }
+     ],
+     "lyric": "Quem vai sair arruma"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      }
+     ],
+     "lyric": "As coisas põe na mala"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "A7M",
+       "col": 20
+      }
+     ],
+     "lyric": "Enquanto o outro fuma"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A6",
+       "col": 4
+      },
+      {
+       "chord": "F#m",
+       "col": 19
+      }
+     ],
+     "lyric": "Um cigarro na sala"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      }
+     ],
+     "lyric": "E o coração palhaço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      }
+     ],
+     "lyric": "Começa a bater forte"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "D/E",
+       "col": 19
+      }
+     ],
+     "lyric": "Quem fica não deseja"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 13
+      }
+     ],
+     "lyric": "Que o outro tenha sorte"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E longe um do outro",
+    "A vida é toda errada",
+    "O homem não se importa",
+    "Com a roupa amarrotada",
+    "E a mulher em crise",
+    "Quantas vezes chora",
+    "A dor de ter perdido um grande amor",
+    "Que foi embora"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "E longe um do outro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "A vida é toda errada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 18
+      }
+     ],
+     "lyric": "O homem não se importa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 19
+      }
+     ],
+     "lyric": "Com a roupa amarrotada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 16
+      }
+     ],
+     "lyric": "E a mulher em crise"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Quantas vezes chora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      },
+      {
+       "chord": "E",
+       "col": 33
+      }
+     ],
+     "lyric": "A dor de ter perdido um grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 15
+      },
+      {
+       "chord": "Bb",
+       "col": 18
+      }
+     ],
+     "lyric": "Que foi embora"
+    }
+   ]
+  },
+  {
+   "name": "Segunda parte",
+   "lyricsLines": [
+    "Mas quando vem a volta",
+    "O homem se arruma",
+    "Faz barba, lava o carro",
+    "Se banha, se perfuma",
+    "E liga pro amigo",
+    "Que tanto lhe deu força",
+    "E jura nunca mais",
+    "Vai perder essa moça",
+    "",
+    "E a mulher se abraça",
+    "À mãe, diz obrigado",
+    "E põe aquela roupa",
+    "Que agrada o seu amado",
+    "E passa a tarde toda",
+    "Cuidando da beleza",
+    "Jantar à luz de velas",
+    "E amor de sobremesa"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 18
+      }
+     ],
+     "lyric": "Mas quando vem a volta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "O homem se arruma"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 19
+      },
+      {
+       "chord": "Bb7M",
+       "col": 24
+      }
+     ],
+     "lyric": "Faz barba, lava o carro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb6",
+       "col": 17
+      },
+      {
+       "chord": "Gm",
+       "col": 22
+      }
+     ],
+     "lyric": "Se banha, se perfuma"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 13
+      }
+     ],
+     "lyric": "E liga pro amigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "Que tanto lhe deu força"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 14
+      },
+      {
+       "chord": "Bb7M",
+       "col": 18
+      }
+     ],
+     "lyric": "E jura nunca mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb6",
+       "col": 11
+      },
+      {
+       "chord": "Bb/D",
+       "col": 21
+      }
+     ],
+     "lyric": "Vai perder essa moça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 17
+      }
+     ],
+     "lyric": "E a mulher se abraça",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 11
+      }
+     ],
+     "lyric": "À mãe, diz obrigado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 14
+      },
+      {
+       "chord": "Bb7M",
+       "col": 19
+      }
+     ],
+     "lyric": "E põe aquela roupa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb6",
+       "col": 19
+      },
+      {
+       "chord": "Gm",
+       "col": 24
+      }
+     ],
+     "lyric": "Que agrada o seu amado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 17
+      }
+     ],
+     "lyric": "E passa a tarde toda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "Cuidando da beleza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 17
+      }
+     ],
+     "lyric": "Jantar à luz de velas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "Bb",
+       "col": 16
+      }
+     ],
+     "lyric": "E amor de sobremesa"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E perto um do outro",
+    "A vida é diferente",
+    "A solidão dá espaço",
+    "Ao amor que estava ausente",
+    "Quem olha não tem jeito",
+    "De duvidar agora",
+    "Da força da paixão que tem",
+    "Dois corações e uma história",
+    "",
+    "E perto um do outro",
+    "A vida é diferente",
+    "A solidão dá espaço",
+    "Ao amor que estava ausente",
+    "Quem olha não tem jeito",
+    "De duvidar agora",
+    "Da força da paixão que tem",
+    "Dois corações e uma história",
+    "Da força da paixão que tem",
+    "Dois corações e uma história"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 14
+      }
+     ],
+     "lyric": "E perto um do outro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "A vida é diferente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 13
+      }
+     ],
+     "lyric": "A solidão dá espaço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Ao amor que estava ausente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 19
+      }
+     ],
+     "lyric": "Quem olha não tem jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "De duvidar agora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 16
+      }
+     ],
+     "lyric": "Da força da paixão que tem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 20
+      }
+     ],
+     "lyric": "  Dois corações e uma história"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 14
+      }
+     ],
+     "lyric": "E perto um do outro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "A vida é diferente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 13
+      }
+     ],
+     "lyric": "A solidão dá espaço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Ao amor que estava ausente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 19
+      }
+     ],
+     "lyric": "Quem olha não tem jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "De duvidar agora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 16
+      }
+     ],
+     "lyric": "Da força da paixão que tem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 26
+      },
+      {
+       "chord": "Gm",
+       "col": 31
+      }
+     ],
+     "lyric": "  Dois corações e uma história"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 16
+      }
+     ],
+     "lyric": "Da força da paixão que tem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Bb",
+       "col": 20
+      },
+      {
+       "chord": "Eb",
+       "col": 31
+      },
+      {
+       "chord": "F",
+       "col": 35
+      }
+     ],
+     "lyric": "  Dois corações e uma história"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "Eb",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "Bb",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

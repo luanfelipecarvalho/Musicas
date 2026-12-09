@@ -1,0 +1,802 @@
+{
+ "id": "dou-vida-por-um-beijo",
+ "title": "Dou a Vida Por Um Beijo",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Eu te amo, eu preciso te dizer",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/dou-vida-por-um-beijo/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:49:05.947Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Difícil demais, te amar assim",
+    "Minha timidez tem que ter um fim",
+    "Preciso perder o medo de falar",
+    "Pra não te perder vou me declarar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "    Difícil demais, te amar assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "    Minha timidez tem que ter um fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "    Preciso perder o medo de falar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "    Pra não te perder vou me declarar"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Morro de saudade quando você some",
+    "Dá uma vontade de gritar seu  nome",
+    "Quase uma loucura, uma obsessão",
+    "",
+    "Pra me sentir feliz só tem uma saída",
+    "Fazer você ficar de vez na minha   vida",
+    "Perto dos meus olhos e do coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 32
+      }
+     ],
+     "lyric": "  Morro de saudade quando você some"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 26
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "Dá uma vontade de gritar seu  nome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Quase uma loucura, uma obsessão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 35
+      }
+     ],
+     "lyric": "  Pra me sentir feliz só tem uma saída",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 31
+      },
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "Fazer você ficar de vez na minha   vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 31
+      }
+     ],
+     "lyric": "Perto dos meus olhos e do coração"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu te amo,     eu preciso te dizer",
+    "Todo dia, toda noite",
+    "O meu  sonho é  você",
+    "Eu te amo,     é paixão que não tem fim",
+    "Dou a vida por um beijo",
+    "Quero   ter você pra mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 8
+      },
+      {
+       "chord": "Em",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "  Eu te amo,     eu preciso te dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 6
+      },
+      {
+       "chord": "Am7",
+       "col": 16
+      }
+     ],
+     "lyric": "Todo dia, toda noite"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "O meu  sonho é  você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 6
+      },
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 37
+      }
+     ],
+     "lyric": "Eu te amo,     é paixão que não tem fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 7
+      },
+      {
+       "chord": "Am7",
+       "col": 19
+      }
+     ],
+     "lyric": "Dou a vida por um beijo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D/F#",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Quero   ter você pra mim"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Difícil demais, te amar assim",
+    "Minha timidez tem que ter um fim",
+    "Preciso perder o medo de falar",
+    "Pra não te perder vou me declarar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "    Difícil demais, te amar assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "    Minha timidez tem que ter um fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "    Preciso perder o medo de falar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "    Pra não te perder vou me declarar"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Morro de saudade quando você some",
+    "Dá uma vontade de gritar seu  nome",
+    "Quase uma loucura, uma obsessão",
+    "",
+    "Pra me sentir feliz só tem uma saída",
+    "Fazer você ficar de vez na minha   vida",
+    "Perto dos meus olhos e do coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 32
+      }
+     ],
+     "lyric": "  Morro de saudade quando você some"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 26
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "Dá uma vontade de gritar seu  nome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Quase uma loucura, uma obsessão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 35
+      }
+     ],
+     "lyric": "  Pra me sentir feliz só tem uma saída",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 31
+      },
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "Fazer você ficar de vez na minha   vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 31
+      }
+     ],
+     "lyric": "Perto dos meus olhos e do coração"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Eu te amo,     eu preciso te dizer",
+    "Todo dia, toda noite",
+    "O meu  sonho é  você",
+    "Eu te amo,     é paixão que não tem fim",
+    "Dou a vida por um beijo",
+    "Quero   ter você pra mim",
+    "",
+    "Eu te amo,     eu preciso te dizer",
+    "Todo dia, toda noite",
+    "O meu  sonho é  você",
+    "Eu te amo,     é paixão que não tem fim",
+    "Dou a vida por um beijo",
+    "Quero   ter você pra mim",
+    "Dou a vida por um beijo",
+    "Quero   ter você pra mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 8
+      },
+      {
+       "chord": "Em",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "  Eu te amo,     eu preciso te dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 6
+      },
+      {
+       "chord": "Am7",
+       "col": 16
+      }
+     ],
+     "lyric": "Todo dia, toda noite"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "O meu  sonho é  você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 6
+      },
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 37
+      }
+     ],
+     "lyric": "Eu te amo,     é paixão que não tem fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 7
+      },
+      {
+       "chord": "Am7",
+       "col": 19
+      }
+     ],
+     "lyric": "Dou a vida por um beijo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D/F#",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Quero   ter você pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 8
+      },
+      {
+       "chord": "Em",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 34
+      }
+     ],
+     "lyric": "  Eu te amo,     eu preciso te dizer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 6
+      },
+      {
+       "chord": "Am7",
+       "col": 16
+      }
+     ],
+     "lyric": "Todo dia, toda noite"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "O meu  sonho é  você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 6
+      },
+      {
+       "chord": "Em",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 37
+      }
+     ],
+     "lyric": "Eu te amo,     é paixão que não tem fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 7
+      },
+      {
+       "chord": "Am7",
+       "col": 19
+      }
+     ],
+     "lyric": "Dou a vida por um beijo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D/F#",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Quero   ter você pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 7
+      },
+      {
+       "chord": "Am7",
+       "col": 19
+      }
+     ],
+     "lyric": "Dou a vida por um beijo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D/F#",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Quero   ter você pra mim"
+    }
+   ]
+  }
+ ]
+}

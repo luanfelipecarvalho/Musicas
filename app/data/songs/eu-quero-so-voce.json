@@ -1,0 +1,625 @@
+{
+ "id": "eu-quero-so-voce",
+ "title": "Eu Quero Só Você",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Segunda Parte:",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/eu-quero-so-voce/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:45:25.204Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "x        x        x        x",
+    "",
+    "Primeira Parte:",
+    "",
+    "O que todos querem é só separar nós dois",
+    "Você é o que quero e vou continuar te amando",
+    "Eu não tô nem aí pro que os outros vão dizer",
+    "O que a gente sente ninguém tem nada a ver",
+    "",
+    "Todos ficam falando que eu não sirvo pra você",
+    "Dizem que eu não presto só me meto em confusão",
+    "Querem nos afastar e acabar com nosso amor",
+    "Tirar você de mim",
+    "",
+    "Segunda Parte:",
+    "O nosso amor",
+    "Todos querem por um fim",
+    "Querem nos afastar",
+    "Tirar você de mim",
+    "",
+    "Eu amo você",
+    "",
+    "E não me importa o que vão dizer",
+    "",
+    "O nosso amor",
+    "Todos querem por um fim",
+    "Querem nos afastar",
+    "Tirar você de mim",
+    "",
+    "Eu amo você",
+    "",
+    "E não me importa o que vão dizer",
+    "",
+    "Segunda Parte:",
+    "",
+    "Refrão:",
+    "",
+    "Eu quero só você",
+    "Eu quero só você",
+    "Eu quero só você",
+    "E não me importa o que vão dizer",
+    "Eu quero só você",
+    "Eu quero só você",
+    "Eu quero só você",
+    "",
+    "oh oh oh... ohh ohhh",
+    "",
+    "Segunda Parte:",
+    "O nosso amor",
+    "Todos querem por um fim",
+    "Querem nos afastar",
+    "Tirar você de mim",
+    "",
+    "Eu amo você",
+    "",
+    "E não me importa o que vão dizer..",
+    "",
+    "Refrão:",
+    "",
+    "Eu quero só você",
+    "Eu quero só você",
+    "Eu quero só você",
+    "E não me importa o que vão dizer",
+    "Eu quero só você",
+    "Eu quero só você",
+    "",
+    "Segunda parte:",
+    "",
+    "Eu amo você",
+    "",
+    "E não me importa o que vão dizer..",
+    "",
+    "Refrão:",
+    "",
+    "Eu quero só você",
+    "Eu quero só você",
+    "Eu quero só você",
+    "E não me importa o que vão dizer",
+    "",
+    "Eu quero só você",
+    "Eu quero só você",
+    "Eu quero só você",
+    "Eu quero só"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [],
+     "lyric": "         x        x        x        x",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Primeira Parte:",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 14
+      }
+     ],
+     "lyric": "O que todos querem é só separar nós dois",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 15
+      }
+     ],
+     "lyric": "Você é o que quero e vou continuar te amando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu não tô nem aí pro que os outros vão dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G4(6)",
+       "col": 15
+      }
+     ],
+     "lyric": "O que a gente sente ninguém tem nada a ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 15
+      }
+     ],
+     "lyric": "Todos ficam falando que eu não sirvo pra você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F9",
+       "col": 19
+      }
+     ],
+     "lyric": "Dizem que eu não presto só me meto em confusão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Querem nos afastar e acabar com nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G4(6)",
+       "col": 9
+      }
+     ],
+     "lyric": "Tirar você de mim"
+    },
+    {
+     "chords": [],
+     "lyric": "Segunda Parte:",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 10
+      }
+     ],
+     "lyric": "O nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F5(7M/9)",
+       "col": 22
+      }
+     ],
+     "lyric": "Todos querem por um fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 18
+      }
+     ],
+     "lyric": "Querem nos afastar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G4(6)",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Tirar você de mim"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu amo você",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "E não me importa o que vão dizer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 10
+      }
+     ],
+     "lyric": "O nosso amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F5(7M/9)",
+       "col": 22
+      }
+     ],
+     "lyric": "Todos querem por um fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 18
+      }
+     ],
+     "lyric": "Querem nos afastar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G4(6)",
+       "col": 16
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Tirar você de mim"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu amo você",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "E não me importa o que vão dizer",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Segunda Parte:",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Refrão:",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 30
+      }
+     ],
+     "lyric": "E não me importa o que vão dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 2
+      },
+      {
+       "chord": "F",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": "oh oh oh... ohh ohhh",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Segunda Parte:",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 10
+      }
+     ],
+     "lyric": "O nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F5(7M/9)",
+       "col": 21
+      }
+     ],
+     "lyric": "Todos querem por um fim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Querem nos afastar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G4(6)",
+       "col": 15
+      }
+     ],
+     "lyric": "Tirar você de mim"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu amo você",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "E não me importa o que vão dizer..",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Refrão:",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Eu quero só você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 30
+      }
+     ],
+     "lyric": "E não me importa o que vão dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [],
+     "lyric": "Segunda parte:",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Eu amo você",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "E não me importa o que vão dizer..",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Refrão:",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 30
+      }
+     ],
+     "lyric": "E não me importa o que vão dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu quero só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "Am",
+       "col": 13
+      }
+     ],
+     "lyric": "Eu quero só"
+    }
+   ]
+  }
+ ]
+}

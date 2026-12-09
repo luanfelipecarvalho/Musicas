@@ -1,0 +1,762 @@
+{
+ "id": "vivendo-por-viver",
+ "title": "Vivendo Por Viver",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "As lembranças",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/vivendo-por-viver/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:39:02.421Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Sem motivo vou vivendo por ai",
+    "Por viver",
+    "Meus valores tão confusos reprimidos",
+    "Por você",
+    "Troco passos sem sentido pelas ruas",
+    "Sem saber aonde ir",
+    "E viver já nada mais significa",
+    "Até já me esqueci",
+    "",
+    "Volto para casa onde eu procuro",
+    "Me esconder de pessoas que acreditam",
+    "Meus problemas   resolver",
+    "Mas eu insisto em cultivar sua presença",
+    "Mesmo sem você saber",
+    "Ainda espero a cada dia a sua volta",
+    "É só você querer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "F#m",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "Bm/A",
+       "col": 4
+      },
+      {
+       "chord": "E/G#",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 7
+      },
+      {
+       "chord": "E7",
+       "col": 26
+      }
+     ],
+     "lyric": "Sem motivo vou vivendo por ai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      }
+     ],
+     "lyric": "Por viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 9
+      },
+      {
+       "chord": "E7",
+       "col": 31
+      }
+     ],
+     "lyric": "Meus valores tão confusos reprimidos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      }
+     ],
+     "lyric": "Por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "Troco passos sem sentido pelas ruas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 14
+      },
+      {
+       "chord": "F#7",
+       "col": 21
+      }
+     ],
+     "lyric": "Sem saber aonde ir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "Bm/A",
+       "col": 24
+      }
+     ],
+     "lyric": "E viver já nada mais significa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 7
+      },
+      {
+       "chord": "A#°",
+       "col": 16
+      }
+     ],
+     "lyric": "Até já me esqueci"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 9
+      },
+      {
+       "chord": "E7",
+       "col": 27
+      }
+     ],
+     "lyric": "Volto para casa onde eu procuro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      },
+      {
+       "chord": "Bm",
+       "col": 17
+      }
+     ],
+     "lyric": "Me esconder de pessoas que acreditam"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "Meus problemas   resolver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": "Mas eu insisto em cultivar sua presença"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 15
+      },
+      {
+       "chord": "F#7",
+       "col": 22
+      }
+     ],
+     "lyric": "Mesmo sem você saber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 9
+      },
+      {
+       "chord": "Bm/A",
+       "col": 27
+      }
+     ],
+     "lyric": "Ainda espero a cada dia a sua volta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 13
+      }
+     ],
+     "lyric": "É só você querer"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "As lembranças",
+    "Me chegam sempre em noites tão vazias",
+    "E mexem tanto com minha cabeça",
+    "E quando o sono vem o dia já nasceu",
+    "A distância",
+    "Me tira pouco a pouco a esperança",
+    "De ter você comigo novamente",
+    "E reviver aquele nosso grande amor",
+    "",
+    "Tantos planos, sonhos feitos em pedaços",
+    "Por você",
+    "De tolice tanto amor desperdiçado",
+    "Por nós dois",
+    "E na solidão me agarro a qualquer coisa",
+    "Que ainda resta desse amor",
+    "Pra sentir   sua presença novamente",
+    "Seja como for"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 10
+      }
+     ],
+     "lyric": "As lembranças"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "Me chegam sempre em noites tão vazias"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "E mexem tanto com minha cabeça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 28
+      },
+      {
+       "chord": "E7",
+       "col": 36
+      }
+     ],
+     "lyric": "E quando o sono vem o dia já nasceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 6
+      }
+     ],
+     "lyric": "A distância"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "Me tira pouco a pouco a esperança"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "De ter você comigo novamente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "E7",
+       "col": 31
+      }
+     ],
+     "lyric": "E reviver aquele nosso grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "F#m",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "Bm/A",
+       "col": 4
+      },
+      {
+       "chord": "E/G#",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 8
+      },
+      {
+       "chord": "E7",
+       "col": 34
+      }
+     ],
+     "lyric": "Tantos planos, sonhos feitos em pedaços",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 6
+      }
+     ],
+     "lyric": "Por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 7
+      },
+      {
+       "chord": "E7",
+       "col": 28
+      }
+     ],
+     "lyric": "De tolice tanto amor desperdiçado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "Por nós dois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      }
+     ],
+     "lyric": "E na solidão me agarro a qualquer coisa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      },
+      {
+       "chord": "F#7",
+       "col": 8
+      }
+     ],
+     "lyric": "Que ainda resta desse amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 8
+      },
+      {
+       "chord": "Bm/A",
+       "col": 29
+      }
+     ],
+     "lyric": "Pra sentir   sua presença novamente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 6
+      }
+     ],
+     "lyric": "Seja como for"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "As lembranças",
+    "Me chegam sempre em noites tão vazias",
+    "E mexem tanto com minha cabeça",
+    "E quando o sono vem o dia ja nasceu",
+    "A distância",
+    "Me tira pouco a pouco a esperança",
+    "De ter você comigo novamente",
+    "E reviver aquele nosso grande amor",
+    "A distância",
+    "Me tira pouco a pouco a esperança",
+    "De ter você comigo novamente",
+    "E reviver aquele nosso grande amor",
+    "",
+    "As lembranças",
+    "A distância",
+    "As lembranças",
+    "A distância"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      }
+     ],
+     "lyric": "As lembranças"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 32
+      }
+     ],
+     "lyric": "Me chegam sempre em noites tão vazias"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "E mexem tanto com minha cabeça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 27
+      },
+      {
+       "chord": "E7",
+       "col": 34
+      }
+     ],
+     "lyric": "E quando o sono vem o dia ja nasceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 6
+      }
+     ],
+     "lyric": "A distância"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "Me tira pouco a pouco a esperança"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "De ter você comigo novamente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "E7",
+       "col": 31
+      }
+     ],
+     "lyric": "E reviver aquele nosso grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 6
+      }
+     ],
+     "lyric": "A distância"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "Me tira pouco a pouco a esperança"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "De ter você comigo novamente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "E7",
+       "col": 31
+      }
+     ],
+     "lyric": "E reviver aquele nosso grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": " As lembranças",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 7
+      }
+     ],
+     "lyric": " A distância"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": " As lembranças"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 7
+      }
+     ],
+     "lyric": " A distância"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "id": "vestido-de-seda",
+ "title": "Vestido de Seda",
+ "artist": "Teodoro e Sampaio",
+ "style": "raiz",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "defaultKey": "D",
+ "chorusFirstLine": "Vestido de seda o seu manequim",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/teodoro-e-sampaio/vestido-de-seda/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:45:47.514Z",
+ "parts": [
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Meu bem eu queria que você",
+    "Voltasse ao menos pra buscar",
+    "",
+    "Alguns objetos que na despedida",
+    "Você não levou",
+    "",
+    "Um batom usado caído",
+    "No canto da penteadeira",
+    "Um vestido velho cheio de poeira",
+    "Jogado no quarto com marcas de amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Meu bem eu queria que você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "Voltasse ao menos pra buscar"
+    },
+    {
+     "chords": [],
+     "lyric": "Alguns objetos que na despedida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 12
+      }
+     ],
+     "lyric": "Você não levou"
+    },
+    {
+     "chords": [],
+     "lyric": "Um batom usado caído",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "No canto da penteadeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 29
+      }
+     ],
+     "lyric": "Um vestido velho cheio de poeira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "D7",
+       "col": 22
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Jogado no quarto com marcas de amor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Vestido de seda o seu manequim",
+    "Também te deixou",
+    "Ai no cantinho não tem mais valor",
+    "Se não tem aquela que tanto te usou",
+    "",
+    "Eu também não passo de um trapo humano",
+    "Sem minha querida",
+    "Usado e jogado num canto da vida",
+    "Não sei o que faço sem meu grande amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "Vestido de seda o seu manequim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Também te deixou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 31
+      }
+     ],
+     "lyric": "Ai no cantinho não tem mais valor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Se não tem aquela que tanto te usou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "Eu também não passo de um trapo humano",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Sem minha querida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 29
+      }
+     ],
+     "lyric": "Usado e jogado num canto da vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "D7",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 36
+      }
+     ],
+     "lyric": "Não sei o que faço sem meu grande amor"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "G7",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D7",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu já nem acendo a luz do meu quarto",
+    "quando vou deitar",
+    "",
+    "Porque no escuro não vejo no espelho",
+    "Meus olhos chorando",
+    "",
+    "Não vou na cozinha pra não ver",
+    "dois copos vazios na mesa",
+    "Fazendo lembrar com tanta tristeza",
+    "Da última noite que nós nos amamos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu já nem acendo a luz do meu quarto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "quando vou deitar"
+    },
+    {
+     "chords": [],
+     "lyric": "Porque no escuro não vejo no espelho",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 15
+      }
+     ],
+     "lyric": "Meus olhos chorando"
+    },
+    {
+     "chords": [],
+     "lyric": "Não vou na cozinha pra não ver",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "dois copos vazios na mesa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 31
+      }
+     ],
+     "lyric": "Fazendo lembrar com tanta tristeza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      },
+      {
+       "chord": "D7",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Da última noite que nós nos amamos"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Vestido de seda o seu manequim",
+    "Também te deixou",
+    "Ai no cantinho não tem mais valor",
+    "Se não tem aquela que tanto te usou",
+    "",
+    "Eu também não passo de um trapo humano",
+    "Sem minha querida",
+    "Usado e jogado num canto da vida",
+    "Não sei o que faço sem meu grande amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "Vestido de seda o seu manequim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Também te deixou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 31
+      }
+     ],
+     "lyric": "Ai no cantinho não tem mais valor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Se não tem aquela que tanto te usou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "Eu também não passo de um trapo humano",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Sem minha querida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 29
+      }
+     ],
+     "lyric": "Usado e jogado num canto da vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "D7",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 36
+      }
+     ],
+     "lyric": "Não sei o que faço sem meu grande amor"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D7/F#",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

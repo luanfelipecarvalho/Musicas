@@ -1,0 +1,611 @@
+{
+ "id": "seu-amor-ainda-tudo",
+ "title": "Seu Amor Ainda É Tudo",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Dm",
+ "chorusFirstLine": "Daquele momento até hoje esperei você",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/seu-amor-ainda-tudo/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:22:48.052Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Bb9",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "Dm",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Muito prazer em revê-la, você está bonita",
+    "Muito elegante, mais jovem, tão cheia de vida",
+    "Eu ainda falo de flores e declamo   seu nome",
+    "Mesmo os meus dedos me traem, discam o seu telefone"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 1
+      },
+      {
+       "chord": "Gm",
+       "col": 33
+      },
+      {
+       "chord": "Gm7",
+       "col": 42
+      },
+      {
+       "chord": "Gm",
+       "col": 47
+      }
+     ],
+     "lyric": "Muito prazer em revê-la, você está bonita"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "Dm",
+       "col": 34
+      },
+      {
+       "chord": "A",
+       "col": 45
+      }
+     ],
+     "lyric": "Muito elegante, mais jovem, tão cheia de vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Gm",
+       "col": 33
+      },
+      {
+       "chord": "Gm7",
+       "col": 44
+      },
+      {
+       "chord": "Gm",
+       "col": 49
+      }
+     ],
+     "lyric": "Eu ainda falo de flores e declamo   seu nome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 40
+      },
+      {
+       "chord": "A",
+       "col": 51
+      }
+     ],
+     "lyric": "Mesmo os meus dedos me traem, discam o seu telefone"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "É minha cara, eu mudei, minha cara",
+    "Mas por dentro eu não mudo",
+    "O sentimento não para, a doença não sara",
+    "Seu amor ainda é tudo, tudo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "D7M",
+       "col": 9
+      },
+      {
+       "chord": "D6",
+       "col": 20
+      },
+      {
+       "chord": "D7M",
+       "col": 31
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "É minha cara, eu mudei, minha cara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 23
+      },
+      {
+       "chord": "D4/F#",
+       "col": 26
+      }
+     ],
+     "lyric": "Mas por dentro eu não mudo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 37
+      }
+     ],
+     "lyric": "O sentimento não para, a doença não sara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Seu amor ainda é tudo, tudo"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Daquele momento até hoje esperei  você",
+    "Daquele maldito momento até hoje, só você",
+    "Eu sei que o culpado de não ter você sou eu",
+    "E esse medo terrível de amar outra vez é meu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "D7M",
+       "col": 11
+      },
+      {
+       "chord": "Bm",
+       "col": 21
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      },
+      {
+       "chord": "Em7",
+       "col": 38
+      },
+      {
+       "chord": "Em",
+       "col": 43
+      }
+     ],
+     "lyric": "Daquele momento até hoje esperei  você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 35
+      },
+      {
+       "chord": "A",
+       "col": 42
+      }
+     ],
+     "lyric": "Daquele maldito momento até hoje, só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "D7M",
+       "col": 17
+      },
+      {
+       "chord": "Bm",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 38
+      },
+      {
+       "chord": "Em7",
+       "col": 44
+      },
+      {
+       "chord": "Em",
+       "col": 49
+      }
+     ],
+     "lyric": "Eu sei que o culpado de não ter você sou eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      }
+     ],
+     "lyric": "E esse medo terrível de amar outra vez é meu"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Bb9",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "Dm",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Sei não devia dizer, disse   perdoa",
+    "Bem que eu queria encontrá-la e sorrir numa boa",
+    "Mas convenhamos, a vida nos faz   tão pequenos",
+    "Nos preparamos pra muito e choramos por menos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 1
+      },
+      {
+       "chord": "Gm",
+       "col": 26
+      },
+      {
+       "chord": "Gm7",
+       "col": 35
+      },
+      {
+       "chord": "Gm",
+       "col": 40
+      }
+     ],
+     "lyric": "Sei não devia dizer, disse   perdoa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Dm",
+       "col": 47
+      },
+      {
+       "chord": "A",
+       "col": 51
+      }
+     ],
+     "lyric": "  Bem que eu queria encontrá-la e sorrir numa boa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Gm",
+       "col": 33
+      },
+      {
+       "chord": "Gm7",
+       "col": 49
+      }
+     ],
+     "lyric": "  Mas convenhamos, a vida nos faz   tão pequenos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 33
+      },
+      {
+       "chord": "A",
+       "col": 48
+      }
+     ],
+     "lyric": "  Nos preparamos pra muito e choramos por menos"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "É minha cara, eu mudei, minha cara",
+    "Mas por dentro eu não mudo",
+    "O sentimento não para, a doença não sara",
+    "Seu amor ainda é tudo, tudo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "D7M",
+       "col": 9
+      },
+      {
+       "chord": "D6",
+       "col": 20
+      },
+      {
+       "chord": "D7M",
+       "col": 31
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "É minha cara, eu mudei, minha cara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 23
+      },
+      {
+       "chord": "D4/F#",
+       "col": 26
+      }
+     ],
+     "lyric": "Mas por dentro eu não mudo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 37
+      }
+     ],
+     "lyric": "O sentimento não para, a doença não sara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Seu amor ainda é tudo, tudo"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Daquele momento até hoje esperei  você",
+    "Daquele maldito momento até hoje, só você",
+    "Eu sei que o culpado de não ter você sou eu",
+    "E esse medo terrível de amar outra vez é meu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "D7M",
+       "col": 11
+      },
+      {
+       "chord": "Bm",
+       "col": 21
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      },
+      {
+       "chord": "Em7",
+       "col": 38
+      },
+      {
+       "chord": "Em",
+       "col": 43
+      }
+     ],
+     "lyric": "Daquele momento até hoje esperei  você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 35
+      },
+      {
+       "chord": "A",
+       "col": 42
+      }
+     ],
+     "lyric": "Daquele maldito momento até hoje, só você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "D7M",
+       "col": 17
+      },
+      {
+       "chord": "Bm",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 38
+      },
+      {
+       "chord": "Em7",
+       "col": 44
+      },
+      {
+       "chord": "Em",
+       "col": 49
+      }
+     ],
+     "lyric": "Eu sei que o culpado de não ter você sou eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 42
+      },
+      {
+       "chord": "G",
+       "col": 45
+      },
+      {
+       "chord": "D",
+       "col": 48
+      }
+     ],
+     "lyric": "E esse medo terrível de amar outra vez é meu"
+    }
+   ]
+  }
+ ]
+}

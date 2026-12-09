@@ -1,0 +1,784 @@
+{
+ "id": "te-amar-foi-ilusao",
+ "title": "Te Amar Foi Ilusão",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Vai encontrar",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/te-amar-foi-ilusao/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:20:48.993Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Eu sei",
+    "Talvez eu tenha sufocado",
+    "O teu sentimento",
+    "Não consegui sintonizar",
+    "Teu pensamento",
+    "Sabendo que você queria",
+    "Arrancar de mim",
+    "Me deixando assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "C7M",
+       "col": 7
+      }
+     ],
+     "lyric": "Eu sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "Talvez eu tenha sufocado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "G2",
+       "col": 18
+      }
+     ],
+     "lyric": "O teu sentimento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Não consegui sintonizar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "F7M(2)/C",
+       "col": 15
+      }
+     ],
+     "lyric": "Teu pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "Sabendo que você queria"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      }
+     ],
+     "lyric": "Arrancar de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G2",
+       "col": 7
+      }
+     ],
+     "lyric": "Me deixando assim"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Não sei",
+    "",
+    "Será que eu me enganei",
+    "O tempo todo com o seu olhar",
+    "E apesar de tudo o que vivi",
+    "Eu me deixei levar",
+    "Que ilusão",
+    "Foi te amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      }
+     ],
+     "lyric": "Não sei"
+    },
+    {
+     "chords": [],
+     "lyric": "Será que eu me enganei",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "C7M",
+       "col": 29
+      }
+     ],
+     "lyric": "O tempo todo com o seu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      }
+     ],
+     "lyric": "E apesar de tudo o que vivi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "F/A",
+       "col": 17
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      }
+     ],
+     "lyric": "Eu me deixei levar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "Que ilusão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F/A",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 11
+      },
+      {
+       "chord": "Am7",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 22
+      },
+      {
+       "chord": "Am7",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "    Foi te amar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Vai en__con_trar",
+    "Alguém que você ame",
+    "E que te faça o que fez comigo",
+    "E vai chorar cada lágrima",
+    "Que um dia derramei por te querer",
+    "Por te  amar",
+    "",
+    "E vai  sen__tir",
+    "A dor da indiferença desse alguém",
+    "Que só te engana",
+    "Vai aprender a viver",
+    "E dar valor no amor de quem te ama"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Am7",
+       "col": 7
+      },
+      {
+       "chord": "G/B",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "C7M",
+       "col": 20
+      }
+     ],
+     "lyric": "   Vai en__con_trar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "Alguém que você ame"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "E que te faça o que fez comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": "E vai chorar cada lágrima"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 31
+      },
+      {
+       "chord": "Am7",
+       "col": 35
+      }
+     ],
+     "lyric": "Que um dia derramei por te querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "Am7",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": "Por te  amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 3
+      },
+      {
+       "chord": "G/B",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "C7M",
+       "col": 16
+      }
+     ],
+     "lyric": "E vai  sen__tir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      }
+     ],
+     "lyric": "A dor da indiferença desse alguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Que só te engana"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Vai aprender a viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 35
+      }
+     ],
+     "lyric": "E dar valor no amor de quem te ama"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am7",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "Am7",
+       "col": 14
+      },
+      {
+       "chord": "Dm",
+       "col": 19
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F/A",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "C7(2/4)",
+       "col": 13
+      },
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Não sei",
+    "Será que eu me enganei",
+    "O tempo todo com o seu olhar",
+    "E apesar de tudo o que vivi",
+    "Eu me deixei levar",
+    "Que ilusão",
+    "Foi te amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Não sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "Será que eu me enganei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "C7M",
+       "col": 29
+      }
+     ],
+     "lyric": "O tempo todo com o seu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      }
+     ],
+     "lyric": "E apesar de tudo o que vivi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "F/A",
+       "col": 19
+      },
+      {
+       "chord": "G/B",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu me deixei levar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "Que ilusão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F/A",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 11
+      },
+      {
+       "chord": "Am7",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 22
+      },
+      {
+       "chord": "Am7",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "    Foi te amar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Vai en__con_trar",
+    "Alguém que você ame",
+    "E que te faça o que fez comigo",
+    "E vai chorar cada lágrima",
+    "Que um dia derramei por te querer",
+    "Por te amar",
+    "",
+    "E vai  sen__tir",
+    "A dor da indiferença desse alguém",
+    "Que só te engana",
+    "Vai aprender a viver",
+    "E dar valor no amor de quem te ama"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Am7",
+       "col": 7
+      },
+      {
+       "chord": "G/B",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "C7M",
+       "col": 20
+      }
+     ],
+     "lyric": "   Vai en__con_trar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "Alguém que você ame"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "E que te faça o que fez comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": "E vai chorar cada lágrima"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 31
+      },
+      {
+       "chord": "Am7",
+       "col": 35
+      }
+     ],
+     "lyric": "Que um dia derramei por te querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "Am7",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": "Por te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 3
+      },
+      {
+       "chord": "G/B",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "C7M",
+       "col": 16
+      }
+     ],
+     "lyric": "E vai  sen__tir",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 3
+      }
+     ],
+     "lyric": "A dor da indiferença desse alguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Que só te engana"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Vai aprender a viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "E dar valor no amor de quem te ama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

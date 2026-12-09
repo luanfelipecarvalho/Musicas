@@ -1,0 +1,747 @@
+{
+ "id": "faz-de-conta",
+ "title": "Faz de Conta",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Por que será que deu seu telefone?",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/faz-de-conta/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:26:03.956Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "O que será que tá acontecendo",
+    "Eu não consigo te entender",
+    "Talvez você esteja me aprontando",
+    "E eu aqui me acabando",
+    "De saudade de você",
+    "",
+    "Por que será que deu seu telefone?",
+    "Se eu ligo pra você você nem liga",
+    "Se não atende então me desespero",
+    "Será que a mulher que eu quero",
+    "Não passa de uma bandida",
+    "",
+    "Não, não pode ser",
+    "Não posso acreditar",
+    "Que era tudo mentira",
+    "O que me disse o seu olhar",
+    "",
+    "Não, não pode ser",
+    "Tô de cabeça tonta",
+    "Não faça do amor um jogo",
+    "De faz de conta",
+    "",
+    "Não, não pode ser",
+    "Não posso acreditar",
+    "Que era tudo mentira",
+    "O que me disse o seu olhar",
+    "",
+    "Não, não pode ser",
+    "Tô de cabeça tonta",
+    "Não faça do amor um jogo",
+    "De faz de conta"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "O que será que tá acontecendo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu não consigo te entender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 28
+      }
+     ],
+     "lyric": "Talvez você esteja me aprontando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "E eu aqui me acabando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "De saudade de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 30
+      },
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "Por que será que deu seu telefone?",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Se eu ligo pra você você nem liga"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Se não atende então me desespero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "Será que a mulher que eu quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Não passa de uma bandida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Não, não pode ser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Não posso acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Que era tudo mentira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "O que me disse o seu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Não, não pode ser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Tô de cabeça tonta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Não faça do amor um jogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "De faz de conta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Não, não pode ser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Não posso acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Que era tudo mentira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "O que me disse o seu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Não, não pode ser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Tô de cabeça tonta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Não faça do amor um jogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "De faz de conta"
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "Por que será que deu seu telefone?",
+    "Se eu ligo pra você você nem liga",
+    "Se não atende então me desespero",
+    "Será que a mulher que eu quero",
+    "Não passa de uma bandida",
+    "",
+    "Não, não pode ser",
+    "Não posso acreditar",
+    "Que era tudo mentira",
+    "O que me disse o seu olhar",
+    "",
+    "Não, não pode ser",
+    "Tô de cabeça tonta",
+    "Não faça do amor um jogo",
+    "De faz de conta",
+    "",
+    "Não, não pode ser",
+    "Não posso acreditar",
+    "Que era tudo mentira",
+    "O que me disse o seu olhar",
+    "",
+    "Não, não pode ser",
+    "Tô de cabeça tonta",
+    "Não faça do amor um jogo",
+    "De faz de conta",
+    "",
+    "Não, não pode ser"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 30
+      },
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "Por que será que deu seu telefone?",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Se eu ligo pra você você nem liga"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Se não atende então me desespero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "Será que a mulher que eu quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Não passa de uma bandida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Não, não pode ser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Não posso acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Que era tudo mentira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "O que me disse o seu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Não, não pode ser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Tô de cabeça tonta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Não faça do amor um jogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "De faz de conta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      }
+     ],
+     "lyric": "Não, não pode ser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Não posso acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Que era tudo mentira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "O que me disse o seu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      }
+     ],
+     "lyric": "Não, não pode ser",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Tô de cabeça tonta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Não faça do amor um jogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "De faz de conta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "Não, não pode ser",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

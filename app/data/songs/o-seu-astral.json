@@ -1,0 +1,629 @@
+{
+ "id": "o-seu-astral",
+ "title": "Seu Astral",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Eu viajei no seu olhar",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/o-seu-astral/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:43:44.509Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A2",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 7
+      },
+      {
+       "chord": "A2",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A2",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 7
+      },
+      {
+       "chord": "A2",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Fico sozinho pensando em você",
+    "Vejo imagens, retratos de nós",
+    "Olho pro espelho, sinto o meu coração",
+    "Ouço baixinho o som da sua voz",
+    "",
+    "Dizendo pra mim que é sobrenatural",
+    "Esse amor fora do normal",
+    "Dizendo pra mim que sou o seu astral",
+    "Que esse amor que está em mim é tão real"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Fico sozinho pensando em você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Bm",
+       "col": 18
+      }
+     ],
+     "lyric": "Vejo imagens, retratos de nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Olho pro espelho, sinto o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 17
+      }
+     ],
+     "lyric": "Ouço baixinho o som da sua voz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      }
+     ],
+     "lyric": "Dizendo pra mim que é sobrenatural",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 7
+      }
+     ],
+     "lyric": "Esse amor fora do normal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      }
+     ],
+     "lyric": "Dizendo pra mim que sou o seu astral"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 11
+      }
+     ],
+     "lyric": "Que esse amor que está em mim é tão real"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu viajei no seu olhar",
+    "No teu sor_riso",
+    "Nos teus segredos",
+    "Eu descobri o que é amar",
+    "Pe lo  toque dos seus beijos",
+    "",
+    "Eu viajei no seu olhar",
+    "No teu sor_riso",
+    "Nos teus segredos",
+    "Eu descobri o que é amar",
+    "Pe lo  toque dos seus beijos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu viajei no seu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 10
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      }
+     ],
+     "lyric": "No teu sor_riso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 13
+      }
+     ],
+     "lyric": "Nos teus segredos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu descobri o que é amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A2",
+       "col": 4
+      },
+      {
+       "chord": "Bm",
+       "col": 8
+      },
+      {
+       "chord": "A2",
+       "col": 23
+      }
+     ],
+     "lyric": "Pe lo  toque dos seus beijos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu viajei no seu olhar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 10
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      }
+     ],
+     "lyric": "No teu sor_riso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 13
+      }
+     ],
+     "lyric": "Nos teus segredos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu descobri o que é amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A2",
+       "col": 4
+      },
+      {
+       "chord": "Bm",
+       "col": 8
+      },
+      {
+       "chord": "A2",
+       "col": 23
+      }
+     ],
+     "lyric": "Pe lo  toque dos seus beijos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A2",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 7
+      },
+      {
+       "chord": "A2",
+       "col": 11
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A2",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 7
+      },
+      {
+       "chord": "A2",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Fico sozinho pensando em você",
+    "Vejo imagens, retratos de nós",
+    "Olho pro espelho, sinto o meu coração",
+    "Ouço baixinho o som da sua voz",
+    "",
+    "Dizendo pra mim que é sobrenatural",
+    "Esse amor fora do normal",
+    "Dizendo pra mim que sou o seu astral",
+    "Que esse amor que está em mim é tão real"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Fico sozinho pensando em você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A2",
+       "col": 18
+      },
+      {
+       "chord": "Bm",
+       "col": 27
+      }
+     ],
+     "lyric": "Vejo imagens, retratos de nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 27
+      }
+     ],
+     "lyric": "Olho pro espelho, sinto o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 17
+      }
+     ],
+     "lyric": "Ouço baixinho o som da sua voz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      }
+     ],
+     "lyric": "Dizendo pra mim que é sobrenatural",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 7
+      }
+     ],
+     "lyric": "Esse amor fora do normal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      }
+     ],
+     "lyric": "Dizendo pra mim que sou o seu astral"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 11
+      }
+     ],
+     "lyric": "Que esse amor que está em mim é tão real"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu viajei no seu olhar",
+    "No teu sor_riso",
+    "Nos teus segredos",
+    "Eu descobri o que é amar",
+    "Pe lo  toque dos seus beijos",
+    "",
+    "Eu viajei no seu olhar",
+    "No teu sor_riso",
+    "Nos teus segredos",
+    "Eu descobri o que é amar",
+    "Pe lo  toque dos seus beijos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu viajei no seu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 10
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      }
+     ],
+     "lyric": "No teu sor_riso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 13
+      }
+     ],
+     "lyric": "Nos teus segredos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu descobri o que é amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A2",
+       "col": 4
+      },
+      {
+       "chord": "Bm",
+       "col": 8
+      },
+      {
+       "chord": "A2",
+       "col": 23
+      }
+     ],
+     "lyric": "Pe lo  toque dos seus beijos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu viajei no seu olhar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 10
+      },
+      {
+       "chord": "Bm",
+       "col": 14
+      }
+     ],
+     "lyric": "No teu sor_riso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A2",
+       "col": 13
+      }
+     ],
+     "lyric": "Nos teus segredos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu descobri o que é amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "A2",
+       "col": 4
+      },
+      {
+       "chord": "Bm",
+       "col": 8
+      },
+      {
+       "chord": "A2",
+       "col": 23
+      }
+     ],
+     "lyric": "Pe lo  toque dos seus beijos"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "A2",
+       "col": 3
+      },
+      {
+       "chord": "Bm",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "id": "meu-primeiro-amor",
+ "title": "Meu Primeiro Amor",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Saudade palavra triste quando se perde um grande amor",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/meu-primeiro-amor/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:25:40.319Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Saudade palavra triste quando se perde um grande amor",
+    "Na estrada longa da vida eu vou chorando a minha dor",
+    "Igual a uma borboleta vagando triste por sobre a flor",
+    "Teu nome sempre em meus lábios irei chamando por onde for",
+    "Você nem se quer se lembra de ouvir a voz deste sofredor",
+    "Que implora por teus carinhos só um pouquinho do seu amor",
+    "Meu primeiro amor, tão cedo acabou só a dor",
+    "Deixou nesse peito meu",
+    "Meu primeiro amor, foi como uma flor que desabrochou e logo morreu",
+    "Nessa solidão, sem ter alegria o que me alivia",
+    "São meus tristes \"ais\"",
+    "São prantos de dor, que dos olhos caem",
+    "E porque bem sei, quem eu tanto amei Não verei jamais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 4
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 51
+      }
+     ],
+     "lyric": "Saudade palavra triste quando se perde um grande amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 49
+      }
+     ],
+     "lyric": "Na estrada longa da vida eu vou chorando a minha dor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 51
+      }
+     ],
+     "lyric": "Igual a uma borboleta vagando triste por sobre a flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 54
+      }
+     ],
+     "lyric": "Teu nome sempre em meus lábios irei chamando por onde for"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 39
+      },
+      {
+       "chord": "Dm",
+       "col": 52
+      }
+     ],
+     "lyric": "Você nem se quer se lembra de ouvir a voz deste sofredor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 24
+      },
+      {
+       "chord": "E",
+       "col": 42
+      },
+      {
+       "chord": "A",
+       "col": 53
+      }
+     ],
+     "lyric": "Que implora por teus carinhos só um pouquinho do seu amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "Meu primeiro amor, tão cedo acabou só a dor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Deixou nesse peito meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 32
+      },
+      {
+       "chord": "E7",
+       "col": 43
+      },
+      {
+       "chord": "A",
+       "col": 59
+      }
+     ],
+     "lyric": "Meu primeiro amor, foi como uma flor que desabrochou e logo morreu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 43
+      }
+     ],
+     "lyric": "Nessa solidão, sem ter alegria o que me alivia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "São meus tristes \"ais\""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 34
+      },
+      {
+       "chord": "F#m7",
+       "col": 39
+      }
+     ],
+     "lyric": "São prantos de dor, que dos olhos caem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 11
+      },
+      {
+       "chord": "E7",
+       "col": 32
+      },
+      {
+       "chord": "A",
+       "col": 38
+      },
+      {
+       "chord": "Dm",
+       "col": 46
+      },
+      {
+       "chord": "A",
+       "col": 51
+      }
+     ],
+     "lyric": "E porque bem sei, quem eu tanto amei Não verei jamais"
+    }
+   ]
+  }
+ ]
+}

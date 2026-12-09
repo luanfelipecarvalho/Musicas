@@ -1,0 +1,304 @@
+{
+ "id": "marianne",
+ "title": "Marianne",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "No dia do aniversário do nosso namoro",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/marianne/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:25:24.149Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "No dia do aniversário do nosso namoro",
+    "Acordei até mais cedo",
+    "Doidinho pra te ver",
+    "E de repente ouvi a campainha",
+    "E que surpresa",
+    "Quando eu abri a porta",
+    "Flores mandadas por você",
+    "",
+    "Quase não acreditei",
+    "Que elas eram para mim",
+    "Mas quando li o bilhete que dizia assim",
+    "O nosso amor foi bom enquanto durou",
+    "",
+    "E eu chorando e segurando o maldito buquê",
+    "Perdido ainda tentando entender por quê",
+    "Nesse desespero comecei a te chamar",
+    "",
+    "Marianne você me prendeu",
+    "Depois diz que não me quer",
+    "Choro e grito por seu nome",
+    "Marianne",
+    "",
+    "Com você meu mundo é mais feliz",
+    "Bate forte o coração",
+    "Volta e vem amor me ame",
+    "Marianne",
+    "",
+    "Volta e vem amor me ame",
+    "Marianne"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 33
+      }
+     ],
+     "lyric": "No dia do aniversário do nosso namoro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 18
+      }
+     ],
+     "lyric": "Acordei até mais cedo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Doidinho pra te ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "E de repente ouvi a campainha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 9
+      }
+     ],
+     "lyric": "E que surpresa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "Quando eu abri a porta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Flores mandadas por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      }
+     ],
+     "lyric": "Quase não acreditei",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 19
+      }
+     ],
+     "lyric": "Que elas eram para mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "Mas quando li o bilhete que dizia assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "O nosso amor foi bom enquanto durou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 37
+      }
+     ],
+     "lyric": "E eu chorando e segurando o maldito buquê",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "Perdido ainda tentando entender por quê"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 32
+      },
+      {
+       "chord": "F",
+       "col": 40
+      },
+      {
+       "chord": "G",
+       "col": 44
+      }
+     ],
+     "lyric": "Nesse desespero comecei a te chamar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": "Marianne você me prendeu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 7
+      }
+     ],
+     "lyric": "Depois diz que não me quer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 10
+      }
+     ],
+     "lyric": "Choro e grito por seu nome"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "Marianne"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Com você meu mundo é mais feliz",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 3
+      }
+     ],
+     "lyric": "Bate forte o coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Volta e vem amor me ame"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": "Marianne"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Volta e vem amor me ame",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "Marianne"
+    }
+   ]
+  }
+ ]
+}

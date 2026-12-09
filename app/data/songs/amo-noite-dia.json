@@ -1,0 +1,663 @@
+{
+ "id": "amo-noite-dia",
+ "title": "Amo Noite e Dia",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "C#m",
+ "chorusFirstLine": "Iê iê",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/amo-noite-dia/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:43:14.047Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "B4",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Tem um pedaço do meu peito",
+    "",
+    "Bem colado ao teu",
+    "Alguma chave, algum segredo",
+    "",
+    "Que me prende ao seu",
+    "Teu jeito perigoso de me conquistar",
+    "Teu jeito tão gostoso de me abraçar",
+    "",
+    "Tudo se perde se transforma",
+    "",
+    "Se ninguém te vê",
+    "Eu busco às vezes nos detalhes",
+    "",
+    "Encontrar você",
+    "O tempo já não passa",
+    "Só anda pra trás",
+    "Me perco nessa estrada",
+    "Não aguento mais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 26
+      }
+     ],
+     "lyric": "    Tem um pedaço do meu peito"
+    },
+    {
+     "chords": [],
+     "lyric": "Bem colado ao teu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 28
+      }
+     ],
+     "lyric": "    Alguma chave, algum segredo"
+    },
+    {
+     "chords": [],
+     "lyric": "Que me prende ao seu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 19
+      }
+     ],
+     "lyric": "    Teu jeito perigoso de me conquistar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E5",
+       "col": 0
+      },
+      {
+       "chord": "B4",
+       "col": 21
+      }
+     ],
+     "lyric": "   Teu jeito tão gostoso de me abraçar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 27
+      }
+     ],
+     "lyric": "    Tudo se perde se transforma",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Se ninguém te vê",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 29
+      }
+     ],
+     "lyric": "    Eu busco às vezes nos detalhes"
+    },
+    {
+     "chords": [],
+     "lyric": "Encontrar você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 19
+      }
+     ],
+     "lyric": "    O tempo já não passa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E5",
+       "col": 17
+      }
+     ],
+     "lyric": "Só anda pra trás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B4",
+       "col": 19
+      }
+     ],
+     "lyric": "Me perco nessa estrada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 17
+      },
+      {
+       "chord": "B4",
+       "col": 20
+      }
+     ],
+     "lyric": "Não aguento mais"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Iê iê",
+    "Passo o dia, passo a noite",
+    "Tô apaixonado",
+    "Coração no peito sofre",
+    "Sem você do lado",
+    "Dessa vez tudo é real, nada de fantasia",
+    "Saiba que eu te amo,  amo noite e dia"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "  Iê iê"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 26
+      }
+     ],
+     "lyric": "    Passo o dia, passo a noite"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": "Tô apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B4",
+       "col": 18
+      }
+     ],
+     "lyric": "Coração no peito sofre"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 17
+      }
+     ],
+     "lyric": "Sem você do lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 19
+      },
+      {
+       "chord": "E",
+       "col": 37
+      }
+     ],
+     "lyric": "Dessa vez tudo é real, nada de fantasia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B4",
+       "col": 20
+      }
+     ],
+     "lyric": "Saiba que eu te amo,  amo noite e dia"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Tem um pedaço do meu peito",
+    "",
+    "Bem colado ao teu",
+    "Alguma chave, algum segredo",
+    "",
+    "Que me prende ao seu",
+    "Teu jeito perigoso de me conquistar",
+    "Teu jeito tão gostoso de me abraçar",
+    "",
+    "Tudo se perde se transforma",
+    "",
+    "Se ninguém te vê",
+    "Eu busco às vezes nos detalhes",
+    "",
+    "Encontrar você",
+    "O tempo já não passa",
+    "Só anda pra trás",
+    "Me perco nessa estrada",
+    "Não aguento mais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 26
+      }
+     ],
+     "lyric": "    Tem um pedaço do meu peito"
+    },
+    {
+     "chords": [],
+     "lyric": "Bem colado ao teu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 28
+      }
+     ],
+     "lyric": "    Alguma chave, algum segredo"
+    },
+    {
+     "chords": [],
+     "lyric": "Que me prende ao seu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 19
+      }
+     ],
+     "lyric": "    Teu jeito perigoso de me conquistar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E5",
+       "col": 0
+      },
+      {
+       "chord": "B4",
+       "col": 21
+      }
+     ],
+     "lyric": "   Teu jeito tão gostoso de me abraçar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 27
+      }
+     ],
+     "lyric": "    Tudo se perde se transforma",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Se ninguém te vê",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 29
+      }
+     ],
+     "lyric": "    Eu busco às vezes nos detalhes"
+    },
+    {
+     "chords": [],
+     "lyric": "Encontrar você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 20
+      }
+     ],
+     "lyric": "    O tempo já não passa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E5",
+       "col": 17
+      }
+     ],
+     "lyric": "Só anda pra trás"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B4",
+       "col": 19
+      }
+     ],
+     "lyric": "Me perco nessa estrada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 17
+      },
+      {
+       "chord": "B4",
+       "col": 20
+      }
+     ],
+     "lyric": "Não aguento mais"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Iê iê",
+    "Passo o dia, passo a noite",
+    "Tô apaixonado",
+    "Coração no peito sofre",
+    "Sem você do lado",
+    "Dessa vez tudo é real, nada de fantasia",
+    "Saiba que eu te amo,  amo noite e dia",
+    "",
+    "Passo o dia, passo a noite",
+    "Tô apaixonado",
+    "Coração no peito sofre",
+    "Sem você do lado",
+    "Dessa vez tudo é real nada de fantasia",
+    "Saiba que eu te amo,  amo noite e dia"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": " Iê iê"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 26
+      }
+     ],
+     "lyric": "    Passo o dia, passo a noite"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": "Tô apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B4",
+       "col": 18
+      }
+     ],
+     "lyric": "Coração no peito sofre"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 17
+      }
+     ],
+     "lyric": "Sem você do lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 19
+      },
+      {
+       "chord": "E",
+       "col": 37
+      }
+     ],
+     "lyric": "Dessa vez tudo é real, nada de fantasia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B4",
+       "col": 20
+      }
+     ],
+     "lyric": "Saiba que eu te amo,  amo noite e dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 26
+      }
+     ],
+     "lyric": "    Passo o dia, passo a noite",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": "Tô apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B4",
+       "col": 18
+      }
+     ],
+     "lyric": "Coração no peito sofre"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 17
+      }
+     ],
+     "lyric": "Sem você do lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A9",
+       "col": 19
+      },
+      {
+       "chord": "E",
+       "col": 36
+      }
+     ],
+     "lyric": "Dessa vez tudo é real nada de fantasia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B4",
+       "col": 20
+      }
+     ],
+     "lyric": "Saiba que eu te amo,  amo noite e dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "B4",
+       "col": 12
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "A9",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "B4",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

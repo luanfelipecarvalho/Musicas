@@ -1,0 +1,640 @@
+{
+ "id": "antes-de-voltar-pra-casa",
+ "title": "Antes de Voltar Pra Casa",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Então não se feche em outro mundo pra fugir de mim",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/antes-de-voltar-pra-casa/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:39:43.556Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Antes de voltar pra casa diga pro seu coração",
+    "Esquecer as mágoas que ficaram da nossa paixão",
+    "Quando um amor termina fica fácil esquecer",
+    "Você quer meus beijos e eu desejo tanto ter você",
+    "",
+    "Então não se feche em outro mundo pra fugir de mim",
+    "Nossa história de amor não pode terminar assim",
+    "Sempre um dizendo que o outro nunca tem razão",
+    "E segurar no peito esse medo de pedir perdão",
+    "",
+    "Quando fico em seus braços",
+    "Me faz bem o seu perfume",
+    "Sem você na minha vida",
+    "Quase morro de ciúme",
+    "De ciúme",
+    "Abre essa porta de uma vez e traz pra mim felicidade",
+    "Joga pra fora do meu peito esta saudade",
+    "Abre essa porta de uma vez",
+    "Pra que lembrar o que é passado?",
+    "Quero você aqui pra sempre do meu lado",
+    "",
+    "Então não se feche em outro mundo pra fugir de mim",
+    "(Oh  não, oh não, oh não)",
+    "Nossa história de amor não pode terminar assim",
+    "Sempre um dizendo que o outro nunca tem razão",
+    "E segurar no peito esse medo de pedir perdão",
+    "",
+    "Quando fico em seus braços",
+    "Me faz bem o seu perfume",
+    "Sem você na minha vida",
+    "Quase morro de ciúme",
+    "De ciúme",
+    "",
+    "Abre essa porta de uma vez e traz pra mim felicidade",
+    "Joga pra fora do meu peito esta saudade",
+    "Abre essa porta de uma vez",
+    "Pra que lembrar o que é passado?",
+    "Quero você aqui pra sempre do meu lado",
+    "",
+    "Abre essa porta de uma vez e traz pra mim felicidade",
+    "Joga pra fora do meu peito esta saudade",
+    "Abre essa porta de uma vez",
+    "Pra que lembrar o que é passado?",
+    "Quero você aqui pra sempre do meu lado",
+    "",
+    "Do meu lado",
+    "Do meu lado"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 3
+      },
+      {
+       "chord": "Bm7",
+       "col": 9
+      },
+      {
+       "chord": "D/F#",
+       "col": 14
+      },
+      {
+       "chord": "Bm7",
+       "col": 20
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 1
+      },
+      {
+       "chord": "D4",
+       "col": 41
+      },
+      {
+       "chord": "D",
+       "col": 44
+      }
+     ],
+     "lyric": "Antes de voltar pra casa diga pro seu coração",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 42
+      }
+     ],
+     "lyric": "Esquecer as mágoas que ficaram da nossa paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 40
+      }
+     ],
+     "lyric": "Quando um amor termina fica fácil esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 45
+      },
+      {
+       "chord": "A",
+       "col": 49
+      }
+     ],
+     "lyric": "Você quer meus beijos e eu desejo tanto ter você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "D4",
+       "col": 48
+      },
+      {
+       "chord": "D",
+       "col": 51
+      }
+     ],
+     "lyric": "Então não se feche em outro mundo pra fugir de mim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 42
+      }
+     ],
+     "lyric": "Nossa história de amor não pode terminar assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Sempre um dizendo que o outro nunca tem razão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 40
+      },
+      {
+       "chord": "A",
+       "col": 44
+      }
+     ],
+     "lyric": "E segurar no peito esse medo de pedir perdão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "Quando fico em seus braços",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 0
+      },
+      {
+       "chord": "Bm7",
+       "col": 8
+      }
+     ],
+     "lyric": "  Me faz bem o seu perfume"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "Em",
+       "col": 19
+      }
+     ],
+     "lyric": "Sem você na minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A4",
+       "col": 7
+      },
+      {
+       "chord": "A7",
+       "col": 17
+      }
+     ],
+     "lyric": "Quase morro de ciúme"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "De ciúme"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 39
+      }
+     ],
+     "lyric": "Abre essa porta de uma vez e traz pra mim felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 23
+      },
+      {
+       "chord": "D",
+       "col": 37
+      }
+     ],
+     "lyric": "Joga pra fora do meu peito esta saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      },
+      {
+       "chord": "Bbº",
+       "col": 23
+      }
+     ],
+     "lyric": "Abre essa porta de uma vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 13
+      }
+     ],
+     "lyric": "Pra que lembrar o que é passado?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 21
+      },
+      {
+       "chord": "D",
+       "col": 35
+      }
+     ],
+     "lyric": "Quero você aqui pra sempre do meu lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 3
+      },
+      {
+       "chord": "Bm7",
+       "col": 9
+      },
+      {
+       "chord": "D/F#",
+       "col": 14
+      },
+      {
+       "chord": "Bm7",
+       "col": 20
+      },
+      {
+       "chord": "Bb",
+       "col": 25
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      }
+     ],
+     "lyric": "Então não se feche em outro mundo pra fugir de mim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb4",
+       "col": 0
+      },
+      {
+       "chord": "Eb",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [],
+     "lyric": "(Oh  não, oh não, oh não)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 42
+      }
+     ],
+     "lyric": "Nossa história de amor não pode terminar assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 41
+      }
+     ],
+     "lyric": "Sempre um dizendo que o outro nunca tem razão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb7",
+       "col": 0
+      },
+      {
+       "chord": "Eb",
+       "col": 40
+      },
+      {
+       "chord": "Bb7",
+       "col": 45
+      }
+     ],
+     "lyric": "E segurar no peito esse medo de pedir perdão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 8
+      }
+     ],
+     "lyric": "Quando fico em seus braços",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm7",
+       "col": 7
+      }
+     ],
+     "lyric": "Me faz bem o seu perfume"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 7
+      },
+      {
+       "chord": "Fm",
+       "col": 19
+      }
+     ],
+     "lyric": "Sem você na minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb4",
+       "col": 8
+      }
+     ],
+     "lyric": "Quase morro de ciúme"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb7",
+       "col": 5
+      }
+     ],
+     "lyric": "De ciúme"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 11
+      },
+      {
+       "chord": "Eb",
+       "col": 38
+      }
+     ],
+     "lyric": "Abre essa porta de uma vez e traz pra mim felicidade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 10
+      },
+      {
+       "chord": "Ab",
+       "col": 22
+      },
+      {
+       "chord": "Eb",
+       "col": 34
+      }
+     ],
+     "lyric": "Joga pra fora do meu peito esta saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 11
+      },
+      {
+       "chord": "Bº",
+       "col": 23
+      }
+     ],
+     "lyric": "Abre essa porta de uma vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm7",
+       "col": 9
+      }
+     ],
+     "lyric": "Pra que lembrar o que é passado?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 7
+      },
+      {
+       "chord": "Bb",
+       "col": 22
+      },
+      {
+       "chord": "Eb",
+       "col": 35
+      }
+     ],
+     "lyric": "Quero você aqui pra sempre do meu lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 11
+      },
+      {
+       "chord": "Eb",
+       "col": 38
+      }
+     ],
+     "lyric": "Abre essa porta de uma vez e traz pra mim felicidade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 10
+      },
+      {
+       "chord": "Ab",
+       "col": 22
+      },
+      {
+       "chord": "Eb",
+       "col": 34
+      }
+     ],
+     "lyric": "Joga pra fora do meu peito esta saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 11
+      },
+      {
+       "chord": "Bº",
+       "col": 23
+      }
+     ],
+     "lyric": "Abre essa porta de uma vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm7",
+       "col": 9
+      }
+     ],
+     "lyric": "Pra que lembrar o que é passado?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab",
+       "col": 7
+      },
+      {
+       "chord": "Bb",
+       "col": 22
+      },
+      {
+       "chord": "Eb",
+       "col": 35
+      },
+      {
+       "chord": "Cm7",
+       "col": 40
+      }
+     ],
+     "lyric": "Quero você aqui pra sempre do meu lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 8
+      },
+      {
+       "chord": "Cm7",
+       "col": 12
+      }
+     ],
+     "lyric": "Do meu lado",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 8
+      }
+     ],
+     "lyric": "Do meu lado"
+    }
+   ]
+  }
+ ]
+}

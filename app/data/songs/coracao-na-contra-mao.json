@@ -1,0 +1,520 @@
+{
+ "id": "coracao-na-contra-mao",
+ "title": "Coração Na Contramão",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Saí pela cidade louco de saudade chuva forte de paixão",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/coracao-na-contra-mao/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:39:55.893Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Te procurei pela casa dei de cara comigo",
+    "Não achei teu sorriso",
+    "Nem ao menos um toque de adeus",
+    "Te procurei no meu peito eu estava sozinho",
+    "Faltou o teu beijo faltou o teu corpo no meu",
+    "",
+    "Saí pela cidade louco de saudade chuva forte de paixão",
+    "Eu e a tristeza solidão acesa coração na contra-mão",
+    "",
+    "Quero encontrar meu amor",
+    "Volta pra mim por favor",
+    "Não dá pra viver assim",
+    "Falta um pedaço de mim",
+    "",
+    "Saí pela cidade louco de saudade chuva forte de paixão",
+    "Eu e a tristeza solidão acesa coração na contra-mão",
+    "",
+    "Quero encontrar meu amor",
+    "Volta pra mim por favor",
+    "Não dá pra viver assim",
+    "Falta um pedaço de mim",
+    "",
+    "Quero encontrar meu amor",
+    "Volta pra mim por favor",
+    "Não dá pra viver assim",
+    "Falta um pedaço de mim",
+    "",
+    "Quero encontrar meu amor",
+    "Volta pra mim por favor",
+    "Não dá pra viver assim",
+    "Falta um pedaço de mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 37
+      }
+     ],
+     "lyric": "Te procurei pela casa dei de cara comigo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": "Não achei teu sorriso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 25
+      },
+      {
+       "chord": "C",
+       "col": 29
+      },
+      {
+       "chord": "G",
+       "col": 32
+      }
+     ],
+     "lyric": "Nem ao menos um toque de adeus"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 37
+      }
+     ],
+     "lyric": "Te procurei no meu peito eu estava sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 22
+      },
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Faltou o teu beijo faltou o teu corpo no meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 36
+      },
+      {
+       "chord": "G",
+       "col": 51
+      }
+     ],
+     "lyric": "Saí pela cidade louco de saudade chuva forte de paixão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 34
+      },
+      {
+       "chord": "D",
+       "col": 49
+      },
+      {
+       "chord": "D4/A",
+       "col": 52
+      }
+     ],
+     "lyric": "Eu e a tristeza solidão acesa coração na contra-mão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      }
+     ],
+     "lyric": "Quero encontrar meu amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Volta pra mim por favor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "Não dá pra viver assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Falta um pedaço de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 17
+      },
+      {
+       "chord": "C",
+       "col": 36
+      },
+      {
+       "chord": "G",
+       "col": 51
+      }
+     ],
+     "lyric": "Saí pela cidade louco de saudade chuva forte de paixão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 34
+      },
+      {
+       "chord": "D",
+       "col": 49
+      },
+      {
+       "chord": "D4/A",
+       "col": 52
+      }
+     ],
+     "lyric": "Eu e a tristeza solidão acesa coração na contra-mão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      }
+     ],
+     "lyric": "Quero encontrar meu amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Volta pra mim por favor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "Não dá pra viver assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Falta um pedaço de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      }
+     ],
+     "lyric": "Quero encontrar meu amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Volta pra mim por favor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "Não dá pra viver assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Falta um pedaço de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      }
+     ],
+     "lyric": "Quero encontrar meu amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Volta pra mim por favor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "Não dá pra viver assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Falta um pedaço de mim"
+    }
+   ]
+  }
+ ]
+}

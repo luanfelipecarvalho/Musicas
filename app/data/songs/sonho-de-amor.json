@@ -1,0 +1,523 @@
+{
+ "id": "sonho-de-amor",
+ "title": "Sonho de Amor",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Am",
+ "chorusFirstLine": "As noites sabem como eu te esperei",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/sonho-de-amor/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:37:47.708Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Se uma estrela cadente o céu cruzar",
+    "E uma chama no corpo me acender",
+    "Vou fazer um pedido e te chamar",
+    "",
+    "Pro começo do sonho acontecer",
+    "",
+    "Quando os dedos tocarem lá no céu",
+    "O universo vai todo estremecer",
+    "E as estrelas rodando em carrossel",
+    "",
+    "Testemunhas do amor, eu e você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": "   Se uma estrela cadente o céu cruzar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "E uma chama no corpo me acender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 29
+      }
+     ],
+     "lyric": "Vou fazer um pedido e te chamar"
+    },
+    {
+     "chords": [],
+     "lyric": "Pro começo do sonho acontecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": "   Quando os dedos tocarem lá no céu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "O universo vai todo estremecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 32
+      }
+     ],
+     "lyric": "E as estrelas rodando em carrossel"
+    },
+    {
+     "chords": [],
+     "lyric": "Testemunhas do amor, eu e você",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E as batidas do nosso coração",
+    "Se acalmando depois da explosão",
+    "Quando o sol se preparar pra nascer",
+    "Oh, sonho de amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 30
+      }
+     ],
+     "lyric": "   E as batidas do nosso coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 29
+      }
+     ],
+     "lyric": "Se acalmando depois da explosão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 33
+      }
+     ],
+     "lyric": "Quando o sol se preparar pra nascer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "Oh, sonho de amor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "As noites sabem como eu te esperei",
+    "Não conto pra ninguém",
+    "A lua sabe que eu me apaixonei",
+    "Mas, se você é real, porque você não vem?",
+    "Oh, sonho de amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "  As noites sabem como eu te esperei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      }
+     ],
+     "lyric": "  Não conto pra ninguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "Am",
+       "col": 30
+      }
+     ],
+     "lyric": "  A lua sabe que eu me apaixonei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "Dm",
+       "col": 26
+      },
+      {
+       "chord": "E",
+       "col": 38
+      }
+     ],
+     "lyric": "Mas, se você é real, porque você não vem?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "Oh, sonho de amor"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Quando os dedos tocarem lá no céu",
+    "O universo vai todo estremecer",
+    "E as estrelas rodando em carrossel",
+    "",
+    "Testemunhas do amor, eu e você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      }
+     ],
+     "lyric": "   Quando os dedos tocarem lá no céu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "O universo vai todo estremecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 32
+      }
+     ],
+     "lyric": "E as estrelas rodando em carrossel"
+    },
+    {
+     "chords": [],
+     "lyric": "Testemunhas do amor, eu e você",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E as batidas do nosso coração",
+    "Se acalmando depois da explosão",
+    "Quando o sol se preparar pra nascer",
+    "Oh, sonho de amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 30
+      }
+     ],
+     "lyric": "   E as batidas do nosso coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 29
+      }
+     ],
+     "lyric": "Se acalmando depois da explosão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 33
+      }
+     ],
+     "lyric": "Quando o sol se preparar pra nascer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "Oh, sonho de amor"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "As noites sabem como eu te esperei",
+    "Não conto pra ninguém",
+    "A lua sabe que eu me apaixonei",
+    "Mas, se você é real, porque você não vem?",
+    "Oh, sonho de amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "  As noites sabem como eu te esperei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      }
+     ],
+     "lyric": "  Não conto pra ninguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "Am",
+       "col": 30
+      }
+     ],
+     "lyric": "  A lua sabe que eu me apaixonei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "Dm",
+       "col": 26
+      },
+      {
+       "chord": "E",
+       "col": 38
+      }
+     ],
+     "lyric": "Mas, se você é real, porque você não vem?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 15
+      }
+     ],
+     "lyric": "Oh, sonho de amor"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

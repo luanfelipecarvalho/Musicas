@@ -1,0 +1,962 @@
+{
+ "id": "fui-eu",
+ "title": "Fui Eu",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "F",
+ "chorusFirstLine": "Sentimento dói por dentro",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/fui-eu/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:41:14.742Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "É mais um dia sem você",
+    "Mais uma noite que eu espero",
+    "Se alguém no mundo quis você",
+    "Fui eu",
+    "",
+    "Te dei os sonhos que sonhei",
+    "Te imaginei pra vida inteira",
+    "Se alguém fez tudo por você",
+    "Fui eu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "C/Bb",
+       "col": 4
+      },
+      {
+       "chord": "Bb",
+       "col": 10
+      },
+      {
+       "chord": "Bb/C",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 17
+      }
+     ],
+     "lyric": "É mais um dia sem você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 24
+      },
+      {
+       "chord": "Bb7M",
+       "col": 29
+      }
+     ],
+     "lyric": "Mais uma noite que eu espero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 12
+      },
+      {
+       "chord": "Gm",
+       "col": 21
+      },
+      {
+       "chord": "F",
+       "col": 26
+      }
+     ],
+     "lyric": "Se alguém no mundo quis você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "Bb",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": "Fui eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 22
+      }
+     ],
+     "lyric": "Te dei os sonhos que sonhei",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 21
+      },
+      {
+       "chord": "Bb7M",
+       "col": 29
+      }
+     ],
+     "lyric": "Te imaginei pra vida inteira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "Gm",
+       "col": 22
+      },
+      {
+       "chord": "Gm",
+       "col": 27
+      }
+     ],
+     "lyric": "Se alguém fez tudo por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "Bb",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Fui eu"
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "Diz agora o que eu faço pra viver",
+    "Se a cada dia é mais difícil te esquecer",
+    "Tudo isso faz doer demais",
+    "Eu queria só voltar atrás ficar contigo",
+    "",
+    "Diz agora o que eu faço pra aceitar",
+    "Será que existe outra pessoa em meu lugar",
+    "Mas o tempo vai te convencer    e um dia vai reconhecer",
+    "Que sem mim não pode mais viver"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb7M",
+       "col": 0
+      },
+      {
+       "chord": "Bb°",
+       "col": 19
+      }
+     ],
+     "lyric": "Diz agora o que eu faço pra viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "Dm",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Se a cada dia é mais difícil te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 5
+      }
+     ],
+     "lyric": "Tudo isso faz doer demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 24
+      },
+      {
+       "chord": "F",
+       "col": 34
+      },
+      {
+       "chord": "F",
+       "col": 38
+      }
+     ],
+     "lyric": "Eu queria só voltar atrás ficar contigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb7M",
+       "col": 0
+      },
+      {
+       "chord": "Bb°",
+       "col": 19
+      }
+     ],
+     "lyric": "Diz agora o que eu faço pra aceitar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "C#",
+       "col": 10
+      },
+      {
+       "chord": "Dm",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 30
+      },
+      {
+       "chord": "F",
+       "col": 37
+      }
+     ],
+     "lyric": "Será que existe outra pessoa em meu lugar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 29
+      },
+      {
+       "chord": "Bb7M",
+       "col": 35
+      }
+     ],
+     "lyric": "Mas o tempo vai te convencer    e um dia vai reconhecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      },
+      {
+       "chord": "Bb",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 30
+      },
+      {
+       "chord": "Bb",
+       "col": 32
+      },
+      {
+       "chord": "F",
+       "col": 35
+      },
+      {
+       "chord": "Gm",
+       "col": 37
+      },
+      {
+       "chord": "F",
+       "col": 40
+      }
+     ],
+     "lyric": "Que sem mim não pode mais viver"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Sentimento dói por dentro",
+    "E a solidão não quer parar de machucar",
+    "Sentimento dói por dentro",
+    "Meu coração não quer ninguém no seu lugar",
+    "",
+    "Verso",
+    "Te dei os sonhos que sonhei",
+    "Te imaginei pra vida inteira",
+    "Se alguém fez tudo por você",
+    "Fui eu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "Dm",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 20
+      }
+     ],
+     "lyric": "Sentimento dói por dentro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": "E a solidão não quer parar de machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "Dm",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Sentimento dói por dentro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 35
+      }
+     ],
+     "lyric": "Meu coração não quer ninguém no seu lugar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "C/Bb",
+       "col": 4
+      },
+      {
+       "chord": "Bb",
+       "col": 10
+      },
+      {
+       "chord": "G#/C",
+       "col": 14
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Verso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "Gm",
+       "col": 23
+      }
+     ],
+     "lyric": "Te dei os sonhos que sonhei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Cm",
+       "col": 0
+      },
+      {
+       "chord": "Gm",
+       "col": 23
+      },
+      {
+       "chord": "G#7M",
+       "col": 29
+      }
+     ],
+     "lyric": "Te imaginei pra vida inteira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb/G",
+       "col": 14
+      },
+      {
+       "chord": "Fm",
+       "col": 25
+      },
+      {
+       "chord": "Fm/Eb",
+       "col": 29
+      }
+     ],
+     "lyric": "Se alguém fez tudo por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb/D",
+       "col": 4
+      },
+      {
+       "chord": "Ab",
+       "col": 10
+      },
+      {
+       "chord": "Bb/Ab",
+       "col": 14
+      },
+      {
+       "chord": "Ab/C",
+       "col": 21
+      },
+      {
+       "chord": "Bb/D",
+       "col": 27
+      }
+     ],
+     "lyric": "Fui eu"
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "Diz agora o que eu faço pra viver",
+    "Se a cada dia é mais difícil te esquecer",
+    "Tudo isso faz doer de demais",
+    "Eu queria só voltar atrás ficar contigo",
+    "",
+    "Diz agora o que eu faço pra aceitar",
+    "Será que existe outra pessoa em meu lugar",
+    "Mas o tempo vai te convencer      e um dia vai reconhecer",
+    "Que sem mim não pode mais viver"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Ab7M",
+       "col": 0
+      },
+      {
+       "chord": "Bb/Ab",
+       "col": 19
+      }
+     ],
+     "lyric": "Diz agora o que eu faço pra viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 11
+      },
+      {
+       "chord": "Cm",
+       "col": 24
+      },
+      {
+       "chord": "Cm7/Bb",
+       "col": 37
+      }
+     ],
+     "lyric": "Se a cada dia é mais difícil te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 5
+      }
+     ],
+     "lyric": "Tudo isso faz doer de demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb7(4)",
+       "col": 6
+      },
+      {
+       "chord": "Bb/D",
+       "col": 26
+      },
+      {
+       "chord": "Eb",
+       "col": 36
+      },
+      {
+       "chord": "Eb",
+       "col": 40
+      },
+      {
+       "chord": "Eb4",
+       "col": 43
+      },
+      {
+       "chord": "Eb5-",
+       "col": 47
+      },
+      {
+       "chord": "Eb",
+       "col": 52
+      }
+     ],
+     "lyric": "Eu queria só voltar atrás ficar contigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab7M",
+       "col": 0
+      },
+      {
+       "chord": "Abº",
+       "col": 19
+      }
+     ],
+     "lyric": "Diz agora o que eu faço pra aceitar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G4",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 12
+      },
+      {
+       "chord": "Cm",
+       "col": 24
+      },
+      {
+       "chord": "Cm/B",
+       "col": 29
+      },
+      {
+       "chord": "Cm7/Bb",
+       "col": 36
+      },
+      {
+       "chord": "Eb/G",
+       "col": 44
+      }
+     ],
+     "lyric": "Será que existe outra pessoa em meu lugar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 6
+      },
+      {
+       "chord": "Eb/G",
+       "col": 29
+      },
+      {
+       "chord": "Ab7M",
+       "col": 39
+      }
+     ],
+     "lyric": "Mas o tempo vai te convencer      e um dia vai reconhecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 8
+      },
+      {
+       "chord": "Ab/Bb",
+       "col": 21
+      },
+      {
+       "chord": "Bb",
+       "col": 32
+      },
+      {
+       "chord": "Ab",
+       "col": 35
+      },
+      {
+       "chord": "Eb/G",
+       "col": 38
+      },
+      {
+       "chord": "Fm",
+       "col": 43
+      },
+      {
+       "chord": "Eb",
+       "col": 46
+      }
+     ],
+     "lyric": "Que sem mim não pode mais viver"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Sentimento (sentimento) dói por dentro (dói por dentro)",
+    "E a solidão não quer parar de machucar",
+    "(Não quer parar de machucar)",
+    "",
+    "Sentimento (sentimento) dói por dentro (dói por dentro)",
+    "Meu coração não quer ninguém no seu lugar (no teu lugar)"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "Bb/D",
+       "col": 5
+      },
+      {
+       "chord": "Cm",
+       "col": 24
+      },
+      {
+       "chord": "Cm7/Bb",
+       "col": 32
+      }
+     ],
+     "lyric": "Sentimento (sentimento) dói por dentro (dói por dentro)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      },
+      {
+       "chord": "Fm/Eb",
+       "col": 8
+      },
+      {
+       "chord": "Bb/D",
+       "col": 23
+      },
+      {
+       "chord": "Bb",
+       "col": 35
+      }
+     ],
+     "lyric": "E a solidão não quer parar de machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [],
+     "lyric": "(Não quer parar de machucar)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "Bb/D",
+       "col": 5
+      },
+      {
+       "chord": "Cm",
+       "col": 24
+      },
+      {
+       "chord": "Cm7/Bb",
+       "col": 32
+      }
+     ],
+     "lyric": "Sentimento (sentimento) dói por dentro (dói por dentro)",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      },
+      {
+       "chord": "Fm/Eb",
+       "col": 8
+      },
+      {
+       "chord": "Bb/D",
+       "col": 23
+      },
+      {
+       "chord": "Bb",
+       "col": 38
+      }
+     ],
+     "lyric": "Meu coração não quer ninguém no seu lugar (no teu lugar)"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Sentimento dói por dentro",
+    "E a solidão não quer parar de machucar",
+    "(Não quer parar de machucar)",
+    "",
+    "Sentimento dói por dentro (dói por dentro)",
+    "Meu coração não quer ninguém no seu lugar (no teu lugar)"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "Bb/D",
+       "col": 5
+      },
+      {
+       "chord": "Cm",
+       "col": 11
+      },
+      {
+       "chord": "Cm7/Bb",
+       "col": 19
+      }
+     ],
+     "lyric": "Sentimento dói por dentro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      },
+      {
+       "chord": "Fm/Eb",
+       "col": 8
+      },
+      {
+       "chord": "Bb/D",
+       "col": 23
+      },
+      {
+       "chord": "Bb",
+       "col": 35
+      }
+     ],
+     "lyric": "E a solidão não quer parar de machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [],
+     "lyric": "(Não quer parar de machucar)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "Bb/D",
+       "col": 5
+      },
+      {
+       "chord": "Cm",
+       "col": 11
+      },
+      {
+       "chord": "Cm7/Bb",
+       "col": 19
+      }
+     ],
+     "lyric": "Sentimento dói por dentro (dói por dentro)",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      },
+      {
+       "chord": "Fm/Eb",
+       "col": 8
+      },
+      {
+       "chord": "Bb/D",
+       "col": 23
+      },
+      {
+       "chord": "Bb",
+       "col": 38
+      }
+     ],
+     "lyric": "Meu coração não quer ninguém no seu lugar (no teu lugar)"
+    }
+   ]
+  }
+ ]
+}

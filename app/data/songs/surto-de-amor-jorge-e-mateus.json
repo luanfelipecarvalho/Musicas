@@ -1,0 +1,426 @@
+{
+ "id": "surto-de-amor-jorge-e-mateus",
+ "title": "Surto de Amor (part. Jorge & Mateus)",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "F",
+ "chorusFirstLine": "A gente se beijando e o mundo caindo",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/surto-de-amor-jorge-e-mateus/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:49:54.628Z",
+ "parts": [
+  {
+   "name": "primeira parte",
+   "lyricsLines": [
+    "Ela tava tão linda",
+    "Mesmo abraçando ele",
+    "O amor da minha vida",
+    "Sendo exibida de troféu por ele"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "Ela tava tão linda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 16
+      }
+     ],
+     "lyric": "Mesmo abraçando ele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 17
+      }
+     ],
+     "lyric": "O amor da minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 21
+      }
+     ],
+     "lyric": "Sendo exibida de troféu por ele"
+    }
+   ]
+  },
+  {
+   "name": "pré-refrão",
+   "lyricsLines": [
+    "Vez ou outra me olhava",
+    "Como quem diz: vem cá",
+    "E na frente do povo, num surto de amor",
+    "Peguei ela nos braços e a festa parou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "Vez ou outra me olhava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 16
+      }
+     ],
+     "lyric": "Como quem diz: vem cá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 16
+      }
+     ],
+     "lyric": "E na frente do povo, num surto de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 17
+      }
+     ],
+     "lyric": "Peguei ela nos braços e a festa parou"
+    }
+   ]
+  },
+  {
+   "name": "refrão",
+   "lyricsLines": [
+    "A gente se beijando e o mundo caindo",
+    "Um inconformado e dois doido varrido",
+    "E os convidados de queixo caído",
+    "Me vendo levar ela embora comigo",
+    "",
+    "A gente se beijando e o mundo caindo",
+    "Um inconformado e dois doido varrido",
+    "E os convidados de queixo caído",
+    "Me vendo levar ela embora comigo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "A gente se beijando e o mundo caindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 12
+      }
+     ],
+     "lyric": "Um inconformado e dois doido varrido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 11
+      }
+     ],
+     "lyric": "E os convidados de queixo caído"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 12
+      }
+     ],
+     "lyric": "Me vendo levar ela embora comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "A gente se beijando e o mundo caindo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 12
+      }
+     ],
+     "lyric": "Um inconformado e dois doido varrido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 11
+      }
+     ],
+     "lyric": "E os convidados de queixo caído"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 12
+      }
+     ],
+     "lyric": "Me vendo levar ela embora comigo"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 3
+      },
+      {
+       "chord": "Dm",
+       "col": 8
+      },
+      {
+       "chord": "Bb",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 3
+      },
+      {
+       "chord": "Dm",
+       "col": 8
+      },
+      {
+       "chord": "Bb",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "pré-refrão",
+   "lyricsLines": [
+    "Vez ou outra me olhava",
+    "Como quem diz: vem cá",
+    "E na frente do povo, num surto de amor",
+    "Peguei ela nos braços e a festa parou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "Vez ou outra me olhava"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 16
+      }
+     ],
+     "lyric": "Como quem diz: vem cá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 16
+      }
+     ],
+     "lyric": "E na frente do povo, num surto de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 17
+      }
+     ],
+     "lyric": "Peguei ela nos braços e a festa parou"
+    }
+   ]
+  },
+  {
+   "name": "refrão",
+   "lyricsLines": [
+    "A gente se beijando e o mundo caindo",
+    "Um inconformado e dois doido varrido",
+    "E os convidados de queixo caído",
+    "Me vendo levar ela embora comigo",
+    "",
+    "A gente se beijando e o mundo caindo",
+    "Um inconformado e dois doido varrido",
+    "E os convidados de queixo caído",
+    "Me vendo levar ela embora comigo",
+    "",
+    "E os convidados de queixo caído",
+    "Me vendo levar ela embora comigo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "A gente se beijando e o mundo caindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 12
+      }
+     ],
+     "lyric": "Um inconformado e dois doido varrido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 11
+      }
+     ],
+     "lyric": "E os convidados de queixo caído"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 12
+      }
+     ],
+     "lyric": "Me vendo levar ela embora comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 15
+      }
+     ],
+     "lyric": "A gente se beijando e o mundo caindo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 12
+      }
+     ],
+     "lyric": "Um inconformado e dois doido varrido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 11
+      }
+     ],
+     "lyric": "E os convidados de queixo caído"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 12
+      }
+     ],
+     "lyric": "Me vendo levar ela embora comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 3
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 11
+      }
+     ],
+     "lyric": "E os convidados de queixo caído",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 12
+      },
+      {
+       "chord": "F",
+       "col": 34
+      }
+     ],
+     "lyric": "Me vendo levar ela embora comigo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,822 @@
+{
+ "id": "decida",
+ "title": "Decida",
+ "artist": "Milionário & José Rico",
+ "style": "raiz",
+ "styleConfirmed": true,
+ "originalKey": "Dm",
+ "chorusFirstLine": "Decida",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/milionario-e-jose-rico/decida/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:49:41.986Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "No amor, há momentos",
+    "",
+    "Que temos que dizer um para o outro: Decida"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      }
+     ],
+     "lyric": "   No amor, há momentos"
+    },
+    {
+     "chords": [],
+     "lyric": "Que temos que dizer um para o outro: Decida",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Sente aqui comigo no sofá",
+    "",
+    "E vamos conversar",
+    "É hora de abrir o jogo",
+    "",
+    "Nosso amor está indo água abaixo",
+    "",
+    "Se deixar vira relaxo",
+    "Temporal apaga fogo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 1
+      }
+     ],
+     "lyric": "Sente aqui comigo no sofá"
+    },
+    {
+     "chords": [],
+     "lyric": "E vamos conversar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": "É hora de abrir o jogo"
+    },
+    {
+     "chords": [],
+     "lyric": "Nosso amor está indo água abaixo",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Se deixar vira relaxo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 16
+      },
+      {
+       "chord": "D7",
+       "col": 20
+      }
+     ],
+     "lyric": "Temporal apaga fogo"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Por que você não olha nos meus olhos?",
+    "Seu beijo não tem o mesmo sabor",
+    "O seu carinho não me faz dormir",
+    "Nem sua quando a gente faz amor",
+    "",
+    "Você só vai tomar banho sozinha",
+    "Na hora do jantar me diz que já comeu",
+    "Não vê novelas e nem liga o som",
+    "",
+    "Diz que não tem nada bom",
+    "Que satisfaça o ego seu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 6
+      }
+     ],
+     "lyric": "Por que você não olha nos meus olhos?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 5
+      }
+     ],
+     "lyric": "Seu beijo não tem o mesmo sabor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 3
+      }
+     ],
+     "lyric": "O seu carinho não me faz dormir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 5
+      },
+      {
+       "chord": "D7",
+       "col": 29
+      }
+     ],
+     "lyric": "Nem sua quando a gente faz amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 3
+      }
+     ],
+     "lyric": "Você só vai tomar banho sozinha",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 4
+      }
+     ],
+     "lyric": "Na hora do jantar me diz que já comeu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 5
+      }
+     ],
+     "lyric": "Não vê novelas e nem liga o som"
+    },
+    {
+     "chords": [],
+     "lyric": "Diz que não tem nada bom",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 18
+      },
+      {
+       "chord": "D7",
+       "col": 25
+      }
+     ],
+     "lyric": "Que satisfaça o ego seu"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Você se esqueceu",
+    "Que dentro desta casa eu existo",
+    "Que em 82 casou comigo",
+    "Por isso exijo uma explicação",
+    "",
+    "Se sou eu que te incomoda",
+    "Pra te fazer feliz fiz o que pude",
+    "Mas o incomodado é que se mude",
+    "Você quem vai tomar a decisão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 14
+      }
+     ],
+     "lyric": "Você se esqueceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 27
+      }
+     ],
+     "lyric": "Que dentro desta casa eu existo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 19
+      }
+     ],
+     "lyric": "Que em 82 casou comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 27
+      },
+      {
+       "chord": "D7/F#",
+       "col": 31
+      }
+     ],
+     "lyric": "Por isso exijo uma explicação"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 22
+      }
+     ],
+     "lyric": "Se sou eu que te incomoda",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 30
+      }
+     ],
+     "lyric": "Pra te fazer feliz fiz o que pude"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 27
+      }
+     ],
+     "lyric": "Mas o incomodado é que se mude"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "A7",
+       "col": 37
+      }
+     ],
+     "lyric": "Você quem vai tomar a decisão"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Decida",
+    "Se vai embora ou ficar comigo",
+    "Se vai me respeitar como marido",
+    "Pois desse jeito",
+    "Não estou aguentando",
+    "",
+    "Decida",
+    "Ou pare de uma vez com esse delírio",
+    "Talvez você precisa usar colírio",
+    "Pra enxergar o quanto ainda te amo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": "Decida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 26
+      }
+     ],
+     "lyric": "Se vai embora ou ficar comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 28
+      }
+     ],
+     "lyric": "Se vai me respeitar como marido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 6
+      }
+     ],
+     "lyric": "Pois desse jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "A7",
+       "col": 28
+      }
+     ],
+     "lyric": "Não estou aguentando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": "Decida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 31
+      }
+     ],
+     "lyric": "Ou pare de uma vez com esse delírio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Talvez você precisa usar colírio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      },
+      {
+       "chord": "A7",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 31
+      }
+     ],
+     "lyric": "Pra enxergar o quanto ainda te amo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 4
+      },
+      {
+       "chord": "Dm",
+       "col": 8
+      },
+      {
+       "chord": "D7",
+       "col": 22
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Você se esqueceu",
+    "Que dentro desta casa eu existo",
+    "Que em 82 casou comigo",
+    "Por isso exijo uma explicação",
+    "",
+    "Se sou eu que te incomoda",
+    "Pra te fazer feliz fiz o que pude",
+    "Mas o incomodado é que se mude",
+    "Você quem vai tomar a decisão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 14
+      }
+     ],
+     "lyric": "Você se esqueceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 27
+      }
+     ],
+     "lyric": "Que dentro desta casa eu existo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 19
+      }
+     ],
+     "lyric": "Que em 82 casou comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 27
+      },
+      {
+       "chord": "D7/F#",
+       "col": 31
+      }
+     ],
+     "lyric": "Por isso exijo uma explicação"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 22
+      }
+     ],
+     "lyric": "Se sou eu que te incomoda",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 30
+      }
+     ],
+     "lyric": "Pra te fazer feliz fiz o que pude"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 27
+      }
+     ],
+     "lyric": "Mas o incomodado é que se mude"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 25
+      },
+      {
+       "chord": "A7",
+       "col": 37
+      }
+     ],
+     "lyric": "Você quem vai tomar a decisão"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Decida",
+    "Se vai embora ou ficar comigo",
+    "Se vai me respeitar como marido",
+    "Pois desse jeito",
+    "Não estou aguentando",
+    "",
+    "Decida",
+    "Ou pare de uma vez com esse delírio",
+    "Talvez você precisa usar colírio",
+    "Pra enxergar o quanto",
+    "Ainda te amo",
+    "",
+    "Decida",
+    "Se vai embora ou ficar comigo",
+    "Se vai me respeitar como marido",
+    "Pois desse jeito",
+    "Não estou aguentando",
+    "",
+    "Decida",
+    "Ou pare de uma vez com esse delírio",
+    "Talvez você precisa usar colírio",
+    "Pra enxergar o quanto ainda te  amo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": "Decida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 26
+      }
+     ],
+     "lyric": "Se vai embora ou ficar comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 28
+      }
+     ],
+     "lyric": "Se vai me respeitar como marido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 6
+      }
+     ],
+     "lyric": "Pois desse jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "A7",
+       "col": 28
+      }
+     ],
+     "lyric": "Não estou aguentando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": "Decida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 31
+      }
+     ],
+     "lyric": "Ou pare de uma vez com esse delírio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Talvez você precisa usar colírio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      },
+      {
+       "chord": "A7",
+       "col": 17
+      }
+     ],
+     "lyric": "Pra enxergar o quanto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 9
+      },
+      {
+       "chord": "A7",
+       "col": 21
+      }
+     ],
+     "lyric": "Ainda te amo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": "Decida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 26
+      }
+     ],
+     "lyric": "Se vai embora ou ficar comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 28
+      }
+     ],
+     "lyric": "Se vai me respeitar como marido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 6
+      }
+     ],
+     "lyric": "Pois desse jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "A7",
+       "col": 28
+      }
+     ],
+     "lyric": "Não estou aguentando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 3
+      }
+     ],
+     "lyric": "Decida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 31
+      }
+     ],
+     "lyric": "Ou pare de uma vez com esse delírio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Talvez você precisa usar colírio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      },
+      {
+       "chord": "A7",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Pra enxergar o quanto ainda te  amo"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 4
+      },
+      {
+       "chord": "Dm",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

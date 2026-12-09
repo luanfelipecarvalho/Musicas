@@ -1,0 +1,650 @@
+{
+ "id": "linda-linda",
+ "title": "Linda, Linda",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Me aproximo ponho meu corpo",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/linda-linda/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:40:42.074Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "O sol chegou, tão atrevido",
+    "Penetrando na cortina",
+    "Eu posso ver todo seu corpo",
+    "Descoberto, linda, linda",
+    "E uma vontade me queima todo",
+    "Me pedindo pra ficar",
+    "Mas o relógio logo desperta",
+    "Tenho que ir trabalhar",
+    "",
+    "Me aproximo ponho meu corpo",
+    "No seu corpo devagar",
+    "Suavemente, beijo seu rosto",
+    "Para não te acordar",
+    "E num esforço, eu vou saindo",
+    "E deixo aqui meu coração",
+    "E no meu carro me acompanha",
+    "Uma tal de solidão",
+    "",
+    "E no trânsito agitado",
+    "Eu sofro",
+    "Todos os meus pensamentos",
+    "Estão com você",
+    "No retrovisor eu vejo seu rosto",
+    "Dá vontade de voltar",
+    "E te amar de novo",
+    "Mas o trabalho me chama",
+    "Tenho que te esquecer",
+    "",
+    "Me aproximo ponho meu corpo",
+    "No seu corpo devagar",
+    "Suavemente, beijo seu rosto",
+    "Para não te acordar",
+    "E num esforço, eu vou saindo",
+    "E deixo aqui meu coração",
+    "E no meu carro me acompanha",
+    "Uma tal de solidão",
+    "",
+    "E no trânsito agitado",
+    "Eu sofro",
+    "Todos os meus pensamentos",
+    "Estão com você",
+    "No retrovisor eu vejo seu rosto",
+    "Dá vontade de voltar",
+    "E te amar de novo",
+    "Mas o trabalho me chama",
+    "Tenho que te esquecer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      }
+     ],
+     "lyric": "O sol chegou, tão atrevido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Penetrando na cortina"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      },
+      {
+       "chord": "G7",
+       "col": 23
+      }
+     ],
+     "lyric": "Eu posso ver todo seu corpo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      },
+      {
+       "chord": "G7",
+       "col": 24
+      }
+     ],
+     "lyric": "Descoberto, linda, linda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "C7",
+       "col": 24
+      }
+     ],
+     "lyric": "E uma vontade me queima todo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 16
+      },
+      {
+       "chord": "Bb",
+       "col": 22
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "Me pedindo pra ficar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "G7",
+       "col": 22
+      }
+     ],
+     "lyric": "Mas o relógio logo desperta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "G7",
+       "col": 23
+      }
+     ],
+     "lyric": "Tenho que ir trabalhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Me aproximo ponho meu corpo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "No seu corpo devagar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 4
+      },
+      {
+       "chord": "G7",
+       "col": 23
+      }
+     ],
+     "lyric": "Suavemente, beijo seu rosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G7",
+       "col": 20
+      }
+     ],
+     "lyric": "Para não te acordar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "C7",
+       "col": 23
+      }
+     ],
+     "lyric": "E num esforço, eu vou saindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 18
+      },
+      {
+       "chord": "Bb",
+       "col": 26
+      },
+      {
+       "chord": "F",
+       "col": 29
+      }
+     ],
+     "lyric": "E deixo aqui meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G7",
+       "col": 22
+      }
+     ],
+     "lyric": "E no meu carro me acompanha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      },
+      {
+       "chord": "Am",
+       "col": 26
+      }
+     ],
+     "lyric": "Uma tal de solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "E no trânsito agitado",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu sofro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G7",
+       "col": 19
+      }
+     ],
+     "lyric": "Todos os meus pensamentos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "F",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      },
+      {
+       "chord": "Am",
+       "col": 26
+      }
+     ],
+     "lyric": "Estão com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 24
+      }
+     ],
+     "lyric": "No retrovisor eu vejo seu rosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      }
+     ],
+     "lyric": "Dá vontade de voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G7",
+       "col": 13
+      }
+     ],
+     "lyric": "E te amar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G7",
+       "col": 19
+      }
+     ],
+     "lyric": "Mas o trabalho me chama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "Dm",
+       "col": 23
+      },
+      {
+       "chord": "G7",
+       "col": 26
+      }
+     ],
+     "lyric": "Tenho que te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Me aproximo ponho meu corpo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "No seu corpo devagar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 4
+      },
+      {
+       "chord": "G7",
+       "col": 23
+      }
+     ],
+     "lyric": "Suavemente, beijo seu rosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G7",
+       "col": 20
+      }
+     ],
+     "lyric": "Para não te acordar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "C7",
+       "col": 23
+      }
+     ],
+     "lyric": "E num esforço, eu vou saindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 18
+      },
+      {
+       "chord": "Bb",
+       "col": 26
+      },
+      {
+       "chord": "F",
+       "col": 29
+      }
+     ],
+     "lyric": "E deixo aqui meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G7",
+       "col": 22
+      }
+     ],
+     "lyric": "E no meu carro me acompanha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      },
+      {
+       "chord": "Am",
+       "col": 26
+      }
+     ],
+     "lyric": "Uma tal de solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "E no trânsito agitado",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu sofro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G7",
+       "col": 19
+      }
+     ],
+     "lyric": "Todos os meus pensamentos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "F",
+       "col": 16
+      },
+      {
+       "chord": "C",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "G/B",
+       "col": 22
+      },
+      {
+       "chord": "Am",
+       "col": 26
+      }
+     ],
+     "lyric": "Estão com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 24
+      }
+     ],
+     "lyric": "No retrovisor eu vejo seu rosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      }
+     ],
+     "lyric": "Dá vontade de voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G7",
+       "col": 13
+      }
+     ],
+     "lyric": "E te amar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G7",
+       "col": 19
+      }
+     ],
+     "lyric": "Mas o trabalho me chama"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "Dm",
+       "col": 23
+      },
+      {
+       "chord": "G7",
+       "col": 26
+      }
+     ],
+     "lyric": "Tenho que te esquecer"
+    }
+   ]
+  }
+ ]
+}

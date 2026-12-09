@@ -1,0 +1,1179 @@
+{
+ "id": "preciso-ser-amado",
+ "title": "Preciso Ser Amado",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "F",
+ "chorusFirstLine": "Eu não faço amor por fazer",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/preciso-ser-amado/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:37:40.958Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C/E",
+       "col": 3
+      },
+      {
+       "chord": "C2",
+       "col": 8
+      },
+      {
+       "chord": "Am7",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 5
+      },
+      {
+       "chord": "Bb2",
+       "col": 10
+      },
+      {
+       "chord": "Bb/D",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Dm7",
+       "col": 3
+      },
+      {
+       "chord": "G7",
+       "col": 8
+      },
+      {
+       "chord": "C4",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C7",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Não preciso de amor",
+    "Eu preciso é ser amado",
+    "O que eu quero é ter alguém",
+    "Que me queira amar também",
+    "E fique do meu lado",
+    "",
+    "O que eu quero é muito mais",
+    "Do que andar pelas calçadas",
+    "À procura de um olhar",
+    "De um corpo pra sonhar",
+    "Uma nova namorada"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 19
+      }
+     ],
+     "lyric": "  Não preciso de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 23
+      },
+      {
+       "chord": "C/E",
+       "col": 27
+      }
+     ],
+     "lyric": "    Eu preciso é ser amado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 29
+      }
+     ],
+     "lyric": "    O que eu quero é ter alguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 23
+      }
+     ],
+     "lyric": "Que me queira amar também"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 16
+      }
+     ],
+     "lyric": "E fique do meu lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 24
+      }
+     ],
+     "lyric": "O que eu quero é muito mais",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 27
+      },
+      {
+       "chord": "C/E",
+       "col": 32
+      }
+     ],
+     "lyric": "    Do que andar pelas calçadas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 23
+      }
+     ],
+     "lyric": "    À procura de um olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 20
+      }
+     ],
+     "lyric": "De um corpo pra sonhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "Uma nova namorada"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Quero além dos horizontes",
+    "Mais que uma madrugada",
+    "Sol que nasce atrás dos montes",
+    "Não clareia a minha estrada"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E4",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 23
+      },
+      {
+       "chord": "F#m7",
+       "col": 29
+      }
+     ],
+     "lyric": "   Quero além dos horizontes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 13
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "    Mais que uma madrugada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#4(7)",
+       "col": 0
+      },
+      {
+       "chord": "G#4",
+       "col": 16
+      },
+      {
+       "chord": "G#7",
+       "col": 24
+      },
+      {
+       "chord": "C#2",
+       "col": 32
+      }
+     ],
+     "lyric": "       Sol que nasce atrás dos montes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#4(7)",
+       "col": 0
+      },
+      {
+       "chord": "G#4",
+       "col": 15
+      },
+      {
+       "chord": "G#7",
+       "col": 22
+      },
+      {
+       "chord": "C#2",
+       "col": 31
+      }
+     ],
+     "lyric": "       Não clareia a minha estrada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em7",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 5
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu não faço amor por fazer",
+    "Tem que ser muito mais que prazer",
+    "Tem que ser todo dia",
+    "A grande magia de amar é viver",
+    "",
+    "Eu não faço amor por fazer",
+    "Tem que ser muito mais que prazer",
+    "Tem que ser todo dia",
+    "Sem cama vazia no amanhe_cer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 26
+      },
+      {
+       "chord": "F#7",
+       "col": 29
+      }
+     ],
+     "lyric": "  Eu não faço amor por fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "F#m7",
+       "col": 23
+      }
+     ],
+     "lyric": "    Tem que ser muito mais que prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "  Tem que ser todo dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "E/G#",
+       "col": 20
+      },
+      {
+       "chord": "A4",
+       "col": 28
+      },
+      {
+       "chord": "A2",
+       "col": 32
+      }
+     ],
+     "lyric": "A grande magia de amar é viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 26
+      },
+      {
+       "chord": "F#7",
+       "col": 29
+      }
+     ],
+     "lyric": "  Eu não faço amor por fazer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "F#m7",
+       "col": 23
+      }
+     ],
+     "lyric": "    Tem que ser muito mais que prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "  Tem que ser todo dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 5
+      },
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "A4",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 23
+      },
+      {
+       "chord": "D",
+       "col": 26
+      }
+     ],
+     "lyric": "Sem cama vazia no amanhe_cer"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Gm7",
+       "col": 0
+      },
+      {
+       "chord": "C7",
+       "col": 5
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C/E",
+       "col": 3
+      },
+      {
+       "chord": "C2",
+       "col": 8
+      },
+      {
+       "chord": "Am7",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm7",
+       "col": 0
+      },
+      {
+       "chord": "Am7",
+       "col": 5
+      },
+      {
+       "chord": "Bb2",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Dm7",
+       "col": 3
+      },
+      {
+       "chord": "G7",
+       "col": 8
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C4",
+       "col": 0
+      },
+      {
+       "chord": "C7",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "C7",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Quero além dos horizontes",
+    "Mais que uma madru__gada",
+    "Sol que nasce atrás dos montes",
+    "Não clareia a minha estrada"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E4",
+       "col": 0
+      },
+      {
+       "chord": "E7",
+       "col": 11
+      },
+      {
+       "chord": "A2",
+       "col": 23
+      },
+      {
+       "chord": "F#m7",
+       "col": 29
+      }
+     ],
+     "lyric": "   Quero além dos horizontes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "E4",
+       "col": 13
+      },
+      {
+       "chord": "E7",
+       "col": 21
+      },
+      {
+       "chord": "A2",
+       "col": 25
+      }
+     ],
+     "lyric": "    Mais que uma madru__gada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#m7",
+       "col": 0
+      },
+      {
+       "chord": "G#4",
+       "col": 14
+      },
+      {
+       "chord": "G#7",
+       "col": 22
+      },
+      {
+       "chord": "C#2",
+       "col": 30
+      }
+     ],
+     "lyric": "     Sol que nasce atrás dos montes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#m7",
+       "col": 0
+      },
+      {
+       "chord": "G#4",
+       "col": 13
+      },
+      {
+       "chord": "G#7",
+       "col": 20
+      },
+      {
+       "chord": "C#2",
+       "col": 25
+      },
+      {
+       "chord": "Em7",
+       "col": 33
+      },
+      {
+       "chord": "A7",
+       "col": 38
+      }
+     ],
+     "lyric": "     Não clareia a minha estrada"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Eu não faço amor por fazer",
+    "Tem que ser muito mais que prazer",
+    "Tem que ser todo dia",
+    "A grande magia de amar é viver",
+    "",
+    "Eu não faço amor por fazer",
+    "Tem que ser muito mais que prazer",
+    "Tem que ser todo dia",
+    "Sem cama vazia no a__manhecer",
+    "",
+    "Eu não faço amor por fazer",
+    "Tem que ser muito mais que prazer",
+    "Tem que ser todo dia",
+    "A grande magia de amar é viver",
+    "",
+    "Eu não faço amor por fazer",
+    "Tem que ser muito mais que prazer",
+    "Tem que ser todo dia",
+    "Sem cama vazia no a__manhecer",
+    "",
+    "Eu não faço amor por fazer",
+    "Tem que ser muito mais que prazer",
+    "Tem que ser todo dia",
+    "A grande magia de amar é viver",
+    "",
+    "Eu não faço amor por fazer",
+    "Tem que ser muito mais que prazer",
+    "Tem que ser todo dia",
+    "Sem cama vazia no a__manhecer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 26
+      },
+      {
+       "chord": "F#7",
+       "col": 29
+      }
+     ],
+     "lyric": "  Eu não faço amor por fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "F#m7",
+       "col": 23
+      }
+     ],
+     "lyric": "    Tem que ser muito mais que prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "  Tem que ser todo dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "E/G#",
+       "col": 20
+      },
+      {
+       "chord": "A4",
+       "col": 28
+      },
+      {
+       "chord": "A",
+       "col": 32
+      }
+     ],
+     "lyric": "A grande magia de amar é viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "A/C#",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 26
+      },
+      {
+       "chord": "F#7",
+       "col": 29
+      }
+     ],
+     "lyric": "  Eu não faço amor por fazer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 0
+      },
+      {
+       "chord": "F#m7",
+       "col": 23
+      }
+     ],
+     "lyric": "    Tem que ser muito mais que prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "  Tem que ser todo dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 5
+      },
+      {
+       "chord": "E7",
+       "col": 12
+      },
+      {
+       "chord": "A4",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 22
+      },
+      {
+       "chord": "D2",
+       "col": 27
+      },
+      {
+       "chord": "B4",
+       "col": 31
+      },
+      {
+       "chord": "B7",
+       "col": 35
+      }
+     ],
+     "lyric": "Sem cama vazia no a__manhecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B/D#",
+       "col": 16
+      },
+      {
+       "chord": "B",
+       "col": 26
+      },
+      {
+       "chord": "G#7",
+       "col": 30
+      }
+     ],
+     "lyric": "  Eu não faço amor por fazer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 0
+      },
+      {
+       "chord": "G#m7",
+       "col": 24
+      }
+     ],
+     "lyric": "     Tem que ser muito mais que prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "  Tem que ser todo dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 12
+      },
+      {
+       "chord": "F#/A#",
+       "col": 20
+      },
+      {
+       "chord": "B4",
+       "col": 28
+      },
+      {
+       "chord": "B/D#",
+       "col": 32
+      }
+     ],
+     "lyric": "A grande magia de amar é viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B/D#",
+       "col": 16
+      },
+      {
+       "chord": "B2",
+       "col": 26
+      },
+      {
+       "chord": "G#7",
+       "col": 30
+      }
+     ],
+     "lyric": "  Eu não faço amor por fazer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 0
+      },
+      {
+       "chord": "G#m7",
+       "col": 24
+      }
+     ],
+     "lyric": "     Tem que ser muito mais que prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "  Tem que ser todo dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 5
+      },
+      {
+       "chord": "F#7",
+       "col": 12
+      },
+      {
+       "chord": "B4",
+       "col": 18
+      },
+      {
+       "chord": "B7",
+       "col": 22
+      },
+      {
+       "chord": "E",
+       "col": 27
+      },
+      {
+       "chord": "B4",
+       "col": 30
+      },
+      {
+       "chord": "B7",
+       "col": 34
+      }
+     ],
+     "lyric": "Sem cama vazia no a__manhecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B/D#",
+       "col": 16
+      },
+      {
+       "chord": "B",
+       "col": 26
+      },
+      {
+       "chord": "G#7",
+       "col": 29
+      }
+     ],
+     "lyric": "  Eu não faço amor por fazer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 0
+      },
+      {
+       "chord": "G#m7",
+       "col": 24
+      }
+     ],
+     "lyric": "     Tem que ser muito mais que prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "  Tem que ser todo dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 12
+      },
+      {
+       "chord": "F#/A#",
+       "col": 20
+      },
+      {
+       "chord": "B4",
+       "col": 28
+      },
+      {
+       "chord": "B/D#",
+       "col": 32
+      }
+     ],
+     "lyric": "A grande magia de amar é viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B/D#",
+       "col": 16
+      },
+      {
+       "chord": "B",
+       "col": 26
+      },
+      {
+       "chord": "G#7",
+       "col": 29
+      }
+     ],
+     "lyric": "  Eu não faço amor por fazer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 0
+      },
+      {
+       "chord": "G#m7",
+       "col": 24
+      }
+     ],
+     "lyric": "     Tem que ser muito mais que prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 20
+      }
+     ],
+     "lyric": "  Tem que ser todo dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 5
+      },
+      {
+       "chord": "F#7",
+       "col": 12
+      },
+      {
+       "chord": "B4",
+       "col": 18
+      },
+      {
+       "chord": "B7",
+       "col": 22
+      },
+      {
+       "chord": "E",
+       "col": 27
+      }
+     ],
+     "lyric": "Sem cama vazia no a__manhecer"
+    }
+   ]
+  }
+ ]
+}

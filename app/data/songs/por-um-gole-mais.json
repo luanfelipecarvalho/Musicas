@@ -1,0 +1,725 @@
+{
+ "id": "por-um-gole-mais",
+ "title": "Por Um Gole a Mais",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Foi nessa hora",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/por-um-gole-mais/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:21:14.917Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "G11",
+       "col": 3
+      },
+      {
+       "chord": "G5",
+       "col": 8
+      },
+      {
+       "chord": "G11",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "G11",
+       "col": 3
+      },
+      {
+       "chord": "G5",
+       "col": 8
+      },
+      {
+       "chord": "G11",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Paguei",
+    "Eu assumo, eu admito que foi ilusão",
+    "Errei",
+    "",
+    "Um descuido, um deslize do meu coração",
+    "Te magoei",
+    "",
+    "Fiz exatamente o que devia",
+    "Pra te ver chorar",
+    "E me ver chorar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C9",
+       "col": 7
+      }
+     ],
+     "lyric": "Paguei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Eu assumo, eu admito que foi ilusão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 0
+      }
+     ],
+     "lyric": "     Errei"
+    },
+    {
+     "chords": [],
+     "lyric": "Um descuido, um deslize do meu coração",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 4
+      }
+     ],
+     "lyric": "Te magoei"
+    },
+    {
+     "chords": [],
+     "lyric": "Fiz exatamente o que devia",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Pra te ver chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      }
+     ],
+     "lyric": "E me ver chorar"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Não sei",
+    "Se te imploro de joelhos",
+    "O perdão ou se te deixo ir",
+    "",
+    "Mas eu vou voltar, te procurar",
+    "Tentar me redimir",
+    "",
+    "De um erro, uma loucura dessas",
+    "Que a gente faz",
+    "Por um gole a mais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "C9",
+       "col": 8
+      }
+     ],
+     "lyric": "Não sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": "Se te imploro de joelhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "O perdão ou se te deixo ir"
+    },
+    {
+     "chords": [],
+     "lyric": "Mas eu vou voltar, te procurar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": "Tentar me redimir"
+    },
+    {
+     "chords": [],
+     "lyric": "De um erro, uma loucura dessas",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Que a gente faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 8
+      }
+     ],
+     "lyric": "Por um gole a mais"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Foi nessa hora",
+    "Que eu me vi ali sentado",
+    "Feito um bobo e sem reação",
+    "",
+    "E você na minha frente docemente",
+    "Me estendeu a mão",
+    "",
+    "E com os olhos cheios d'água",
+    "Disse que foi covardia o que eu fazia",
+    "",
+    "E foi embora",
+    "Foi levando a minha paz",
+    "O meu sorriso e desapareceu",
+    "",
+    "Eu não sei mais o que faço dessa vida",
+    "Já não sou mais eu",
+    "",
+    "Se tiver um jeito me perdoa",
+    "",
+    "Pelo amor de Deus"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "A/E",
+       "col": 15
+      }
+     ],
+     "lyric": "Foi nessa hora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": "Que eu me vi ali sentado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 24
+      }
+     ],
+     "lyric": "Feito um bobo e sem reação"
+    },
+    {
+     "chords": [],
+     "lyric": "E você na minha frente docemente",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "Me estendeu a mão"
+    },
+    {
+     "chords": [],
+     "lyric": "E com os olhos cheios d'água",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 20
+      },
+      {
+       "chord": "B",
+       "col": 35
+      }
+     ],
+     "lyric": "Disse que foi covardia o que eu fazia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "A/E",
+       "col": 13
+      }
+     ],
+     "lyric": "E foi embora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Foi levando a minha paz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "B",
+       "col": 25
+      }
+     ],
+     "lyric": "O meu sorriso e desapareceu"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu não sei mais o que faço dessa vida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      }
+     ],
+     "lyric": "Já não sou mais eu"
+    },
+    {
+     "chords": [],
+     "lyric": "Se tiver um jeito me perdoa",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Pelo amor de Deus",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "F",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "Cm",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Não sei",
+    "Se te imploro de joelhos",
+    "O perdão ou se te deixo ir",
+    "",
+    "Mas eu vou voltar, te procurar",
+    "Tentar me redimir",
+    "",
+    "De um erro, uma loucura dessas",
+    "Que a gente faz",
+    "Por um gole a mais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "C9",
+       "col": 8
+      }
+     ],
+     "lyric": "Não sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": "Se te imploro de joelhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "O perdão ou se te deixo ir"
+    },
+    {
+     "chords": [],
+     "lyric": "Mas eu vou voltar, te procurar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 11
+      }
+     ],
+     "lyric": "Tentar me redimir"
+    },
+    {
+     "chords": [],
+     "lyric": "De um erro, uma loucura dessas",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Que a gente faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 8
+      }
+     ],
+     "lyric": "Por um gole a mais"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Foi nessa hora",
+    "Que eu me vi ali sentado",
+    "Feito um bobo e sem reação",
+    "",
+    "E você na minha frente docemente",
+    "Me estendeu a mão",
+    "",
+    "E com os olhos cheios d'água",
+    "Disse que foi covardia o que eu fazia",
+    "",
+    "E foi embora",
+    "Foi levando a minha paz",
+    "O meu sorriso e desapareceu",
+    "",
+    "Eu não sei mais o que faço dessa vida",
+    "Já não sou mais eu",
+    "",
+    "Se tiver um jeito me perdoa",
+    "",
+    "Pelo amor de Deus"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "A/E",
+       "col": 15
+      }
+     ],
+     "lyric": "Foi nessa hora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": "Que eu me vi ali sentado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 24
+      }
+     ],
+     "lyric": "Feito um bobo e sem reação"
+    },
+    {
+     "chords": [],
+     "lyric": "E você na minha frente docemente",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "Me estendeu a mão"
+    },
+    {
+     "chords": [],
+     "lyric": "E com os olhos cheios d'água",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 20
+      },
+      {
+       "chord": "B",
+       "col": 35
+      }
+     ],
+     "lyric": "Disse que foi covardia o que eu fazia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "A/E",
+       "col": 13
+      }
+     ],
+     "lyric": "E foi embora",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Foi levando a minha paz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "B",
+       "col": 25
+      }
+     ],
+     "lyric": "O meu sorriso e desapareceu"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu não sei mais o que faço dessa vida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      }
+     ],
+     "lyric": "Já não sou mais eu"
+    },
+    {
+     "chords": [],
+     "lyric": "Se tiver um jeito me perdoa",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Pelo amor de Deus",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

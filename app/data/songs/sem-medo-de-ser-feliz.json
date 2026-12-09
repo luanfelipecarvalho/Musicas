@@ -1,0 +1,869 @@
+{
+ "id": "sem-medo-de-ser-feliz",
+ "title": "Sem Medo de Ser Feliz",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "Então viaja no meu corpo",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/sem-medo-de-ser-feliz/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:37:18.734Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "(Sem Capo)"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [],
+     "lyric": "(Sem Capo)",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Tira essa paixão da cabeça",
+    "Tira essa tristeza no olhar",
+    "Já não faz sentido essa busca",
+    "Já não vale a pena chorar",
+    "",
+    "Tempo perdido, amor bandido",
+    "Que ele te fez",
+    "Final da história, você sem rumo",
+    "Mais uma vez",
+    "",
+    "E como o rio busca o mar",
+    "Você vem me procurar",
+    "E encontra em meu peito esse amor",
+    "Que ele não quis te dar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 1
+      },
+      {
+       "chord": "B7",
+       "col": 23
+      }
+     ],
+     "lyric": "Tira essa paixão da cabeça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "Tira essa tristeza no olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 25
+      }
+     ],
+     "lyric": "Já não faz sentido essa busca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 23
+      }
+     ],
+     "lyric": "Já não vale a pena chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Tempo perdido, amor bandido",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "Que ele te fez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "Final da história, você sem rumo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 10
+      },
+      {
+       "chord": "E4",
+       "col": 13
+      }
+     ],
+     "lyric": "Mais uma vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      }
+     ],
+     "lyric": "E como o rio busca o mar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 14
+      }
+     ],
+     "lyric": "Você vem me procurar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      }
+     ],
+     "lyric": "E encontra em meu peito esse amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 21
+      },
+      {
+       "chord": "E4",
+       "col": 24
+      }
+     ],
+     "lyric": "Que ele não quis te dar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Então viaja no meu corpo",
+    "Sem medo de ser feliz",
+    "E eu te dou meu amor",
+    "Faço amor como nunca fiz",
+    "",
+    "Perco a cabeça, me queimo em seu fogo",
+    "Eu sem juízo, faço o seu jogo",
+    "Sou seu brinquedo",
+    "O seu presente que caiu do céu",
+    "",
+    "Faço de tudo, pra te agradar",
+    "Dorme em meus braços te faço sonhar",
+    "Mas nem   a____manheceu",
+    "Você já me esque____ceu",
+    "",
+    "Mais uma vez você vai",
+    "Leva um pedaço de mim",
+    "Mais uma vez vou ficar",
+    "Te esperando aqui"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      }
+     ],
+     "lyric": "Então viaja no meu corpo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#7",
+       "col": 13
+      }
+     ],
+     "lyric": "Sem medo de ser feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "E eu te dou meu amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Faço amor como nunca fiz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 11
+      }
+     ],
+     "lyric": "Perco a cabeça, me queimo em seu fogo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 9
+      }
+     ],
+     "lyric": "Eu sem juízo, faço o seu jogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 14
+      }
+     ],
+     "lyric": "Sou seu brinquedo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "O seu presente que caiu do céu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 9
+      }
+     ],
+     "lyric": "Faço de tudo, pra te agradar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Dorme em meus braços te faço sonhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "F#m",
+       "col": 6
+      },
+      {
+       "chord": "G#m",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 17
+      },
+      {
+       "chord": "B7",
+       "col": 22
+      }
+     ],
+     "lyric": " Mas nem   a____manheceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "B/D#",
+       "col": 15
+      },
+      {
+       "chord": "C#m",
+       "col": 21
+      }
+     ],
+     "lyric": "Você já me esque____ceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "B7",
+       "col": 19
+      }
+     ],
+     "lyric": "Mais uma vez você vai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 19
+      }
+     ],
+     "lyric": "Leva um pedaço de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "B7",
+       "col": 20
+      }
+     ],
+     "lyric": "Mais uma vez vou ficar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Te esperando aqui"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Tira essa paixão da cabeça",
+    "Tira essa tristeza no olhar",
+    "Já não faz sentido essa busca",
+    "Já não vale a pena chorar",
+    "",
+    "Tempo perdido, amor bandido",
+    "Que ele te fez",
+    "Final da história, você sem rumo",
+    "Mais uma vez",
+    "",
+    "E como o rio busca o mar",
+    "Você vem me procurar",
+    "E encontra em meu peito esse amor",
+    "Que ele não quis te dar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 1
+      },
+      {
+       "chord": "B7",
+       "col": 23
+      }
+     ],
+     "lyric": "Tira essa paixão da cabeça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "Tira essa tristeza no olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 25
+      }
+     ],
+     "lyric": "Já não faz sentido essa busca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 23
+      }
+     ],
+     "lyric": "Já não vale a pena chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Tempo perdido, amor bandido",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "Que ele te fez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 10
+      },
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "Final da história, você sem rumo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 10
+      },
+      {
+       "chord": "E4",
+       "col": 13
+      }
+     ],
+     "lyric": "Mais uma vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      }
+     ],
+     "lyric": "E como o rio busca o mar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 14
+      }
+     ],
+     "lyric": "Você vem me procurar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      }
+     ],
+     "lyric": "E encontra em meu peito esse amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 21
+      },
+      {
+       "chord": "B7",
+       "col": 24
+      }
+     ],
+     "lyric": "Que ele não quis te dar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Então viaja no meu corpo",
+    "Sem medo de ser feliz",
+    "E eu te dou meu amor",
+    "Faço amor como nunca fiz",
+    "",
+    "Perco a cabeça, me queimo em seu fogo",
+    "Eu sem juízo, faço o seu jogo",
+    "Sou seu brinquedo",
+    "O seu presente que caiu do céu",
+    "",
+    "Faço de tudo, pra te agradar",
+    "Dorme em meus braços te faço sonhar",
+    "Mas nem   a____manheceu",
+    "Você já me esque____ceu",
+    "",
+    "Mais uma vez você vai",
+    "Leva um pedaço de mim",
+    "Mais uma vez vou ficar",
+    "Te esperando aqui",
+    "",
+    "Mais uma vez você vai",
+    "Leva um pedaço de mim",
+    "Mais uma vez vou ficar",
+    "Te esperando aqui"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      }
+     ],
+     "lyric": "Então viaja no meu corpo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#7",
+       "col": 13
+      }
+     ],
+     "lyric": "Sem medo de ser feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "E eu te dou meu amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Faço amor como nunca fiz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 11
+      }
+     ],
+     "lyric": "Perco a cabeça, me queimo em seu fogo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 9
+      }
+     ],
+     "lyric": "Eu sem juízo, faço o seu jogo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 14
+      }
+     ],
+     "lyric": "Sou seu brinquedo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "O seu presente que caiu do céu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 9
+      }
+     ],
+     "lyric": "Faço de tudo, pra te agradar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Dorme em meus braços te faço sonhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "F#m",
+       "col": 6
+      },
+      {
+       "chord": "G#m",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 17
+      },
+      {
+       "chord": "B7",
+       "col": 22
+      }
+     ],
+     "lyric": " Mas nem   a____manheceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "B/D#",
+       "col": 15
+      },
+      {
+       "chord": "C#m",
+       "col": 21
+      }
+     ],
+     "lyric": "Você já me esque____ceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "B7",
+       "col": 19
+      }
+     ],
+     "lyric": "Mais uma vez você vai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 19
+      }
+     ],
+     "lyric": "Leva um pedaço de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "B7",
+       "col": 20
+      }
+     ],
+     "lyric": "Mais uma vez vou ficar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Te esperando aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "B7",
+       "col": 19
+      }
+     ],
+     "lyric": "Mais uma vez você vai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m7",
+       "col": 1
+      },
+      {
+       "chord": "C#m7",
+       "col": 18
+      }
+     ],
+     "lyric": "Leva um pedaço de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "B7",
+       "col": 20
+      }
+     ],
+     "lyric": "Mais uma vez vou ficar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      },
+      {
+       "chord": "Am",
+       "col": 19
+      },
+      {
+       "chord": "E",
+       "col": 23
+      }
+     ],
+     "lyric": "Te esperando aqui"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [
+    "(Sem Capo)"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [],
+     "lyric": "(Sem Capo)",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

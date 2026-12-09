@@ -1,0 +1,713 @@
+{
+ "id": "saudades-da-minha-terra",
+ "title": "Saudade da Minha Terra",
+ "artist": "Chitãozinho & Xororó",
+ "style": "raiz",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "defaultKey": "C",
+ "chorusFirstLine": "De que me adianta viver na cidade",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/chitaozinho-e-xororo/saudades-da-minha-terra/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:29:26.785Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 0
+      },
+      {
+       "chord": "B/F#",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "De que me adianta viver na cidade",
+    "Se a felicidade não me acompanhar",
+    "",
+    "Adeus, paulistinha do meu coração",
+    "Lá pro meu sertão eu quero voltar",
+    "Ver a madrugada quando a passarada",
+    "Fazendo alvorada começa a cantar",
+    "",
+    "Com satisfação arreio o burrão",
+    "Cortando o estradão saio  a galo__par",
+    "E vou escutando o gado berrando",
+    "O Sabiá cantando no jequitibá"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 13
+      }
+     ],
+     "lyric": "De que me adianta viver na cidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 31
+      }
+     ],
+     "lyric": "Se a felicidade não me acompanhar"
+    },
+    {
+     "chords": [],
+     "lyric": "Adeus, paulistinha do meu coração",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 31
+      }
+     ],
+     "lyric": "Lá pro meu sertão eu quero voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Ver a madrugada quando a passarada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 13
+      },
+      {
+       "chord": "B",
+       "col": 30
+      }
+     ],
+     "lyric": "Fazendo alvorada começa a cantar"
+    },
+    {
+     "chords": [],
+     "lyric": "Com satisfação arreio o burrão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 17
+      },
+      {
+       "chord": "E/G#",
+       "col": 21
+      },
+      {
+       "chord": "B/F#",
+       "col": 29
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Cortando o estradão saio  a galo__par"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      },
+      {
+       "chord": "B",
+       "col": 27
+      }
+     ],
+     "lyric": "E vou escutando o gado berrando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "O Sabiá cantando no jequitibá"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio 1",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 0
+      },
+      {
+       "chord": "B/F#",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Por nossa senhora",
+    "",
+    "Meu sertão querido",
+    "Vivo arrependido por ter te deixado",
+    "",
+    "Esta nova vida aqui na cidade",
+    "De tanta saudade, eu tenho chorado",
+    "Aqui tem alguém, diz que me quer bem",
+    "Mas não me convém, eu tenho pensado",
+    "",
+    "Eu digo com pena, mas esta morena",
+    "Não sabe o sistema que    eu fui   criado",
+    "Tô aqui cantando, de longe escutando",
+    "",
+    "Alguém está chorando",
+    "Com o rádio ligado"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      }
+     ],
+     "lyric": "Por nossa senhora"
+    },
+    {
+     "chords": [],
+     "lyric": "Meu sertão querido",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Vivo arrependido por ter te deixado"
+    },
+    {
+     "chords": [],
+     "lyric": "Esta nova vida aqui na cidade",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 31
+      }
+     ],
+     "lyric": "De tanta saudade, eu tenho chorado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 13
+      }
+     ],
+     "lyric": "Aqui tem alguém, diz que me quer bem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 15
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Mas não me convém, eu tenho pensado"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu digo com pena, mas esta morena",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 15
+      },
+      {
+       "chord": "E/G#",
+       "col": 21
+      },
+      {
+       "chord": "B/F#",
+       "col": 30
+      },
+      {
+       "chord": "E",
+       "col": 38
+      }
+     ],
+     "lyric": "Não sabe o sistema que    eu fui   criado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Tô aqui cantando, de longe escutando"
+    },
+    {
+     "chords": [],
+     "lyric": "Alguém está chorando",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 15
+      }
+     ],
+     "lyric": "Com o rádio ligado"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio 2",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 0
+      },
+      {
+       "chord": "G/D",
+       "col": 5
+      },
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Terceira Parte",
+   "lyricsLines": [
+    "Que saudade imensa do campo e do mato",
+    "Do manso regato que corta as campinas",
+    "",
+    "Aos domingos ia passear de canoa",
+    "Nas lindas lagoas de águas cristalinas",
+    "Que doce lembrança daquelas festanças",
+    "Onde tinham danças e lindas meninas",
+    "",
+    "Eu vivo hoje em dia sem ter alegria",
+    "O mundo judia, mas  também  ensina",
+    "Estou contrariado, mas não derrotado",
+    "Eu sou bem guiado pelas mãos divinas"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Que saudade imensa do campo e do mato"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 35
+      }
+     ],
+     "lyric": "Do manso regato que corta as campinas"
+    },
+    {
+     "chords": [],
+     "lyric": "Aos domingos ia passear de canoa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 34
+      }
+     ],
+     "lyric": "Nas lindas lagoas de águas cristalinas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "Que doce lembrança daquelas festanças"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 31
+      }
+     ],
+     "lyric": "Onde tinham danças e lindas meninas"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu vivo hoje em dia sem ter alegria",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "C/E",
+       "col": 16
+      },
+      {
+       "chord": "G/D",
+       "col": 24
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "O mundo judia, mas  também  ensina"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Estou contrariado, mas não derrotado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 32
+      }
+     ],
+     "lyric": "Eu sou bem guiado pelas mãos divinas"
+    }
+   ]
+  },
+  {
+   "name": "Interlúdio 3",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 0
+      },
+      {
+       "chord": "B/F#",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Quarta Parte",
+   "lyricsLines": [
+    "Pra minha mãezinha já telegrafei",
+    "E já me cansei de tanto sofrer",
+    "",
+    "Nesta madrugada estarei de partida",
+    "Pra terra querida que me viu nascer",
+    "Já ouço sonhando o galo cantando",
+    "O inhambu piando no escurecer",
+    "",
+    "A lua prateada clareando a estrada",
+    "A relva molhada desde o anoitecer",
+    "Eu preciso ir pra ver tudo ali",
+    "Foi lá que nasci, lá quero morrer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      }
+     ],
+     "lyric": "Pra minha mãezinha já telegrafei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 28
+      }
+     ],
+     "lyric": "E já me cansei de tanto sofrer"
+    },
+    {
+     "chords": [],
+     "lyric": "Nesta madrugada estarei de partida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 33
+      }
+     ],
+     "lyric": "Pra terra querida que me viu nascer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Já ouço sonhando o galo cantando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 12
+      },
+      {
+       "chord": "B",
+       "col": 27
+      }
+     ],
+     "lyric": "O inhambu piando no escurecer"
+    },
+    {
+     "chords": [],
+     "lyric": "A lua prateada clareando a estrada",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      },
+      {
+       "chord": "E/G#",
+       "col": 17
+      },
+      {
+       "chord": "B/F#",
+       "col": 24
+      },
+      {
+       "chord": "E",
+       "col": 31
+      }
+     ],
+     "lyric": "A relva molhada desde o anoitecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      },
+      {
+       "chord": "B",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu preciso ir pra ver tudo ali"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 31
+      }
+     ],
+     "lyric": "Foi lá que nasci, lá quero morrer"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 4
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

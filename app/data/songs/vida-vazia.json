@@ -1,0 +1,848 @@
+{
+ "id": "vida-vazia",
+ "title": "Vida Vazia",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Vida vazia, saudade sua",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/vida-vazia/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:20:03.590Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "G7M",
+       "col": 3
+      },
+      {
+       "chord": "G6",
+       "col": 8
+      },
+      {
+       "chord": "G7M",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "G7M",
+       "col": 3
+      },
+      {
+       "chord": "G6",
+       "col": 8
+      },
+      {
+       "chord": "G7M",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "G7M",
+       "col": 11
+      },
+      {
+       "chord": "G6",
+       "col": 16
+      },
+      {
+       "chord": "G7M",
+       "col": 20
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Depois que você foi embora",
+    "A solidão entrou, trancou a porta",
+    "E não me deixa mais",
+    "Eu já tentei sair",
+    "Tentei fugir, não consegui",
+    "Eu já não tenho paz"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "G7M",
+       "col": 17
+      }
+     ],
+     "lyric": "Depois que você foi embora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G6",
+       "col": 14
+      },
+      {
+       "chord": "G7M",
+       "col": 29
+      }
+     ],
+     "lyric": "A solidão entrou, trancou a porta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 10
+      }
+     ],
+     "lyric": "E não me deixa mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  Eu já tentei sair"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Tentei fugir, não consegui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "G7M",
+       "col": 20
+      },
+      {
+       "chord": "G6",
+       "col": 25
+      },
+      {
+       "chord": "G7M",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu já não tenho paz"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Até o meu sorriso é tão sem graça",
+    "",
+    "Não há nada que desfaça",
+    "Essa tristeza em meu olhar",
+    "",
+    "O que é que eu vou fazer",
+    "Pra te esquecer?",
+    "O que é que eu vou fazer",
+    "",
+    "Pra não sofrer?",
+    "O que é que eu faço pra você voltar",
+    "Pra minha vida?"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 2
+      }
+     ],
+     "lyric": "Até o meu sorriso é tão sem graça"
+    },
+    {
+     "chords": [],
+     "lyric": "Não há nada que desfaça",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 24
+      }
+     ],
+     "lyric": "Essa tristeza em meu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "  O que é que eu vou fazer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 13
+      }
+     ],
+     "lyric": "Pra te esquecer?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  O que é que eu vou fazer"
+    },
+    {
+     "chords": [],
+     "lyric": "Pra não sofrer?",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 34
+      }
+     ],
+     "lyric": "    O que é que eu faço pra você voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "G7M",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "  Pra minha vida?"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Vida vazia,       saudade sua",
+    "Dia nublado, vento gelado",
+    "Noite sem lua",
+    "",
+    "Vida vazia        de sentimento",
+    "Noite sem sono, no abandono",
+    "Eu não aguento"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 8
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 27
+      },
+      {
+       "chord": "Em",
+       "col": 30
+      }
+     ],
+     "lyric": "Vida vazia,       saudade sua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": "Dia nublado, vento gelado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "G7M",
+       "col": 14
+      },
+      {
+       "chord": "G6",
+       "col": 19
+      },
+      {
+       "chord": "G7M",
+       "col": 23
+      }
+     ],
+     "lyric": "Noite sem lua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 8
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 27
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      }
+     ],
+     "lyric": "Vida vazia        de sentimento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Noite sem sono, no abandono"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "G7M",
+       "col": 13
+      },
+      {
+       "chord": "G6",
+       "col": 18
+      },
+      {
+       "chord": "G7M",
+       "col": 22
+      }
+     ],
+     "lyric": "Eu não aguento"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "G7M",
+       "col": 3
+      },
+      {
+       "chord": "G6",
+       "col": 8
+      },
+      {
+       "chord": "G7M",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "G7M",
+       "col": 3
+      },
+      {
+       "chord": "G6",
+       "col": 8
+      },
+      {
+       "chord": "G7M",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "G7M",
+       "col": 11
+      },
+      {
+       "chord": "G6",
+       "col": 16
+      },
+      {
+       "chord": "G7M",
+       "col": 20
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Até o meu sorriso é tão sem graça",
+    "",
+    "Não há nada que desfaça",
+    "Essa tristeza em meu olhar",
+    "",
+    "O que é que eu vou fazer",
+    "Pra te esquecer?",
+    "O que é que eu vou fazer",
+    "",
+    "Pra não sofrer?",
+    "O que é que eu faço pra você voltar",
+    "Pra minha vida?"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 2
+      }
+     ],
+     "lyric": "Até o meu sorriso é tão sem graça"
+    },
+    {
+     "chords": [],
+     "lyric": "Não há nada que desfaça",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 24
+      }
+     ],
+     "lyric": "Essa tristeza em meu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "  O que é que eu vou fazer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 13
+      }
+     ],
+     "lyric": "Pra te esquecer?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "  O que é que eu vou fazer"
+    },
+    {
+     "chords": [],
+     "lyric": "Pra não sofrer?",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 34
+      }
+     ],
+     "lyric": "    O que é que eu faço pra você voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "G7M",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 18
+      }
+     ],
+     "lyric": "  Pra minha vida?"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Vida vazia,       saudade sua",
+    "Dia nublado, vento gelado",
+    "Noite sem lua",
+    "",
+    "Vida vazia        de sentimento",
+    "Noite sem sono, no abandono",
+    "Eu não aguento",
+    "",
+    "Vida vazi____a,   oh oh oh",
+    "Dia nublado, vento gelado",
+    "Noite sem lua",
+    "",
+    "Vida vazia        de sentimento",
+    "Noite sem sono, no abandono",
+    "Eu não aguento"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 8
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 27
+      },
+      {
+       "chord": "Em",
+       "col": 30
+      }
+     ],
+     "lyric": "Vida vazia,       saudade sua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": "Dia nublado, vento gelado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "G7M",
+       "col": 14
+      },
+      {
+       "chord": "G6",
+       "col": 19
+      },
+      {
+       "chord": "G7M",
+       "col": 23
+      }
+     ],
+     "lyric": "Noite sem lua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 8
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 27
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      }
+     ],
+     "lyric": "Vida vazia        de sentimento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Noite sem sono, no abandono"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "G7M",
+       "col": 13
+      },
+      {
+       "chord": "G6",
+       "col": 18
+      },
+      {
+       "chord": "G7M",
+       "col": 22
+      }
+     ],
+     "lyric": "Eu não aguento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 8
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "Em",
+       "col": 27
+      }
+     ],
+     "lyric": "Vida vazi____a,   oh oh oh",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": "Dia nublado, vento gelado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "G7M",
+       "col": 14
+      },
+      {
+       "chord": "G6",
+       "col": 19
+      },
+      {
+       "chord": "G7M",
+       "col": 23
+      }
+     ],
+     "lyric": "Noite sem lua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am7",
+       "col": 8
+      },
+      {
+       "chord": "D/F#",
+       "col": 13
+      },
+      {
+       "chord": "G",
+       "col": 27
+      },
+      {
+       "chord": "Em",
+       "col": 32
+      }
+     ],
+     "lyric": "Vida vazia        de sentimento",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 24
+      }
+     ],
+     "lyric": "Noite sem sono, no abandono"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "G7M",
+       "col": 13
+      },
+      {
+       "chord": "G6",
+       "col": 18
+      },
+      {
+       "chord": "G7M",
+       "col": 22
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Eu não aguento"
+    }
+   ]
+  }
+ ]
+}

@@ -1,16 +1,693 @@
 {
  "id": "pense-em-mim",
  "title": "Pense em Mim",
- "artist": "Leandro & Leonardo",
- "style": "raiz",
- "styleConfirmed": false,
- "originalKey": "A",
- "chorusFirstLine": "",
+ "artist": "Leonardo",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Bb",
+ "chorusFirstLine": "Pensa em mim, chore por mim",
  "spotifyUrl": null,
- "sourceUrls": {},
- "hasChords": false,
- "hasLyrics": false,
- "placeholder": true,
- "note": "Música de exemplo (placeholder): título, cantor, tom e estilo ilustrativos; sem letra nem cifra.",
- "parts": []
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/leonardo/pense-em-mim/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:42:16.688Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "Gm",
+       "col": 4
+      },
+      {
+       "chord": "Eb",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "Gm",
+       "col": 4
+      },
+      {
+       "chord": "Eb",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Em vez de você",
+    "Ficar pensando nele",
+    "Em vez de você",
+    "Viver chorando por ele"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": "   Em vez de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 16
+      }
+     ],
+     "lyric": "Ficar pensando nele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": "   Em vez de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 19
+      }
+     ],
+     "lyric": "Viver chorando por ele"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Pensa em mim, chore por mim",
+    "Liga pra mim, não,não liga pra ele",
+    "Pensa em mim, chore por mim",
+    "Liga pra mim, não,não liga pra ele",
+    "Pra ele, não chore por ele"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "Pensa em mim, chore por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 10
+      },
+      {
+       "chord": "Gm",
+       "col": 31
+      }
+     ],
+     "lyric": "Liga pra mim, não,não liga pra ele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "Pensa em mim, chore por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 10
+      },
+      {
+       "chord": "Gm",
+       "col": 31
+      }
+     ],
+     "lyric": "Liga pra mim, não,não liga pra ele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "Bb",
+       "col": 23
+      },
+      {
+       "chord": "F7",
+       "col": 27
+      }
+     ],
+     "lyric": "Pra ele, não chore por ele"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Se lembre que eu",
+    "Há muito tempo te amo",
+    "",
+    "Te amo,te amo,",
+    "Quero fazer você feliz",
+    "Vamos pegar o primeiro avião",
+    "Com destino à felicidade",
+    "A felicidade",
+    "Pra mim é você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": "   Se lembre que eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 18
+      }
+     ],
+     "lyric": "Há muito tempo te amo"
+    },
+    {
+     "chords": [],
+     "lyric": "Te amo,te amo,",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 2
+      },
+      {
+       "chord": "Gm",
+       "col": 20
+      }
+     ],
+     "lyric": "Quero fazer você feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 9
+      },
+      {
+       "chord": "F",
+       "col": 26
+      }
+     ],
+     "lyric": "Vamos pegar o primeiro avião"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 8
+      },
+      {
+       "chord": "Gm",
+       "col": 21
+      }
+     ],
+     "lyric": "Com destino à felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 9
+      },
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "A felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 13
+      },
+      {
+       "chord": "Bb7",
+       "col": 17
+      }
+     ],
+     "lyric": "Pra mim é você"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Pensa em mim, chore por mim",
+    "Liga pra mim, não,não liga pra ele",
+    "Pensa em mim, chore por mim",
+    "Liga pra mim, não,não liga pra ele",
+    "Pra ele, não chore por ele"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "Pensa em mim, chore por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 10
+      },
+      {
+       "chord": "Gm",
+       "col": 31
+      }
+     ],
+     "lyric": "Liga pra mim, não,não liga pra ele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "Pensa em mim, chore por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 10
+      },
+      {
+       "chord": "Gm",
+       "col": 31
+      }
+     ],
+     "lyric": "Liga pra mim, não,não liga pra ele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "Bb",
+       "col": 23
+      }
+     ],
+     "lyric": "Pra ele, não chore por ele"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "Gm",
+       "col": 4
+      },
+      {
+       "chord": "Eb",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "Gm",
+       "col": 4
+      },
+      {
+       "chord": "Eb",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Se lembre que eu",
+    "Há muito tempo te amo",
+    "",
+    "Te amo,te amo,",
+    "Quero fazer você feliz",
+    "Vamos pegar o primeiro avião",
+    "Com destino à felicidade",
+    "A felicidade",
+    "Pra mim é você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": "   Se lembre que eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 18
+      }
+     ],
+     "lyric": "Há muito tempo te amo"
+    },
+    {
+     "chords": [],
+     "lyric": "Te amo,te amo,",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 2
+      },
+      {
+       "chord": "Gm",
+       "col": 20
+      }
+     ],
+     "lyric": "Quero fazer você feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 9
+      },
+      {
+       "chord": "F",
+       "col": 26
+      }
+     ],
+     "lyric": "Vamos pegar o primeiro avião"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 8
+      },
+      {
+       "chord": "Gm",
+       "col": 21
+      }
+     ],
+     "lyric": "Com destino à felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 9
+      },
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "A felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 13
+      },
+      {
+       "chord": "Bb7",
+       "col": 17
+      }
+     ],
+     "lyric": "Pra mim é você"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Pensa em mim, chore por mim",
+    "Liga pra mim, não,não liga pra ele",
+    "Pensa em mim, chore por mim",
+    "Liga pra mim, não,não liga pra ele",
+    "Pra ele, não chore por ele",
+    "",
+    "Pensa em mim, chore por mim",
+    "Liga pra mim, não,não liga pra ele",
+    "Pensa em mim, chore por mim",
+    "Liga pra mim, não,não liga pra ele",
+    "Pra ele, não chore por ele"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "Pensa em mim, chore por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 10
+      },
+      {
+       "chord": "Gm",
+       "col": 31
+      }
+     ],
+     "lyric": "Liga pra mim, não,não liga pra ele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "Pensa em mim, chore por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 10
+      },
+      {
+       "chord": "Gm",
+       "col": 31
+      }
+     ],
+     "lyric": "Liga pra mim, não,não liga pra ele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "Bb",
+       "col": 23
+      }
+     ],
+     "lyric": "Pra ele, não chore por ele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "Pensa em mim, chore por mim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 10
+      },
+      {
+       "chord": "Gm",
+       "col": 31
+      }
+     ],
+     "lyric": "Liga pra mim, não,não liga pra ele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 25
+      }
+     ],
+     "lyric": "Pensa em mim, chore por mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 10
+      },
+      {
+       "chord": "Gm",
+       "col": 31
+      }
+     ],
+     "lyric": "Liga pra mim, não,não liga pra ele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "Bb",
+       "col": 23
+      }
+     ],
+     "lyric": "Pra ele, não chore por ele"
+    }
+   ]
+  }
+ ]
 }

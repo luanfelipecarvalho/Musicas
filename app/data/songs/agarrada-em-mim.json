@@ -1,0 +1,670 @@
+{
+ "id": "agarrada-em-mim",
+ "title": "Agarrada Em Mim",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Vem,quero amar seu corpo inteiro",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/agarrada-em-mim/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:22:06.512Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Enquanto a cidade dorme e eu aqui me lembro",
+    "Quanto tempo,quanto tempo",
+    "A gente já não fica junto em mais nenhum momento",
+    "Quanto tempo,quanto tempo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "Enquanto a cidade dorme e eu aqui me lembro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 21
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Quanto tempo,quanto tempo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 44
+      }
+     ],
+     "lyric": "A gente já não fica junto em mais nenhum momento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 8
+      },
+      {
+       "chord": "A",
+       "col": 21
+      },
+      {
+       "chord": "A7",
+       "col": 25
+      }
+     ],
+     "lyric": "Quanto tempo,quanto tempo"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu sei que foi só uma transa",
+    "Mas sua lembrança me deixou assim",
+    "Querendo ter você de novo",
+    "Agarrada em mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu sei que foi só uma transa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 13
+      },
+      {
+       "chord": "F#m",
+       "col": 31
+      }
+     ],
+     "lyric": "Mas sua lembrança me deixou assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 22
+      }
+     ],
+     "lyric": "Querendo ter você de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "A7",
+       "col": 16
+      }
+     ],
+     "lyric": "Agarrada em mim"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Desculpe se eu senti saudade",
+    "Se me deu vontade,eu não sei fingir",
+    "Faz tempo,mas eu nunca te esqueci"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "Desculpe se eu senti saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 14
+      },
+      {
+       "chord": "F#m",
+       "col": 33
+      }
+     ],
+     "lyric": "Se me deu vontade,eu não sei fingir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 32
+      },
+      {
+       "chord": "E",
+       "col": 35
+      },
+      {
+       "chord": "E4",
+       "col": 38
+      }
+     ],
+     "lyric": "Faz tempo,mas eu nunca te esqueci"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Vem,quero amar seu corpo inteiro",
+    "Namorar,sentir seu cheiro",
+    "Sem ter pressa de acabar",
+    "",
+    "Vem,que eu estou aqui sozinho",
+    "Precisando de carinho",
+    "Com vontade de te amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 29
+      }
+     ],
+     "lyric": "Vem,quero amar seu corpo inteiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Namorar,sentir seu cheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 22
+      },
+      {
+       "chord": "E4",
+       "col": 25
+      }
+     ],
+     "lyric": "Sem ter pressa de acabar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 25
+      }
+     ],
+     "lyric": "Vem,que eu estou aqui sozinho",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Precisando de carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Com vontade de te amar"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "C#m",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 8
+      },
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu sei que foi só uma transa",
+    "Mas sua lembrança me deixou assim",
+    "Querendo ter você de novo",
+    "Agarrada em mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu sei que foi só uma transa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 13
+      },
+      {
+       "chord": "F#m",
+       "col": 31
+      }
+     ],
+     "lyric": "Mas sua lembrança me deixou assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 22
+      }
+     ],
+     "lyric": "Querendo ter você de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "A7",
+       "col": 16
+      }
+     ],
+     "lyric": "Agarrada em mim"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Desculpe se eu senti saudade",
+    "Se me deu vontade,eu não sei fingir",
+    "Faz tempo,mas eu nunca te esqueci"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "Desculpe se eu senti saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 14
+      },
+      {
+       "chord": "F#m",
+       "col": 33
+      }
+     ],
+     "lyric": "Se me deu vontade,eu não sei fingir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 18
+      },
+      {
+       "chord": "A",
+       "col": 32
+      },
+      {
+       "chord": "E",
+       "col": 35
+      },
+      {
+       "chord": "E4",
+       "col": 38
+      }
+     ],
+     "lyric": "Faz tempo,mas eu nunca te esqueci"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Vem,quero amar seu corpo inteiro",
+    "Namorar,sentir seu cheiro",
+    "Sem ter pressa de acabar",
+    "",
+    "Vem,que eu estou aqui sozinho",
+    "Precisando de carinho",
+    "Com vontade de te amar",
+    "",
+    "Vem,quero amar seu corpo inteiro",
+    "Namorar,sentir seu cheiro",
+    "Sem ter pressa de acabar",
+    "",
+    "Vem,que eu estou aqui sozinho",
+    "Precisando de carinho",
+    "Com vontade de te amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 29
+      }
+     ],
+     "lyric": "Vem,quero amar seu corpo inteiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Namorar,sentir seu cheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 22
+      },
+      {
+       "chord": "E4",
+       "col": 25
+      }
+     ],
+     "lyric": "Sem ter pressa de acabar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 25
+      }
+     ],
+     "lyric": "Vem,que eu estou aqui sozinho",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Precisando de carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Com vontade de te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 29
+      }
+     ],
+     "lyric": "Vem,quero amar seu corpo inteiro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Namorar,sentir seu cheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 22
+      },
+      {
+       "chord": "E4",
+       "col": 25
+      }
+     ],
+     "lyric": "Sem ter pressa de acabar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 25
+      }
+     ],
+     "lyric": "Vem,que eu estou aqui sozinho",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Precisando de carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Com vontade de te amar"
+    }
+   ]
+  }
+ ]
+}

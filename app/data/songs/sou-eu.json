@@ -1,0 +1,819 @@
+{
+ "id": "sou-eu",
+ "title": "Sou Eu",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "Sou eu quem faz",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/sou-eu/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:26:31.673Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "G#m",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "F#",
+       "col": 11
+      },
+      {
+       "chord": "B",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Ele te provoca",
+    "",
+    "Pra mostrar",
+    "Que é melhor que eu",
+    "Joga todo charme que puder",
+    "Pra ver se me venceu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "Ele te provoca"
+    },
+    {
+     "chords": [],
+     "lyric": "Pra mostrar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 17
+      }
+     ],
+     "lyric": "Que é melhor que eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 23
+      }
+     ],
+     "lyric": "Joga todo charme que puder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      },
+      {
+       "chord": "B",
+       "col": 22
+      }
+     ],
+     "lyric": "Pra ver se me venceu"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Olha pra você",
+    "",
+    "Com aquele jeito",
+    "De quem vai te amar",
+    "Mais do que eu, mais do que eu",
+    "Ele sempre chega",
+    "Nos lugares que você está",
+    "Quer aparecer de qualquer jeito",
+    "Pra você notar",
+    "Pra quem sabe ler",
+    "",
+    "Um pingo é letra",
+    "Eu posso decifrar seu jogo de amor",
+    "Também sei jogar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "Olha pra você"
+    },
+    {
+     "chords": [],
+     "lyric": "Com aquele jeito",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 17
+      }
+     ],
+     "lyric": "De quem vai te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 11
+      },
+      {
+       "chord": "F#7",
+       "col": 15
+      },
+      {
+       "chord": "B",
+       "col": 28
+      }
+     ],
+     "lyric": "Mais do que eu, mais do que eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "Ele sempre chega"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 23
+      }
+     ],
+     "lyric": "Nos lugares que você está"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 26
+      }
+     ],
+     "lyric": "Quer aparecer de qualquer jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      },
+      {
+       "chord": "B",
+       "col": 15
+      }
+     ],
+     "lyric": "Pra você notar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "Pra quem sabe ler"
+    },
+    {
+     "chords": [],
+     "lyric": "Um pingo é letra",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 33
+      },
+      {
+       "chord": "B",
+       "col": 37
+      }
+     ],
+     "lyric": "Eu posso decifrar seu jogo de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 13
+      }
+     ],
+     "lyric": "Também sei jogar"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Quando o telefone toca",
+    "Você já não quer atender",
+    "Pode ser ele do outro lado",
+    "Pra falar com você",
+    "Não sou eu",
+    "Acho que é melhor",
+    "Você contar pra ele de uma vez",
+    "Que esse amor é todo meu eu não divido por três",
+    "Sou eu, sou eu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "Quando o telefone toca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Você já não quer atender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      }
+     ],
+     "lyric": "Pode ser ele do outro lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Pra falar com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Não sou eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "Acho que é melhor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 27
+      }
+     ],
+     "lyric": "Você contar pra ele de uma vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 43
+      }
+     ],
+     "lyric": "Que esse amor é todo meu eu não divido por três"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 5
+      },
+      {
+       "chord": "B7",
+       "col": 12
+      }
+     ],
+     "lyric": "Sou eu, sou eu"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Sou eu quem faz",
+    "Amor com você a noite",
+    "Sou eu quem dá a vida se preciso for",
+    "Faz ele ver que o seu grande amor",
+    "Sou eu, sou eu, sou eu, sou eu, sou eu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "G#m",
+       "col": 13
+      }
+     ],
+     "lyric": "Sou eu quem faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "B",
+       "col": 12
+      }
+     ],
+     "lyric": "Amor com você a noite"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "G#m",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 19
+      },
+      {
+       "chord": "B",
+       "col": 32
+      }
+     ],
+     "lyric": "Sou eu quem dá a vida se preciso for"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#7",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 20
+      },
+      {
+       "chord": "Am",
+       "col": 33
+      }
+     ],
+     "lyric": "Faz ele ver que o seu grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 19
+      },
+      {
+       "chord": "E",
+       "col": 36
+      }
+     ],
+     "lyric": "Sou eu, sou eu, sou eu, sou eu, sou eu"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "G#m",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "B",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "B",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Quando o telefone toca",
+    "Você já não quer atender",
+    "Pode ser ele do outro lado",
+    "Pra falar com você",
+    "Não sou eu",
+    "Acho que é melhor",
+    "Você contar pra ele de uma vez",
+    "Que esse amor é todo meu eu não divido por três",
+    "Sou eu, sou eu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "Quando o telefone toca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 20
+      }
+     ],
+     "lyric": "Você já não quer atender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 0
+      }
+     ],
+     "lyric": "Pode ser ele do outro lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Pra falar com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Não sou eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "Acho que é melhor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 27
+      }
+     ],
+     "lyric": "Você contar pra ele de uma vez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 43
+      }
+     ],
+     "lyric": "Que esse amor é todo meu eu não divido por três"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 5
+      },
+      {
+       "chord": "B7",
+       "col": 12
+      }
+     ],
+     "lyric": "Sou eu, sou eu"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Sou eu quem faz",
+    "Amor com você a noite",
+    "Sou eu quem dá, a vida se preciso for",
+    "Faz ele ver, que o seu grande amor",
+    "Sou eu, sou eu, sou eu, sou eu, sou eu",
+    "",
+    "Sou eu quem faz",
+    "Amor com você a noite",
+    "Sou eu quem dá, a vida se preciso for",
+    "Faz ele ver, que o seu grande amor",
+    "Sou eu, sou eu, sou eu, sou eu, sou eu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "G#m",
+       "col": 13
+      }
+     ],
+     "lyric": "Sou eu quem faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "B",
+       "col": 13
+      }
+     ],
+     "lyric": "Amor com você a noite"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "G#m",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 20
+      },
+      {
+       "chord": "B",
+       "col": 34
+      }
+     ],
+     "lyric": "Sou eu quem dá, a vida se preciso for"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab7",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 21
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "Faz ele ver, que o seu grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 19
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Sou eu, sou eu, sou eu, sou eu, sou eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "G#m",
+       "col": 13
+      }
+     ],
+     "lyric": "Sou eu quem faz",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 1
+      },
+      {
+       "chord": "B",
+       "col": 13
+      }
+     ],
+     "lyric": "Amor com você a noite"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "G#m",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 20
+      },
+      {
+       "chord": "B",
+       "col": 34
+      }
+     ],
+     "lyric": "Sou eu quem dá, a vida se preciso for"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Ab7",
+       "col": 1
+      },
+      {
+       "chord": "C#m",
+       "col": 21
+      },
+      {
+       "chord": "Am",
+       "col": 34
+      }
+     ],
+     "lyric": "Faz ele ver, que o seu grande amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 19
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Sou eu, sou eu, sou eu, sou eu, sou eu"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "G#m",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "B",
+       "col": 11
+      },
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "B",
+       "col": 17
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

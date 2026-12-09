@@ -1,0 +1,654 @@
+{
+ "id": "a-dama-de-vermelho",
+ "title": "A Dama de Vermelho",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "F",
+ "chorusFirstLine": "Garçom amigo",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/a-dama-de-vermelho/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:20:57.183Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "Dm",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Garçom olhe pelo espelho",
+    "A dama de vermelho",
+    "Que vai se levantar",
+    "Note que até a orquestra",
+    "Fica toda em festa",
+    "Quando ela sai para dançar",
+    "",
+    "Esta dama já me pertenceu",
+    "E o culpado fui eu",
+    "Da separação",
+    "Hoje choro de ciúmes",
+    "Ciúme até do perfume",
+    "Que ela deixa no salão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "Garçom olhe pelo espelho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 14
+      }
+     ],
+     "lyric": "A dama de vermelho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Que vai se levantar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 1
+      },
+      {
+       "chord": "Bb",
+       "col": 19
+      }
+     ],
+     "lyric": "Note que até a orquestra"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Fica toda em festa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 12
+      },
+      {
+       "chord": "F",
+       "col": 24
+      }
+     ],
+     "lyric": "Quando ela sai para dançar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 23
+      }
+     ],
+     "lyric": "Esta dama já me pertenceu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 16
+      }
+     ],
+     "lyric": "E o culpado fui eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 13
+      },
+      {
+       "chord": "Gm",
+       "col": 17
+      }
+     ],
+     "lyric": "Da separação"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 16
+      }
+     ],
+     "lyric": "Hoje choro de ciúmes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 2
+      },
+      {
+       "chord": "Gm",
+       "col": 17
+      }
+     ],
+     "lyric": "Ciúme até do perfume"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "F",
+       "col": 20
+      }
+     ],
+     "lyric": "Que ela deixa no salão"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Garçom amigo",
+    "Apague a luz da minha mesa",
+    "Eu não quero que ela note",
+    "Em mim tanta tristeza",
+    "Traga mais uma garrafa",
+    "Hoje vou embriagar-me",
+    "Quero dormir para não ver",
+    "Outro homem te abraçar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 13
+      }
+     ],
+     "lyric": "Garçom amigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 23
+      },
+      {
+       "chord": "Dm",
+       "col": 27
+      }
+     ],
+     "lyric": "Apague a luz da minha mesa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Eu não quero que ela note"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 18
+      }
+     ],
+     "lyric": "Em mim tanta tristeza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 7
+      },
+      {
+       "chord": "Gm",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Traga mais uma garrafa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 16
+      },
+      {
+       "chord": "Dm",
+       "col": 22
+      }
+     ],
+     "lyric": "Hoje vou embriagar-me"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 23
+      },
+      {
+       "chord": "C7",
+       "col": 27
+      }
+     ],
+     "lyric": "Quero dormir para não ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 20
+      },
+      {
+       "chord": "Bb",
+       "col": 24
+      },
+      {
+       "chord": "F",
+       "col": 28
+      }
+     ],
+     "lyric": "Outro homem te abraçar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "Dm",
+       "col": 6
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Garçom olhe pelo espelho",
+    "A dama de vermelho",
+    "Que vai se levantar",
+    "Note que até a orquestra",
+    "Fica toda em festa",
+    "Quando ela sai para dançar",
+    "",
+    "Esta dama já me pertenceu",
+    "E o culpado fui eu",
+    "Da separação",
+    "Hoje choro de ciúmes",
+    "Ciúme até do perfume",
+    "Que ela deixa no salão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "Am",
+       "col": 20
+      }
+     ],
+     "lyric": "Garçom olhe pelo espelho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 14
+      }
+     ],
+     "lyric": "A dama de vermelho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Que vai se levantar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 1
+      },
+      {
+       "chord": "Bb",
+       "col": 19
+      }
+     ],
+     "lyric": "Note que até a orquestra"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Fica toda em festa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 12
+      },
+      {
+       "chord": "F",
+       "col": 24
+      }
+     ],
+     "lyric": "Quando ela sai para dançar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 23
+      }
+     ],
+     "lyric": "Esta dama já me pertenceu",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 16
+      }
+     ],
+     "lyric": "E o culpado fui eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 13
+      },
+      {
+       "chord": "Gm",
+       "col": 17
+      }
+     ],
+     "lyric": "Da separação"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 16
+      }
+     ],
+     "lyric": "Hoje choro de ciúmes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 2
+      },
+      {
+       "chord": "Gm",
+       "col": 17
+      }
+     ],
+     "lyric": "Ciúme até do perfume"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "F",
+       "col": 20
+      }
+     ],
+     "lyric": "Que ela deixa no salão"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Garçom amigo",
+    "Apague a luz da minha mesa",
+    "Eu não quero que ela note",
+    "Em mim tanta tristeza",
+    "Traga mais uma garrafa",
+    "Hoje vou embriagar-me",
+    "Quero dormir para não ver",
+    "Outro homem te abraçar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Garçom amigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 23
+      },
+      {
+       "chord": "Dm",
+       "col": 27
+      }
+     ],
+     "lyric": "Apague a luz da minha mesa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Eu não quero que ela note"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 18
+      },
+      {
+       "chord": "Dm",
+       "col": 22
+      }
+     ],
+     "lyric": "Em mim tanta tristeza"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 23
+      }
+     ],
+     "lyric": "Traga mais uma garrafa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 16
+      },
+      {
+       "chord": "Dm",
+       "col": 22
+      }
+     ],
+     "lyric": "Hoje vou embriagar-me"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 23
+      },
+      {
+       "chord": "C7",
+       "col": 27
+      }
+     ],
+     "lyric": "Quero dormir para não ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 20
+      },
+      {
+       "chord": "Bb",
+       "col": 24
+      },
+      {
+       "chord": "F",
+       "col": 28
+      }
+     ],
+     "lyric": "Outro homem te abraçar"
+    }
+   ]
+  }
+ ]
+}

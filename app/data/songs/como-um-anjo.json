@@ -1,0 +1,636 @@
+{
+ "id": "como-um-anjo",
+ "title": "Como Um Anjo",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Com olhar inocente e malícia",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/como-um-anjo/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:39:29.359Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Como um anjo",
+    "Você apareceu na minha vida",
+    "Como um anjo",
+    "Repleto de ternura e de paixão oh oh",
+    "",
+    "Como um anjo",
+    "",
+    "Encanto e sedução",
+    "Doce aventura",
+    "Uh, que loucura",
+    "Você desabrochando no meu coração",
+    "",
+    "Linda menina",
+    "",
+    "Com olhar inocente e malícia",
+    "Desejo e tentação",
+    "",
+    "Que me cobre de amor e carícias",
+    "Vencendo a solidão",
+    "Só você pra me fazer feliz",
+    "",
+    "Ai, ai, ai",
+    "",
+    "Anjo",
+    "A luz do sol tá me acordando",
+    "Não vá embora, estou te amando",
+    "Por favor, não me deixe só",
+    "",
+    "Ai, ai, ai",
+    "",
+    "Anjo",
+    "Não quero abrir meus olhos",
+    "Quero seguir vivendo um sonho",
+    "De sedução, você e eu",
+    "",
+    "Linda menina",
+    "",
+    "Com olhar inocente e malícia",
+    "Desejo e tentação",
+    "",
+    "Que me cobre de amor e carícias",
+    "Vencendo a solidão",
+    "Só você pra me fazer feliz",
+    "",
+    "Ai, ai, ai",
+    "",
+    "Anjo",
+    "A luz do sol tá me acordando",
+    "Não vá embora, estou te amando",
+    "Por favor, não me deixe só",
+    "",
+    "Ai, ai, ai",
+    "",
+    "Anjo",
+    "Não quero abrir meus olhos",
+    "Quero seguir vivendo um sonho",
+    "De sedução, você e eu",
+    "",
+    "Anjo",
+    "A luz do sol tá me acordando",
+    "Não vá embora, estou te amando",
+    "Por favor, não me deixe só",
+    "",
+    "Ai, ai, ai",
+    "",
+    "Anjo",
+    "Não quero abrir meus olhos",
+    "Quero seguir vivendo um sonho",
+    "De sermos só você e eu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D7",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Como um anjo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Você apareceu na minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 8
+      }
+     ],
+     "lyric": "Como um anjo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Repleto de ternura e de paixão oh oh"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Como um anjo",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Encanto e sedução",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": "Doce aventura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 12
+      }
+     ],
+     "lyric": "Uh, que loucura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Você desabrochando no meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 9
+      }
+     ],
+     "lyric": "Linda menina",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Com olhar inocente e malícia",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "Desejo e tentação"
+    },
+    {
+     "chords": [],
+     "lyric": "Que me cobre de amor e carícias",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Vencendo a solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Só você pra me fazer feliz"
+    },
+    {
+     "chords": [],
+     "lyric": "Ai, ai, ai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Anjo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "A luz do sol tá me acordando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Não vá embora, estou te amando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Por favor, não me deixe só"
+    },
+    {
+     "chords": [],
+     "lyric": "Ai, ai, ai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Anjo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "Não quero abrir meus olhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Quero seguir vivendo um sonho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "De sedução, você e eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D7",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 10
+      }
+     ],
+     "lyric": "Linda menina",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Com olhar inocente e malícia",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 15
+      }
+     ],
+     "lyric": "Desejo e tentação"
+    },
+    {
+     "chords": [],
+     "lyric": "Que me cobre de amor e carícias",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Vencendo a solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Só você pra me fazer feliz"
+    },
+    {
+     "chords": [],
+     "lyric": "Ai, ai, ai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Anjo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "A luz do sol tá me acordando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Não vá embora, estou te amando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Por favor, não me deixe só"
+    },
+    {
+     "chords": [],
+     "lyric": "Ai, ai, ai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Anjo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "Não quero abrir meus olhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Quero seguir vivendo um sonho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "De sedução, você e eu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Anjo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "A luz do sol tá me acordando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Não vá embora, estou te amando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Por favor, não me deixe só"
+    },
+    {
+     "chords": [],
+     "lyric": "Ai, ai, ai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Anjo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 21
+      }
+     ],
+     "lyric": "Não quero abrir meus olhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Quero seguir vivendo um sonho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "De sermos só você e eu"
+    }
+   ]
+  }
+ ]
+}

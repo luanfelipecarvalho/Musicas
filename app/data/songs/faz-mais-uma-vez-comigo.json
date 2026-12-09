@@ -1,0 +1,584 @@
+{
+ "id": "faz-mais-uma-vez-comigo",
+ "title": "Faz Mais Uma Vez Comigo",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "F",
+ "chorusFirstLine": "Faz mais uma vez comigo uou, uou, uou",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/faz-mais-uma-vez-comigo/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:40:47.994Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Não paro de rolar na cama",
+    "Já nem trabalho mais direito",
+    "Sozinho o coração reclama, dentro do meu peito",
+    "Eu ando tão apaixonado",
+    "Pagando todos os pecados",
+    "Não ligo mais pros meus amigos, vivo tão calado",
+    "",
+    "Faz mais uma vez comigo uou, uou, uou",
+    "Só mais uma vez comigo",
+    "Eu quero te encontrar de novo",
+    "Volta pro meu corpo, perdi o juízo",
+    "Faz mais uma vez comigo uou, uou, uou",
+    "Só mais uma vez comigo",
+    "Eu quero te encontrar de novo",
+    "Volta pro meu corpo, é disso que eu preciso",
+    "",
+    "Quase que bati o carro",
+    "Passando no farol vermelho",
+    "Olhando no retrovisor, só vi você no espelho",
+    "Tô abusando do cigarro",
+    "Só fico por aí sofrendo",
+    "Preciso te encontrar depressa eu estou morrendo",
+    "",
+    "Faz mais uma vez comigo uou, uou, uou",
+    "Só mais uma vez comigo",
+    "Eu quero te encontrar de novo",
+    "Volta pro meu corpo, perdi o juízo",
+    "Faz mais uma vez comigo uou, uou, uou",
+    "Só mais uma vez comigo",
+    "Eu quero te encontrar de novo",
+    "Volta pro meu corpo, é disso que eu preciso",
+    "",
+    "Faz mais uma vez comigo uou, uou, uou",
+    "Só mais uma vez comigo",
+    "Eu quero te encontrar de novo",
+    "Volta pro meu corpo, perdi o juízo",
+    "Faz mais uma vez comigo uou, uou, uou",
+    "Só mais uma vez comigo",
+    "Eu quero te encontrar de novo",
+    "Volta pro meu corpo, é disso que eu preciso",
+    "",
+    "Faz mais uma vez comigo uou, uou, uou",
+    "Só mais uma vez comigo",
+    "Eu quero te encontrar de novo",
+    "Volta pro meu corpo, perdi o juízo",
+    "Faz mais uma vez comigo uou, uou, uou",
+    "Só mais uma vez comigo",
+    "Eu quero te encontrar de novo",
+    "Volta pro meu corpo, é disso que eu preciso"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "Gm",
+       "col": 7
+      },
+      {
+       "chord": "C7",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 1
+      }
+     ],
+     "lyric": "Não paro de rolar na cama",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 5
+      }
+     ],
+     "lyric": "Já nem trabalho mais direito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 43
+      },
+      {
+       "chord": "C7",
+       "col": 51
+      }
+     ],
+     "lyric": "Sozinho o coração reclama, dentro do meu peito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu ando tão apaixonado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 4
+      }
+     ],
+     "lyric": "Pagando todos os pecados"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 5
+      },
+      {
+       "chord": "F",
+       "col": 46
+      },
+      {
+       "chord": "C7",
+       "col": 54
+      }
+     ],
+     "lyric": "Não ligo mais pros meus amigos, vivo tão calado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      }
+     ],
+     "lyric": "Faz mais uma vez comigo uou, uou, uou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": "Só mais uma vez comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 5
+      }
+     ],
+     "lyric": "Eu quero te encontrar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 33
+      }
+     ],
+     "lyric": "Volta pro meu corpo, perdi o juízo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      }
+     ],
+     "lyric": "Faz mais uma vez comigo uou, uou, uou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": "Só mais uma vez comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 5
+      }
+     ],
+     "lyric": "Eu quero te encontrar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 40
+      },
+      {
+       "chord": "Bb",
+       "col": 50
+      },
+      {
+       "chord": "C7",
+       "col": 54
+      }
+     ],
+     "lyric": "Volta pro meu corpo, é disso que eu preciso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      }
+     ],
+     "lyric": "Quase que bati o carro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": "Passando no farol vermelho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 4
+      },
+      {
+       "chord": "F",
+       "col": 41
+      },
+      {
+       "chord": "C7",
+       "col": 50
+      }
+     ],
+     "lyric": "Olhando no retrovisor, só vi você no espelho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "Tô abusando do cigarro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 4
+      }
+     ],
+     "lyric": "Só fico por aí sofrendo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 46
+      },
+      {
+       "chord": "C7",
+       "col": 55
+      }
+     ],
+     "lyric": "Preciso te encontrar depressa eu estou morrendo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      }
+     ],
+     "lyric": "Faz mais uma vez comigo uou, uou, uou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": "Só mais uma vez comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 5
+      }
+     ],
+     "lyric": "Eu quero te encontrar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 34
+      }
+     ],
+     "lyric": "Volta pro meu corpo, perdi o juízo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      }
+     ],
+     "lyric": "Faz mais uma vez comigo uou, uou, uou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": "Só mais uma vez comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 5
+      }
+     ],
+     "lyric": "Eu quero te encontrar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 41
+      },
+      {
+       "chord": "Bb",
+       "col": 51
+      },
+      {
+       "chord": "C7",
+       "col": 55
+      }
+     ],
+     "lyric": "Volta pro meu corpo, é disso que eu preciso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "Gm",
+       "col": 7
+      },
+      {
+       "chord": "C7",
+       "col": 11
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      }
+     ],
+     "lyric": "Faz mais uma vez comigo uou, uou, uou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": "Só mais uma vez comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 5
+      }
+     ],
+     "lyric": "Eu quero te encontrar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 34
+      }
+     ],
+     "lyric": "Volta pro meu corpo, perdi o juízo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      }
+     ],
+     "lyric": "Faz mais uma vez comigo uou, uou, uou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      }
+     ],
+     "lyric": "Só mais uma vez comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 5
+      }
+     ],
+     "lyric": "Eu quero te encontrar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 41
+      },
+      {
+       "chord": "Bb",
+       "col": 51
+      },
+      {
+       "chord": "C7",
+       "col": 55
+      }
+     ],
+     "lyric": "Volta pro meu corpo, é disso que eu preciso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 0
+      }
+     ],
+     "lyric": "Faz mais uma vez comigo uou, uou, uou",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "Só mais uma vez comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 5
+      }
+     ],
+     "lyric": "Eu quero te encontrar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 34
+      }
+     ],
+     "lyric": "Volta pro meu corpo, perdi o juízo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 0
+      }
+     ],
+     "lyric": "Faz mais uma vez comigo uou, uou, uou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "Só mais uma vez comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#7",
+       "col": 5
+      }
+     ],
+     "lyric": "Eu quero te encontrar de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 41
+      },
+      {
+       "chord": "B",
+       "col": 51
+      },
+      {
+       "chord": "C#7",
+       "col": 54
+      }
+     ],
+     "lyric": "Volta pro meu corpo, é disso que eu preciso"
+    }
+   ]
+  }
+ ]
+}

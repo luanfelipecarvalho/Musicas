@@ -1,6 +1,6 @@
 /* Service worker do Repertório: guarda o app e TODAS as músicas para uso 100% offline.
    Mudou algum arquivo do app? Aumente VERSION para os aparelhos pegarem a versão nova. */
-const VERSION = "v2";
+const VERSION = "v3";
 const CACHE = "repertorio-" + VERSION;
 const SHELL = [
   "./", "index.html", "manifest.webmanifest",

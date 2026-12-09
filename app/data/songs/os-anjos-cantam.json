@@ -1,0 +1,605 @@
+{
+ "id": "os-anjos-cantam",
+ "title": "Os Anjos Cantam",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "B",
+ "chorusFirstLine": "E os anjos cantam nosso amor",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/os-anjos-cantam/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:44:05.264Z",
+ "parts": [
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "No primeiro instante",
+    "Vi que era amor",
+    "No momento em que",
+    "A gente se encontrou",
+    "",
+    "No segundo instante",
+    "Vi que era você",
+    "Eu já te amo tanto",
+    "Sem te conhecer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      }
+     ],
+     "lyric": "No primeiro instante"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Vi que era amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 1
+      }
+     ],
+     "lyric": "No momento em que"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 9
+      }
+     ],
+     "lyric": "A gente se encontrou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      }
+     ],
+     "lyric": "No segundo instante",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Vi que era você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu já te amo tanto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 8
+      }
+     ],
+     "lyric": "Sem te conhecer"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "É que nos meus sonhos você era linda",
+    "Pessoalmente é mais linda ainda",
+    "Nosso amor veio de outras vidas",
+    "Eu vou te amar",
+    "",
+    "Nas outras vidas que virão",
+    "",
+    "É que você nasceu pra ser minha",
+    "Vamos dividir uma casinha",
+    "Uma cama, dormir de conchinha",
+    "Deus abençoou a nossa união"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    É que nos meus sonhos você era linda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Pessoalmente é mais linda ainda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "  Nosso amor veio de outras vidas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu vou te amar"
+    },
+    {
+     "chords": [],
+     "lyric": "Nas outras vidas que virão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    É que você nasceu pra ser minha",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Vamos dividir uma casinha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "  Uma cama, dormir de conchinha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 1
+      }
+     ],
+     "lyric": "Deus abençoou a nossa união"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E os anjos cantam nosso amor",
+    "Oh uoh   oh uoh   oh uoh",
+    "E os anjos cantam nosso amor",
+    "Oh uoh   oh uoh   oh uoh"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 26
+      }
+     ],
+     "lyric": "E os anjos cantam nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "B",
+       "col": 16
+      },
+      {
+       "chord": "F#",
+       "col": 22
+      }
+     ],
+     "lyric": "Oh uoh   oh uoh   oh uoh"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 26
+      }
+     ],
+     "lyric": "E os anjos cantam nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "B",
+       "col": 16
+      },
+      {
+       "chord": "F#",
+       "col": 22
+      }
+     ],
+     "lyric": "Oh uoh   oh uoh   oh uoh"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 5
+      },
+      {
+       "chord": "B",
+       "col": 8
+      },
+      {
+       "chord": "F#",
+       "col": 11
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "No primeiro instante",
+    "Vi que era amor",
+    "No momento em que",
+    "A gente se encontrou",
+    "No segundo instante",
+    "Vi que era você",
+    "Eu já te amo tanto",
+    "Sem te conhecer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      }
+     ],
+     "lyric": "No primeiro instante"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Vi que era amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 1
+      }
+     ],
+     "lyric": "No momento em que"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 9
+      }
+     ],
+     "lyric": "A gente se encontrou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 1
+      }
+     ],
+     "lyric": "No segundo instante"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Vi que era você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu já te amo tanto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 8
+      }
+     ],
+     "lyric": "Sem te conhecer"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "É que nos meus sonhos você era linda",
+    "Pessoalmente é mais linda ainda",
+    "Nosso amor veio de outras vidas",
+    "Eu vou te amar",
+    "",
+    "Nas outras vidas que virão",
+    "",
+    "É que você nasceu pra ser minha",
+    "Vamos dividir uma casinha",
+    "Uma cama, dormir de conchinha",
+    "Deus abençoou a nossa união"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    É que nos meus sonhos você era linda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Pessoalmente é mais linda ainda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "  Nosso amor veio de outras vidas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu vou te amar"
+    },
+    {
+     "chords": [],
+     "lyric": "Nas outras vidas que virão",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 0
+      }
+     ],
+     "lyric": "    É que você nasceu pra ser minha",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Vamos dividir uma casinha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "  Uma cama, dormir de conchinha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 1
+      }
+     ],
+     "lyric": "Deus abençoou a nossa união"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E os anjos cantam nosso amor",
+    "Oh uoh   oh uoh   oh uoh",
+    "E os anjos cantam nosso amor",
+    "Oh uoh   oh uoh   oh uoh",
+    "",
+    "E os anjos cantam nosso amor",
+    "Oh uoh   oh uoh   oh uoh",
+    "E os anjos cantam nosso amor",
+    "Oh uoh   oh uoh   oh uoh",
+    "",
+    "E os anjos cantam nosso amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 26
+      }
+     ],
+     "lyric": "E os anjos cantam nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "B",
+       "col": 16
+      },
+      {
+       "chord": "F#",
+       "col": 22
+      }
+     ],
+     "lyric": "Oh uoh   oh uoh   oh uoh"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 26
+      }
+     ],
+     "lyric": "E os anjos cantam nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "B",
+       "col": 16
+      },
+      {
+       "chord": "F#",
+       "col": 22
+      }
+     ],
+     "lyric": "Oh uoh   oh uoh   oh uoh"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 26
+      }
+     ],
+     "lyric": "E os anjos cantam nosso amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "B",
+       "col": 16
+      },
+      {
+       "chord": "F#",
+       "col": 22
+      }
+     ],
+     "lyric": "Oh uoh   oh uoh   oh uoh"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 26
+      }
+     ],
+     "lyric": "E os anjos cantam nosso amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "B",
+       "col": 16
+      },
+      {
+       "chord": "F#",
+       "col": 22
+      }
+     ],
+     "lyric": "Oh uoh   oh uoh   oh uoh"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G#m",
+       "col": 26
+      }
+     ],
+     "lyric": "E os anjos cantam nosso amor",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

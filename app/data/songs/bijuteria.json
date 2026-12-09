@@ -1,0 +1,878 @@
+{
+ "id": "bijuteria",
+ "title": "Bijuteria",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Am",
+ "chorusFirstLine": "E no brilho",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/bijuteria/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:20:21.545Z",
+ "parts": [
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Quando a noite cai",
+    "É que eu sinto a falta",
+    "Que você me faz",
+    "Saudade em quem não passa",
+    "E nem me deixa em paz",
+    "A sombra de um amor",
+    "Que já brilhou demais"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 10
+      }
+     ],
+     "lyric": "Quando a noite cai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am/G",
+       "col": 0
+      }
+     ],
+     "lyric": "     É que eu sinto a falta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 7
+      }
+     ],
+     "lyric": "Que você me faz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm/C",
+       "col": 0
+      }
+     ],
+     "lyric": "     Saudade em quem não passa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7(5-)",
+       "col": 10
+      }
+     ],
+     "lyric": "E nem me deixa em paz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 0
+      }
+     ],
+     "lyric": "   A sombra de um amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 12
+      }
+     ],
+     "lyric": "Que já brilhou demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7(5-)",
+       "col": 0
+      },
+      {
+       "chord": "D/F#",
+       "col": 9
+      },
+      {
+       "chord": "E/G#",
+       "col": 15
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Você foi pra mim",
+    "A coisa mais bonita",
+    "Que me aconteceu",
+    "Não pode imaginar",
+    "Os sonhos que me deu",
+    "E quanta insegurança",
+    "Me deixou no adeus"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 6
+      }
+     ],
+     "lyric": "Você foi pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am/G",
+       "col": 0
+      }
+     ],
+     "lyric": "     A coisa mais bonita"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 9
+      }
+     ],
+     "lyric": "Que me aconteceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm/C",
+       "col": 0
+      }
+     ],
+     "lyric": "     Não pode imaginar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7(5-)",
+       "col": 11
+      }
+     ],
+     "lyric": "Os sonhos que me deu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  E quanta insegurança"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "A7",
+       "col": 19
+      },
+      {
+       "chord": "G/B",
+       "col": 23
+      },
+      {
+       "chord": "A7/C#",
+       "col": 28
+      }
+     ],
+     "lyric": "Me deixou no adeus"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Amei você",
+    "Sem truque, sem maldade",
+    "Fiz o meu papel",
+    "Eu quis lhe oferecer",
+    "O que ninguém me deu",
+    "Você não acredita",
+    "Mas eu fui fiel",
+    "",
+    "Amei você",
+    "Mas hoje posso ver",
+    "Que foi melhor assim",
+    "Preciso te esquecer",
+    "Pra me lembrar de mim",
+    "A vida continua"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 2
+      }
+     ],
+     "lyric": "Amei você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Sem truque, sem maldade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7M",
+       "col": 7
+      }
+     ],
+     "lyric": "Fiz o meu papel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7M",
+       "col": 0
+      }
+     ],
+     "lyric": "    Eu quis lhe oferecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7(5-)",
+       "col": 10
+      }
+     ],
+     "lyric": "O que ninguém me deu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Você não acredita"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "A7",
+       "col": 16
+      },
+      {
+       "chord": "G/B",
+       "col": 20
+      },
+      {
+       "chord": "A7/C#",
+       "col": 25
+      }
+     ],
+     "lyric": "Mas eu fui fiel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 2
+      }
+     ],
+     "lyric": "Amei você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Mas hoje posso ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7M",
+       "col": 12
+      }
+     ],
+     "lyric": "Que foi melhor assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7M",
+       "col": 0
+      }
+     ],
+     "lyric": "    Preciso te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7(5-)",
+       "col": 12
+      }
+     ],
+     "lyric": "Pra me lembrar de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "A7",
+       "col": 19
+      },
+      {
+       "chord": "G/B",
+       "col": 23
+      },
+      {
+       "chord": "A7/C#",
+       "col": 28
+      }
+     ],
+     "lyric": "  A vida continua"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E no brilho",
+    "De uma pedra falsa",
+    "Dei amor a quem não merecia",
+    "Eu pensei que era uma joia rara",
+    "Era bijuteria",
+    "",
+    "Das mentiras",
+    "Das palavras doces",
+    "Vi calor no teu olhar tão frio",
+    "Da beleza do teu rosto esconde",
+    "Um coração    vazio"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 7
+      }
+     ],
+     "lyric": "E no brilho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "De uma pedra falsa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7M",
+       "col": 6
+      },
+      {
+       "chord": "F7M",
+       "col": 25
+      }
+     ],
+     "lyric": "Dei amor a quem não merecia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7(5-)",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "Eu pensei que era uma joia rara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "A7",
+       "col": 14
+      }
+     ],
+     "lyric": "Era bijuteria"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 8
+      }
+     ],
+     "lyric": "Das mentiras",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Das palavras doces"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7M",
+       "col": 6
+      },
+      {
+       "chord": "F7M",
+       "col": 28
+      }
+     ],
+     "lyric": "Vi calor no teu olhar tão frio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7(5-)",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Da beleza do teu rosto esconde"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 11
+      }
+     ],
+     "lyric": "Um coração    vazio"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C7M",
+       "col": 7
+      },
+      {
+       "chord": "F7M",
+       "col": 12
+      },
+      {
+       "chord": "Bm7(5-)",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "A7",
+       "col": 7
+      },
+      {
+       "chord": "G/B",
+       "col": 11
+      },
+      {
+       "chord": "A7/C#",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Amei você",
+    "Sem truque, sem maldade",
+    "Fiz o meu papel",
+    "Eu quis lhe oferecer",
+    "O que ninguém me deu",
+    "Você não acredita",
+    "Mas eu fui fiel",
+    "",
+    "Amei você",
+    "Mas hoje posso ver",
+    "Que foi melhor assim",
+    "Preciso te esquecer",
+    "Pra me lembrar de mim",
+    "A vida continua"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 2
+      }
+     ],
+     "lyric": "Amei você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Sem truque, sem maldade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7M",
+       "col": 7
+      }
+     ],
+     "lyric": "Fiz o meu papel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7M",
+       "col": 0
+      }
+     ],
+     "lyric": "    Eu quis lhe oferecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7(5-)",
+       "col": 10
+      }
+     ],
+     "lyric": "O que ninguém me deu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "  Você não acredita"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "A7",
+       "col": 16
+      },
+      {
+       "chord": "G/B",
+       "col": 20
+      },
+      {
+       "chord": "A7/C#",
+       "col": 25
+      }
+     ],
+     "lyric": "Mas eu fui fiel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 2
+      }
+     ],
+     "lyric": "Amei você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "  Mas hoje posso ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7M",
+       "col": 12
+      }
+     ],
+     "lyric": "Que foi melhor assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7M",
+       "col": 0
+      }
+     ],
+     "lyric": "    Preciso te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7(5-)",
+       "col": 12
+      }
+     ],
+     "lyric": "Pra me lembrar de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "A7",
+       "col": 19
+      },
+      {
+       "chord": "G/B",
+       "col": 23
+      },
+      {
+       "chord": "A7/C#",
+       "col": 28
+      }
+     ],
+     "lyric": "  A vida continua"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E no brilho",
+    "De uma pedra falsa",
+    "Dei amor a quem não merecia",
+    "Eu pensei que era uma joia rara",
+    "Era bijuteria",
+    "",
+    "Das mentiras",
+    "Das palavras doces",
+    "Vi calor no teu olhar tão frio",
+    "Da beleza do teu rosto esconde",
+    "Um coração vazio"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 7
+      }
+     ],
+     "lyric": "E no brilho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "De uma pedra falsa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7M",
+       "col": 6
+      },
+      {
+       "chord": "F7M",
+       "col": 25
+      }
+     ],
+     "lyric": "Dei amor a quem não merecia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7(5-)",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "Eu pensei que era uma joia rara"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "A7",
+       "col": 14
+      }
+     ],
+     "lyric": "Era bijuteria"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 8
+      }
+     ],
+     "lyric": "Das mentiras",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Das palavras doces"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7M",
+       "col": 6
+      },
+      {
+       "chord": "F7M",
+       "col": 28
+      }
+     ],
+     "lyric": "Vi calor no teu olhar tão frio"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7(5-)",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Da beleza do teu rosto esconde"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 17
+      }
+     ],
+     "lyric": "Um coração vazio"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm7(5-)",
+       "col": 0
+      },
+      {
+       "chord": "E7(9+)",
+       "col": 9
+      },
+      {
+       "chord": "E7",
+       "col": 17
+      },
+      {
+       "chord": "Am7(9)",
+       "col": 21
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

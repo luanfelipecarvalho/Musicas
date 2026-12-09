@@ -1,0 +1,344 @@
+{
+ "id": "hoje-eu-quero-te-amar",
+ "title": "Hoje Eu Quero Te Amar",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "A gente já não faz amor",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/hoje-eu-quero-te-amar/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:39:50.397Z",
+ "parts": [
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Meu amor me espere, vou logo chegar",
+    "Vai ligando o chuveiro, prepare o jantar",
+    "Põe o vinho no gelo",
+    "Hoje eu quero te amar",
+    "",
+    "O batom que eu gosto",
+    "",
+    "Pra eu te beijar",
+    "",
+    "Use aquele perfume",
+    "Pra me enfeitiçar",
+    "Uma flor nos cabelos",
+    "Hoje eu quero te amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": " Meu amor me espere, vou logo chegar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 24
+      }
+     ],
+     "lyric": "Vai ligando o chuveiro, prepare o jantar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Põe o vinho no gelo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Hoje eu quero te amar"
+    },
+    {
+     "chords": [],
+     "lyric": "O batom que eu gosto",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Pra eu te beijar",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Use aquele perfume",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 5
+      }
+     ],
+     "lyric": "Pra me enfeitiçar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      }
+     ],
+     "lyric": "Uma flor nos cabelos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      }
+     ],
+     "lyric": "Hoje eu quero te amar"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Deixe a porta aberta",
+    "A luz bem acessa",
+    "E avise a tristeza que hoje não dá",
+    "Nem que o mundo se acabe",
+    "Hoje eu quero te amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 16
+      }
+     ],
+     "lyric": "   Deixe a porta aberta"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "A luz bem acessa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 12
+      },
+      {
+       "chord": "Bm",
+       "col": 33
+      }
+     ],
+     "lyric": "E avise a tristeza que hoje não dá"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Nem que o mundo se acabe"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Hoje eu quero te amar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "A gente já não faz amor",
+    "Como manda a paixão",
+    "Se nenhum dos dois mais liga",
+    "O amor com tanta briga",
+    "Vai fugir do coração",
+    "",
+    "A gente já não faz amor",
+    "Com desejos no olhar",
+    "Hoje eu vou pra casa cedo",
+    "Pra matar o nosso medo",
+    "Hoje eu quero te amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 22
+      },
+      {
+       "chord": "A7",
+       "col": 25
+      }
+     ],
+     "lyric": "A gente já não faz amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 14
+      }
+     ],
+     "lyric": "Como manda a paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 25
+      }
+     ],
+     "lyric": "Se nenhum dos dois mais liga"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 18
+      }
+     ],
+     "lyric": "O amor com tanta briga"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "Vai fugir do coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 22
+      },
+      {
+       "chord": "A7",
+       "col": 25
+      }
+     ],
+     "lyric": "A gente já não faz amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 17
+      }
+     ],
+     "lyric": "Com desejos no olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 22
+      }
+     ],
+     "lyric": "Hoje eu vou pra casa cedo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 18
+      }
+     ],
+     "lyric": "Pra matar o nosso medo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 18
+      }
+     ],
+     "lyric": "Hoje eu quero te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Meu amor me espere, vou logo chegar",
+    "Vai ligando o chuveiro, prepare o jantar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": " Meu amor me espere, vou logo chegar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 38
+      }
+     ],
+     "lyric": "Vai ligando o chuveiro, prepare o jantar"
+    }
+   ]
+  }
+ ]
+}

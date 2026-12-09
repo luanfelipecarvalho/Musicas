@@ -1,0 +1,574 @@
+{
+ "id": "da-boca-pra-fora",
+ "title": "Da Boca Pra Fora",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Da boca pra fora a gente diz tudo que quer",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/da-boca-pra-fora/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:39:37.678Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Pode tudo se perder, posso até enlouquecer",
+    "Coração, explodir dentro do peito",
+    "E não vai ter outra vez, esgotou-se a sensatez",
+    "É adeus, acabou não tem mais jeito",
+    "Pode o mundo cair sobre mim",
+    "E a minha vida virar tempestade",
+    "Praga de amor qualquer coisa assim",
+    "Você pra mim não vai ser nem saudade",
+    "",
+    "Da boca pra fora a gente diz tudo que quer",
+    "Só não diz a uma mulher, que ela é caso passado",
+    "Da boca pra fora coração sabe mentir",
+    "Só não aprendeu a abrir mão de você do meu lado",
+    "",
+    "Pode o mundo cair sobre mim",
+    "E a minha vida virar tempestade",
+    "Praga de amor qualquer coisa assim",
+    "Você pra mim não vai ser nem saudade",
+    "",
+    "Da boca pra fora a gente diz tudo que quer",
+    "Só não diz a uma mulher, que ela é caso passado",
+    "Da boca pra fora coração sabe mentir",
+    "Só não aprendeu a abrir mão de você do meu lado",
+    "",
+    "Da boca pra fora a gente diz tudo que quer",
+    "Só não diz a uma mulher, que ela é caso passado",
+    "Da boca pra fora coração sabe mentir",
+    "Só não aprendeu a abrir mão de você do meu lado"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "Bb/C",
+       "col": 7
+      },
+      {
+       "chord": "Dm",
+       "col": 13
+      },
+      {
+       "chord": "Bb/C",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Dm",
+       "col": 21
+      }
+     ],
+     "lyric": "Pode tudo se perder, posso até enlouquecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 5
+      },
+      {
+       "chord": "Gm",
+       "col": 13
+      },
+      {
+       "chord": "Bb/C",
+       "col": 30
+      },
+      {
+       "chord": "C7",
+       "col": 37
+      }
+     ],
+     "lyric": "Coração, explodir dentro do peito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "Dm",
+       "col": 30
+      }
+     ],
+     "lyric": "E não vai ter outra vez, esgotou-se a sensatez"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 4
+      },
+      {
+       "chord": "Bb/C",
+       "col": 12
+      },
+      {
+       "chord": "F",
+       "col": 31
+      },
+      {
+       "chord": "C/E",
+       "col": 35
+      }
+     ],
+     "lyric": "É adeus, acabou não tem mais jeito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      }
+     ],
+     "lyric": "Pode o mundo cair sobre mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 20
+      },
+      {
+       "chord": "C/E",
+       "col": 35
+      }
+     ],
+     "lyric": "E a minha vida virar tempestade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Praga de amor qualquer coisa assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "Bb/C",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 21
+      },
+      {
+       "chord": "F",
+       "col": 29
+      },
+      {
+       "chord": "B/C#",
+       "col": 34
+      },
+      {
+       "chord": "Bb/C",
+       "col": 39
+      }
+     ],
+     "lyric": "Você pra mim não vai ser nem saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 12
+      },
+      {
+       "chord": "C/E",
+       "col": 25
+      },
+      {
+       "chord": "Dm",
+       "col": 39
+      }
+     ],
+     "lyric": "Da boca pra fora a gente diz tudo que quer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "Bb",
+       "col": 18
+      },
+      {
+       "chord": "Gm",
+       "col": 28
+      },
+      {
+       "chord": "C",
+       "col": 39
+      },
+      {
+       "chord": "Bb",
+       "col": 45
+      },
+      {
+       "chord": "C7",
+       "col": 48
+      }
+     ],
+     "lyric": "Só não diz a uma mulher, que ela é caso passado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      },
+      {
+       "chord": "C/E",
+       "col": 21
+      },
+      {
+       "chord": "Dm",
+       "col": 32
+      }
+     ],
+     "lyric": "Da boca pra fora coração sabe mentir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "Bb",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 32
+      },
+      {
+       "chord": "F",
+       "col": 42
+      }
+     ],
+     "lyric": "Só não aprendeu a abrir mão de você do meu lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "Bb/C",
+       "col": 7
+      },
+      {
+       "chord": "Dm",
+       "col": 13
+      },
+      {
+       "chord": "Bb/C",
+       "col": 17
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 25
+      }
+     ],
+     "lyric": "Pode o mundo cair sobre mim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 20
+      },
+      {
+       "chord": "C/E",
+       "col": 35
+      }
+     ],
+     "lyric": "E a minha vida virar tempestade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Praga de amor qualquer coisa assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb",
+       "col": 0
+      },
+      {
+       "chord": "Bb/C",
+       "col": 9
+      },
+      {
+       "chord": "F",
+       "col": 28
+      },
+      {
+       "chord": "B/C#",
+       "col": 33
+      },
+      {
+       "chord": "Bb/C",
+       "col": 38
+      }
+     ],
+     "lyric": "Você pra mim não vai ser nem saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 12
+      },
+      {
+       "chord": "C/E",
+       "col": 25
+      },
+      {
+       "chord": "Dm",
+       "col": 39
+      }
+     ],
+     "lyric": "Da boca pra fora a gente diz tudo que quer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "Bb",
+       "col": 18
+      },
+      {
+       "chord": "Gm",
+       "col": 28
+      },
+      {
+       "chord": "C",
+       "col": 39
+      },
+      {
+       "chord": "Bb",
+       "col": 45
+      },
+      {
+       "chord": "C7",
+       "col": 48
+      }
+     ],
+     "lyric": "Só não diz a uma mulher, que ela é caso passado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      },
+      {
+       "chord": "C/E",
+       "col": 21
+      },
+      {
+       "chord": "Dm",
+       "col": 32
+      }
+     ],
+     "lyric": "Da boca pra fora coração sabe mentir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 7
+      },
+      {
+       "chord": "Bb",
+       "col": 18
+      },
+      {
+       "chord": "C",
+       "col": 32
+      },
+      {
+       "chord": "F",
+       "col": 41
+      },
+      {
+       "chord": "D7",
+       "col": 48
+      }
+     ],
+     "lyric": "Só não aprendeu a abrir mão de você do meu lado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "D/F#",
+       "col": 25
+      },
+      {
+       "chord": "Em",
+       "col": 39
+      }
+     ],
+     "lyric": "Da boca pra fora a gente diz tudo que quer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "Am",
+       "col": 32
+      },
+      {
+       "chord": "D7",
+       "col": 44
+      },
+      {
+       "chord": "C",
+       "col": 51
+      },
+      {
+       "chord": "D7",
+       "col": 53
+      }
+     ],
+     "lyric": "Só não diz a uma mulher, que ela é caso passado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "D/F#",
+       "col": 20
+      },
+      {
+       "chord": "Em",
+       "col": 34
+      }
+     ],
+     "lyric": "Da boca pra fora coração sabe mentir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 20
+      },
+      {
+       "chord": "D7",
+       "col": 30
+      },
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Só não aprendeu a abrir mão de você do meu lado"
+    }
+   ]
+  }
+ ]
+}

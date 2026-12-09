@@ -1,0 +1,523 @@
+{
+ "id": "agora-vai",
+ "title": "Agora Vai / Passou da Conta (pot-pourri)",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Agora vai",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/agora-vai/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:24:09.047Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Eb",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "Am/G",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 6
+      },
+      {
+       "chord": "Am/G",
+       "col": 10
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Agora vai",
+    "Sentir na pele tudo aquilo que senti",
+    "Beijar na boca de quem não tá nem aí",
+    "Só pra me machucar",
+    "",
+    "Agora vai",
+    "Fazer comigo aquilo que te fiz",
+    "Eu só queria, só pensava em ser feliz",
+    "Meu coração está aberto, se você voltar",
+    "",
+    "Passou da conta agora chega",
+    "Está escrito em seu olhar",
+    "O sentimento quando acaba",
+    "Coração então desaba",
+    "Dá vontade de chorar",
+    "",
+    "O beijo não é mais gostoso",
+    "Fazer amor não dá prazer",
+    "Já não te sinto em meu abraço",
+    "Sem você o que é que eu faço",
+    "Com essa falta de você",
+    "",
+    "Vai amanhecer",
+    "E dessa vez eu quero acordar sozinho",
+    "Vai ser melhor pra nós",
+    "Vai ser melhor pra mim",
+    "Vai ser melhor assim",
+    "",
+    "Vai",
+    "Vou te esquecer",
+    "Se você já não me quer mais na sua vida",
+    "Eu vou lembrar você",
+    "Mas tenho que esquecer",
+    "Nossos caminhos já não tem outra saída"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Agora vai"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 11
+      },
+      {
+       "chord": "Am",
+       "col": 35
+      }
+     ],
+     "lyric": "Sentir na pele tudo aquilo que senti"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am/G",
+       "col": 11
+      },
+      {
+       "chord": "F",
+       "col": 35
+      }
+     ],
+     "lyric": "Beijar na boca de quem não tá nem aí"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 11
+      }
+     ],
+     "lyric": "Só pra me machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Agora vai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G/B",
+       "col": 9
+      },
+      {
+       "chord": "Am",
+       "col": 28
+      }
+     ],
+     "lyric": "Fazer comigo aquilo que te fiz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am/G",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 35
+      }
+     ],
+     "lyric": "Eu só queria, só pensava em ser feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Meu coração está aberto, se você voltar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "B9",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 25
+      },
+      {
+       "chord": "E4",
+       "col": 29
+      }
+     ],
+     "lyric": " Passou da conta agora chega",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 23
+      }
+     ],
+     "lyric": "Está escrito em seu olhar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 22
+      }
+     ],
+     "lyric": "O sentimento quando acaba"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Coração então desaba"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 18
+      },
+      {
+       "chord": "B9",
+       "col": 21
+      }
+     ],
+     "lyric": "Dá vontade de chorar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 23
+      },
+      {
+       "chord": "E4",
+       "col": 27
+      }
+     ],
+     "lyric": "O beijo não é mais gostoso",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "B",
+       "col": 22
+      }
+     ],
+     "lyric": "Fazer amor não dá prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 26
+      }
+     ],
+     "lyric": "Já não te sinto em meu abraço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Sem você o que é que eu faço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 10
+      },
+      {
+       "chord": "B",
+       "col": 21
+      },
+      {
+       "chord": "F#",
+       "col": 23
+      }
+     ],
+     "lyric": "Com essa falta de você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 1
+      },
+      {
+       "chord": "F#",
+       "col": 9
+      }
+     ],
+     "lyric": "Vai amanhecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "B",
+       "col": 32
+      },
+      {
+       "chord": "B9",
+       "col": 36
+      }
+     ],
+     "lyric": "E dessa vez eu quero acordar sozinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 12
+      }
+     ],
+     "lyric": "Vai ser melhor pra nós"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "Vai ser melhor pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 12
+      },
+      {
+       "chord": "F#",
+       "col": 21
+      }
+     ],
+     "lyric": "Vai ser melhor assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 1
+      }
+     ],
+     "lyric": "Vai",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 7
+      }
+     ],
+     "lyric": "Vou te esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 12
+      },
+      {
+       "chord": "B",
+       "col": 36
+      }
+     ],
+     "lyric": "Se você já não me quer mais na sua vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu vou lembrar você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 14
+      }
+     ],
+     "lyric": "Mas tenho que esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 10
+      },
+      {
+       "chord": "B",
+       "col": 35
+      }
+     ],
+     "lyric": "Nossos caminhos já não tem outra saída"
+    }
+   ]
+  }
+ ]
+}

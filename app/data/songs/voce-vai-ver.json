@@ -1,0 +1,854 @@
+{
+ "id": "voce-vai-ver",
+ "title": "Você Vai Ver",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "F",
+ "chorusFirstLine": "Eu vou ficar, guardado no seu coração",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/voce-vai-ver/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:49:12.961Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "Dm",
+       "col": 3
+      },
+      {
+       "chord": "A7",
+       "col": 7
+      },
+      {
+       "chord": "Bb2",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 6
+      },
+      {
+       "chord": "C7",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Você pode encontrar muitos amores",
+    "Mas ninguém vai te dar",
+    "O que eu te dei",
+    "Podem até te dar algum prazer",
+    "Mas posso até jurar, você vai ver",
+    "Que ninguém vai te amar",
+    "Como eu te amei"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "Dm",
+       "col": 31
+      },
+      {
+       "chord": "Dm/C",
+       "col": 36
+      }
+     ],
+     "lyric": "  Você pode encontrar muitos amores"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 0
+      },
+      {
+       "chord": "F/A",
+       "col": 24
+      }
+     ],
+     "lyric": "    Mas ninguém vai te dar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 13
+      },
+      {
+       "chord": "Gm7",
+       "col": 18
+      }
+     ],
+     "lyric": "O que eu te dei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 18
+      },
+      {
+       "chord": "Dm",
+       "col": 31
+      }
+     ],
+     "lyric": "    Podem até te dar algum prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 31
+      }
+     ],
+     "lyric": "Mas posso até jurar, você vai ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Que ninguém vai te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      },
+      {
+       "chord": "C7",
+       "col": 16
+      }
+     ],
+     "lyric": "Como eu te amei"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Você pode provar milhões de beijos",
+    "Mas sei que você vai lembrar",
+    "De mim",
+    "Pois sempre que um outro te tocar",
+    "Na hora você pode se entregar",
+    "Mas não vai me esquecer",
+    "Nem mesmo assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "Dm",
+       "col": 31
+      },
+      {
+       "chord": "Dm/C",
+       "col": 35
+      }
+     ],
+     "lyric": "  Você pode provar milhões de beijos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 0
+      },
+      {
+       "chord": "F/A",
+       "col": 22
+      }
+     ],
+     "lyric": "    Mas sei que você vai lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 4
+      },
+      {
+       "chord": "Gm7",
+       "col": 8
+      }
+     ],
+     "lyric": "De mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 23
+      },
+      {
+       "chord": "Dm",
+       "col": 35
+      }
+     ],
+     "lyric": "    Pois sempre que um outro te tocar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 14
+      },
+      {
+       "chord": "F",
+       "col": 27
+      }
+     ],
+     "lyric": "Na hora você pode se entregar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Mas não vai me esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      },
+      {
+       "chord": "C7",
+       "col": 16
+      }
+     ],
+     "lyric": "Nem mesmo assim"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu vou ficar, guardado no seu coração",
+    "Na noite fria, solidão",
+    "Saudade vai chamar meu nome (meu nome)",
+    "Eu vou ficar",
+    "Num verso triste de paixão",
+    "Em cada sonho de verão",
+    "No toque do seu telefone",
+    "",
+    "Você vai ver"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 24
+      },
+      {
+       "chord": "Dm",
+       "col": 35
+      }
+     ],
+     "lyric": "Eu vou ficar, guardado no seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 11
+      },
+      {
+       "chord": "Bb2",
+       "col": 20
+      }
+     ],
+     "lyric": "Na noite fria, solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F/A",
+       "col": 9
+      },
+      {
+       "chord": "Bb/C",
+       "col": 24
+      },
+      {
+       "chord": "C",
+       "col": 34
+      }
+     ],
+     "lyric": "Saudade vai chamar meu nome (meu nome)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": "Eu vou ficar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "Dm",
+       "col": 24
+      }
+     ],
+     "lyric": "Num verso triste de paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 9
+      },
+      {
+       "chord": "Bb2",
+       "col": 20
+      }
+     ],
+     "lyric": "Em cada sonho de verão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F/A",
+       "col": 10
+      },
+      {
+       "chord": "Bb/C",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "No toque do seu telefone"
+    },
+    {
+     "chords": [],
+     "lyric": "Você vai ver",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "Dm",
+       "col": 6
+      },
+      {
+       "chord": "A7",
+       "col": 10
+      },
+      {
+       "chord": "Bb2",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 6
+      },
+      {
+       "chord": "C7",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Você pode provar milhões de beijos",
+    "Mas sei que você vai lembrar",
+    "De mim",
+    "Pois sempre que um outro te tocar",
+    "Na hora você pode se entregar",
+    "Mas não vai me esquecer",
+    "Nem mesmo assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 16
+      },
+      {
+       "chord": "Dm",
+       "col": 31
+      },
+      {
+       "chord": "Dm/C",
+       "col": 35
+      }
+     ],
+     "lyric": "  Você pode provar milhões de beijos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 0
+      },
+      {
+       "chord": "F/A",
+       "col": 22
+      }
+     ],
+     "lyric": "    Mas sei que você vai lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 4
+      },
+      {
+       "chord": "Gm7",
+       "col": 8
+      }
+     ],
+     "lyric": "De mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 0
+      },
+      {
+       "chord": "A7",
+       "col": 23
+      },
+      {
+       "chord": "Dm",
+       "col": 35
+      }
+     ],
+     "lyric": "    Pois sempre que um outro te tocar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 14
+      },
+      {
+       "chord": "F",
+       "col": 27
+      }
+     ],
+     "lyric": "Na hora você pode se entregar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 21
+      }
+     ],
+     "lyric": "Mas não vai me esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      },
+      {
+       "chord": "C7",
+       "col": 16
+      }
+     ],
+     "lyric": "Nem mesmo assim"
+    }
+   ]
+  },
+  {
+   "name": "Refrão Final",
+   "lyricsLines": [
+    "Eu vou ficar, guardado no seu coração",
+    "Na noite fria, solidão",
+    "Saudade vai chamar meu nome (meu nome)",
+    "Eu vou ficar",
+    "Num verso triste de paixão",
+    "Em cada sonho de verão",
+    "No toque do seu telefone",
+    "",
+    "Eu vou ficar, guardado no seu coração",
+    "Na noite fria, solidão",
+    "Saudade vai chamar meu nome (meu nome)",
+    "Eu vou ficar",
+    "Num verso triste de paixão",
+    "Em cada sonho de verão",
+    "No toque do seu telefone",
+    "",
+    "Você vai ver"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 24
+      },
+      {
+       "chord": "Dm",
+       "col": 35
+      }
+     ],
+     "lyric": "Eu vou ficar, guardado no seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 11
+      },
+      {
+       "chord": "Bb2",
+       "col": 20
+      }
+     ],
+     "lyric": "Na noite fria, solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F/A",
+       "col": 9
+      },
+      {
+       "chord": "Bb/C",
+       "col": 24
+      },
+      {
+       "chord": "C",
+       "col": 34
+      }
+     ],
+     "lyric": "Saudade vai chamar meu nome (meu nome)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": "Eu vou ficar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "Dm",
+       "col": 24
+      }
+     ],
+     "lyric": "Num verso triste de paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 9
+      },
+      {
+       "chord": "Bb2",
+       "col": 20
+      }
+     ],
+     "lyric": "Em cada sonho de verão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F/A",
+       "col": 10
+      },
+      {
+       "chord": "Bb/C",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "No toque do seu telefone"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 24
+      },
+      {
+       "chord": "Dm",
+       "col": 35
+      }
+     ],
+     "lyric": "Eu vou ficar, guardado no seu coração",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 11
+      },
+      {
+       "chord": "Bb2",
+       "col": 20
+      }
+     ],
+     "lyric": "Na noite fria, solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F/A",
+       "col": 9
+      },
+      {
+       "chord": "Bb/C",
+       "col": 24
+      },
+      {
+       "chord": "C",
+       "col": 34
+      }
+     ],
+     "lyric": "Saudade vai chamar meu nome (meu nome)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 10
+      }
+     ],
+     "lyric": "Eu vou ficar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "Dm",
+       "col": 24
+      }
+     ],
+     "lyric": "Num verso triste de paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7",
+       "col": 9
+      },
+      {
+       "chord": "Bb2",
+       "col": 20
+      }
+     ],
+     "lyric": "Em cada sonho de verão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F/A",
+       "col": 10
+      },
+      {
+       "chord": "Bb/C",
+       "col": 21
+      },
+      {
+       "chord": "C",
+       "col": 27
+      }
+     ],
+     "lyric": "No toque do seu telefone"
+    },
+    {
+     "chords": [],
+     "lyric": "Você vai ver",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "C7",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 5
+      },
+      {
+       "chord": "C7",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

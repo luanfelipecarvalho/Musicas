@@ -1,16 +1,1155 @@
 {
  "id": "evidencias",
  "title": "Evidências",
- "artist": "Chitãozinho & Xororó",
- "style": "raiz",
- "styleConfirmed": false,
- "originalKey": "E",
- "chorusFirstLine": "",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Bm",
+ "chorusFirstLine": "E nessa loucura de dizer",
  "spotifyUrl": null,
- "sourceUrls": {},
- "hasChords": false,
- "hasLyrics": false,
- "placeholder": true,
- "note": "Música de exemplo (placeholder): título, cantor, tom e estilo ilustrativos; sem letra nem cifra.",
- "parts": []
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/evidencias/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:26:41.556Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "D5+",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "Em",
+       "col": 11
+      },
+      {
+       "chord": "G/A",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "D5+",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "D/F#",
+       "col": 11
+      },
+      {
+       "chord": "Em",
+       "col": 17
+      },
+      {
+       "chord": "G/A",
+       "col": 21
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G/A",
+       "col": 3
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Quando eu digo que deixei de te amar",
+    "É porque eu te amo",
+    "Quando eu digo que não quero",
+    "Mais você",
+    "É porque eu te quero"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      },
+      {
+       "chord": "A/C#",
+       "col": 30
+      }
+     ],
+     "lyric": "Quando eu digo que deixei de te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 9
+      },
+      {
+       "chord": "D7(9)",
+       "col": 16
+      },
+      {
+       "chord": "G7M",
+       "col": 22
+      },
+      {
+       "chord": "G9",
+       "col": 26
+      }
+     ],
+     "lyric": "É porque eu te amo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Quando eu digo que não quero"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 6
+      }
+     ],
+     "lyric": "Mais você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 3
+      }
+     ],
+     "lyric": "É porque eu te quero"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Eu tenho medo de te dar meu",
+    "Coração",
+    "E confessar   que eu estou",
+    "Em tuas mãos",
+    "Mas não posso imaginar",
+    "O que vai ser de mim",
+    "Se eu te perder um dia"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 10
+      }
+     ],
+     "lyric": "Eu tenho medo de te dar meu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A#º",
+       "col": 1
+      }
+     ],
+     "lyric": "Coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7",
+       "col": 9
+      }
+     ],
+     "lyric": "E confessar   que eu estou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm7/A",
+       "col": 9
+      }
+     ],
+     "lyric": "Em tuas mãos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 9
+      },
+      {
+       "chord": "D/F#",
+       "col": 19
+      }
+     ],
+     "lyric": "Mas não posso imaginar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E/G#",
+       "col": 11
+      }
+     ],
+     "lyric": "O que vai ser de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 13
+      },
+      {
+       "chord": "G/B",
+       "col": 20
+      },
+      {
+       "chord": "A/C#",
+       "col": 25
+      }
+     ],
+     "lyric": "Se eu te perder um dia"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Eu me afasto e me defendo",
+    "De você",
+    "Mas depois me entrego",
+    "Faço tipo, falo coisas que",
+    "Não sou",
+    "Mas depois eu nego"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": "Eu me afasto e me defendo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 4
+      }
+     ],
+     "lyric": "De você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "D7(9)",
+       "col": 19
+      },
+      {
+       "chord": "G7M",
+       "col": 25
+      },
+      {
+       "chord": "G9",
+       "col": 29
+      }
+     ],
+     "lyric": "Mas depois me entrego"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Faço tipo, falo coisas que"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 1
+      }
+     ],
+     "lyric": "Não sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      }
+     ],
+     "lyric": "Mas depois eu nego"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Mas na verdade é que eu sou",
+    "Louco por você",
+    "E tenho medo de pensar",
+    "Em te perder",
+    "Eu preciso aceitar que não dá mais",
+    "Pra separar as nossas vidas"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 11
+      }
+     ],
+     "lyric": "Mas na verdade é que eu sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A#º",
+       "col": 7
+      }
+     ],
+     "lyric": "Louco por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 9
+      }
+     ],
+     "lyric": "E tenho medo de pensar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 9
+      }
+     ],
+     "lyric": "Em te perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "G/A",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu preciso aceitar que não dá mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "D4",
+       "col": 28
+      },
+      {
+       "chord": "D",
+       "col": 32
+      },
+      {
+       "chord": "G/A",
+       "col": 34
+      }
+     ],
+     "lyric": "Pra separar as nossas vidas"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E nessa loucura de dizer",
+    "",
+    "Que não te quero",
+    "Vou negando as aparências",
+    "",
+    "Disfarçando as evidências",
+    "Mas pra que viver fingindo",
+    "Se eu não posso enganar",
+    "Meu coração",
+    "Eu sei que te amo",
+    "",
+    "Chega de mentiras",
+    "",
+    "De negar o meu desejo",
+    "Eu te quero mais que tudo",
+    "",
+    "Eu preciso do teu beijo",
+    "Eu entrego minha vida",
+    "Pra você fazer o que quiser",
+    "De mim",
+    "Só quero ouvir você dizer",
+    "Que sim",
+    "",
+    "Diz que é verdade que tem",
+    "Saudade",
+    "Que ainda você pensa muito",
+    "Em mim",
+    "Diz que é verdade que tem",
+    "Saudade",
+    "Que ainda você quer viver",
+    "Pra mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "E nessa loucura de dizer"
+    },
+    {
+     "chords": [],
+     "lyric": "Que não te quero",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 7
+      }
+     ],
+     "lyric": "Vou negando as aparências"
+    },
+    {
+     "chords": [],
+     "lyric": "Disfarçando as evidências",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": "Mas pra que viver fingindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 11
+      }
+     ],
+     "lyric": "Se eu não posso enganar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 9
+      }
+     ],
+     "lyric": "Meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      },
+      {
+       "chord": "A7",
+       "col": 14
+      }
+     ],
+     "lyric": "Eu sei que te amo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      }
+     ],
+     "lyric": "Chega de mentiras",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "De negar o meu desejo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 8
+      }
+     ],
+     "lyric": "Eu te quero mais que tudo"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu preciso do teu beijo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "Eu entrego minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      }
+     ],
+     "lyric": "Pra você fazer o que quiser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 4
+      }
+     ],
+     "lyric": "De mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      },
+      {
+       "chord": "A7",
+       "col": 17
+      }
+     ],
+     "lyric": "Só quero ouvir você dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Que sim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5+",
+       "col": 14
+      }
+     ],
+     "lyric": "Diz que é verdade que tem",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "G9",
+       "col": 8
+      }
+     ],
+     "lyric": "Saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      },
+      {
+       "chord": "A7",
+       "col": 16
+      }
+     ],
+     "lyric": "Que ainda você pensa muito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      }
+     ],
+     "lyric": "Em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5+",
+       "col": 14
+      }
+     ],
+     "lyric": "Diz que é verdade que tem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "G9",
+       "col": 8
+      }
+     ],
+     "lyric": "Saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      },
+      {
+       "chord": "A7",
+       "col": 16
+      }
+     ],
+     "lyric": "Que ainda você quer viver"
+    },
+    {
+     "chords": [],
+     "lyric": "Pra mim"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "A#5+",
+       "col": 4
+      },
+      {
+       "chord": "D/A",
+       "col": 10
+      },
+      {
+       "chord": "E/G#",
+       "col": 15
+      },
+      {
+       "chord": "Gm",
+       "col": 21
+      },
+      {
+       "chord": "G/A",
+       "col": 25
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Terceiro Parte",
+   "lyricsLines": [
+    "Eu me afasto e me defendo",
+    "De você",
+    "Mas depois me entrego",
+    "Faço tipo, falo coisas que",
+    "Não sou",
+    "Mas depois eu nego",
+    "Mas a verdade é que eu sou",
+    "Louco por você",
+    "E tenho medo de pensar",
+    "Em te perder",
+    "Eu preciso aceitar que não dá mais",
+    "Pra separar as nossas vidas"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": "Eu me afasto e me defendo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A/C#",
+       "col": 4
+      }
+     ],
+     "lyric": "De você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 5
+      },
+      {
+       "chord": "D7(9)",
+       "col": 19
+      },
+      {
+       "chord": "G7M",
+       "col": 25
+      },
+      {
+       "chord": "G9",
+       "col": 29
+      }
+     ],
+     "lyric": "Mas depois me entrego"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Faço tipo, falo coisas que"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 1
+      }
+     ],
+     "lyric": "Não sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      }
+     ],
+     "lyric": "Mas depois eu nego"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 10
+      }
+     ],
+     "lyric": "Mas a verdade é que eu sou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A#º",
+       "col": 7
+      }
+     ],
+     "lyric": "Louco por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 9
+      }
+     ],
+     "lyric": "E tenho medo de pensar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Gm",
+       "col": 9
+      }
+     ],
+     "lyric": "Em te perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "G/A",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu preciso aceitar que não dá mais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D4",
+       "col": 16
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "D4",
+       "col": 28
+      },
+      {
+       "chord": "D",
+       "col": 32
+      },
+      {
+       "chord": "G/A",
+       "col": 34
+      }
+     ],
+     "lyric": "Pra separar as nossas vidas"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E nessa loucura de dizer",
+    "",
+    "Que não te quero",
+    "Vou negando as aparências",
+    "",
+    "Disfarçando as evidências",
+    "Mas pra que viver fingindo",
+    "Se eu não posso enganar",
+    "Meu coração",
+    "Eu sei que te amo",
+    "",
+    "Chega de mentiras",
+    "",
+    "De negar o meu desejo",
+    "Eu te quero mais que tudo",
+    "",
+    "Eu preciso do teu beijo",
+    "Eu entrego minha vida",
+    "Pra você fazer o que quiser",
+    "De mim",
+    "Só quero ouvir você dizer",
+    "Que sim",
+    "",
+    "Diz que é verdade que tem",
+    "Saudade",
+    "Que ainda você pensa muito",
+    "Em mim",
+    "Diz que é verdade que tem",
+    "Saudade",
+    "Que ainda você quer viver",
+    "Pra mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "E nessa loucura de dizer"
+    },
+    {
+     "chords": [],
+     "lyric": "Que não te quero",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 7
+      }
+     ],
+     "lyric": "Vou negando as aparências"
+    },
+    {
+     "chords": [],
+     "lyric": "Disfarçando as evidências",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      }
+     ],
+     "lyric": "Mas pra que viver fingindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 11
+      }
+     ],
+     "lyric": "Se eu não posso enganar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 9
+      }
+     ],
+     "lyric": "Meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      },
+      {
+       "chord": "A7",
+       "col": 14
+      }
+     ],
+     "lyric": "Eu sei que te amo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      }
+     ],
+     "lyric": "Chega de mentiras",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "De negar o meu desejo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 8
+      }
+     ],
+     "lyric": "Eu te quero mais que tudo"
+    },
+    {
+     "chords": [],
+     "lyric": "Eu preciso do teu beijo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "Eu entrego minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 7
+      }
+     ],
+     "lyric": "Pra você fazer o que quiser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 4
+      }
+     ],
+     "lyric": "De mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 5
+      },
+      {
+       "chord": "A7",
+       "col": 17
+      }
+     ],
+     "lyric": "Só quero ouvir você dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Que sim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5+",
+       "col": 14
+      }
+     ],
+     "lyric": "Diz que é verdade que tem",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "G9",
+       "col": 8
+      }
+     ],
+     "lyric": "Saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      },
+      {
+       "chord": "A7",
+       "col": 16
+      }
+     ],
+     "lyric": "Que ainda você pensa muito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 4
+      }
+     ],
+     "lyric": "Em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D5+",
+       "col": 14
+      }
+     ],
+     "lyric": "Diz que é verdade que tem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "G9",
+       "col": 8
+      }
+     ],
+     "lyric": "Saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 4
+      },
+      {
+       "chord": "A7",
+       "col": 16
+      }
+     ],
+     "lyric": "Que ainda você quer viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 5
+      }
+     ],
+     "lyric": "Pra mim"
+    }
+   ]
+  }
+ ]
 }

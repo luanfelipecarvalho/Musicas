@@ -1,0 +1,730 @@
+{
+ "id": "flor",
+ "title": "Flor",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "F#m",
+ "chorusFirstLine": "Meu coração é regador de flor",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/flor/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:44:21.866Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Flor, oh uh oh!",
+    "Oh uh oh! Oh uh oh!"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 2
+      },
+      {
+       "chord": "D5(9)",
+       "col": 12
+      }
+     ],
+     "lyric": "Flor, oh uh oh!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Oh uh oh! Oh uh oh!"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Flor, pra onde foi você, flor",
+    "Com seu perfume de amor",
+    "O que é que eu fiz de ruim",
+    "",
+    "Eu não achei outra flor",
+    "Com a beleza e a cor",
+    "Que tem você pra mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 2
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Flor, pra onde foi você, flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 16
+      },
+      {
+       "chord": "D5(9)",
+       "col": 25
+      }
+     ],
+     "lyric": "    Com seu perfume de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 24
+      }
+     ],
+     "lyric": "O que é que eu fiz de ruim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": "Eu não achei outra flor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 13
+      },
+      {
+       "chord": "D5(9)",
+       "col": 22
+      }
+     ],
+     "lyric": "    Com a beleza e a cor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Que tem você pra mim"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Deus fez a terra e o céu",
+    "Fez você e o seu mel",
+    "E me fez só pra te amar",
+    "",
+    "Eu sou o seu colibri",
+    "Te esperando aqui",
+    "Flor pra te beijar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Deus fez a terra e o céu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 18
+      }
+     ],
+     "lyric": "Fez você e o seu mel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "E me fez só pra te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Eu sou o seu colibri",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Te esperando aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Flor pra te beijar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Meu coração é regador de flor",
+    "Te regando amor cê vai me amar",
+    "Meu coração é regador de amor",
+    "Te regando flor cê vai me amar",
+    "",
+    "Flor, oh uh oh!",
+    "Oh uh oh! Oh uh oh!"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "  Meu coração é regador de flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "F#m",
+       "col": 28
+      },
+      {
+       "chord": "E",
+       "col": 33
+      }
+     ],
+     "lyric": "Te regando amor cê vai me amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "  Meu coração é regador de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "D5(9)",
+       "col": 28
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Te regando flor cê vai me amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 2
+      },
+      {
+       "chord": "D5(9)",
+       "col": 12
+      }
+     ],
+     "lyric": "Flor, oh uh oh!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Oh uh oh! Oh uh oh!"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Flor, pra onde foi você, flor",
+    "Com seu perfume de amor",
+    "O que é que eu fiz de ruim",
+    "",
+    "Eu não achei outra flor",
+    "Com a beleza e a cor",
+    "Que tem você pra mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 2
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Flor, pra onde foi você, flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 16
+      },
+      {
+       "chord": "D5(9)",
+       "col": 25
+      }
+     ],
+     "lyric": "    Com seu perfume de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 16
+      },
+      {
+       "chord": "E",
+       "col": 24
+      }
+     ],
+     "lyric": "O que é que eu fiz de ruim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": "Eu não achei outra flor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 13
+      },
+      {
+       "chord": "D5(9)",
+       "col": 22
+      }
+     ],
+     "lyric": "    Com a beleza e a cor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Que tem você pra mim"
+    }
+   ]
+  },
+  {
+   "name": "Segunda Parte",
+   "lyricsLines": [
+    "Deus fez a terra e o céu",
+    "Fez você e o seu mel",
+    "E me fez só pra te amar",
+    "",
+    "Eu sou o seu colibri",
+    "Te esperando aqui",
+    "Flor pra te beijar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Deus fez a terra e o céu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 18
+      }
+     ],
+     "lyric": "Fez você e o seu mel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "E me fez só pra te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 1
+      },
+      {
+       "chord": "D",
+       "col": 19
+      }
+     ],
+     "lyric": "Eu sou o seu colibri",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 16
+      }
+     ],
+     "lyric": "Te esperando aqui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Flor pra te beijar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Meu coração é regador de flor",
+    "Te regando amor cê vai me amar",
+    "Meu coração é regador de amor",
+    "Te regando flor cê vai me amar",
+    "",
+    "Meu coração é regador de flor",
+    "Te regando amor cê vai me amar",
+    "Meu coração é regador de amor",
+    "Te regando flor cê vai me amar",
+    "",
+    "Flor, oh uh oh!",
+    "Oh uh oh!  Oh uh oh!",
+    "",
+    "Flor, oh uh oh!",
+    "Oh uh oh!  Oh uh oh!",
+    "",
+    "Flor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "  Meu coração é regador de flor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "F#m",
+       "col": 28
+      },
+      {
+       "chord": "E",
+       "col": 33
+      }
+     ],
+     "lyric": "Te regando amor cê vai me amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "  Meu coração é regador de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "D5(9)",
+       "col": 28
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Te regando flor cê vai me amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "  Meu coração é regador de flor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "F#m",
+       "col": 28
+      },
+      {
+       "chord": "E",
+       "col": 33
+      }
+     ],
+     "lyric": "Te regando amor cê vai me amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "  Meu coração é regador de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 6
+      },
+      {
+       "chord": "D5(9)",
+       "col": 28
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Te regando flor cê vai me amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 2
+      },
+      {
+       "chord": "D5(9)",
+       "col": 12
+      }
+     ],
+     "lyric": "Flor, oh uh oh!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Oh uh oh!  Oh uh oh!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 2
+      },
+      {
+       "chord": "D5(9)",
+       "col": 12
+      }
+     ],
+     "lyric": "Flor, oh uh oh!",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A5(9)",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Oh uh oh!  Oh uh oh!"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 2
+      }
+     ],
+     "lyric": "Flor",
+     "gap": true
+    }
+   ]
+  }
+ ]
+}

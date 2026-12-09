@@ -1,0 +1,616 @@
+{
+ "id": "e-amor",
+ "title": "É o Amor",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "B",
+ "chorusFirstLine": "É o amor, que mexe com a minha cabeça",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/e-amor/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:36:35.715Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 3
+      },
+      {
+       "chord": "F#7",
+       "col": 6
+      },
+      {
+       "chord": "B",
+       "col": 11
+      },
+      {
+       "chord": "F#7",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Eu não vou negar que sou louco por você",
+    "Tô maluco pra te ver, eu não vou negar",
+    "Eu não vou negar, sem você tudo é saudade",
+    "Você traz felicidade",
+    "Eu não vou negar",
+    "Eu não vou negar, você é meu doce mel",
+    "Meu pedacinho de céu, eu não vou negar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu não vou negar que sou louco por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 36
+      }
+     ],
+     "lyric": "Tô maluco pra te ver, eu não vou negar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m",
+       "col": 4
+      },
+      {
+       "chord": "C#m/B",
+       "col": 25
+      },
+      {
+       "chord": "F#7",
+       "col": 38
+      }
+     ],
+     "lyric": "Eu não vou negar, sem você tudo é saudade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 17
+      }
+     ],
+     "lyric": "Você traz felicidade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#",
+       "col": 0
+      },
+      {
+       "chord": "B",
+       "col": 17
+      },
+      {
+       "chord": "C#m",
+       "col": 20
+      },
+      {
+       "chord": "F#",
+       "col": 25
+      }
+     ],
+     "lyric": "   Eu não vou negar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu não vou negar, você é meu doce mel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 34
+      }
+     ],
+     "lyric": "Meu pedacinho de céu, eu não vou negar"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Você é minha doce amada",
+    "Minha alegria, meu conto de fada",
+    "Minha fantasia",
+    "A paz que eu preciso pra sobreviver",
+    "Eu sou o seu apaixonado, de alma transparente",
+    "Um louco alucinado meio inconsequente",
+    "Um caso complicado de se entender"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "Você é minha doce amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 11
+      }
+     ],
+     "lyric": "Minha alegria, meu conto de fada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 12
+      }
+     ],
+     "lyric": "Minha fantasia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 17
+      },
+      {
+       "chord": "B",
+       "col": 33
+      },
+      {
+       "chord": "B7",
+       "col": 36
+      }
+     ],
+     "lyric": "A paz que eu preciso pra sobreviver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "B",
+       "col": 41
+      }
+     ],
+     "lyric": "Eu sou o seu apaixonado, de alma transparente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 33
+      }
+     ],
+     "lyric": "Um louco alucinado meio inconsequente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 15
+      },
+      {
+       "chord": "B",
+       "col": 25
+      }
+     ],
+     "lyric": "Um caso complicado de se entender"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "É o amor, que mexe com a minha cabeça",
+    "E me deixa assim",
+    "",
+    "Que faz eu pensar em você",
+    "E esquecer de mim",
+    "Que faz eu esquecer que a vida",
+    "É feita pra viver",
+    "É o amor",
+    "Que veio como um tiro certo no meu coração",
+    "Que derrubou a base forte da minha paixão",
+    "Que fez eu entender que a vida é nada sem você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "É o amor, que mexe com a minha cabeça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 14
+      }
+     ],
+     "lyric": "E me deixa assim"
+    },
+    {
+     "chords": [],
+     "lyric": "Que faz eu pensar em você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 12
+      }
+     ],
+     "lyric": "E esquecer de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 5
+      },
+      {
+       "chord": "F#7",
+       "col": 27
+      }
+     ],
+     "lyric": "Que faz eu esquecer que a vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 15
+      },
+      {
+       "chord": "B7",
+       "col": 18
+      }
+     ],
+     "lyric": "É feita pra viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "É o amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 40
+      }
+     ],
+     "lyric": "Que veio como um tiro certo no meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 39
+      }
+     ],
+     "lyric": "Que derrubou a base forte da minha paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 5
+      },
+      {
+       "chord": "F#7",
+       "col": 27
+      },
+      {
+       "chord": "B",
+       "col": 43
+      },
+      {
+       "chord": "C#m",
+       "col": 47
+      },
+      {
+       "chord": "F#",
+       "col": 52
+      }
+     ],
+     "lyric": "Que fez eu entender que a vida é nada sem você"
+    }
+   ]
+  },
+  {
+   "name": "Ponte",
+   "lyricsLines": [
+    "Eu não vou negar, você é meu doce mel",
+    "Meu pedacinho de céu,    eu não vou negar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu não vou negar, você é meu doce mel"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D#°",
+       "col": 21
+      },
+      {
+       "chord": "E",
+       "col": 37
+      }
+     ],
+     "lyric": "Meu pedacinho de céu,    eu não vou negar"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Você é minha doce amada",
+    "Minha alegria, meu conto de fada",
+    "Minha fantasia",
+    "A paz que eu preciso pra sobreviver",
+    "Eu sou o seu apaixonado, de alma transparente",
+    "Um louco alucinado meio inconsequente",
+    "Um caso complicado de se entender"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "Você é minha doce amada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 11
+      }
+     ],
+     "lyric": "Minha alegria, meu conto de fada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 12
+      }
+     ],
+     "lyric": "Minha fantasia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 17
+      },
+      {
+       "chord": "B",
+       "col": 33
+      },
+      {
+       "chord": "B7",
+       "col": 36
+      }
+     ],
+     "lyric": "A paz que eu preciso pra sobreviver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "B",
+       "col": 41
+      }
+     ],
+     "lyric": "Eu sou o seu apaixonado, de alma transparente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 31
+      }
+     ],
+     "lyric": "Um louco alucinado meio inconsequente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 15
+      },
+      {
+       "chord": "B",
+       "col": 25
+      },
+      {
+       "chord": "B7",
+       "col": 34
+      }
+     ],
+     "lyric": "Um caso complicado de se entender"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "É o amor, que mexe com a minha cabeça",
+    "E me deixa assim",
+    "",
+    "Que faz eu pensar em você",
+    "E esquecer de mim",
+    "Que faz eu esquecer que a vida",
+    "É feita pra viver",
+    "É o amor",
+    "Que veio como um tiro certo no meu coração",
+    "Que derrubou a base forte da minha paixão",
+    "Que fez eu entender",
+    "Que a vida é nada sem você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "É o amor, que mexe com a minha cabeça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 14
+      }
+     ],
+     "lyric": "E me deixa assim"
+    },
+    {
+     "chords": [],
+     "lyric": "Que faz eu pensar em você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 15
+      }
+     ],
+     "lyric": "E esquecer de mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 5
+      },
+      {
+       "chord": "F#7",
+       "col": 27
+      }
+     ],
+     "lyric": "Que faz eu esquecer que a vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 15
+      },
+      {
+       "chord": "B7",
+       "col": 18
+      }
+     ],
+     "lyric": "É feita pra viver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "É o amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 40
+      }
+     ],
+     "lyric": "Que veio como um tiro certo no meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 39
+      }
+     ],
+     "lyric": "Que derrubou a base forte da minha paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C#m7",
+       "col": 5
+      }
+     ],
+     "lyric": "Que fez eu entender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#7",
+       "col": 7
+      },
+      {
+       "chord": "B",
+       "col": 23
+      }
+     ],
+     "lyric": "Que a vida é nada sem você"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,866 @@
+{
+ "id": "a-solidao-uma-ressaca",
+ "title": "A Solidão É Uma Ressaca",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Eu nem me lembro",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/a-solidao-uma-ressaca/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:22:56.092Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Hoje  quando eu acordei",
+    "Olhei pra mim e perguntei",
+    "Aonde foi que eu me perdi",
+    "Sozinho  eu saí da casa dela",
+    "Acho que briguei com ela",
+    "Lembro que foi bem assim",
+    "Depois que brigamos fui embora",
+    "Decidi naquela hora tomar uma pra esquecer",
+    "Coração apaixonado mas bandido",
+    "Encontrou outro ferido",
+    "E era linda de morrer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "Bm",
+       "col": 21
+      }
+     ],
+     "lyric": "Hoje  quando eu acordei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Olhei pra mim e perguntei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 24
+      },
+      {
+       "chord": "E7",
+       "col": 28
+      }
+     ],
+     "lyric": "Aonde foi que eu me perdi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "Am7M",
+       "col": 14
+      },
+      {
+       "chord": "Am7/G",
+       "col": 25
+      }
+     ],
+     "lyric": "Sozinho  eu saí da casa dela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Acho que briguei com ela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "D4",
+       "col": 25
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Lembro que foi bem assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "Bm",
+       "col": 27
+      }
+     ],
+     "lyric": "Depois que brigamos fui embora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "E7",
+       "col": 26
+      },
+      {
+       "chord": "Am",
+       "col": 40
+      }
+     ],
+     "lyric": "Decidi naquela hora tomar uma pra esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "Cm6",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Coração apaixonado mas bandido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 19
+      }
+     ],
+     "lyric": "Encontrou outro ferido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "E era linda de morrer"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu nem me lembro",
+    "Como foi que terminou",
+    "Se a gente fez amor ou só falou de solidão",
+    "Só sei que agora",
+    "Eu estou tão dividido",
+    "Acordei fiquei perdido com o coração na mão",
+    "Tanta paixão  loucura que não passa",
+    "Amor bandido e solidão é uma ressaca",
+    "Tanta paixão  loucura que não passa",
+    "Amor bandido e solidão é uma ressaca"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Eu nem me lembro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 19
+      }
+     ],
+     "lyric": "Como foi que terminou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 29
+      },
+      {
+       "chord": "G",
+       "col": 40
+      }
+     ],
+     "lyric": "Se a gente fez amor ou só falou de solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      }
+     ],
+     "lyric": "Só sei que agora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu estou tão dividido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 30
+      },
+      {
+       "chord": "G",
+       "col": 41
+      }
+     ],
+     "lyric": "Acordei fiquei perdido com o coração na mão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "Em",
+       "col": 31
+      }
+     ],
+     "lyric": "Tanta paixão  loucura que não passa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Amor bandido e solidão é uma ressaca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "Em",
+       "col": 31
+      }
+     ],
+     "lyric": "Tanta paixão  loucura que não passa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Amor bandido e solidão é uma ressaca"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "Em",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 13
+      },
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Hoje  quando eu acordei",
+    "Olhei pra mim e perguntei",
+    "Aonde foi que eu me perdi",
+    "Sozinho  eu saí da casa dela",
+    "Acho que briguei com ela",
+    "Lembro que foi bem assim",
+    "Depois que brigamos fui embora",
+    "Decidi naquela hora tomar uma pra esquecer",
+    "Coração apaixonado mas bandido",
+    "Encontrou outro ferido",
+    "E era linda de morrer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "Bm",
+       "col": 21
+      }
+     ],
+     "lyric": "Hoje  quando eu acordei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 11
+      },
+      {
+       "chord": "G",
+       "col": 23
+      }
+     ],
+     "lyric": "Olhei pra mim e perguntei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 24
+      },
+      {
+       "chord": "E7",
+       "col": 28
+      }
+     ],
+     "lyric": "Aonde foi que eu me perdi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "Am7M",
+       "col": 14
+      },
+      {
+       "chord": "Am7/G",
+       "col": 25
+      }
+     ],
+     "lyric": "Sozinho  eu saí da casa dela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D/F#",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Acho que briguei com ela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 22
+      },
+      {
+       "chord": "D4",
+       "col": 25
+      },
+      {
+       "chord": "D",
+       "col": 29
+      }
+     ],
+     "lyric": "Lembro que foi bem assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "Am",
+       "col": 15
+      },
+      {
+       "chord": "Bm",
+       "col": 27
+      }
+     ],
+     "lyric": "Depois que brigamos fui embora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "E7",
+       "col": 26
+      },
+      {
+       "chord": "Am",
+       "col": 40
+      }
+     ],
+     "lyric": "Decidi naquela hora tomar uma pra esquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "Cm6",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Coração apaixonado mas bandido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 7
+      },
+      {
+       "chord": "Am",
+       "col": 19
+      }
+     ],
+     "lyric": "Encontrou outro ferido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 19
+      }
+     ],
+     "lyric": "E era linda de morrer"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Eu nem me lembro",
+    "Como foi que terminou",
+    "Se a gente fez amor ou só falou de solidão",
+    "Só sei que agora",
+    "Eu estou tão dividido",
+    "Acordei fiquei perdido com o coração na mão",
+    "Tanta paixão  loucura que não passa",
+    "Amor bandido e solidão é uma ressaca",
+    "Tanta paixão  loucura que não passa",
+    "Amor bandido e solidão é uma ressaca",
+    "",
+    "Tanta paixão  loucura que não passa",
+    "Amor bandido e solidão é uma ressaca",
+    "Tanta paixão  loucura que não passa",
+    "Amor bandido e solidão é uma ressaca"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 11
+      }
+     ],
+     "lyric": "Eu nem me lembro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 19
+      }
+     ],
+     "lyric": "Como foi que terminou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 29
+      },
+      {
+       "chord": "G",
+       "col": 40
+      }
+     ],
+     "lyric": "Se a gente fez amor ou só falou de solidão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      }
+     ],
+     "lyric": "Só sei que agora"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 18
+      }
+     ],
+     "lyric": "Eu estou tão dividido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 30
+      },
+      {
+       "chord": "G",
+       "col": 41
+      }
+     ],
+     "lyric": "Acordei fiquei perdido com o coração na mão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "Em",
+       "col": 31
+      }
+     ],
+     "lyric": "Tanta paixão  loucura que não passa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Amor bandido e solidão é uma ressaca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "Em",
+       "col": 31
+      }
+     ],
+     "lyric": "Tanta paixão  loucura que não passa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Amor bandido e solidão é uma ressaca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "Em",
+       "col": 31
+      }
+     ],
+     "lyric": "Tanta paixão  loucura que não passa",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Amor bandido e solidão é uma ressaca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 10
+      },
+      {
+       "chord": "Em",
+       "col": 31
+      }
+     ],
+     "lyric": "Tanta paixão  loucura que não passa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 20
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Amor bandido e solidão é uma ressaca"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 0
+      },
+      {
+       "chord": "Bm",
+       "col": 4
+      },
+      {
+       "chord": "Am",
+       "col": 8
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

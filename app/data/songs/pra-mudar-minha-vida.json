@@ -1,0 +1,699 @@
+{
+ "id": "pra-mudar-minha-vida",
+ "title": "Pra Mudar Minha Vida",
+ "artist": "Zezé Di Camargo & Luciano",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "Você chegou me deixou sem saída",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/zeze-di-camargo-e-luciano/pra-mudar-minha-vida/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:36:57.423Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Queria tanto te dizer",
+    "Que eu já não te amo",
+    "Que seu amor em minha vida",
+    "Foi mais um engano",
+    "Até quando eu tenho que fingir",
+    "Se a minha boca morre de",
+    "Vontade do seu beijo",
+    "",
+    "Queria esquecer você",
+    "Apenas um momento",
+    "Mas nunca consegui",
+    "Tirar você do pensamento",
+    "Quando eu digo que não devo te amar",
+    "O meu coração me diz",
+    "Te quero e não tem jeito"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "Queria tanto te dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      },
+      {
+       "chord": "E4",
+       "col": 21
+      }
+     ],
+     "lyric": "Que eu já não te amo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      }
+     ],
+     "lyric": "Que seu amor em minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 15
+      }
+     ],
+     "lyric": "Foi mais um engano"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 6
+      }
+     ],
+     "lyric": "Até quando eu tenho que fingir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Se a minha boca morre de"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Vontade do seu beijo"
+    },
+    {
+     "chords": [],
+     "lyric": "Queria esquecer você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E4",
+       "col": 18
+      }
+     ],
+     "lyric": "Apenas um momento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 5
+      }
+     ],
+     "lyric": "Mas nunca consegui"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 20
+      }
+     ],
+     "lyric": "Tirar você do pensamento"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 11
+      }
+     ],
+     "lyric": "Quando eu digo que não devo te amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      }
+     ],
+     "lyric": "O meu coração me diz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 20
+      },
+      {
+       "chord": "F#m",
+       "col": 25
+      },
+      {
+       "chord": "E/G#",
+       "col": 30
+      }
+     ],
+     "lyric": "Te quero e não tem jeito"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Eu sempre fiz de tudo pra me apaixonar",
+    "",
+    "Até um dia alguém deixar",
+    "Saudade no meu peito",
+    "Agora eu tenho medo",
+    "Agora eu tenho medo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu sempre fiz de tudo pra me apaixonar"
+    },
+    {
+     "chords": [],
+     "lyric": "Até um dia alguém deixar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Saudade no meu peito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 16
+      }
+     ],
+     "lyric": "Agora eu tenho medo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 18
+      },
+      {
+       "chord": "B7",
+       "col": 23
+      }
+     ],
+     "lyric": "  Agora eu tenho medo"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Você chegou me deixou sem saída",
+    "Me fez te querer",
+    "Quando eu não mais queria",
+    "Você me fez amar quando eu dizia não",
+    "E acreditar que no seu coração",
+    "",
+    "Tinha um grande amor",
+    "Que eu sonhei um dia",
+    "",
+    "Você chegou quando a dor mais doía",
+    "E me encontrou quando eu me perdia",
+    "",
+    "Acho que foi Deus",
+    "Que te mandou pra mim",
+    "Pra recomeçar e me fazer feliz",
+    "Por toda vida"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "  Você chegou me deixou sem saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 0
+      }
+     ],
+     "lyric": "   Me fez te querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 23
+      }
+     ],
+     "lyric": "Quando eu não mais queria"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 34
+      }
+     ],
+     "lyric": "Você me fez amar quando eu dizia não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 28
+      }
+     ],
+     "lyric": "E acreditar que no seu coração"
+    },
+    {
+     "chords": [],
+     "lyric": "Tinha um grande amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Que eu sonhei um dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 32
+      }
+     ],
+     "lyric": "Você chegou quando a dor mais doía",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "   E me encontrou quando eu me perdia"
+    },
+    {
+     "chords": [],
+     "lyric": "Acho que foi Deus",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 19
+      }
+     ],
+     "lyric": "Que te mandou pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 28
+      }
+     ],
+     "lyric": "Pra recomeçar e me fazer feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": "Por toda vida"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 8
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "F#m",
+       "col": 0
+      },
+      {
+       "chord": "E/G#",
+       "col": 5
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Eu sempre fiz de tudo pra me apaixonar",
+    "",
+    "Até um dia alguém deixar",
+    "Saudade no meu peito",
+    "Agora eu tenho medo",
+    "Agora eu tenho medo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      }
+     ],
+     "lyric": "Eu sempre fiz de tudo pra me apaixonar"
+    },
+    {
+     "chords": [],
+     "lyric": "Até um dia alguém deixar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Saudade no meu peito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 16
+      }
+     ],
+     "lyric": "Agora eu tenho medo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 18
+      },
+      {
+       "chord": "B7",
+       "col": 23
+      }
+     ],
+     "lyric": "  Agora eu tenho medo"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Você chegou me deixou sem saída",
+    "Me fez te querer",
+    "Quando eu não mais queria",
+    "Você me fez amar quando eu dizia não",
+    "E acreditar que no seu coração",
+    "",
+    "Tinha um grande amor",
+    "Que eu sonhei um dia",
+    "",
+    "Você chegou quando a dor mais doía",
+    "E me encontrou quando eu me perdia",
+    "",
+    "Acho que foi Deus",
+    "Que te mandou pra mim",
+    "Pra recomeçar e me fazer feliz",
+    "Por toda vida"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 29
+      }
+     ],
+     "lyric": "  Você chegou me deixou sem saída"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 0
+      }
+     ],
+     "lyric": "   Me fez te querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 23
+      }
+     ],
+     "lyric": "Quando eu não mais queria"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 34
+      }
+     ],
+     "lyric": "Você me fez amar quando eu dizia não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 28
+      }
+     ],
+     "lyric": "E acreditar que no seu coração"
+    },
+    {
+     "chords": [],
+     "lyric": "Tinha um grande amor",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Que eu sonhei um dia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 32
+      }
+     ],
+     "lyric": "Você chegou quando a dor mais doía",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "   E me encontrou quando eu me perdia"
+    },
+    {
+     "chords": [],
+     "lyric": "Acho que foi Deus",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 19
+      }
+     ],
+     "lyric": "Que te mandou pra mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 28
+      }
+     ],
+     "lyric": "Pra recomeçar e me fazer feliz"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 5
+      },
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": "Por toda vida"
+    }
+   ]
+  },
+  {
+   "name": "Frase Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "B7",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

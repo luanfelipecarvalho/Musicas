@@ -1,0 +1,684 @@
+{
+ "id": "pagina-de-amigos",
+ "title": "Página de Amigos",
+ "artist": "Chitãozinho & Xororó",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Pediu pra esquecer os beijos",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/chitaozinho-e-xororo/pagina-de-amigos/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:49:25.878Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "F/A",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G/B",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G/B",
+       "col": 3
+      },
+      {
+       "chord": "F/A",
+       "col": 8
+      },
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "G/B",
+       "col": 16
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Ela ligou terminando",
+    "Tudo entre eu e ela",
+    "E disse que encontrou",
+    "Outra pessoa",
+    "",
+    "Ela jogou os meus sonhos",
+    "Todos pela janela",
+    "E me pediu pra entender",
+    "Encarar numa boa"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "Ela ligou terminando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Tudo entre eu e ela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "E disse que encontrou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      }
+     ],
+     "lyric": "Outra pessoa"
+    },
+    {
+     "chords": [],
+     "lyric": "Ela jogou os meus sonhos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Todos pela janela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "E me pediu pra entender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Encarar numa boa"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Como se o meu coração",
+    "Fosse feito de aço",
+    "",
+    "Pediu pra esquecer os beijos",
+    "E abraços e pra machucar",
+    "Ainda brincou comigo",
+    "",
+    "Disse em poucas palavras",
+    "Por favor, entenda",
+    "",
+    "O seu nome vai ficar na",
+    "Minha agenda",
+    "Na página de amigos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      }
+     ],
+     "lyric": "Como se o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Fosse feito de aço"
+    },
+    {
+     "chords": [],
+     "lyric": "Pediu pra esquecer os beijos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      }
+     ],
+     "lyric": "E abraços e pra machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Ainda brincou comigo"
+    },
+    {
+     "chords": [],
+     "lyric": "Disse em poucas palavras",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Por favor, entenda"
+    },
+    {
+     "chords": [],
+     "lyric": "O seu nome vai ficar na",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 8
+      }
+     ],
+     "lyric": "Minha agenda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Na página de amigos"
+    }
+   ]
+  },
+  {
+   "name": "Riff - Refrão",
+   "lyricsLines": [
+    "Como é que eu posso ser",
+    "Amigo de alguém que eu tanto amei",
+    "Se ainda existe aqui comigo",
+    "Tudo dela e eu não sei",
+    "Não sei o que vou eu fazer",
+    "Pra continuar a minha vida assim",
+    "Se o amor que morreu dentro",
+    "Dela ainda vive em mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": "Como é que eu posso ser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Amigo de alguém que eu tanto amei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "Se ainda existe aqui comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Tudo dela e eu não sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": "Não sei o que vou eu fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 30
+      }
+     ],
+     "lyric": "Pra continuar a minha vida assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Se o amor que morreu dentro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Dela ainda vive em mim"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Ela jogou os meus sonhos",
+    "Todos pela janela",
+    "E me pediu pra entender",
+    "Encarar numa boa"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "Ela jogou os meus sonhos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      }
+     ],
+     "lyric": "Todos pela janela"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 3
+      }
+     ],
+     "lyric": "E me pediu pra entender"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Encarar numa boa"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Como se o meu coração",
+    "Fosse feito de aço",
+    "",
+    "Pediu pra esquecer os beijos",
+    "E abraços e pra machucar",
+    "Ainda brincou comigo",
+    "",
+    "Disse em poucas palavras",
+    "Por favor, entenda",
+    "",
+    "O seu nome vai ficar na",
+    "Minha agenda",
+    "Na página de amigos"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 1
+      }
+     ],
+     "lyric": "Como se o meu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 15
+      }
+     ],
+     "lyric": "Fosse feito de aço"
+    },
+    {
+     "chords": [],
+     "lyric": "Pediu pra esquecer os beijos",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      }
+     ],
+     "lyric": "E abraços e pra machucar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Ainda brincou comigo"
+    },
+    {
+     "chords": [],
+     "lyric": "Disse em poucas palavras",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      }
+     ],
+     "lyric": "Por favor, entenda"
+    },
+    {
+     "chords": [],
+     "lyric": "O seu nome vai ficar na",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 8
+      }
+     ],
+     "lyric": "Minha agenda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Na página de amigos"
+    }
+   ]
+  },
+  {
+   "name": "Riff - Refrão",
+   "lyricsLines": [
+    "Como é que eu posso ser",
+    "Amigo de alguém que eu tanto amei",
+    "Se ainda existe aqui comigo",
+    "Tudo dela e eu não sei",
+    "Não sei o que vou eu fazer",
+    "Pra continuar a minha vida assim",
+    "Se o amor que morreu dentro",
+    "Dela ainda vive em mim",
+    "",
+    "Se o amor que morreu dentro",
+    "Dela ainda vive em mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": "Como é que eu posso ser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Amigo de alguém que eu tanto amei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "Se ainda existe aqui comigo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Tudo dela e eu não sei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      }
+     ],
+     "lyric": "Não sei o que vou eu fazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 30
+      }
+     ],
+     "lyric": "Pra continuar a minha vida assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Se o amor que morreu dentro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "C",
+       "col": 16
+      }
+     ],
+     "lyric": "Dela ainda vive em mim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 7
+      }
+     ],
+     "lyric": "Se o amor que morreu dentro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "F",
+       "col": 16
+      }
+     ],
+     "lyric": "Dela ainda vive em mim"
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Fm",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "id": "so-pro-meu-prazer",
+ "title": "Só Pro Meu Prazer",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Noite e dia se completam",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/so-pro-meu-prazer/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:23:20.092Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Não fala nada, deixa tudo assim por mim",
+    "Eu não me importo se nós não somos bem assim",
+    "",
+    "É tudo real, as minhas mentiras",
+    "E assim não faz mal, e assim não me faz mal não",
+    "",
+    "Noite e dia se completam",
+    "Nosso amor e ódio eterno",
+    "Eu te imagino, eu te conserto",
+    "Eu faço a cena que eu quiser",
+    "Tiro a roupa pra você, minha maior ficção de amor",
+    "Eu te recriei só pro meu prazer",
+    "Só pro meu prazer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D7M",
+       "col": 0
+      },
+      {
+       "chord": "G7M",
+       "col": 5
+      },
+      {
+       "chord": "D7M",
+       "col": 10
+      },
+      {
+       "chord": "G7M",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7M",
+       "col": 0
+      },
+      {
+       "chord": "G7M",
+       "col": 5
+      },
+      {
+       "chord": "D7M",
+       "col": 10
+      },
+      {
+       "chord": "G7M",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 20
+      }
+     ],
+     "lyric": "Não fala nada, deixa tudo assim por mim",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "Eu não me importo se nós não somos bem assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 28
+      }
+     ],
+     "lyric": "É tudo real, as minhas mentiras",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 24
+      },
+      {
+       "chord": "A",
+       "col": 49
+      },
+      {
+       "chord": "Bm",
+       "col": 51
+      }
+     ],
+     "lyric": "E assim não faz mal, e assim não me faz mal não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      }
+     ],
+     "lyric": "Noite e dia se completam",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "Nosso amor e ódio eterno"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      }
+     ],
+     "lyric": "Eu te imagino, eu te conserto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu faço a cena que eu quiser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 32
+      }
+     ],
+     "lyric": "Tiro a roupa pra você, minha maior ficção de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "F7M",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 26
+      },
+      {
+       "chord": "A",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu te recriei só pro meu prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": "Só pro meu prazer"
+    }
+   ]
+  },
+  {
+   "name": "Base - Solo",
+   "lyricsLines": [
+    "Não vem agora com essas insinuações",
+    "Os seus defeitos ou de algum medo normal",
+    "Será que você não é nada que eu penso",
+    "Também se não for, não me faz mal",
+    "Não me faz mal não",
+    "",
+    "Noite e dia se completam",
+    "Nosso amor e ódio eterno",
+    "Eu te imagino, eu te conserto",
+    "Eu faço a cena que eu quiser",
+    "Tiro a roupa pra você, minha maior ficção de amor",
+    "Eu te recriei só pro meu prazer",
+    "Só pro meu prazer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 3
+      },
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7M",
+       "col": 0
+      },
+      {
+       "chord": "G7M",
+       "col": 5
+      },
+      {
+       "chord": "D7M",
+       "col": 10
+      },
+      {
+       "chord": "G7M",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 22
+      }
+     ],
+     "lyric": "Não vem agora com essas insinuações",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "Os seus defeitos ou de algum medo normal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 33
+      }
+     ],
+     "lyric": "Será que você não é nada que eu penso"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      },
+      {
+       "chord": "G",
+       "col": 27
+      }
+     ],
+     "lyric": "Também se não for, não me faz mal"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 17
+      },
+      {
+       "chord": "Bm",
+       "col": 19
+      }
+     ],
+     "lyric": "Não me faz mal não"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      }
+     ],
+     "lyric": "Noite e dia se completam",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "Nosso amor e ódio eterno"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      }
+     ],
+     "lyric": "Eu te imagino, eu te conserto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Eu faço a cena que eu quiser"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 32
+      }
+     ],
+     "lyric": "Tiro a roupa pra você, minha maior ficção de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Em",
+       "col": 0
+      },
+      {
+       "chord": "F#m",
+       "col": 15
+      },
+      {
+       "chord": "G",
+       "col": 28
+      },
+      {
+       "chord": "A",
+       "col": 33
+      }
+     ],
+     "lyric": "Eu te recriei só pro meu prazer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D7M",
+       "col": 16
+      }
+     ],
+     "lyric": "Só pro meu prazer"
+    }
+   ]
+  }
+ ]
+}

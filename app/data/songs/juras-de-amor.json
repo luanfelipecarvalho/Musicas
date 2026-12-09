@@ -1,0 +1,555 @@
+{
+ "id": "juras-de-amor",
+ "title": "Juras de Amor",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "F",
+ "chorusFirstLine": "Do beijo na boca",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/juras-de-amor/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:23:36.362Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Eu pensei que fosse fácil",
+    "",
+    "Esquecer uma paixão",
+    "",
+    "Descobri como é difícil",
+    "",
+    "Dominar o coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "Eu pensei que fosse fácil"
+    },
+    {
+     "chords": [],
+     "lyric": "Esquecer uma paixão",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Descobri como é difícil",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Dominar o coração",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "São lembranças e momentos",
+    "",
+    "Tão marcantes",
+    "Tão difíceis de apagar",
+    "Coisas simples",
+    "E não menos importantes",
+    "Como posso não lembrar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C2",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C2",
+       "col": 26
+      }
+     ],
+     "lyric": "      São lembranças e momentos"
+    },
+    {
+     "chords": [],
+     "lyric": "Tão marcantes",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Bb2",
+       "col": 23
+      }
+     ],
+     "lyric": "   Tão difíceis de apagar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      }
+     ],
+     "lyric": "  Coisas simples"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C2",
+       "col": 7
+      }
+     ],
+     "lyric": "E não menos importantes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Bb2",
+       "col": 23
+      }
+     ],
+     "lyric": "   Como posso não lembrar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Do beijo na boca",
+    "Do cheiro da pe___le",
+    "Das juras de amor",
+    "Que eram pra sem_pre",
+    "Não quero lembrar",
+    "Que tudo acabou",
+    "Só quero lembrar",
+    "Dos momentos de amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C2",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 4
+      },
+      {
+       "chord": "C2",
+       "col": 19
+      }
+     ],
+     "lyric": "      Do beijo na boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Bb2",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "   Do cheiro da pe___le"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C2",
+       "col": 15
+      }
+     ],
+     "lyric": "Das juras de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Bb2",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "   Que eram pra sem_pre"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C2",
+       "col": 15
+      }
+     ],
+     "lyric": "Não quero lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Bb2",
+       "col": 16
+      }
+     ],
+     "lyric": "   Que tudo acabou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C2",
+       "col": 16
+      },
+      {
+       "chord": "Dm",
+       "col": 20
+      }
+     ],
+     "lyric": "  Só quero lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 19
+      }
+     ],
+     "lyric": " Dos momentos de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C2",
+       "col": 3
+      },
+      {
+       "chord": "Dm",
+       "col": 7
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C2",
+       "col": 3
+      },
+      {
+       "chord": "Dm",
+       "col": 7
+      },
+      {
+       "chord": "Bb2",
+       "col": 11
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "São lembranças e momentos",
+    "",
+    "Tão marcantes",
+    "Tão difíceis de apagar",
+    "Coisas simples",
+    "E não menos importantes",
+    "Como posso não lembrar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C2",
+       "col": 22
+      }
+     ],
+     "lyric": "  São lembranças e momentos"
+    },
+    {
+     "chords": [],
+     "lyric": "Tão marcantes",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "C2",
+       "col": 23
+      }
+     ],
+     "lyric": "   Tão difíceis de apagar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      }
+     ],
+     "lyric": "  Coisas simples"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C2",
+       "col": 7
+      }
+     ],
+     "lyric": "E não menos importantes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "C2",
+       "col": 23
+      }
+     ],
+     "lyric": "   Como posso não lembrar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Do beijo na boca",
+    "Do cheiro da pe___le",
+    "Das juras de amor",
+    "Que eram pra sem_pre",
+    "Não quero lembrar",
+    "Que tudo acabou",
+    "Só quero lembrar",
+    "Dos momentos de amor",
+    "",
+    "Do beijo na boca",
+    "Do cheiro da pele",
+    "Das juras de amor",
+    "Que eram pra sempre"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C2",
+       "col": 15
+      }
+     ],
+     "lyric": "  Do beijo na boca"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Bb2",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "   Do cheiro da pe___le"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C2",
+       "col": 15
+      }
+     ],
+     "lyric": "Das juras de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Bb2",
+       "col": 17
+      },
+      {
+       "chord": "F",
+       "col": 22
+      }
+     ],
+     "lyric": "   Que eram pra sem_pre"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C2",
+       "col": 15
+      }
+     ],
+     "lyric": "Não quero lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Bb2",
+       "col": 16
+      }
+     ],
+     "lyric": "   Que tudo acabou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C2",
+       "col": 16
+      },
+      {
+       "chord": "Dm",
+       "col": 20
+      }
+     ],
+     "lyric": "  Só quero lembrar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 19
+      }
+     ],
+     "lyric": " Dos momentos de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C2",
+       "col": 15
+      }
+     ],
+     "lyric": "  Do beijo na boca",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Bb2",
+       "col": 17
+      }
+     ],
+     "lyric": "   Do cheiro da pele"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C2",
+       "col": 17
+      }
+     ],
+     "lyric": "  Das juras de amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Bb2",
+       "col": 17
+      },
+      {
+       "chord": "C/E",
+       "col": 23
+      },
+      {
+       "chord": "F",
+       "col": 28
+      }
+     ],
+     "lyric": "   Que eram pra sempre"
+    }
+   ]
+  }
+ ]
+}

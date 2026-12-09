@@ -1,0 +1,702 @@
+{
+ "id": "o-que-e-que-tem",
+ "title": "O Que É Que Tem?",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "E quando o Sol chegar a gente ama de novo",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/o-que-e-que-tem/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:43:36.952Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "E pra deixar acontecer",
+    "A pena tem que valer",
+    "Tem que ser com você",
+    "",
+    "Nós livres pra voar",
+    "E esse céu que hoje tá tão lindo",
+    "Carregado de estrelas",
+    "E a Lua tá cheia refletindo o seu rosto",
+    "Dá um gosto de pensar",
+    "Eu, você e o céu e a noite inteira pra amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "E pra deixar acontecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "A pena tem que valer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Tem que ser com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Nós livres pra voar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "Am",
+       "col": 33
+      }
+     ],
+     "lyric": "E esse céu que hoje tá tão lindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Carregado de estrelas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "Am",
+       "col": 35
+      }
+     ],
+     "lyric": "E a Lua tá cheia refletindo o seu rosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Dá um gosto de pensar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 30
+      },
+      {
+       "chord": "C",
+       "col": 41
+      },
+      {
+       "chord": "D",
+       "col": 44
+      }
+     ],
+     "lyric": "Eu, você e o céu e a noite inteira pra amar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E quando o Sol chegar a gente ama de novo",
+    "A gente liga pro povo",
+    "Fala que ta namorando, e casa semana que vem",
+    "Deixa o povo falar, que é que tem?",
+    "",
+    "Eu quero ser lembrado com você",
+    "Isso não é problema de ninguém",
+    "Eu quero ser lembrado com você",
+    "Isso não é problema de ninguém"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "E quando o Sol chegar a gente ama de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "A gente liga pro povo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Fala que ta namorando, e casa semana que vem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Deixa o povo falar, que é que tem?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu quero ser lembrado com você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Isso não é problema de ninguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu quero ser lembrado com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Isso não é problema de ninguém"
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "E pra deixar acontecer",
+    "A pena tem que valer",
+    "Tem que ser com você",
+    "",
+    "Nós livres pra voar",
+    "E esse céu que hoje tá tão lindo",
+    "Carregado de estrelas",
+    "E a Lua tá cheia refletindo o seu rosto",
+    "Dá um gosto de pensar",
+    "Eu, você e o céu e a noite inteira pra amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "E pra deixar acontecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "A pena tem que valer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 17
+      }
+     ],
+     "lyric": "Tem que ser com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 1
+      },
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Nós livres pra voar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "Am",
+       "col": 33
+      }
+     ],
+     "lyric": "E esse céu que hoje tá tão lindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Carregado de estrelas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 13
+      },
+      {
+       "chord": "Am",
+       "col": 35
+      }
+     ],
+     "lyric": "E a Lua tá cheia refletindo o seu rosto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 19
+      }
+     ],
+     "lyric": "Dá um gosto de pensar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 30
+      },
+      {
+       "chord": "C",
+       "col": 41
+      },
+      {
+       "chord": "D",
+       "col": 44
+      }
+     ],
+     "lyric": "Eu, você e o céu e a noite inteira pra amar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E quando o Sol chegar a gente ama de novo",
+    "A gente liga pro povo",
+    "Fala que ta namorando, e casa semana que vem",
+    "Deixa o povo falar, que é que tem?",
+    "",
+    "Eu quero ser lembrado com você",
+    "Isso não é problema de ninguém",
+    "Eu quero ser lembrado com você",
+    "Isso não é problema de ninguém",
+    "",
+    "E quando o Sol chegar a gente ama de novo",
+    "A gente liga pro povo",
+    "Fala que ta namorando, e casa semana que vem",
+    "Deixa o povo falar, que é que tem?",
+    "",
+    "Eu quero ser lembrado com você",
+    "Isso não é problema de ninguém",
+    "Eu quero ser lembrado com você",
+    "Isso não é problema de ninguém"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "E quando o Sol chegar a gente ama de novo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "A gente liga pro povo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Fala que ta namorando, e casa semana que vem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Deixa o povo falar, que é que tem?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu quero ser lembrado com você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Isso não é problema de ninguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu quero ser lembrado com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Isso não é problema de ninguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 19
+      },
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "E quando o Sol chegar a gente ama de novo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 18
+      }
+     ],
+     "lyric": "A gente liga pro povo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "D",
+       "col": 31
+      },
+      {
+       "chord": "G",
+       "col": 42
+      }
+     ],
+     "lyric": "Fala que ta namorando, e casa semana que vem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Deixa o povo falar, que é que tem?"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu quero ser lembrado com você",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 21
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Isso não é problema de ninguém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "D",
+       "col": 23
+      },
+      {
+       "chord": "Am",
+       "col": 31
+      }
+     ],
+     "lyric": "Eu quero ser lembrado com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Isso não é problema de ninguém"
+    }
+   ]
+  }
+ ]
+}

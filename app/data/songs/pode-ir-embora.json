@@ -1,0 +1,434 @@
+{
+ "id": "pode-ir-embora",
+ "title": "Pode Ir Embora",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Procurei em outros braços sentir seu calor",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/pode-ir-embora/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:25:09.706Z",
+ "parts": [
+  {
+   "name": "",
+   "lyricsLines": [
+    "Procurei em outros braços sentir seu calor",
+    "Procurei em outras bocas sentir seu sabor",
+    "Procurei em outro corpo um perfume seu",
+    "Mas meu coração não te esqueceu",
+    "O amor é assim chega de repente faz a gente se perder",
+    "Ta marcado em mim não sai do pensamento querendo me enlouquecer",
+    "Pode ir embora deixe as lembranças que restaram de nós dois",
+    "Que a qualquer hora vai se arrepender e a saudade vem depois",
+    "Não adianta segue seu caminho sem lembrar que um dia eu fui o amor da sua vida",
+    "Vai fecha a porta faz como se tudo não passasse de ilusão",
+    "Me ignora, destrói o sentimento e vai atrás de outra paixão",
+    "Esquece tudo prometo não chorar e nem tentar te convencer que um dia amei você",
+    "",
+    "O amor é assim chega de repente faz a gente se perder",
+    "",
+    "Ta marcado em mim não sai do pensamento querendo me enlouquecer",
+    "Pode ir embora deixe as lembranças que restaram de nós dois",
+    "Que a qualquer hora vai se arrepender e a saudade vem depois",
+    "Não adianta segue seu caminho sem lembrar que um dia eu fui o amor da sua vida",
+    "Vai fecha a porta faz como se tudo não passasse de ilusão",
+    "Me ignora, destrói o sentimento e vai atrás de outra paixão",
+    "Esquece tudo prometo não chorar e nem tentar te convencer que um dia amei você",
+    "Pode ir embora deixe as lembranças que restaram de nós dois",
+    "Que a qualquer hora vai se arrepender e a saudade vem depois",
+    "Não adianta segue seu caminho sem lembrar que um dia eu fui o amor da sua vida",
+    "Vai fecha a porta faz como se tudo não passasse de ilusão",
+    "Me ignora, destrói o sentimento e vai atrás de outra paixão",
+    "Esquece tudo prometo não chorar e nem tentar te convencer que um dia amei você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 5
+      },
+      {
+       "chord": "Dm/G",
+       "col": 37
+      }
+     ],
+     "lyric": "Procurei em outros braços sentir seu calor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 38
+      },
+      {
+       "chord": "G",
+       "col": 46
+      }
+     ],
+     "lyric": "Procurei em outras bocas sentir seu sabor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 5
+      },
+      {
+       "chord": "Dm",
+       "col": 35
+      }
+     ],
+     "lyric": "Procurei em outro corpo um perfume seu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 8
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 28
+      }
+     ],
+     "lyric": "Mas meu coração não te esqueceu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 4
+      },
+      {
+       "chord": "Am",
+       "col": 12
+      },
+      {
+       "chord": "F/G",
+       "col": 26
+      },
+      {
+       "chord": "G",
+       "col": 48
+      }
+     ],
+     "lyric": "O amor é assim chega de repente faz a gente se perder"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 13
+      },
+      {
+       "chord": "F/G",
+       "col": 32
+      },
+      {
+       "chord": "G",
+       "col": 57
+      },
+      {
+       "chord": "C",
+       "col": 65
+      }
+     ],
+     "lyric": "Ta marcado em mim não sai do pensamento querendo me enlouquecer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "Pode ir embora deixe as lembranças que restaram de nós dois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 25
+      }
+     ],
+     "lyric": "Que a qualquer hora vai se arrepender e a saudade vem depois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 64
+      },
+      {
+       "chord": "C",
+       "col": 75
+      },
+      {
+       "chord": "C7",
+       "col": 80
+      }
+     ],
+     "lyric": "Não adianta segue seu caminho sem lembrar que um dia eu fui o amor da sua vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "Vai fecha a porta faz como se tudo não passasse de ilusão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "Me ignora, destrói o sentimento e vai atrás de outra paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 10
+      },
+      {
+       "chord": "F",
+       "col": 66
+      },
+      {
+       "chord": "G",
+       "col": 71
+      },
+      {
+       "chord": "C",
+       "col": 77
+      }
+     ],
+     "lyric": "Esquece tudo prometo não chorar e nem tentar te convencer que um dia amei você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 11
+      },
+      {
+       "chord": "F/G",
+       "col": 25
+      },
+      {
+       "chord": "G",
+       "col": 47
+      }
+     ],
+     "lyric": "O amor é assim chega de repente faz a gente se perder",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 13
+      },
+      {
+       "chord": "F/G",
+       "col": 32
+      },
+      {
+       "chord": "G",
+       "col": 57
+      },
+      {
+       "chord": "C",
+       "col": 66
+      }
+     ],
+     "lyric": "Ta marcado em mim não sai do pensamento querendo me enlouquecer",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 13
+      }
+     ],
+     "lyric": "Pode ir embora deixe as lembranças que restaram de nós dois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 17
+      }
+     ],
+     "lyric": "Que a qualquer hora vai se arrepender e a saudade vem depois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 64
+      },
+      {
+       "chord": "C",
+       "col": 74
+      },
+      {
+       "chord": "C7",
+       "col": 79
+      }
+     ],
+     "lyric": "Não adianta segue seu caminho sem lembrar que um dia eu fui o amor da sua vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 14
+      }
+     ],
+     "lyric": "Vai fecha a porta faz como se tudo não passasse de ilusão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 8
+      }
+     ],
+     "lyric": "Me ignora, destrói o sentimento e vai atrás de outra paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "F",
+       "col": 66
+      },
+      {
+       "chord": "G",
+       "col": 71
+      },
+      {
+       "chord": "C",
+       "col": 77
+      },
+      {
+       "chord": "D",
+       "col": 84
+      }
+     ],
+     "lyric": "Esquece tudo prometo não chorar e nem tentar te convencer que um dia amei você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      }
+     ],
+     "lyric": "Pode ir embora deixe as lembranças que restaram de nós dois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 16
+      }
+     ],
+     "lyric": "Que a qualquer hora vai se arrepender e a saudade vem depois"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "G",
+       "col": 64
+      },
+      {
+       "chord": "D",
+       "col": 76
+      },
+      {
+       "chord": "D7",
+       "col": 80
+      }
+     ],
+     "lyric": "Não adianta segue seu caminho sem lembrar que um dia eu fui o amor da sua vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Vai fecha a porta faz como se tudo não passasse de ilusão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 9
+      }
+     ],
+     "lyric": "Me ignora, destrói o sentimento e vai atrás de outra paixão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 66
+      },
+      {
+       "chord": "A",
+       "col": 71
+      },
+      {
+       "chord": "D",
+       "col": 77
+      }
+     ],
+     "lyric": "Esquece tudo prometo não chorar e nem tentar te convencer que um dia amei você"
+    }
+   ]
+  }
+ ]
+}

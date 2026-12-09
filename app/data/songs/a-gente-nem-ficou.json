@@ -1,0 +1,713 @@
+{
+ "id": "a-gente-nem-ficou",
+ "title": "A Gente Nem Ficou",
+ "artist": "Jorge & Mateus",
+ "style": "universitario",
+ "styleConfirmed": true,
+ "originalKey": "Am",
+ "chorusFirstLine": "E a gente nem ficou",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/jorge-mateus/a-gente-nem-ficou/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:44:13.274Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C2",
+       "col": 0
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "E a gente nem ficou",
+    "Mesmo assim eu não tiro você da cabeça",
+    "O pouco que durou",
+    "Nosso encontro me faz duvidar",
+    "Que um dia eu te esqueça",
+    "",
+    "Sei que pra nós dois um romance é",
+    "Coisa delicada demais",
+    "Não da pra esquecer o que vivemos",
+    "",
+    "Antes um do outro",
+    "",
+    "Bem melhor a gente deixar rolar",
+    "",
+    "Se entregar",
+    "Ver o fogo que apagou",
+    "Queimar de novo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C2",
+       "col": 0
+      }
+     ],
+     "lyric": "   E a gente nem ficou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 9
+      },
+      {
+       "chord": "F7M",
+       "col": 27
+      }
+     ],
+     "lyric": "Mesmo assim eu não tiro você da cabeça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C2",
+       "col": 0
+      }
+     ],
+     "lyric": "   O pouco que durou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 9
+      },
+      {
+       "chord": "F7M",
+       "col": 27
+      }
+     ],
+     "lyric": "Nosso encontro me faz duvidar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 21
+      }
+     ],
+     "lyric": "Que um dia eu te esqueça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 27
+      }
+     ],
+     "lyric": "Sei que pra nós dois um romance é",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 1
+      },
+      {
+       "chord": "Dm",
+       "col": 18
+      }
+     ],
+     "lyric": "Coisa delicada demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Não da pra esquecer o que vivemos"
+    },
+    {
+     "chords": [],
+     "lyric": "Antes um do outro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 26
+      }
+     ],
+     "lyric": "   Bem melhor a gente deixar rolar",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Se entregar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "Ver o fogo que apagou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Queimar de novo"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E aí quando vem me ver",
+    "Tô aqui esperando você",
+    "E nem dormi a noite já passou",
+    "Não consigo mais me dominar",
+    "Você me enfeitiçou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "F7M",
+       "col": 20
+      }
+     ],
+     "lyric": "E aí quando vem me ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Tô aqui esperando você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 10
+      },
+      {
+       "chord": "F7M",
+       "col": 27
+      }
+     ],
+     "lyric": "E nem dormi a noite já passou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Não consigo mais me dominar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Você me enfeitiçou"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E a gente nem ficou",
+    "E olha o que me causou",
+    "",
+    "E a gente nem ficou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "F7M",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "E a gente nem ficou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 20
+      },
+      {
+       "chord": "F7M",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "E olha o que me causou"
+    },
+    {
+     "chords": [],
+     "lyric": "E a gente nem ficou",
+     "gap": true
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "E a gente nem ficou",
+    "Mesmo assim eu não tiro você da cabeça",
+    "O pouco que durou",
+    "Nosso encontro me faz duvidar",
+    "Que um dia eu te esqueça",
+    "",
+    "Sei que pra nós dois um romance é",
+    "Coisa delicada demais",
+    "Não da pra esquecer o que vivemos",
+    "",
+    "Antes um do outro",
+    "",
+    "Bem melhor a gente deixar rolar",
+    "",
+    "Se entregar",
+    "Ver o fogo que apagou",
+    "Queimar de novo"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      }
+     ],
+     "lyric": "   E a gente nem ficou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 9
+      },
+      {
+       "chord": "F7M",
+       "col": 27
+      }
+     ],
+     "lyric": "Mesmo assim eu não tiro você da cabeça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 0
+      }
+     ],
+     "lyric": "   O pouco que durou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C/E",
+       "col": 9
+      },
+      {
+       "chord": "F7M",
+       "col": 27
+      }
+     ],
+     "lyric": "Nosso encontro me faz duvidar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 21
+      }
+     ],
+     "lyric": "Que um dia eu te esqueça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 27
+      }
+     ],
+     "lyric": "Sei que pra nós dois um romance é",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "F7M",
+       "col": 18
+      }
+     ],
+     "lyric": "Coisa delicada demais"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": "Não da pra esquecer o que vivemos"
+    },
+    {
+     "chords": [],
+     "lyric": "Antes um do outro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 0
+      },
+      {
+       "chord": "Am",
+       "col": 26
+      }
+     ],
+     "lyric": "   Bem melhor a gente deixar rolar",
+     "gap": true
+    },
+    {
+     "chords": [],
+     "lyric": "Se entregar",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 7
+      },
+      {
+       "chord": "F",
+       "col": 19
+      }
+     ],
+     "lyric": "Ver o fogo que apagou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 12
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Queimar de novo"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "E aí quando vem me ver",
+    "Tô aqui esperando você",
+    "E nem dormi a noite já passou",
+    "Não consigo mais me dominar",
+    "Você me enfeitiçou",
+    "",
+    "E aí quando vem me ver",
+    "Tô aqui esperando você",
+    "E nem dormi a noite já passou",
+    "Não consigo mais me dominar",
+    "Você me enfeitiçou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "F7M",
+       "col": 20
+      }
+     ],
+     "lyric": "E aí quando vem me ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Tô aqui esperando você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 10
+      },
+      {
+       "chord": "F7M",
+       "col": 27
+      }
+     ],
+     "lyric": "E nem dormi a noite já passou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Não consigo mais me dominar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Você me enfeitiçou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 3
+      },
+      {
+       "chord": "F7M",
+       "col": 20
+      }
+     ],
+     "lyric": "E aí quando vem me ver",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "C9",
+       "col": 5
+      },
+      {
+       "chord": "G",
+       "col": 21
+      }
+     ],
+     "lyric": "Tô aqui esperando você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 10
+      },
+      {
+       "chord": "F7M",
+       "col": 27
+      }
+     ],
+     "lyric": "E nem dormi a noite já passou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bb2",
+       "col": 8
+      },
+      {
+       "chord": "F",
+       "col": 21
+      }
+     ],
+     "lyric": "Não consigo mais me dominar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 11
+      },
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Você me enfeitiçou"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "E a gente nem ficou",
+    "E olha o que me causou",
+    "E a gente nem ficou",
+    "E olha o que me causou",
+    "E a gente nem ficou"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "F7M",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "E a gente nem ficou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 20
+      },
+      {
+       "chord": "F7M",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "E olha o que me causou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 17
+      },
+      {
+       "chord": "F7M",
+       "col": 21
+      },
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "E a gente nem ficou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Am",
+       "col": 20
+      },
+      {
+       "chord": "F7M",
+       "col": 24
+      },
+      {
+       "chord": "G",
+       "col": 29
+      }
+     ],
+     "lyric": "E olha o que me causou"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Dm",
+       "col": 17
+      }
+     ],
+     "lyric": "E a gente nem ficou"
+    }
+   ]
+  }
+ ]
+}

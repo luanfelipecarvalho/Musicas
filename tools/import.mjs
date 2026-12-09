@@ -48,8 +48,9 @@ function parseArgs(argv) {
 
 function readList(file) {
   return fs.readFileSync(file, "utf8").split(/\r?\n/).map((l) => l.replace(/#.*/, "").trim()).filter(Boolean).map((l) => {
-    const [url, style] = l.split(/\s+/);
-    return { url, style: normalizeStyle(style) };
+    const [url, style, key] = l.split(/\s+/);
+    // 3o campo opcional: tom padrao (defaultKey), ex.: "URL raiz D"
+    return { url, style: normalizeStyle(style), defaultKey: key ? normalizeKey(key) : null };
   });
 }
 
@@ -134,6 +135,7 @@ function chooseId(out, title, artist, slugs) {
 export function buildSongJson(res, job, opts, existing) {
   const id = existing?.id || chooseId(opts.out, res.title, res.artist, res.slugs);
   const style = job.style || opts.style || existing?.style || "raiz";
+  const defaultKey = job.defaultKey || existing?.defaultKey || null;
   const styleConfirmed = Boolean(job.style || opts.style || existing?.styleConfirmed);
   const sourceUrls = { ...(existing?.sourceUrls || {}), [res.kind]: res.srcUrl };
   let parts = res.parts, key = res.key ?? existing?.originalKey ?? null, hasChords = res.kind === "cifraclub";
@@ -144,6 +146,7 @@ export function buildSongJson(res, job, opts, existing) {
     artist: existing?.artist && res.kind === "letras" ? existing.artist : res.artist,
     style, styleConfirmed,
     originalKey: key,
+    ...(defaultKey ? { defaultKey } : {}),
     chorusFirstLine: chorusFirstLine(parts) || existing?.chorusFirstLine || "",
     spotifyUrl: existing?.spotifyUrl ?? null,
     sourceUrls, hasChords, hasLyrics: true, placeholder: false,
@@ -159,6 +162,7 @@ export function writeIndex(out) {
     const s = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
     return {
       id: s.id, title: s.title, artist: s.artist, style: s.style, originalKey: s.originalKey ?? null,
+      ...(s.defaultKey ? { defaultKey: s.defaultKey } : {}),
       chorusFirstLine: s.chorusFirstLine || "", placeholder: Boolean(s.placeholder),
       hasChords: Boolean(s.hasChords), spotifyUrl: s.spotifyUrl ?? null, file: "songs/" + f,
     };
@@ -187,7 +191,15 @@ async function main() {
     const guessId = slugify(slugs.songSlug);
     if (!opts.force && !opts.dry && guessId && fs.existsSync(songPath(opts.out, guessId))) {
       const ex = JSON.parse(fs.readFileSync(songPath(opts.out, guessId), "utf8"));
-      if (Object.values(ex.sourceUrls || {}).includes(job.url)) { log(`[${i + 1}/${jobs.length}] já importada, pulando:`, ex.title); summary.skipped.push(job.url); continue; }
+      if (Object.values(ex.sourceUrls || {}).includes(job.url)) {
+        // já importada: só atualiza estilo/tom padrão se a lista pedir algo diferente
+        let changed = false;
+        if (job.style && ex.style !== job.style) { ex.style = job.style; ex.styleConfirmed = true; changed = true; }
+        if (job.defaultKey && ex.defaultKey !== job.defaultKey) { ex.defaultKey = job.defaultKey; changed = true; }
+        if (changed) { fs.writeFileSync(songPath(opts.out, guessId), JSON.stringify(ex, null, 1)); summary.updated = (summary.updated || 0) + 1; }
+        log(`[${i + 1}/${jobs.length}] já importada, pulando:`, ex.title, changed ? "(estilo/tom padrão atualizados)" : "");
+        summary.skipped.push(job.url); continue;
+      }
     }
     log(`[${i + 1}/${jobs.length}]`, job.url);
     let res = null, lastErr = null;
@@ -218,7 +230,7 @@ async function main() {
     if (i < jobs.length - 1) await sleep(opts.delay + Math.random() * opts.jitter);
   }
   await browser.close();
-  if (!opts.dry && summary.ok.length) log("índice atualizado:", writeIndex(opts.out), "músicas");
+  if (!opts.dry && (summary.ok.length || summary.updated)) log("índice atualizado:", writeIndex(opts.out), "músicas");
   console.log(`\nResumo: ${summary.ok.length} importadas, ${summary.skipped.length} puladas, ${summary.failed.length} com erro`);
   for (const f of summary.failed) console.log("  ERRO", f.url, "-", f.error);
   if (summary.failed.length) process.exitCode = 1;

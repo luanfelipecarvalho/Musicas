@@ -1,0 +1,505 @@
+{
+ "id": "jogo-do-amor",
+ "title": "Jogo do Amor",
+ "artist": "Milionário & José Rico",
+ "style": "raiz",
+ "styleConfirmed": true,
+ "originalKey": "A",
+ "chorusFirstLine": "Meu rival é um pobre coitado",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/milionario-e-jose-rico/jogo-do-amor/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:28:34.542Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [
+    "Com meu dinheiro eu comprei de tudo",
+    "No jogo da vida eu nunca perdi",
+    "",
+    "Mas o coração da mulher querida",
+    "Parece mentira, mas não consegui",
+    "",
+    "Ela desprezou a minha riqueza",
+    "Com toda franqueza me disse também",
+    "",
+    "Que gosta de outro com toda pobreza",
+    "E do meu dinheiro não quer um vintém",
+    "",
+    "Nas demandas que tive na vida",
+    "O dinheiro me fez vencedor",
+    "Mas agora perdi a partida",
+    "O meu ouro não teve valor",
+    "",
+    "Meu rival é um pobre coitado",
+    "Não devia ser o ganhador",
+    "No entanto é o felizardo",
+    "E eu fui derrotado no jogo do amor",
+    "",
+    "Compreendi que nem tudo é dinheiro",
+    "E nem tudo se pode comprar",
+    "O amor quando é verdadeiro",
+    "É de graça pra quem sabe amar",
+    "",
+    "Meu rival é um pobre coitado",
+    "Não devia ser o ganhador",
+    "No entanto é o felizardo",
+    "E eu fui derrotado no jogo do amor",
+    "",
+    "Compreendi que nem tudo é dinheiro",
+    "E nem tudo se pode comprar",
+    "O amor quando é verdadeiro",
+    "É de graça pra quem sabe amar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": "Com meu dinheiro eu comprei de tudo",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 29
+      },
+      {
+       "chord": "E",
+       "col": 32
+      }
+     ],
+     "lyric": "No jogo da vida eu nunca perdi"
+    },
+    {
+     "chords": [],
+     "lyric": "Mas o coração da mulher querida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 31
+      }
+     ],
+     "lyric": "Parece mentira, mas não consegui"
+    },
+    {
+     "chords": [],
+     "lyric": "Ela desprezou a minha riqueza",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 32
+      },
+      {
+       "chord": "E",
+       "col": 35
+      }
+     ],
+     "lyric": "Com toda franqueza me disse também"
+    },
+    {
+     "chords": [],
+     "lyric": "Que gosta de outro com toda pobreza",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 34
+      }
+     ],
+     "lyric": "E do meu dinheiro não quer um vintém"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Nas demandas que tive na vida",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 24
+      }
+     ],
+     "lyric": "O dinheiro me fez vencedor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "Mas agora perdi a partida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "O meu ouro não teve valor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "Meu rival é um pobre coitado",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 22
+      }
+     ],
+     "lyric": "Não devia ser o ganhador"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "No entanto é o felizardo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 32
+      }
+     ],
+     "lyric": "E eu fui derrotado no jogo do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 31
+      }
+     ],
+     "lyric": "Compreendi que nem tudo é dinheiro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "E nem tudo se pode comprar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "O amor quando é verdadeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "É de graça pra quem sabe amar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 12
+      }
+     ],
+     "lyric": "",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 25
+      }
+     ],
+     "lyric": "Meu rival é um pobre coitado",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 22
+      }
+     ],
+     "lyric": "Não devia ser o ganhador"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "No entanto é o felizardo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E7",
+       "col": 15
+      },
+      {
+       "chord": "A",
+       "col": 32
+      }
+     ],
+     "lyric": "E eu fui derrotado no jogo do amor"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 30
+      }
+     ],
+     "lyric": "Compreendi que nem tudo é dinheiro",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "E nem tudo se pode comprar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 22
+      }
+     ],
+     "lyric": "O amor quando é verdadeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 27
+      },
+      {
+       "chord": "E",
+       "col": 30
+      },
+      {
+       "chord": "A",
+       "col": 33
+      }
+     ],
+     "lyric": "É de graça pra quem sabe amar"
+    }
+   ]
+  }
+ ]
+}

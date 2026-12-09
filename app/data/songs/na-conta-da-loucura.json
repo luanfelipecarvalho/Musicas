@@ -1,0 +1,623 @@
+{
+ "id": "na-conta-da-loucura",
+ "title": "Na Conta da Loucura",
+ "artist": "Bruno & Marrone",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "Bm",
+ "chorusFirstLine": "Põe mais uma noite aí na conta da loucura",
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/bruno-e-marrone/na-conta-da-loucura/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-09T18:23:52.358Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "E4",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 14
+      },
+      {
+       "chord": "G",
+       "col": 17
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Primeira Parte",
+   "lyricsLines": [
+    "Gosto,das suas mãos atrevidas",
+    "Desse seu olhar maldoso suas frases provocantes",
+    "Desse jogo corpo a corpo uô uô uô",
+    "Você é o defeito que eu gosto de ter",
+    "Se for pra errar tem que ser com você",
+    "Quero, sua cama passageira",
+    "A sua temperatura traz a loucura pro quarto",
+    "Deixa a razão na rua",
+    "Temos uma noite inteira",
+    "Pra fazer o que quiser"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 1
+      }
+     ],
+     "lyric": "Gosto,das suas mãos atrevidas"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 7
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Desse seu olhar maldoso suas frases provocantes"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E4",
+       "col": 20
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Desse jogo corpo a corpo uô uô uô"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      }
+     ],
+     "lyric": "Você é o defeito que eu gosto de ter"
+    },
+    {
+     "chords": [],
+     "lyric": "Se for pra errar tem que ser com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 2
+      }
+     ],
+     "lyric": "Quero, sua cama passageira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 14
+      }
+     ],
+     "lyric": "A sua temperatura traz a loucura pro quarto"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E4",
+       "col": 18
+      }
+     ],
+     "lyric": "Deixa a razão na rua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Temos uma noite inteira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 23
+      }
+     ],
+     "lyric": "Pra fazer o que quiser"
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Conte mais uma mentira",
+    "Que sou diferente",
+    "Que gosta da gente, eu vou acreditar",
+    "Relaxa",
+    "Não precisa estar nem aqui quando eu acordar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Conte mais uma mentira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "Que sou diferente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 8
+      }
+     ],
+     "lyric": "Que gosta da gente, eu vou acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      }
+     ],
+     "lyric": "Relaxa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 39
+      }
+     ],
+     "lyric": "Não precisa estar nem aqui quando eu acordar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Põe mais uma noite aí na conta da loucura",
+    "Hoje o desejo é quem vai levar a culpa",
+    "Do cabelo bagunçado, perfume misturado",
+    "Meus olhos passeando no teu corpo todo",
+    "Põe mais uma noite aí na conta da loucura",
+    "Hoje o desejo é quem vai levar a culpa",
+    "Do cabelo bagunçado, perfume misturado",
+    "Meus olhos passeando no teu corpo todo",
+    "",
+    "Coração nem precisa saber",
+    "Que hoje eu to com você",
+    "Coração nem precisa saber",
+    "Que hoje eu to com você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 38
+      }
+     ],
+     "lyric": "Põe mais uma noite aí na conta da loucura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 10
+      }
+     ],
+     "lyric": "Hoje o desejo é quem vai levar a culpa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 35
+      }
+     ],
+     "lyric": "Do cabelo bagunçado, perfume misturado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 16
+      }
+     ],
+     "lyric": "Meus olhos passeando no teu corpo todo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 38
+      }
+     ],
+     "lyric": "Põe mais uma noite aí na conta da loucura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 10
+      }
+     ],
+     "lyric": "Hoje o desejo é quem vai levar a culpa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 35
+      }
+     ],
+     "lyric": "Do cabelo bagunçado, perfume misturado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 16
+      }
+     ],
+     "lyric": "Meus olhos passeando no teu corpo todo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Coração nem precisa saber",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 22
+      }
+     ],
+     "lyric": "Que hoje eu to com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Coração nem precisa saber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 22
+      }
+     ],
+     "lyric": "Que hoje eu to com você"
+    }
+   ]
+  },
+  {
+   "name": "Solo",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 4
+      },
+      {
+       "chord": "D",
+       "col": 7
+      },
+      {
+       "chord": "E4",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 14
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "Pré-Refrão",
+   "lyricsLines": [
+    "Conte mais uma mentira",
+    "Que sou diferente",
+    "Que gosta da gente, eu vou acreditar",
+    "Relaxa",
+    "Não precisa estar nem aqui quando eu acordar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 13
+      }
+     ],
+     "lyric": "Conte mais uma mentira"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 9
+      }
+     ],
+     "lyric": "Que sou diferente"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 8
+      }
+     ],
+     "lyric": "Que gosta da gente, eu vou acreditar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 3
+      }
+     ],
+     "lyric": "Relaxa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 39
+      }
+     ],
+     "lyric": "Não precisa estar nem aqui quando eu acordar"
+    }
+   ]
+  },
+  {
+   "name": "Refrão",
+   "lyricsLines": [
+    "Põe mais uma noite aí na conta da loucura",
+    "Hoje o desejo é quem vai levar a culpa",
+    "Do cabelo bagunçado, perfume misturado",
+    "Meus olhos passeando no teu corpo todo",
+    "Põe mais uma noite aí na conta da loucura",
+    "Hoje o desejo é quem vai levar a culpa",
+    "Do cabelo bagunçado, perfume misturado",
+    "Meus olhos passeando no teu corpo todo",
+    "",
+    "Coração nem precisa saber",
+    "Que hoje eu to com você",
+    "Coração nem precisa saber",
+    "Que hoje eu to com você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 38
+      }
+     ],
+     "lyric": "Põe mais uma noite aí na conta da loucura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 10
+      }
+     ],
+     "lyric": "Hoje o desejo é quem vai levar a culpa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 35
+      }
+     ],
+     "lyric": "Do cabelo bagunçado, perfume misturado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 16
+      }
+     ],
+     "lyric": "Meus olhos passeando no teu corpo todo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 14
+      },
+      {
+       "chord": "A",
+       "col": 38
+      }
+     ],
+     "lyric": "Põe mais uma noite aí na conta da loucura"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 10
+      }
+     ],
+     "lyric": "Hoje o desejo é quem vai levar a culpa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 35
+      }
+     ],
+     "lyric": "Do cabelo bagunçado, perfume misturado"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 16
+      }
+     ],
+     "lyric": "Meus olhos passeando no teu corpo todo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Coração nem precisa saber",
+     "gap": true
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 22
+      }
+     ],
+     "lyric": "Que hoje eu to com você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Coração nem precisa saber"
+    },
+    {
+     "chords": [
+      {
+       "chord": "Bm",
+       "col": 20
+      }
+     ],
+     "lyric": "Que hoje eu to com você"
+    }
+   ]
+  }
+ ]
+}

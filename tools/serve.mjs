@@ -12,18 +12,22 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", op
 const port = Number(opt("port", process.env.PORT || 8080));
 const host = opt("host", "127.0.0.1");
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".mjs": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8", ".webmanifest": "application/manifest+json", ".png": "image/png", ".svg": "image/svg+xml", ".woff": "font/woff", ".woff2": "font/woff2", ".ico": "image/x-icon" };
-export function createServer(options = {}) {
-  const base = String(options.base || "").replace(/\/$/, "");
+// dataDir (opcional): serve /data/* de outra pasta (os testes usam dados fixos em tools/test-fixtures/data)
+// base (opcional): publica o app num subcaminho (os testes usam /Musicas/, como o GitHub Pages).
+export function createServer({ dataDir, base: mount = "" } = {}) {
+  const prefix = String(mount || "").replace(/\/$/, "");
   return http.createServer((req, res) => {
     let p = decodeURIComponent(new URL(req.url, "http://x").pathname);
-    if (base) {
-      if (p === base) { res.writeHead(308, { location: base + "/", "content-type": "text/plain" }).end("redirect"); return; }
-      if (!p.startsWith(base + "/")) { res.writeHead(404, { "content-type": "text/plain" }).end("not found"); return; }
-      p = p.slice(base.length) || "/";
+    if (prefix) {
+      if (p === prefix) { res.writeHead(308, { location: prefix + "/", "content-type": "text/plain" }).end("redirect"); return; }
+      if (!p.startsWith(prefix + "/")) { res.writeHead(404, { "content-type": "text/plain" }).end("not found"); return; }
+      p = p.slice(prefix.length) || "/";
     }
     if (p.endsWith("/")) p += "index.html";
-    const file = path.join(root, path.normalize(p));
-    if (!file.startsWith(root)) { res.writeHead(403).end("forbidden"); return; }
+    let fileRoot = root;
+    if (dataDir && p.startsWith("/data/")) { fileRoot = path.resolve(dataDir); p = p.slice("/data".length); }
+    const file = path.join(fileRoot, path.normalize(p));
+    if (!file.startsWith(fileRoot)) { res.writeHead(403).end("forbidden"); return; }
     fs.readFile(file, (err, buf) => {
       if (err) { res.writeHead(404, { "content-type": "text/plain" }).end("not found"); return; }
       res.writeHead(200, { "content-type": MIME[path.extname(file)] || "application/octet-stream", "cache-control": "no-cache" });

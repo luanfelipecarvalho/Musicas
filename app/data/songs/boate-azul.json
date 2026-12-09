@@ -2,7 +2,7 @@
  "id": "boate-azul",
  "title": "Boate Azul",
  "artist": "Bruno & Marrone",
- "style": "raiz",
+ "style": "romantico",
  "styleConfirmed": true,
  "originalKey": "Cm",
  "chorusFirstLine": "Sair de que jeito",
@@ -13,7 +13,7 @@
  "hasChords": true,
  "hasLyrics": true,
  "placeholder": false,
- "importedAt": "2026-12-09T17:38:23.597Z",
+ "importedAt": "2026-12-09T18:19:56.006Z",
  "parts": [
   {
    "name": "Intro",
