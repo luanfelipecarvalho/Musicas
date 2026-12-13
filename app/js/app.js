@@ -251,18 +251,31 @@ function renderHome() {
 /* =====================================================================
    Tela da música
    ===================================================================== */
-// Tom em que a música abre: o salvo pelo usuário, senão o defaultKey (definido por música), senão o original.
+// Tom de catálogo: defaultKey da música, senão o original.
 const baseKey = (meta) => meta.defaultKey || meta.originalKey || null;
-// Tom mostrado na lista (badge, ordenar, filtrar): defaultKey se houver.
-const listKey = (s) => s.defaultKey || s.originalKey || null;
+// Tom salvo pelo usuário para esta música (localStorage), se ainda for um tom válido.
+function savedKey(meta) {
+  if (!meta || !meta.id || !meta.originalKey) return null;
+  const saved = store.get("key." + meta.id);
+  if (typeof saved !== "string") return null;
+  try { return keyList(meta.originalKey).includes(saved) ? saved : null; } catch { return null; }
+}
+// Tom mostrado na lista (badge, ordenar, filtrar): o salvo, senão o do catálogo.
+const listKey = (s) => savedKey(s) || s.defaultKey || s.originalKey || null;
 function songKey(meta) {
   const orig = meta.originalKey;
   if (!orig) return null;
-  const saved = store.get("key." + meta.id);
-  try { if (saved && keyList(orig).includes(saved)) return saved; } catch { /* ignora */ }
+  const saved = savedKey(meta);
+  if (saved) return saved;
   const base = baseKey(meta);
   try { if (base && keyList(orig).includes(base)) return base; } catch { /* ignora */ }
   return orig;
+}
+function keyOptionLabel(meta, k) {
+  const standard = (state.current && state.current.initialDefaultKey) || baseKey(meta);
+  const catalogDiffers = meta.defaultKey && meta.defaultKey !== meta.originalKey;
+  const savedDiffers = standard && standard !== meta.originalKey;
+  return esc(k) + (k === meta.originalKey && (catalogDiffers || savedDiffers) ? " (original)" : "");
 }
 
 function nextOf(id) {
@@ -343,10 +356,11 @@ function songHeader() {
   const canTom = isCifra && song.hasChords && meta.originalKey && !meta.placeholder;
   let tom = "";
   if (canTom) {
-    const isOrig = key === baseKey(meta);
-    tom = `<label class="tom-box${isOrig ? " is-orig" : ""}"><span class="k">Tom</span>
-      <span class="sel-wrap"><select id="tom-select" aria-label="Tom">${keyList(meta.originalKey).map((k) => `<option value="${esc(k)}"${k === key ? " selected" : ""}>${esc(k)}${k === meta.originalKey && meta.defaultKey && meta.defaultKey !== meta.originalKey ? " (original)" : ""}</option>`).join("")}</select><span class="chev">${ICON.chevDown}</span></span>
-      ${isOrig ? "" : `<button type="button" class="reset" data-action="reset-key" aria-label="Voltar ao tom ${esc(baseKey(meta))}">${ICON.reset}${esc(baseKey(meta))}</button>`}
+    const standard = state.current.initialDefaultKey || baseKey(meta);
+    const atDefault = key === standard;
+    tom = `<label class="tom-box${atDefault ? " is-orig" : ""}"><span class="k">Tom</span>
+      <span class="sel-wrap"><select id="tom-select" aria-label="Tom">${keyList(meta.originalKey).map((k) => `<option value="${esc(k)}"${k === key ? " selected" : ""}>${keyOptionLabel(meta, k)}</option>`).join("")}</select><span class="chev">${ICON.chevDown}</span></span>
+      ${atDefault || !standard ? "" : `<button type="button" class="reset" data-action="reset-key" aria-label="Voltar ao tom ${esc(standard)}">${ICON.reset}${esc(standard)}</button>`}
     </label>`;
   }
   const nextBtn = next
@@ -355,7 +369,7 @@ function songHeader() {
   const spotifyHref = meta.spotifyUrl || "https://open.spotify.com/search/" + encodeURIComponent(meta.title + " " + meta.artist);
   return `
     <div class="hdr-row hdr-a">
-      <button class="icon-btn" data-action="back" aria-label="Voltar para a lista">${ICON.back}</button>
+      <button type="button" class="brand-mark home-logo" data-action="back" aria-label="Voltar para a lista">${ICON.music}</button>
       <div class="sh-title">
         <h1>${esc(meta.title)}</h1>
         <div class="sh-sub"><span class="sh-artist">${esc(meta.artist)}</span>${meta.originalKey ? `<span class="badge">${esc(key || meta.originalKey)}</span>` : ""}${tagFor(meta)}${meta.placeholder ? '<span class="tag exemplo">exemplo</span>' : ""}</div>
@@ -517,14 +531,100 @@ async function route() {
   let song;
   try { song = await loadSong(meta); } catch (e) { app.innerHTML = `<div class="boot">Não foi possível carregar a música (${esc(e.message)}).</div>`; return; }
   if (token !== routeToken) return;
+  const prev = state.current && state.current.meta.id === meta.id ? state.current : null;
   state.lastOpened = meta.id;
-  state.current = { meta, song, mode: r.mode, key: songKey(meta) };
+  state.current = {
+    meta,
+    song,
+    mode: r.mode,
+    key: prev ? prev.key : songKey(meta),
+    initialDefaultKey: prev ? prev.initialDefaultKey : songKey(meta),
+  };
   renderSong();
   window.scrollTo(0, 0);
   wakeAcquire();
 }
-window.addEventListener("popstate", () => { if (location.hash !== state.lastHash) route(); });
-window.addEventListener("hashchange", () => { if (location.hash !== state.lastHash) route(); });
+let pendingLeave = null;
+
+function keyChanged() {
+  const c = state.current;
+  return !!(c && c.key && c.initialDefaultKey && c.key !== c.initialDefaultKey);
+}
+function persistUserKey(meta, key) {
+  if (!meta || !key) return;
+  if (key === baseKey(meta)) store.del("key." + meta.id);
+  else store.set("key." + meta.id, key);
+}
+function closeKeyModal() {
+  document.getElementById("key-modal")?.remove();
+  document.body.classList.remove("modal-open");
+}
+function showKeyModal() {
+  if (document.getElementById("key-modal") || !state.current) return;
+  autoStop();
+  const x = state.current.key;
+  const y = state.current.initialDefaultKey;
+  const el = document.createElement("div");
+  el.id = "key-modal";
+  el.className = "key-modal";
+  el.setAttribute("role", "dialog");
+  el.setAttribute("aria-modal", "true");
+  el.setAttribute("aria-labelledby", "key-modal-title");
+  el.innerHTML = `
+    <div class="key-modal-card">
+      <h2 id="key-modal-title">Deixar o tom ${esc(x)} como padrão para esta música?</h2>
+      <div class="key-modal-actions">
+        <button type="button" class="save" data-action="save-default-key">Salvar ${esc(x)} como padrão</button>
+        <button type="button" class="keep" data-action="keep-default-key">Manter ${esc(y)}</button>
+      </div>
+    </div>`;
+  document.body.appendChild(el);
+  document.body.classList.add("modal-open");
+  el.querySelector(".save").focus({ preventScroll: true });
+}
+function confirmKeyThen(proceed) {
+  if (!keyChanged()) { proceed(); return; }
+  if (document.getElementById("key-modal")) return;
+  pendingLeave = proceed;
+  showKeyModal();
+}
+function resolveKeyModal(save) {
+  const proceed = pendingLeave;
+  pendingLeave = null;
+  const cur = state.current;
+  if (cur) {
+    if (save) {
+      persistUserKey(cur.meta, cur.key);
+      cur.initialDefaultKey = cur.key;
+    } else if (cur.initialDefaultKey) {
+      cur.key = cur.initialDefaultKey;
+    }
+  }
+  closeKeyModal();
+  if (proceed) proceed();
+}
+function onNavigate() {
+  if (document.getElementById("key-modal")) {
+    if (state.lastHash && location.hash !== state.lastHash) history.pushState({ fromHome: true, repHold: true }, "", state.lastHash);
+    return;
+  }
+  if (location.hash === state.lastHash) return;
+  const dest = parseHash();
+  const sameSong = dest.view === "song" && state.current && dest.id === state.current.meta.id;
+  // Trocar LETRA/CIFRA não é sair da música. Só pergunta ao ir para outra música ou para a Home.
+  if (!keyChanged() || sameSong) { route(); return; }
+  const destHash = location.hash;
+  const destState = history.state;
+  const songHash = state.lastHash;
+  history.pushState({ fromHome: true, repHold: true }, "", songHash || "#/");
+  pendingLeave = () => {
+    history.replaceState(destState, "", destHash || "#/");
+    route();
+  };
+  showKeyModal();
+}
+window.addEventListener("popstate", onNavigate);
+window.addEventListener("hashchange", onNavigate);
 
 function openSong(id) {
   state.homeScroll = window.scrollY;
@@ -535,20 +635,12 @@ function goHome() {
   if (history.state && history.state.fromHome) history.back();
   else nav("/", { replace: true, fromHome: false });
 }
-function goNext() {
-  const next = nextOf(state.current.meta.id);
-  if (!next) return;
-  autoStop();
-  nav("/song/" + encodeURIComponent(next.id) + "?mode=" + state.current.mode, { replace: true });
-}
 function setMode(mode) {
   if (mode === state.current.mode) return;
   nav("/song/" + encodeURIComponent(state.current.meta.id) + "?mode=" + mode, { replace: true });
 }
 function setKey(k) {
-  const { meta } = state.current;
   state.current.key = k;
-  if (k === baseKey(meta)) store.del("key." + meta.id); else store.set("key." + meta.id, k);
   const y = window.scrollY;
   refreshSong();
   window.scrollTo(0, y);
@@ -557,22 +649,36 @@ function setKey(k) {
 /* =====================================================================
    Eventos
    ===================================================================== */
-app.addEventListener("click", (e) => {
+document.addEventListener("click", (e) => {
   const el = e.target.closest("[data-action]");
   if (!el) {
+    if (document.getElementById("key-modal")) return;
     if (state.current && e.target.closest("#song-body")) autoToggle(); // toque na letra/cifra liga e desliga a rolagem
     return;
   }
   switch (el.dataset.action) {
     case "open-song": e.preventDefault(); openSong(el.dataset.id); break;
-    case "back": goHome(); break;
-    case "next": goNext(); break;
+    case "back":
+    case "home": confirmKeyThen(goHome); break;
+    case "next": {
+      // O destino é o da lista agora. Salvar o tom reordena a Home e não pode mudar esta ida.
+      const dest = state.current && nextOf(state.current.meta.id);
+      const mode = state.current && state.current.mode;
+      confirmKeyThen(() => {
+        if (!dest) return;
+        autoStop();
+        nav("/song/" + encodeURIComponent(dest.id) + "?mode=" + mode, { replace: true });
+      });
+      break;
+    }
+    case "save-default-key": resolveKeyModal(true); break;
+    case "keep-default-key": resolveKeyModal(false); break;
     case "set-mode": setMode(el.dataset.mode); break;
     case "toggle-theme": toggleTheme(); break;
     case "auto-toggle": autoToggle(); break;
     case "speed-up": setSpeed(state.speed + 1); break;
     case "speed-down": setSpeed(state.speed - 1); break;
-    case "reset-key": e.preventDefault(); setKey(baseKey(state.current.meta)); break;
+    case "reset-key": e.preventDefault(); setKey(state.current.initialDefaultKey || baseKey(state.current.meta)); break;
     case "open-menu": state.menu = state.menu && state.menu.startsWith(el.dataset.menu) ? null : el.dataset.menu; updateHomeParts(); break;
     case "close-menu": state.menu = null; updateHomeParts(); break;
     case "filter-sub": state.menu = el.dataset.sub ? "filter-" + el.dataset.sub : "filter"; updateHomeParts(); break;
@@ -608,6 +714,7 @@ app.addEventListener("change", (e) => {
 
 // Teclado / pedal de virar página (Bluetooth): Espaço, Seta ↓, Page Down, Seta →
 window.addEventListener("keydown", (e) => {
+  if (document.getElementById("key-modal")) return;
   if (!state.current) return;
   if (!(e.key === " " || e.key === "ArrowDown" || e.key === "PageDown" || e.key === "ArrowRight")) return;
   const t = e.target;

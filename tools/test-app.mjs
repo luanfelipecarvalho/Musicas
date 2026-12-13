@@ -207,7 +207,10 @@ await test("próxima música: não carrega a transposição da anterior; cada m�
   await page.goto(BASE + "#/song/boate-azul?mode=cifra"); await waitSong(page, "Boate Azul");
   await page.selectOption("#tom-select", "Dm");
   eq(await page.evaluate(() => window.__rep.state.current.key), "Dm");
-  await page.click('.next-btn[data-action="next"]'); await waitSong(page, "Chalana");
+  await page.click('.next-btn[data-action="next"]');
+  await page.waitForSelector("#key-modal");
+  await page.click('[data-action="save-default-key"]');
+  await waitSong(page, "Chalana");
   eq(await page.evaluate(() => window.__rep.state.current.key), "D", "tom original da próxima");
   await page.goto(BASE + "#/song/boate-azul?mode=cifra"); await page.reload(); await waitSong(page, "Boate Azul");
   eq(await page.$eval("#tom-select", (e) => e.value), "Dm", "tom salvo da própria música");
@@ -225,7 +228,7 @@ await test("rolagem automática é interrompida ao pular para a próxima", async
 });
 
 /* ------------------------------------------------------------ transposição */
-await test("transposição: dropdown com 12 tons, acordes mudam, persiste e volta ao original", async () => {
+await test("transposição: dropdown com 12 tons, acordes mudam e volta ao tom padrão", async () => {
   const { ctx, page } = await newPage();
   await page.goto(BASE + "#/song/boate-azul?mode=cifra"); await waitSong(page, "Boate Azul");
   const opts = await page.$$eval("#tom-select option", (o) => o.map((x) => x.value));
@@ -237,9 +240,7 @@ await test("transposição: dropdown com 12 tons, acordes mudam, persiste e volt
   const first = await page.$$eval(".cline .c", (els) => els.map((e) => e.textContent.trim()).find(Boolean));
   eq(first, "Dm");
   eq(await page.$eval(".sh-sub .badge", (e) => e.textContent), "Dm");
-  eq(await page.evaluate(() => JSON.parse(localStorage.getItem("rep.key.boate-azul"))), "Dm");
-  await page.reload(); await waitSong(page, "Boate Azul");
-  eq(await page.$eval("#tom-select", (e) => e.value), "Dm", "persistência");
+  eq(await page.evaluate(() => localStorage.getItem("rep.key.boate-azul")), null, "trocar o tom ainda não grava o padrão");
   await page.selectOption("#tom-select", "C#m");
   eq((await chords()).slice(0, 4), ["F#m", "B", "E", "C#m"], "sustenidos em tom sustenido");
   // C7 -> C#7 ; alinhamento: o acorde começa na mesma coluna do texto
@@ -373,6 +374,162 @@ await test("defaultKey: abre a CIFRA no tom padrão, lista/ordenar/filtrar usam 
   eq(await page.$eval('[data-action="reset-key"]', (e) => e.textContent.trim()), "Dm", "botão volta ao tom padrão");
   await page.click('[data-action="reset-key"]');
   eq(await page.$eval("#tom-select", (e) => e.value), "Dm");
+  await ctx.close();
+});
+
+async function modalBox(page) {
+  return page.evaluate(() => {
+    const card = document.querySelector(".key-modal-card");
+    const save = document.querySelector("[data-action='save-default-key']");
+    const keep = document.querySelector("[data-action='keep-default-key']");
+    const r = card.getBoundingClientRect();
+    return {
+      top: r.top, left: r.left, right: r.right, bottom: r.bottom,
+      sh: save.getBoundingClientRect().height, kh: keep.getBoundingClientRect().height,
+      iw: window.innerWidth, ih: window.innerHeight,
+      theme: document.documentElement.dataset.theme,
+      cardBg: getComputedStyle(card).backgroundColor,
+      saveBg: getComputedStyle(save).backgroundColor,
+      title: document.getElementById("key-modal-title").textContent,
+    };
+  });
+}
+function modalFits(box, label) {
+  ok(box.top >= -0.5 && box.left >= -0.5 && box.right <= box.iw + 0.5 && box.bottom <= box.ih + 0.5, label + " fora da tela " + JSON.stringify(box));
+  ok(box.sh >= 44 && box.kh >= 44, label + " botões pequenos");
+}
+
+/* ------------------------------------------------------------ confirmar tom padrão ao sair */
+await test("modal aparece ao sair com o tom alterado", async () => {
+  const { ctx, page } = await newPage();
+  await page.goto(BASE + "#/song/boate-azul?mode=cifra"); await waitSong(page, "Boate Azul");
+  await page.selectOption("#tom-select", "Dm");
+  await page.click('.next-btn[data-action="next"]');
+  await page.waitForSelector("#key-modal");
+  eq(await page.$eval("#key-modal-title", (e) => e.textContent), "Deixar o tom Dm como padrão para esta música?");
+  eq(await page.$eval("[data-action='save-default-key']", (e) => e.textContent), "Salvar Dm como padrão");
+  eq(await page.$eval("[data-action='keep-default-key']", (e) => e.textContent), "Manter Cm");
+  eq(await hash(page), "#/song/boate-azul?mode=cifra", "ainda na música");
+  let box = await modalBox(page);
+  modalFits(box, "desktop");
+  eq(box.theme, "dark");
+  ok(box.cardBg !== "rgb(255, 255, 255)", "card escuro");
+  await page.click("[data-action='keep-default-key']");
+  await waitSong(page, "Chalana");
+  ok(!(await page.$("#key-modal")), "modal fechou");
+  eq(await page.evaluate(() => localStorage.getItem("rep.key.boate-azul")), null, "manter não grava");
+
+  await page.goto(BASE + "#/song/boate-azul?mode=cifra"); await waitSong(page, "Boate Azul");
+  await page.selectOption("#tom-select", "Em");
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+  await page.click('.next-card[data-action="next"]');
+  await page.waitForSelector("#key-modal");
+  eq(await page.$eval("#key-modal-title", (e) => e.textContent), "Deixar o tom Em como padrão para esta música?");
+  await page.click("[data-action='keep-default-key']");
+  await waitSong(page, "Chalana");
+
+  await page.goto(BASE); await waitHome(page);
+  await openRow(page, "boate-azul");
+  await page.click('[data-action="set-mode"][data-mode="cifra"]');
+  await page.waitForSelector("#tom-select");
+  await page.selectOption("#tom-select", "Gm");
+  await page.click("[data-action='toggle-theme']");
+  await page.click(".home-logo");
+  await page.waitForSelector("#key-modal");
+  eq(await page.$eval("#key-modal-title", (e) => e.textContent), "Deixar o tom Gm como padrão para esta música?");
+  box = await modalBox(page);
+  eq(box.theme, "light");
+  eq(box.cardBg, "rgb(255, 255, 255)", "card claro");
+  modalFits(box, "claro");
+  await page.click("[data-action='keep-default-key']");
+  await waitHome(page);
+  eq(await page.$eval('.row[data-id="boate-azul"] .badge', (e) => e.textContent), "Cm", "manter não muda a Home");
+
+  await openRow(page, "boate-azul");
+  await page.click('[data-action="set-mode"][data-mode="cifra"]');
+  await page.waitForSelector("#tom-select");
+  await page.selectOption("#tom-select", "Am");
+  await page.goBack();
+  await page.waitForSelector("#key-modal");
+  eq(await page.$eval(".sh-title h1", (e) => e.textContent), "Boate Azul", "voltar do navegador não sai antes da escolha");
+  await page.click("[data-action='keep-default-key']");
+  await waitHome(page);
+
+  for (const [label, vp] of [["iphone", { width: 390, height: 844 }], ["iphone-paisagem", { width: 844, height: 390 }], ["ipad", { width: 820, height: 1180 }]]) {
+    await page.setViewportSize(vp);
+    await page.goto(BASE + "#/song/boate-azul?mode=cifra"); await waitSong(page, "Boate Azul");
+    await page.selectOption("#tom-select", "Dm");
+    await page.click(".home-logo");
+    await page.waitForSelector("#key-modal");
+    modalFits(await modalBox(page), label);
+    await page.click("[data-action='keep-default-key']");
+    await waitHome(page);
+  }
+  await ctx.close();
+});
+
+await test("sem modal quando o tom volta ao inicial antes de sair", async () => {
+  const { ctx, page } = await newPage();
+  await page.goto(BASE + "#/song/boate-azul?mode=cifra"); await waitSong(page, "Boate Azul");
+  await page.selectOption("#tom-select", "Dm");
+  await page.selectOption("#tom-select", "Cm");
+  await page.click('.next-btn[data-action="next"]');
+  await waitSong(page, "Chalana");
+  ok(!(await page.$("#key-modal")), "reverteu para o original");
+
+  await page.goto(BASE + "#/song/boate-azul?mode=cifra"); await waitSong(page, "Boate Azul");
+  await page.selectOption("#tom-select", "Dm");
+  await page.click('[data-action="reset-key"]');
+  eq(await page.$eval("#tom-select", (e) => e.value), "Cm");
+  await page.click(".home-logo");
+  await waitHome(page);
+  ok(!(await page.$("#key-modal")), "reset antes de sair");
+
+  await page.evaluate(() => localStorage.setItem("rep.key.boate-azul", JSON.stringify("Dm")));
+  await page.goto(BASE + "#/song/boate-azul?mode=cifra"); await page.reload(); await waitSong(page, "Boate Azul");
+  eq(await page.$eval("#tom-select", (e) => e.value), "Dm", "abre no tom salvo");
+  await page.selectOption("#tom-select", "Em");
+  await page.selectOption("#tom-select", "Dm");
+  const nextTitle = await page.$eval(".next-btn .nb-title", (e) => e.textContent);
+  await page.click('.next-btn[data-action="next"]');
+  await waitSong(page, nextTitle);
+  ok(!(await page.$("#key-modal")), "reverteu para o tom salvo");
+  ok(nextTitle !== "Boate Azul");
+  await page.goto(BASE); await waitHome(page);
+  eq(await page.$eval('.row[data-id="boate-azul"] .badge', (e) => e.textContent), "Dm");
+  await ctx.close();
+});
+
+await test("tom salvo persiste e aparece na Home, no filtro e na ordem por TOM", async () => {
+  const { ctx, page } = await newPage();
+  await page.goto(BASE); await waitHome(page);
+  eq(await page.$eval('.row[data-id="boate-azul"] .badge', (e) => e.textContent), "Cm");
+  await openRow(page, "boate-azul");
+  await page.click('[data-action="set-mode"][data-mode="cifra"]');
+  await page.waitForSelector("#tom-select");
+  await page.selectOption("#tom-select", "Dm");
+  await page.click(".home-logo");
+  await page.waitForSelector("#key-modal");
+  await page.click("[data-action='save-default-key']");
+  await waitHome(page);
+  eq(await page.evaluate(() => JSON.parse(localStorage.getItem("rep.key.boate-azul"))), "Dm");
+  eq(await page.$eval('.row[data-id="boate-azul"] .badge', (e) => e.textContent), "Dm", "badge da Home");
+  const groups = await page.$$eval(".group-head .g-v", (e) => e.map((x) => x.textContent));
+  ok(groups.includes("Dm"), "ordenar por TOM usa o tom salvo");
+  ok(!groups.includes("Cm"), "saiu do grupo do tom original");
+  await setFilter(page, "tom", "Dm");
+  eq(await titles(page), ["Boate Azul"], "filtro TOM usa o tom salvo");
+  await setFilter(page, "todas");
+  await page.reload(); await waitHome(page);
+  eq(await page.$eval('.row[data-id="boate-azul"] .badge', (e) => e.textContent), "Dm", "persiste ao recarregar");
+  await page.goto(BASE + "#/song/boate-azul?mode=cifra"); await waitSong(page, "Boate Azul");
+  eq(await page.$eval("#tom-select", (e) => e.value), "Dm", "abre de novo no tom salvo");
+  eq(await page.$eval('#tom-select option[value="Cm"]', (e) => e.textContent), "Cm (original)");
+  eq(await page.$eval(".next-btn .nb-title", (e) => e.textContent), "Evidências", "próxima segue a ordem do tom salvo");
+  await page.click('.next-btn[data-action="next"]');
+  await waitSong(page, "Evidências");
+  ok(!(await page.$("#key-modal")), "sair no tom já padrão não pergunta");
+  eq(await page.evaluate(() => window.__rep.state.current.key), "E");
   await ctx.close();
 });
 
