@@ -412,6 +412,14 @@ await test("modal aparece ao sair com o tom alterado", async () => {
   eq(await hash(page), "#/song/boate-azul?mode=cifra", "ainda na música");
   let box = await modalBox(page);
   modalFits(box, "desktop");
+  const saveLines = await page.evaluate(() => {
+    const b = document.querySelector("[data-action='save-default-key']");
+    const cs = getComputedStyle(b);
+    const lh = parseFloat(cs.lineHeight);
+    const h = b.getBoundingClientRect().height - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    return h / lh;
+  });
+  ok(saveLines < 1.6, "botão Salvar em uma linha (" + saveLines + ")");
   eq(box.theme, "dark");
   ok(box.cardBg !== "rgb(255, 255, 255)", "card escuro");
   await page.click("[data-action='keep-default-key']");

@@ -243,6 +243,7 @@ body.modal-open { overflow: hidden; }
 .key-modal-actions .keep:active { background: var(--chip); }
 .key-modal-actions button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 @media (min-width: 700px) {
+  .key-modal-card { width: min(640px, 100%); }
   .key-modal-actions { flex-direction: row; }
-  .key-modal-actions button { flex: 1; }
+  .key-modal-actions button { flex: 1; white-space: nowrap; }
 }
