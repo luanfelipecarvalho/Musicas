@@ -5,6 +5,7 @@
  "style": "romantico",
  "styleConfirmed": true,
  "originalKey": "B",
+ "defaultKey": "A",
  "chorusFirstLine": "Tá tudo errado, fogo cruzado",
  "spotifyUrl": null,
  "sourceUrls": {
