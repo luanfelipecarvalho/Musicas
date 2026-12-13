@@ -148,6 +148,7 @@ export function buildSongJson(res, job, opts, existing) {
     originalKey: key,
     ...(defaultKey ? { defaultKey } : {}),
     chorusFirstLine: chorusFirstLine(parts) || existing?.chorusFirstLine || "",
+    spotifyTrackId: existing?.spotifyTrackId ?? null,
     spotifyUrl: existing?.spotifyUrl ?? null,
     sourceUrls, hasChords, hasLyrics: true, placeholder: false,
     importedAt: new Date().toISOString(),
@@ -164,7 +165,7 @@ export function writeIndex(out) {
       id: s.id, title: s.title, artist: s.artist, style: s.style, originalKey: s.originalKey ?? null,
       ...(s.defaultKey ? { defaultKey: s.defaultKey } : {}),
       chorusFirstLine: s.chorusFirstLine || "", placeholder: Boolean(s.placeholder),
-      hasChords: Boolean(s.hasChords), spotifyUrl: s.spotifyUrl ?? null, file: "songs/" + f,
+      hasChords: Boolean(s.hasChords), spotifyTrackId: s.spotifyTrackId ?? null, spotifyUrl: s.spotifyUrl ?? null, file: "songs/" + f,
     };
   });
   fs.writeFileSync(path.join(out, "index.json"), JSON.stringify({ version: new Date().toISOString(), songs }, null, 1));

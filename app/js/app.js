@@ -366,7 +366,6 @@ function songHeader() {
   const nextBtn = next
     ? `<button class="next-btn" data-action="next" data-pos="top" aria-label="Próxima música: ${esc(next.title)}"><span class="nb-k">Próxima</span><span class="nb-title">${esc(next.title)}</span>${ICON.next}</button>`
     : `<button class="next-btn" data-pos="top" disabled><span class="nb-k">Fim da lista</span><span class="nb-title"></span>${ICON.next}</button>`;
-  const spotifyHref = meta.spotifyUrl || "https://open.spotify.com/search/" + encodeURIComponent(meta.title + " " + meta.artist);
   return `
     <div class="hdr-row hdr-a">
       <button type="button" class="brand-mark home-logo" data-action="back" aria-label="Voltar para a lista">${ICON.music}</button>
@@ -374,7 +373,6 @@ function songHeader() {
         <h1>${esc(meta.title)}</h1>
         <div class="sh-sub"><span class="sh-artist">${esc(meta.artist)}</span>${meta.originalKey ? `<span class="badge">${esc(key || meta.originalKey)}</span>` : ""}${tagFor(meta)}${meta.placeholder ? '<span class="tag exemplo">exemplo</span>' : ""}</div>
       </div>
-      <a class="spotify-btn" href="${esc(spotifyHref)}" target="_blank" rel="noopener" aria-label="Abrir no Spotify">${ICON.spotify}<span>Spotify</span></a>
       <button class="icon-btn" data-action="toggle-theme" aria-label="Alternar tema claro/escuro">${themeIcon}</button>
     </div>
     <div class="hdr-row hdr-b">
@@ -397,10 +395,49 @@ function songFooter() {
     <span class="nc-body"><div class="nc-k">Próxima música</div><div class="nc-title">${esc(next.title)}</div><div class="nc-sub">${esc(next.artist)}${listKey(next) ? " · " + esc(listKey(next)) : ""}</div></span>${ICON.next}</button>`;
 }
 
+const TRACK_ID = /^[A-Za-z0-9]{22}$/;
+function trackIdOf(meta, song) {
+  const direct = song?.spotifyTrackId || meta?.spotifyTrackId;
+  if (TRACK_ID.test(direct || "")) return direct;
+  const url = String(song?.spotifyUrl || meta?.spotifyUrl || "");
+  const m = url.match(/open\.spotify\.com\/track\/([A-Za-z0-9]{22})/);
+  return m ? m[1] : null;
+}
+function spotifySearchUrl(meta) {
+  return "https://open.spotify.com/search/" + encodeURIComponent(meta.title + " " + meta.artist);
+}
+function embedSrc(id) {
+  const theme = state.theme === "light" ? "1" : "0";
+  return "https://open.spotify.com/embed/track/" + id + "?utm_source=generator&theme=" + theme;
+}
+function renderPlayer() {
+  const el = document.getElementById("song-player");
+  if (!el || !state.current) return;
+  const { meta, song } = state.current;
+  const id = trackIdOf(meta, song);
+  if (!navigator.onLine) {
+    el.innerHTML = '<p class="spotify-offline">Spotify indisponível offline</p>';
+    return;
+  }
+  if (!id) {
+    const href = spotifySearchUrl(meta);
+    el.innerHTML = `<a class="spotify-fallback" href="${esc(href)}" target="_blank" rel="noopener">${ICON.spotify}<span>Abrir no Spotify</span></a>`;
+    return;
+  }
+  const app = "https://open.spotify.com/track/" + id;
+  el.innerHTML = `<div class="spotify-player">
+    <iframe class="spotify-embed" title="Spotify: ${esc(meta.title)}" src="${esc(embedSrc(id))}" height="80" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <a class="spotify-app" href="${esc(app)}" target="_blank" rel="noopener">${ICON.spotify}<span>Abrir no app</span></a>
+  </div>`;
+}
+window.addEventListener("online", () => { if (state.current) renderPlayer(); });
+window.addEventListener("offline", () => { if (state.current) renderPlayer(); });
+
 function renderSong() {
   document.body.className = "mode-" + state.current.mode;
-  app.innerHTML = '<header class="song-header" id="song-header"></header><main class="song-body" id="song-body"></main><footer class="song-footer" id="song-footer"></footer>';
+  app.innerHTML = '<header class="song-header" id="song-header"></header><div id="song-player"></div><main class="song-body" id="song-body"></main><footer class="song-footer" id="song-footer"></footer>';
   refreshSong();
+  renderPlayer();
 }
 function refreshSong() {
   document.getElementById("song-header").innerHTML = songHeader();
@@ -490,6 +527,9 @@ function toggleTheme() {
   state.theme = state.theme === "light" ? "dark" : "light";
   store.set("theme", state.theme);
   applyTheme();
+  const frame = document.querySelector(".spotify-embed");
+  const id = state.current && trackIdOf(state.current.meta, state.current.song);
+  if (frame && id) frame.src = embedSrc(id);
 }
 
 /* =====================================================================

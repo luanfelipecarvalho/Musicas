@@ -116,8 +116,15 @@ button.brand-mark { border: 0; padding: 0; cursor: pointer; -webkit-appearance: 
 .sh-title h1 { margin: 0; font-size: 32px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.12; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
 .sh-sub { display: flex; align-items: center; gap: 10px; margin-top: 6px; min-width: 0; }
 .sh-artist { font-size: 20px; color: var(--text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 0 1 auto; min-width: 0; }
-.spotify-btn { height: 56px; padding: 0 18px 0 14px; border-radius: 18px; border: 1px solid var(--chip-line); background: var(--bg-elev); display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; flex: 0 0 auto; }
-.spotify-btn svg { width: 28px; height: 28px; color: var(--spotify); }
+.song-player { padding: 14px max(48px, env(safe-area-inset-right)) 0 max(48px, env(safe-area-inset-left)); }
+.spotify-player { max-width: 640px; }
+.spotify-embed { display: block; width: 100%; max-width: 100%; height: 80px; border: 0; border-radius: 12px; background: var(--bg-elev); }
+.spotify-app, .spotify-fallback { color: var(--text-3); }
+.spotify-app { display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 13px; font-weight: 600; }
+.spotify-app svg { width: 14px; height: 14px; color: var(--spotify); }
+.spotify-fallback { height: 44px; padding: 0 14px; border-radius: 14px; border: 1px solid var(--chip-line); background: var(--bg-elev); display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; color: var(--text); }
+.spotify-fallback svg { width: 18px; height: 18px; color: var(--spotify); }
+.spotify-offline { margin: 0; font-size: 13px; color: var(--text-3); }
 
 .switch { display: inline-flex; padding: 4px; border-radius: 18px; background: var(--chip); border: 1px solid var(--chip-line); flex: 0 0 auto; }
 .switch button { height: 48px; min-width: 96px; padding: 0 14px; border: 0; border-radius: 14px; background: transparent; font-weight: 800; font-size: 18px; letter-spacing: .06em; color: var(--text-2); text-transform: uppercase; }
@@ -185,6 +192,7 @@ button.brand-mark { border: 0; padding: 0; cursor: pointer; -webkit-appearance: 
 .next-card[disabled] .nc-k, .next-card[disabled] svg { color: var(--text-3); }
 .next-card[disabled] .nc-title { color: var(--text-3); }
 @media (max-width: 999px) {
+  .song-player { padding-left: max(40px, env(safe-area-inset-left)); padding-right: max(40px, env(safe-area-inset-right)); }
   .song-body { padding-left: max(40px, env(safe-area-inset-left)); padding-right: max(40px, env(safe-area-inset-right)); }
   .song-footer { padding-left: max(40px, env(safe-area-inset-left)); padding-right: max(40px, env(safe-area-inset-right)); }
   .home { --pad-x: 28px; }

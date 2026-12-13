@@ -541,6 +541,49 @@ await test("tom salvo persiste e aparece na Home, no filtro e na ordem por TOM",
   await ctx.close();
 });
 
+await test("spotify: player embutido com track id, link se não houver, some offline", async () => {
+  const { ctx, page } = await newPage();
+  const ID = "4Z20Nlp53CuArdsy0VbeTb";
+  await page.route("**/data/songs/boate-azul.json", async (route) => {
+    const r = await route.fetch();
+    const j = await r.json();
+    j.spotifyTrackId = ID;
+    await route.fulfill({ response: r, json: j });
+  });
+  await page.goto(BASE + "#/song/boate-azul?mode=letra");
+  await waitSong(page, "Boate Azul");
+  const src = await page.$eval(".spotify-embed", (e) => e.getAttribute("src"));
+  ok(src.includes("/embed/track/" + ID), src);
+  ok(src.includes("theme=0"), src);
+  eq(await page.$eval(".spotify-embed", (e) => e.getAttribute("height")), "80");
+  ok((await page.$eval(".spotify-embed", (e) => e.getAttribute("allow"))).includes("autoplay"));
+  ok((await page.$eval(".spotify-app", (e) => e.getAttribute("href"))).includes("/track/" + ID));
+  await page.click("[data-action='toggle-theme']");
+  ok((await page.$eval(".spotify-embed", (e) => e.getAttribute("src"))).includes("theme=1"), "tema claro");
+  for (const [label, vp] of [["iphone", { width: 390, height: 844 }], ["ipad", { width: 820, height: 1180 }]]) {
+    await page.setViewportSize(vp);
+    const fit = await page.evaluate(() => {
+      const frame = document.querySelector(".spotify-embed").getBoundingClientRect();
+      return { w: Math.round(frame.width), h: Math.round(frame.height), sw: document.documentElement.scrollWidth, iw: window.innerWidth };
+    });
+    eq(fit.h, 80, label + " altura");
+    ok(fit.w >= 240 && fit.w <= vp.width, label + " largura " + fit.w);
+    ok(fit.sw <= fit.iw, label + " sem rolagem horizontal");
+  }
+  await page.goto(BASE + "#/song/chalana?mode=letra");
+  await waitSong(page, "Chalana");
+  ok(!(await page.$(".spotify-embed")), "sem player");
+  eq((await page.$eval(".spotify-fallback", (e) => e.textContent)).replace(/\s+/g, " ").trim(), "Abrir no Spotify");
+  await page.goto(BASE + "#/song/boate-azul?mode=letra");
+  await waitSong(page, "Boate Azul");
+  await ctx.setOffline(true);
+  await page.evaluate(() => window.dispatchEvent(new Event("offline")));
+  await page.waitForSelector(".spotify-offline");
+  ok(!(await page.$(".spotify-embed")), "offline sem iframe");
+  await ctx.setOffline(false);
+  await ctx.close();
+});
+
 
 /* ------------------------------------------------------------ cabeçalho robusto */
 async function headerReport(page) {

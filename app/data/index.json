@@ -10,8 +10,9 @@
    "chorusFirstLine": "Já faz tanto tempo que saí da sua vida",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/1000-coracoes.json"
+   "spotifyUrl": "https://open.spotify.com/track/1WQ1h3GdGBdjd4JWbeYhg1",
+   "file": "songs/1000-coracoes.json",
+   "spotifyTrackId": "1WQ1h3GdGBdjd4JWbeYhg1"
   },
   {
    "id": "24-horas-de-amor",
@@ -22,8 +23,9 @@
    "chorusFirstLine": "E de repente vi",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/24-horas-de-amor.json"
+   "spotifyUrl": "https://open.spotify.com/track/1Lah7SIBldOxrTawt8yfhO",
+   "file": "songs/24-horas-de-amor.json",
+   "spotifyTrackId": "1Lah7SIBldOxrTawt8yfhO"
   },
   {
    "id": "60-dias-apaixonado",
@@ -35,8 +37,9 @@
    "chorusFirstLine": "Viajando pra Mato Grosso, Aparecida do Taboado",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/60-dias-apaixonado.json"
+   "spotifyUrl": "https://open.spotify.com/track/0DffXtPntVzOJNgdu2jSH6",
+   "file": "songs/60-dias-apaixonado.json",
+   "spotifyTrackId": "0DffXtPntVzOJNgdu2jSH6"
   },
   {
    "id": "a-carta",
@@ -48,8 +51,9 @@
    "chorusFirstLine": "Como eu poderia dar a ela esta carta?",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/a-carta.json"
+   "spotifyUrl": "https://open.spotify.com/track/2XdgBI7DW5bRnBle1fBzst",
+   "file": "songs/a-carta.json",
+   "spotifyTrackId": "2XdgBI7DW5bRnBle1fBzst"
   },
   {
    "id": "a-dama-de-vermelho",
@@ -60,8 +64,9 @@
    "chorusFirstLine": "Garçom amigo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/a-dama-de-vermelho.json"
+   "spotifyUrl": "https://open.spotify.com/track/1Iaml9jbl2maOZcGfOTSkM",
+   "file": "songs/a-dama-de-vermelho.json",
+   "spotifyTrackId": "1Iaml9jbl2maOZcGfOTSkM"
   },
   {
    "id": "a-desconhecida",
@@ -72,8 +77,9 @@
    "chorusFirstLine": "De onde ela veio, pra onde",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/a-desconhecida.json"
+   "spotifyUrl": "https://open.spotify.com/track/6ZkpplaGIGV7IHOvzEHOA6",
+   "file": "songs/a-desconhecida.json",
+   "spotifyTrackId": "6ZkpplaGIGV7IHOvzEHOA6"
   },
   {
    "id": "a-ferro-fogo",
@@ -85,8 +91,9 @@
    "chorusFirstLine": "A ferro e fogo não dá",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/a-ferro-fogo.json"
+   "spotifyUrl": "https://open.spotify.com/track/2gdK3ickSUsLrg4J8pbgxW",
+   "file": "songs/a-ferro-fogo.json",
+   "spotifyTrackId": "2gdK3ickSUsLrg4J8pbgxW"
   },
   {
    "id": "a-gente-fica-sem-se-amar",
@@ -98,8 +105,9 @@
    "chorusFirstLine": "Quando eu acordar de manhã e tomar meu café na rua",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/a-gente-fica-sem-se-amar.json"
+   "spotifyUrl": "https://open.spotify.com/track/6SBUJu7q7IivIDhq2Hx5e2",
+   "file": "songs/a-gente-fica-sem-se-amar.json",
+   "spotifyTrackId": "6SBUJu7q7IivIDhq2Hx5e2"
   },
   {
    "id": "a-gente-nem-ficou",
@@ -110,8 +118,9 @@
    "chorusFirstLine": "E a gente nem ficou",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/a-gente-nem-ficou.json"
+   "spotifyUrl": "https://open.spotify.com/track/3ZQObRRELbExkTIPetQ0JA",
+   "file": "songs/a-gente-nem-ficou.json",
+   "spotifyTrackId": "3ZQObRRELbExkTIPetQ0JA"
   },
   {
    "id": "a-solidao-uma-ressaca",
@@ -122,8 +131,9 @@
    "chorusFirstLine": "Eu nem me lembro",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/a-solidao-uma-ressaca.json"
+   "spotifyUrl": "https://open.spotify.com/track/40FXbCrjnGczxxQ1dQlNlX",
+   "file": "songs/a-solidao-uma-ressaca.json",
+   "spotifyTrackId": "40FXbCrjnGczxxQ1dQlNlX"
   },
   {
    "id": "acorrentado-em-voce",
@@ -134,8 +144,9 @@
    "chorusFirstLine": "Mas na hora que dá vontade",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/acorrentado-em-voce.json"
+   "spotifyUrl": "https://open.spotify.com/track/38ohif1WmTUUgj8MhpXGLO",
+   "file": "songs/acorrentado-em-voce.json",
+   "spotifyTrackId": "38ohif1WmTUUgj8MhpXGLO"
   },
   {
    "id": "agarrada-em-mim",
@@ -146,8 +157,9 @@
    "chorusFirstLine": "Vem,quero amar seu corpo inteiro",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/agarrada-em-mim.json"
+   "spotifyUrl": "https://open.spotify.com/track/50FHJj6EX9anELKcIfJqKo",
+   "file": "songs/agarrada-em-mim.json",
+   "spotifyTrackId": "50FHJj6EX9anELKcIfJqKo"
   },
   {
    "id": "agora-e-a-hora",
@@ -158,8 +170,9 @@
    "chorusFirstLine": "Paz e amor",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/agora-e-a-hora.json"
+   "spotifyUrl": "https://open.spotify.com/track/2dk8OT1KaQG2l5TfAyOBV3",
+   "file": "songs/agora-e-a-hora.json",
+   "spotifyTrackId": "2dk8OT1KaQG2l5TfAyOBV3"
   },
   {
    "id": "agora-sonho-louco-nao-posso-ter-medo-de-amar-part-fred-fabricio-e-icaro-gilmar",
@@ -171,7 +184,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/agora-sonho-louco-nao-posso-ter-medo-de-amar-part-fred-fabricio-e-icaro-gilmar.json"
+   "file": "songs/agora-sonho-louco-nao-posso-ter-medo-de-amar-part-fred-fabricio-e-icaro-gilmar.json",
+   "spotifyTrackId": null
   },
   {
    "id": "agora-vai",
@@ -183,7 +197,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/agora-vai.json"
+   "file": "songs/agora-vai.json",
+   "spotifyTrackId": null
   },
   {
    "id": "agora",
@@ -194,8 +209,9 @@
    "chorusFirstLine": "Agora, agora fala que me ama",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/agora.json"
+   "spotifyUrl": "https://open.spotify.com/track/2DK7oNsNiZsEhENygKWdT1",
+   "file": "songs/agora.json",
+   "spotifyTrackId": "2DK7oNsNiZsEhENygKWdT1"
   },
   {
    "id": "ai-ja-era",
@@ -206,8 +222,9 @@
    "chorusFirstLine": "E aí já era é hora de se entregar",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/ai-ja-era.json"
+   "spotifyUrl": "https://open.spotify.com/track/0SiBYseQVHZQy1PLFKIrw4",
+   "file": "songs/ai-ja-era.json",
+   "spotifyTrackId": "0SiBYseQVHZQy1PLFKIrw4"
   },
   {
    "id": "alo",
@@ -219,8 +236,9 @@
    "chorusFirstLine": "Alô!",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/alo.json"
+   "spotifyUrl": "https://open.spotify.com/track/3cAaGWlWEk4XAtRPSgEopn",
+   "file": "songs/alo.json",
+   "spotifyTrackId": "3cAaGWlWEk4XAtRPSgEopn"
   },
   {
    "id": "amigo-apaixonado",
@@ -231,8 +249,9 @@
    "chorusFirstLine": "Sempre fui um grande amigo seu",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/amigo-apaixonado.json"
+   "spotifyUrl": "https://open.spotify.com/track/6b05pxb4SownjD1sI6qyuf",
+   "file": "songs/amigo-apaixonado.json",
+   "spotifyTrackId": "6b05pxb4SownjD1sI6qyuf"
   },
   {
    "id": "amo-noite-dia",
@@ -243,8 +262,9 @@
    "chorusFirstLine": "Iê iê",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/amo-noite-dia.json"
+   "spotifyUrl": "https://open.spotify.com/track/0AEcoGLcaEGwLoROAfbY8L",
+   "file": "songs/amo-noite-dia.json",
+   "spotifyTrackId": "0AEcoGLcaEGwLoROAfbY8L"
   },
   {
    "id": "amor-de-carnaval",
@@ -255,8 +275,9 @@
    "chorusFirstLine": "Te amei demais, você nem viu, e eu chorei chorei",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/amor-de-carnaval.json"
+   "spotifyUrl": "https://open.spotify.com/track/6HL7XuZ5Px63y8GuQ3fJcC",
+   "file": "songs/amor-de-carnaval.json",
+   "spotifyTrackId": "6HL7XuZ5Px63y8GuQ3fJcC"
   },
   {
    "id": "amor-selvagem",
@@ -268,8 +289,9 @@
    "chorusFirstLine": "Amor selvagem",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/amor-selvagem.json"
+   "spotifyUrl": "https://open.spotify.com/track/2NURNRTaK8MknOykHJsUmj",
+   "file": "songs/amor-selvagem.json",
+   "spotifyTrackId": "2NURNRTaK8MknOykHJsUmj"
   },
   {
    "id": "andorinha-machucada",
@@ -281,8 +303,9 @@
    "chorusFirstLine": "Dei a ela minha vida",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/andorinha-machucada.json"
+   "spotifyUrl": "https://open.spotify.com/track/1PCtXbwQghGPrGwvUC2v8Y",
+   "file": "songs/andorinha-machucada.json",
+   "spotifyTrackId": "1PCtXbwQghGPrGwvUC2v8Y"
   },
   {
    "id": "antes-de-voltar-pra-casa",
@@ -294,8 +317,9 @@
    "chorusFirstLine": "Então não se feche em outro mundo pra fugir de mim",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/antes-de-voltar-pra-casa.json"
+   "spotifyUrl": "https://open.spotify.com/track/6ijNcHscojfT3CY7WTRmeZ",
+   "file": "songs/antes-de-voltar-pra-casa.json",
+   "spotifyTrackId": "6ijNcHscojfT3CY7WTRmeZ"
   },
   {
    "id": "aquela-pessoa",
@@ -306,8 +330,9 @@
    "chorusFirstLine": "Todo mundo tem uma pessoa, aquela pessoa",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/aquela-pessoa.json"
+   "spotifyUrl": "https://open.spotify.com/track/4tkGGhIdJsGdhDMQrbpCms",
+   "file": "songs/aquela-pessoa.json",
+   "spotifyTrackId": "4tkGGhIdJsGdhDMQrbpCms"
   },
   {
    "id": "ate-voce-voltar",
@@ -318,8 +343,9 @@
    "chorusFirstLine": "De copo sempre cheio, coração vazio",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/ate-voce-voltar.json"
+   "spotifyUrl": "https://open.spotify.com/track/39sV1ALlQlyddtNNtztZiD",
+   "file": "songs/ate-voce-voltar.json",
+   "spotifyTrackId": "39sV1ALlQlyddtNNtztZiD"
   },
   {
    "id": "baqueado",
@@ -331,7 +357,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/baqueado.json"
+   "file": "songs/baqueado.json",
+   "spotifyTrackId": null
   },
   {
    "id": "bijuteria",
@@ -342,8 +369,9 @@
    "chorusFirstLine": "E no brilho",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/bijuteria.json"
+   "spotifyUrl": "https://open.spotify.com/track/0zzpzBd9xxzGL9cBpLWsoy",
+   "file": "songs/bijuteria.json",
+   "spotifyTrackId": "0zzpzBd9xxzGL9cBpLWsoy"
   },
   {
    "id": "boate-azul-sublime-renuncia-meu-primeiro-amor-pout-pourri",
@@ -355,7 +383,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/boate-azul-sublime-renuncia-meu-primeiro-amor-pout-pourri.json"
+   "file": "songs/boate-azul-sublime-renuncia-meu-primeiro-amor-pout-pourri.json",
+   "spotifyTrackId": null
   },
   {
    "id": "boate-azul",
@@ -366,8 +395,9 @@
    "chorusFirstLine": "Sair de que jeito",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/boate-azul.json"
+   "spotifyUrl": "https://open.spotify.com/track/0yrLQL8p26sH4Bp0VKk1hv",
+   "file": "songs/boate-azul.json",
+   "spotifyTrackId": "0yrLQL8p26sH4Bp0VKk1hv"
   },
   {
    "id": "borboletas",
@@ -378,8 +408,9 @@
    "chorusFirstLine": "Não sei dizer o que mudou",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/borboletas.json"
+   "spotifyUrl": "https://open.spotify.com/track/0EkEQhOyYpfNeBPSXgDJbJ",
+   "file": "songs/borboletas.json",
+   "spotifyTrackId": "0EkEQhOyYpfNeBPSXgDJbJ"
   },
   {
    "id": "briga-feia",
@@ -390,8 +421,9 @@
    "chorusFirstLine": "A briga foi feia",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/briga-feia.json"
+   "spotifyUrl": "https://open.spotify.com/track/0amjrmTIMJmrDDpkRM8oyS",
+   "file": "songs/briga-feia.json",
+   "spotifyTrackId": "0amjrmTIMJmrDDpkRM8oyS"
   },
   {
    "id": "cada-volta-um-recomeco",
@@ -403,8 +435,9 @@
    "chorusFirstLine": "Nesses desencontros",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/cada-volta-um-recomeco.json"
+   "spotifyUrl": "https://open.spotify.com/track/3bNjWgS6UDOc3f4og1fb0H",
+   "file": "songs/cada-volta-um-recomeco.json",
+   "spotifyTrackId": "3bNjWgS6UDOc3f4og1fb0H"
   },
   {
    "id": "calma",
@@ -415,8 +448,9 @@
    "chorusFirstLine": "Calma, a sua insegurança não te leva a nada",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/calma.json"
+   "spotifyUrl": "https://open.spotify.com/track/7ePjyDIwCXoSKbid0gjyzk",
+   "file": "songs/calma.json",
+   "spotifyTrackId": "7ePjyDIwCXoSKbid0gjyzk"
   },
   {
    "id": "canarinho-prisioneiro",
@@ -428,8 +462,9 @@
    "chorusFirstLine": "Sou aquele canarinho que cantou em seu terreiro",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/canarinho-prisioneiro.json"
+   "spotifyUrl": "https://open.spotify.com/track/1uOacNEEpR9rCkvSZR6LLP",
+   "file": "songs/canarinho-prisioneiro.json",
+   "spotifyTrackId": "1uOacNEEpR9rCkvSZR6LLP"
   },
   {
    "id": "canudinho",
@@ -441,7 +476,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/canudinho.json"
+   "file": "songs/canudinho.json",
+   "spotifyTrackId": null
   },
   {
    "id": "cara-ou-coroa",
@@ -453,8 +489,9 @@
    "chorusFirstLine": "Cara ou coroa, meu amigo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/cara-ou-coroa.json"
+   "spotifyUrl": "https://open.spotify.com/track/3kgdhe4qXF3N7vVST2ObyC",
+   "file": "songs/cara-ou-coroa.json",
+   "spotifyTrackId": "3kgdhe4qXF3N7vVST2ObyC"
   },
   {
    "id": "caso-indefinido",
@@ -465,8 +502,9 @@
    "chorusFirstLine": "Se você quiser",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/caso-indefinido.json"
+   "spotifyUrl": "https://open.spotify.com/track/1EqXvNvon9PVqD2yOHynB2",
+   "file": "songs/caso-indefinido.json",
+   "spotifyTrackId": "1EqXvNvon9PVqD2yOHynB2"
   },
   {
    "id": "ce-que-sabe",
@@ -477,8 +515,9 @@
    "chorusFirstLine": "Ôuô, cê que sabe, amor",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/ce-que-sabe.json"
+   "spotifyUrl": "https://open.spotify.com/track/45MuZ7IkEpBKt8osAfLk7c",
+   "file": "songs/ce-que-sabe.json",
+   "spotifyTrackId": "45MuZ7IkEpBKt8osAfLk7c"
   },
   {
    "id": "cezar-e-paulinho-duas-vezes-voce",
@@ -489,8 +528,9 @@
    "chorusFirstLine": "Todos meus sonhos são teus",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/cezar-e-paulinho-duas-vezes-voce.json"
+   "spotifyUrl": "https://open.spotify.com/track/4vcODFHdyMu27N0PxC5qHg",
+   "file": "songs/cezar-e-paulinho-duas-vezes-voce.json",
+   "spotifyTrackId": "4vcODFHdyMu27N0PxC5qHg"
   },
   {
    "id": "cheiro-de-shampoo-onde-voce-esta-da-boca-pra-fora-sou-eu-pout-pourri",
@@ -501,8 +541,9 @@
    "chorusFirstLine": "Da boca pra fora a gente diz tudo que quer",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/cheiro-de-shampoo-onde-voce-esta-da-boca-pra-fora-sou-eu-pout-pourri.json"
+   "spotifyUrl": "https://open.spotify.com/track/5iQMcmtViz6peHDRIH2byl",
+   "file": "songs/cheiro-de-shampoo-onde-voce-esta-da-boca-pra-fora-sou-eu-pout-pourri.json",
+   "spotifyTrackId": "5iQMcmtViz6peHDRIH2byl"
   },
   {
    "id": "chitaozinho-e-xororo-evidencias",
@@ -514,8 +555,9 @@
    "chorusFirstLine": "E nessa loucura de dizer",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/chitaozinho-e-xororo-evidencias.json"
+   "spotifyUrl": "https://open.spotify.com/track/1X95pCQG939KCbJL6yVQgw",
+   "file": "songs/chitaozinho-e-xororo-evidencias.json",
+   "spotifyTrackId": "1X95pCQG939KCbJL6yVQgw"
   },
   {
    "id": "chitaozinho-e-xororo-fio-de-cabelo",
@@ -527,8 +569,9 @@
    "chorusFirstLine": "E hoje o que encontrei",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/chitaozinho-e-xororo-fio-de-cabelo.json"
+   "spotifyUrl": "https://open.spotify.com/track/4Pm28yQM29mXVIyUpVE0ix",
+   "file": "songs/chitaozinho-e-xororo-fio-de-cabelo.json",
+   "spotifyTrackId": "4Pm28yQM29mXVIyUpVE0ix"
   },
   {
    "id": "choram-as-rosas",
@@ -539,8 +582,9 @@
    "chorusFirstLine": "Choram as rosas",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/choram-as-rosas.json"
+   "spotifyUrl": "https://open.spotify.com/track/29iF9LdbAWG9nqk02HjzEw",
+   "file": "songs/choram-as-rosas.json",
+   "spotifyTrackId": "29iF9LdbAWG9nqk02HjzEw"
   },
   {
    "id": "com-voce",
@@ -551,8 +595,9 @@
    "chorusFirstLine": "A gente tem tudo pra dar certo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/com-voce.json"
+   "spotifyUrl": "https://open.spotify.com/track/36bXRvjzRhimdL7kpE8Xv1",
+   "file": "songs/com-voce.json",
+   "spotifyTrackId": "36bXRvjzRhimdL7kpE8Xv1"
   },
   {
    "id": "como-um-anjo",
@@ -564,8 +609,9 @@
    "chorusFirstLine": "Com olhar inocente e malícia",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/como-um-anjo.json"
+   "spotifyUrl": "https://open.spotify.com/track/4oafFNVutvrlfxEiPDmYFE",
+   "file": "songs/como-um-anjo.json",
+   "spotifyTrackId": "4oafFNVutvrlfxEiPDmYFE"
   },
   {
    "id": "conveniencia-tudo-menos-isso",
@@ -576,8 +622,9 @@
    "chorusFirstLine": "Não foi por amor",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/conveniencia-tudo-menos-isso.json"
+   "spotifyUrl": "https://open.spotify.com/track/7li9xKjo6o1dpeUwqq3vmz",
+   "file": "songs/conveniencia-tudo-menos-isso.json",
+   "spotifyTrackId": "7li9xKjo6o1dpeUwqq3vmz"
   },
   {
    "id": "convite-de-casamento",
@@ -588,8 +635,9 @@
    "chorusFirstLine": "O tempo passou e eu sofri calado",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/convite-de-casamento.json"
+   "spotifyUrl": "https://open.spotify.com/track/5H1w9hy56kknNfRyzC5QKd",
+   "file": "songs/convite-de-casamento.json",
+   "spotifyTrackId": "5H1w9hy56kknNfRyzC5QKd"
   },
   {
    "id": "coracao-bandido-part-maiara-e-maraisa",
@@ -600,8 +648,9 @@
    "chorusFirstLine": "Eu não vou mais te esconder",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/coracao-bandido-part-maiara-e-maraisa.json"
+   "spotifyUrl": "https://open.spotify.com/track/37pgjVF2RUEW5dEYXrjtpM",
+   "file": "songs/coracao-bandido-part-maiara-e-maraisa.json",
+   "spotifyTrackId": "37pgjVF2RUEW5dEYXrjtpM"
   },
   {
    "id": "coracao-bandido",
@@ -612,8 +661,9 @@
    "chorusFirstLine": "Eu não vou mais te esconder",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/coracao-bandido.json"
+   "spotifyUrl": "https://open.spotify.com/track/7Dqur35uBLHueDNdJXzz2a",
+   "file": "songs/coracao-bandido.json",
+   "spotifyTrackId": "7Dqur35uBLHueDNdJXzz2a"
   },
   {
    "id": "coracao-esta-em-pedacos",
@@ -625,8 +675,9 @@
    "chorusFirstLine": "Diga se te deixei faltar amor",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/coracao-esta-em-pedacos.json"
+   "spotifyUrl": "https://open.spotify.com/track/71rZ5ZkaAeJeFS4vSn9SjY",
+   "file": "songs/coracao-esta-em-pedacos.json",
+   "spotifyTrackId": "71rZ5ZkaAeJeFS4vSn9SjY"
   },
   {
    "id": "coracao-na-contra-mao",
@@ -639,7 +690,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/coracao-na-contra-mao.json"
+   "file": "songs/coracao-na-contra-mao.json",
+   "spotifyTrackId": null
   },
   {
    "id": "cuida-bem-dela",
@@ -650,8 +702,9 @@
    "chorusFirstLine": "Cuida bem dela",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/cuida-bem-dela.json"
+   "spotifyUrl": "https://open.spotify.com/track/3CbPRwHhwgsSTR8GZ1LQYe",
+   "file": "songs/cuida-bem-dela.json",
+   "spotifyTrackId": "3CbPRwHhwgsSTR8GZ1LQYe"
   },
   {
    "id": "da-boca-pra-fora",
@@ -663,8 +716,9 @@
    "chorusFirstLine": "Da boca pra fora a gente diz tudo que quer",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/da-boca-pra-fora.json"
+   "spotifyUrl": "https://open.spotify.com/track/1EkCjM9tVUTNw9n4rgK63J",
+   "file": "songs/da-boca-pra-fora.json",
+   "spotifyTrackId": "1EkCjM9tVUTNw9n4rgK63J"
   },
   {
    "id": "dama-de-vermelho",
@@ -677,7 +731,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/dama-de-vermelho.json"
+   "file": "songs/dama-de-vermelho.json",
+   "spotifyTrackId": null
   },
   {
    "id": "de-igual-pra-igual",
@@ -688,8 +743,9 @@
    "chorusFirstLine": "Não toque em mim",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/de-igual-pra-igual.json"
+   "spotifyUrl": "https://open.spotify.com/track/6v3A5WmTzCaKHFSONRjUJ0",
+   "file": "songs/de-igual-pra-igual.json",
+   "spotifyTrackId": "6v3A5WmTzCaKHFSONRjUJ0"
   },
   {
    "id": "de-quem-a-culpa",
@@ -700,8 +756,9 @@
    "chorusFirstLine": "Não finja que eu não tô falando",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/de-quem-a-culpa.json"
+   "spotifyUrl": "https://open.spotify.com/track/6lhyfux9biAERXqg6t5e6R",
+   "file": "songs/de-quem-a-culpa.json",
+   "spotifyTrackId": "6lhyfux9biAERXqg6t5e6R"
   },
   {
    "id": "de-tanto-te-querer",
@@ -712,8 +769,9 @@
    "chorusFirstLine": "Ficar sozinho não rola",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/de-tanto-te-querer.json"
+   "spotifyUrl": "https://open.spotify.com/track/7ME7uRIIpGNqhxuNUMexvg",
+   "file": "songs/de-tanto-te-querer.json",
+   "spotifyTrackId": "7ME7uRIIpGNqhxuNUMexvg"
   },
   {
    "id": "decida",
@@ -725,8 +783,9 @@
    "chorusFirstLine": "Decida",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/decida.json"
+   "spotifyUrl": "https://open.spotify.com/track/3m61Zd7H594g7hyC3WiWPI",
+   "file": "songs/decida.json",
+   "spotifyTrackId": "3m61Zd7H594g7hyC3WiWPI"
   },
   {
    "id": "deixa-eu",
@@ -737,8 +796,9 @@
    "chorusFirstLine": "Deixa eu",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/deixa-eu.json"
+   "spotifyUrl": "https://open.spotify.com/track/2Hw0LzrD6ic8AckKBxJhiO",
+   "file": "songs/deixa-eu.json",
+   "spotifyTrackId": "2Hw0LzrD6ic8AckKBxJhiO"
   },
   {
    "id": "deixa",
@@ -749,8 +809,9 @@
    "chorusFirstLine": "Vai me ligar",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/deixa.json"
+   "spotifyUrl": "https://open.spotify.com/track/5sQstZZpJf6SuSTTRT1g1w",
+   "file": "songs/deixa.json",
+   "spotifyTrackId": "5sQstZZpJf6SuSTTRT1g1w"
   },
   {
    "id": "deixaria-tudo",
@@ -761,8 +822,9 @@
    "chorusFirstLine": "Eu deixaria tudo se você ficasse",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/deixaria-tudo.json"
+   "spotifyUrl": "https://open.spotify.com/track/0OPN2kEgPEGjweAL2sK0Y0",
+   "file": "songs/deixaria-tudo.json",
+   "spotifyTrackId": "0OPN2kEgPEGjweAL2sK0Y0"
   },
   {
    "id": "depois-que-voce-matar-meu-coracao",
@@ -774,8 +836,9 @@
    "chorusFirstLine": "Quem vai tirar de mim",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/depois-que-voce-matar-meu-coracao.json"
+   "spotifyUrl": "https://open.spotify.com/track/7r8BnWRYcwYvBXTFZZalO0",
+   "file": "songs/depois-que-voce-matar-meu-coracao.json",
+   "spotifyTrackId": "7r8BnWRYcwYvBXTFZZalO0"
   },
   {
    "id": "diz-pro-meu-olhar",
@@ -787,8 +850,9 @@
    "chorusFirstLine": "Não vou mais deixar",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/diz-pro-meu-olhar.json"
+   "spotifyUrl": "https://open.spotify.com/track/5UvlyjZq2zWsjE4jGaErqb",
+   "file": "songs/diz-pro-meu-olhar.json",
+   "spotifyTrackId": "5UvlyjZq2zWsjE4jGaErqb"
   },
   {
    "id": "dois-coracoes-e-uma-historia",
@@ -800,8 +864,9 @@
    "chorusFirstLine": "E longe um do outro",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/dois-coracoes-e-uma-historia.json"
+   "spotifyUrl": "https://open.spotify.com/track/0j3TcyR0orjyvCAnJMM0ha",
+   "file": "songs/dois-coracoes-e-uma-historia.json",
+   "spotifyTrackId": "0j3TcyR0orjyvCAnJMM0ha"
   },
   {
    "id": "dois-enganados-part-marilia-mendonca",
@@ -812,8 +877,9 @@
    "chorusFirstLine": "E na hora da cama",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/dois-enganados-part-marilia-mendonca.json"
+   "spotifyUrl": "https://open.spotify.com/track/38jMHjnOAJDR4QUdk3IXsw",
+   "file": "songs/dois-enganados-part-marilia-mendonca.json",
+   "spotifyTrackId": "38jMHjnOAJDR4QUdk3IXsw"
   },
   {
    "id": "dois-gumes",
@@ -824,8 +890,9 @@
    "chorusFirstLine": "Cê acha que cê sai na frente",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/dois-gumes.json"
+   "spotifyUrl": "https://open.spotify.com/track/3jnox4jzkFkZrGLn1Jy8Mz",
+   "file": "songs/dois-gumes.json",
+   "spotifyTrackId": "3jnox4jzkFkZrGLn1Jy8Mz"
   },
   {
    "id": "dormi-na-praca",
@@ -836,8 +903,9 @@
    "chorusFirstLine": "Seu guarda eu não sou vagabundo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/dormi-na-praca.json"
+   "spotifyUrl": "https://open.spotify.com/track/1CRARndpfI5T47oZ9DJIKC",
+   "file": "songs/dormi-na-praca.json",
+   "spotifyTrackId": "1CRARndpfI5T47oZ9DJIKC"
   },
   {
    "id": "dou-vida-por-um-beijo",
@@ -849,8 +917,9 @@
    "chorusFirstLine": "Eu te amo, eu preciso te dizer",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/dou-vida-por-um-beijo.json"
+   "spotifyUrl": "https://open.spotify.com/track/0AF2pFZ2FcAAh4h35wpuwV",
+   "file": "songs/dou-vida-por-um-beijo.json",
+   "spotifyTrackId": "0AF2pFZ2FcAAh4h35wpuwV"
   },
   {
    "id": "duas-metades",
@@ -861,8 +930,9 @@
    "chorusFirstLine": "É você",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/duas-metades.json"
+   "spotifyUrl": "https://open.spotify.com/track/5uMPDWHBzA8vnSqOln5r52",
+   "file": "songs/duas-metades.json",
+   "spotifyTrackId": "5uMPDWHBzA8vnSqOln5r52"
   },
   {
    "id": "duas-vezes-voce",
@@ -873,8 +943,9 @@
    "chorusFirstLine": "Se a saudade não doesse assim",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/duas-vezes-voce.json"
+   "spotifyUrl": "https://open.spotify.com/track/0lg0BabuzootqiHcCj3ej3",
+   "file": "songs/duas-vezes-voce.json",
+   "spotifyTrackId": "0lg0BabuzootqiHcCj3ej3"
   },
   {
    "id": "e-amor",
@@ -886,8 +957,9 @@
    "chorusFirstLine": "É o amor, que mexe com a minha cabeça",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/e-amor.json"
+   "spotifyUrl": "https://open.spotify.com/track/2UchMkUxan22i7cHTbUjLp",
+   "file": "songs/e-amor.json",
+   "spotifyTrackId": "2UchMkUxan22i7cHTbUjLp"
   },
   {
    "id": "efeitos",
@@ -898,8 +970,9 @@
    "chorusFirstLine": "Preciso de um remédio que cure essa saudade",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/efeitos.json"
+   "spotifyUrl": "https://open.spotify.com/track/1XvMd7LSwrlDSCOTreTLDe",
+   "file": "songs/efeitos.json",
+   "spotifyTrackId": "1XvMd7LSwrlDSCOTreTLDe"
   },
   {
    "id": "esqueca-me-se-for-capaz",
@@ -910,8 +983,9 @@
    "chorusFirstLine": "Beijar outras bocas depois que termina",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/esqueca-me-se-for-capaz.json"
+   "spotifyUrl": "https://open.spotify.com/track/56446ar0DsL8tVgGvzXvzE",
+   "file": "songs/esqueca-me-se-for-capaz.json",
+   "spotifyTrackId": "56446ar0DsL8tVgGvzXvzE"
   },
   {
    "id": "esqueci-voce",
@@ -922,8 +996,9 @@
    "chorusFirstLine": "Se eu te ligo na mesa do bar",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/esqueci-voce.json"
+   "spotifyUrl": "https://open.spotify.com/track/2JGcQ0TsNMK22EH0d8pYRw",
+   "file": "songs/esqueci-voce.json",
+   "spotifyTrackId": "2JGcQ0TsNMK22EH0d8pYRw"
   },
   {
    "id": "esqueci",
@@ -934,8 +1009,9 @@
    "chorusFirstLine": "Eu até já esqueci",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/esqueci.json"
+   "spotifyUrl": "https://open.spotify.com/track/0BDRNi3gCsPmsHwoXpBjG9",
+   "file": "songs/esqueci.json",
+   "spotifyTrackId": "0BDRNi3gCsPmsHwoXpBjG9"
   },
   {
    "id": "estrada-da-vida",
@@ -947,8 +1023,9 @@
    "chorusFirstLine": "Nesta longa estrada da vida",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/estrada-da-vida.json"
+   "spotifyUrl": "https://open.spotify.com/track/1G9eX3GMC8mECBXzCWoREw",
+   "file": "songs/estrada-da-vida.json",
+   "spotifyTrackId": "1G9eX3GMC8mECBXzCWoREw"
   },
   {
    "id": "eu-quero-so-voce",
@@ -959,8 +1036,9 @@
    "chorusFirstLine": "Segunda Parte:",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/eu-quero-so-voce.json"
+   "spotifyUrl": "https://open.spotify.com/track/61PoSRNHC2dkowzhnBeXZR",
+   "file": "songs/eu-quero-so-voce.json",
+   "spotifyTrackId": "61PoSRNHC2dkowzhnBeXZR"
   },
   {
    "id": "eu-sosseguei",
@@ -971,8 +1049,9 @@
    "chorusFirstLine": "Se quer cinema eu sou par perfeito",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/eu-sosseguei.json"
+   "spotifyUrl": "https://open.spotify.com/track/55Bb4quaS7gP83QhJSEGIx",
+   "file": "songs/eu-sosseguei.json",
+   "spotifyTrackId": "55Bb4quaS7gP83QhJSEGIx"
   },
   {
    "id": "eu-te-seguro",
@@ -983,8 +1062,9 @@
    "chorusFirstLine": "Você até despenteada",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/eu-te-seguro.json"
+   "spotifyUrl": "https://open.spotify.com/track/587Lf3LyhC8smoFnNIQtn3",
+   "file": "songs/eu-te-seguro.json",
+   "spotifyTrackId": "587Lf3LyhC8smoFnNIQtn3"
   },
   {
    "id": "evidencias",
@@ -995,8 +1075,9 @@
    "chorusFirstLine": "E nessa loucura de dizer",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/evidencias.json"
+   "spotifyUrl": "https://open.spotify.com/track/0nqwr1nLFwQGD6I6pWKheL",
+   "file": "songs/evidencias.json",
+   "spotifyTrackId": "0nqwr1nLFwQGD6I6pWKheL"
   },
   {
    "id": "fada",
@@ -1007,8 +1088,9 @@
    "chorusFirstLine": "Madrugada de amor que não vai acabar",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/fada.json"
+   "spotifyUrl": "https://open.spotify.com/track/7x1Z7tP4Il34aUEgr5mLt8",
+   "file": "songs/fada.json",
+   "spotifyTrackId": "7x1Z7tP4Il34aUEgr5mLt8"
   },
   {
    "id": "favo-de-mel",
@@ -1019,8 +1101,9 @@
    "chorusFirstLine": "Você meu favo de mel, pedaço do céu do meu coração",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/favo-de-mel.json"
+   "spotifyUrl": "https://open.spotify.com/track/4TUB96PNmb3Kf4puREpB25",
+   "file": "songs/favo-de-mel.json",
+   "spotifyTrackId": "4TUB96PNmb3Kf4puREpB25"
   },
   {
    "id": "faz-de-conta",
@@ -1031,8 +1114,9 @@
    "chorusFirstLine": "Por que será que deu seu telefone?",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/faz-de-conta.json"
+   "spotifyUrl": "https://open.spotify.com/track/4Ie0iAMGA9IPfslt33yPQT",
+   "file": "songs/faz-de-conta.json",
+   "spotifyTrackId": "4Ie0iAMGA9IPfslt33yPQT"
   },
   {
    "id": "faz-mais-uma-vez-comigo",
@@ -1044,8 +1128,9 @@
    "chorusFirstLine": "Faz mais uma vez comigo uou, uou, uou",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/faz-mais-uma-vez-comigo.json"
+   "spotifyUrl": "https://open.spotify.com/track/6V2eAG5ltSAFZJ6cRFD9ku",
+   "file": "songs/faz-mais-uma-vez-comigo.json",
+   "spotifyTrackId": "6V2eAG5ltSAFZJ6cRFD9ku"
   },
   {
    "id": "ficar-por-ficar",
@@ -1056,8 +1141,9 @@
    "chorusFirstLine": "Ficar por ficar eu não quero",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/ficar-por-ficar.json"
+   "spotifyUrl": "https://open.spotify.com/track/4txwpLDfu1YeJvuPWH6Rut",
+   "file": "songs/ficar-por-ficar.json",
+   "spotifyTrackId": "4txwpLDfu1YeJvuPWH6Rut"
   },
   {
    "id": "fim-de-noite-part-humberto-ronaldo-mariana-fagundes-e-icaro-e-gilmar",
@@ -1069,7 +1155,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/fim-de-noite-part-humberto-ronaldo-mariana-fagundes-e-icaro-e-gilmar.json"
+   "file": "songs/fim-de-noite-part-humberto-ronaldo-mariana-fagundes-e-icaro-e-gilmar.json",
+   "spotifyTrackId": null
   },
   {
    "id": "fio-de-cabelo",
@@ -1080,8 +1167,9 @@
    "chorusFirstLine": "E hoje, o que encontrei me deixou mais triste",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/fio-de-cabelo.json"
+   "spotifyUrl": "https://open.spotify.com/track/55F2jrvg3MH35Ygv9y4SHT",
+   "file": "songs/fio-de-cabelo.json",
+   "spotifyTrackId": "55F2jrvg3MH35Ygv9y4SHT"
   },
   {
    "id": "flor-e-o-beija-flor",
@@ -1092,8 +1180,9 @@
    "chorusFirstLine": "Ai que saudade de um beija-flor",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/flor-e-o-beija-flor.json"
+   "spotifyUrl": "https://open.spotify.com/track/1Y7P0DXGOnFkDhZ2TlZloK",
+   "file": "songs/flor-e-o-beija-flor.json",
+   "spotifyTrackId": "1Y7P0DXGOnFkDhZ2TlZloK"
   },
   {
    "id": "flor",
@@ -1104,8 +1193,9 @@
    "chorusFirstLine": "Meu coração é regador de flor",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/flor.json"
+   "spotifyUrl": "https://open.spotify.com/track/1hXquWIPwU4lK6O5NHbXMh",
+   "file": "songs/flor.json",
+   "spotifyTrackId": "1hXquWIPwU4lK6O5NHbXMh"
   },
   {
    "id": "flores-em-vida",
@@ -1117,8 +1207,9 @@
    "chorusFirstLine": "Eu quero viver a vida",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/flores-em-vida.json"
+   "spotifyUrl": "https://open.spotify.com/track/3kZOV1DT3feAHjbyfVbQn9",
+   "file": "songs/flores-em-vida.json",
+   "spotifyTrackId": "3kZOV1DT3feAHjbyfVbQn9"
   },
   {
    "id": "fogao-de-lenha",
@@ -1130,8 +1221,9 @@
    "chorusFirstLine": "Espera, minha mãe, estou voltando",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/fogao-de-lenha.json"
+   "spotifyUrl": "https://open.spotify.com/track/67MvrU9cdBh7iNIRVYbDDz",
+   "file": "songs/fogao-de-lenha.json",
+   "spotifyTrackId": "67MvrU9cdBh7iNIRVYbDDz"
   },
   {
    "id": "fotos",
@@ -1142,8 +1234,9 @@
    "chorusFirstLine": "Uma vida pra tirar você da minha",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/fotos.json"
+   "spotifyUrl": "https://open.spotify.com/track/13xA0G0uqxRyTXOOAa0pq9",
+   "file": "songs/fotos.json",
+   "spotifyTrackId": "13xA0G0uqxRyTXOOAa0pq9"
   },
   {
    "id": "franguinho-na-panela",
@@ -1154,8 +1247,9 @@
    "chorusFirstLine": "O recanto onde moro é uma linda passarela",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/franguinho-na-panela.json"
+   "spotifyUrl": "https://open.spotify.com/track/0yV9jbZWMhuOOBYLcoYAkL",
+   "file": "songs/franguinho-na-panela.json",
+   "spotifyTrackId": "0yV9jbZWMhuOOBYLcoYAkL"
   },
   {
    "id": "frente-frente",
@@ -1166,8 +1260,9 @@
    "chorusFirstLine": "Vai, se teu amor acabou",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/frente-frente.json"
+   "spotifyUrl": "https://open.spotify.com/track/6kCJkWESApXIlVIHGWUmQk",
+   "file": "songs/frente-frente.json",
+   "spotifyTrackId": "6kCJkWESApXIlVIHGWUmQk"
   },
   {
    "id": "fruto-especial",
@@ -1178,8 +1273,9 @@
    "chorusFirstLine": "Só sei que você faz, de um jeito assim",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/fruto-especial.json"
+   "spotifyUrl": "https://open.spotify.com/track/3EuOngMoMkVJJvLaNjBCDo",
+   "file": "songs/fruto-especial.json",
+   "spotifyTrackId": "3EuOngMoMkVJJvLaNjBCDo"
   },
   {
    "id": "fui-eu",
@@ -1191,8 +1287,9 @@
    "chorusFirstLine": "Sentimento dói por dentro",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/fui-eu.json"
+   "spotifyUrl": "https://open.spotify.com/track/642uNBDuoXT234l9pt6GKR",
+   "file": "songs/fui-eu.json",
+   "spotifyTrackId": "642uNBDuoXT234l9pt6GKR"
   },
   {
    "id": "galopeira",
@@ -1204,8 +1301,9 @@
    "chorusFirstLine": "Galopeeeeeeeeeeeira",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/galopeira.json"
+   "spotifyUrl": "https://open.spotify.com/track/7m64caZ87k49DhkS01DZih",
+   "file": "songs/galopeira.json",
+   "spotifyTrackId": "7m64caZ87k49DhkS01DZih"
   },
   {
    "id": "garoto-de-rua",
@@ -1217,8 +1315,9 @@
    "chorusFirstLine": "Voce que fica ai parado vendo televisão",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/garoto-de-rua.json"
+   "spotifyUrl": "https://open.spotify.com/track/6yB2yLTgckS2I0slj888Bt",
+   "file": "songs/garoto-de-rua.json",
+   "spotifyTrackId": "6yB2yLTgckS2I0slj888Bt"
   },
   {
    "id": "gosta-de-rua",
@@ -1229,8 +1328,9 @@
    "chorusFirstLine": "Já que cê gosta tanto de rua",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/gosta-de-rua.json"
+   "spotifyUrl": "https://open.spotify.com/track/13a6R0Q8vaFs4jIVw5jLsD",
+   "file": "songs/gosta-de-rua.json",
+   "spotifyTrackId": "13a6R0Q8vaFs4jIVw5jLsD"
   },
   {
    "id": "hoje-eu-quero-te-amar",
@@ -1242,8 +1342,9 @@
    "chorusFirstLine": "A gente já não faz amor",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/hoje-eu-quero-te-amar.json"
+   "spotifyUrl": "https://open.spotify.com/track/5bzFWCTFCnT9HQ9VKf8Jqq",
+   "file": "songs/hoje-eu-quero-te-amar.json",
+   "spotifyTrackId": "5bzFWCTFCnT9HQ9VKf8Jqq"
   },
   {
    "id": "ignora",
@@ -1254,8 +1355,9 @@
    "chorusFirstLine": "Parece até que não era você",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/ignora.json"
+   "spotifyUrl": "https://open.spotify.com/track/73v7CXEA0bEShvHHsmx4Vj",
+   "file": "songs/ignora.json",
+   "spotifyTrackId": "73v7CXEA0bEShvHHsmx4Vj"
   },
   {
    "id": "indiferenca",
@@ -1267,8 +1369,9 @@
    "chorusFirstLine": "Tá tudo errado, fogo cruzado",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/indiferenca.json"
+   "spotifyUrl": "https://open.spotify.com/track/5mZQt7ZWZsXygUW2GOMgbd",
+   "file": "songs/indiferenca.json",
+   "spotifyTrackId": "5mZQt7ZWZsXygUW2GOMgbd"
   },
   {
    "id": "inevitavel",
@@ -1279,8 +1382,9 @@
    "chorusFirstLine": "É inevitável te amar assim",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/inevitavel.json"
+   "spotifyUrl": "https://open.spotify.com/track/4qA2AQ5UzSYmQFpEZvmRas",
+   "file": "songs/inevitavel.json",
+   "spotifyTrackId": "4qA2AQ5UzSYmQFpEZvmRas"
   },
   {
    "id": "irmao-da-lua-amigo-das-estrelas",
@@ -1292,8 +1396,9 @@
    "chorusFirstLine": "Na madrugada",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/irmao-da-lua-amigo-das-estrelas.json"
+   "spotifyUrl": "https://open.spotify.com/track/7tLp7ocs97zegFTsdA9GvR",
+   "file": "songs/irmao-da-lua-amigo-das-estrelas.json",
+   "spotifyTrackId": "7tLp7ocs97zegFTsdA9GvR"
   },
   {
    "id": "jogo-do-amor",
@@ -1305,8 +1410,9 @@
    "chorusFirstLine": "Meu rival é um pobre coitado",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/jogo-do-amor.json"
+   "spotifyUrl": "https://open.spotify.com/track/14ESD0lJMuRGW8GIZv9oTn",
+   "file": "songs/jogo-do-amor.json",
+   "spotifyTrackId": "14ESD0lJMuRGW8GIZv9oTn"
   },
   {
    "id": "juras-de-amor",
@@ -1317,8 +1423,9 @@
    "chorusFirstLine": "Do beijo na boca",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/juras-de-amor.json"
+   "spotifyUrl": "https://open.spotify.com/track/0mi2MIBEPAHAK6dfPAYn7P",
+   "file": "songs/juras-de-amor.json",
+   "spotifyTrackId": "0mi2MIBEPAHAK6dfPAYn7P"
   },
   {
    "id": "leao",
@@ -1329,8 +1436,9 @@
    "chorusFirstLine": "Que o Sol da manhã te dissolva",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/leao.json"
+   "spotifyUrl": "https://open.spotify.com/track/2K9kZpwD2CzTa6iiSYYOoO",
+   "file": "songs/leao.json",
+   "spotifyTrackId": "2K9kZpwD2CzTa6iiSYYOoO"
   },
   {
    "id": "lembrancas-de-amor",
@@ -1341,8 +1449,9 @@
    "chorusFirstLine": "Preciso te dizer o que acontece",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/lembrancas-de-amor.json"
+   "spotifyUrl": "https://open.spotify.com/track/2gpSuAjUKFHoJgjSGLIz46",
+   "file": "songs/lembrancas-de-amor.json",
+   "spotifyTrackId": "2gpSuAjUKFHoJgjSGLIz46"
   },
   {
    "id": "liga-la-em-casa",
@@ -1353,8 +1462,9 @@
    "chorusFirstLine": "Liga lá em casa",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/liga-la-em-casa.json"
+   "spotifyUrl": "https://open.spotify.com/track/4bHId6L678PHIljIzGic7V",
+   "file": "songs/liga-la-em-casa.json",
+   "spotifyTrackId": "4bHId6L678PHIljIzGic7V"
   },
   {
    "id": "ligacao-urbana",
@@ -1365,8 +1475,9 @@
    "chorusFirstLine": "Um beijo pra você",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/ligacao-urbana.json"
+   "spotifyUrl": "https://open.spotify.com/track/7bR8lk2Glog3tDguF1l19o",
+   "file": "songs/ligacao-urbana.json",
+   "spotifyTrackId": "7bR8lk2Glog3tDguF1l19o"
   },
   {
    "id": "liguei-pra-te-dizer-que-eu-te-amo",
@@ -1379,7 +1490,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/liguei-pra-te-dizer-que-eu-te-amo.json"
+   "file": "songs/liguei-pra-te-dizer-que-eu-te-amo.json",
+   "spotifyTrackId": null
   },
   {
    "id": "linda-linda",
@@ -1391,8 +1503,9 @@
    "chorusFirstLine": "Me aproximo ponho meu corpo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/linda-linda.json"
+   "spotifyUrl": "https://open.spotify.com/track/0mhzdXMMKhxcOLoFbhfIU2",
+   "file": "songs/linda-linda.json",
+   "spotifyTrackId": "0mhzdXMMKhxcOLoFbhfIU2"
   },
   {
    "id": "logo-eu",
@@ -1403,8 +1516,9 @@
    "chorusFirstLine": "Logo eu que nem pensava",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/logo-eu.json"
+   "spotifyUrl": "https://open.spotify.com/track/7J3ujeiNjVjlDvUmypcYLq",
+   "file": "songs/logo-eu.json",
+   "spotifyTrackId": "7J3ujeiNjVjlDvUmypcYLq"
   },
   {
    "id": "loira-do-carro-branco",
@@ -1416,7 +1530,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/loira-do-carro-branco.json"
+   "file": "songs/loira-do-carro-branco.json",
+   "spotifyTrackId": null
   },
   {
    "id": "louca-de-saudade",
@@ -1427,8 +1542,9 @@
    "chorusFirstLine": "Mas quando o coração não me enxergar",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/louca-de-saudade.json"
+   "spotifyUrl": "https://open.spotify.com/track/2eFZFFGVbnst4K38shsY5f",
+   "file": "songs/louca-de-saudade.json",
+   "spotifyTrackId": "2eFZFFGVbnst4K38shsY5f"
   },
   {
    "id": "marianne",
@@ -1439,8 +1555,9 @@
    "chorusFirstLine": "No dia do aniversário do nosso namoro",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/marianne.json"
+   "spotifyUrl": "https://open.spotify.com/track/0j0KG4zwSHDoXvUO97QDqk",
+   "file": "songs/marianne.json",
+   "spotifyTrackId": "0j0KG4zwSHDoXvUO97QDqk"
   },
   {
    "id": "matogrosso-e-mathias-24-horas-de-amor",
@@ -1451,8 +1568,9 @@
    "chorusFirstLine": "E de repente vi você sair com a toalha no seu corpo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/matogrosso-e-mathias-24-horas-de-amor.json"
+   "spotifyUrl": "https://open.spotify.com/track/0H7PyILFpwQBmDRu15a7aP",
+   "file": "songs/matogrosso-e-mathias-24-horas-de-amor.json",
+   "spotifyTrackId": "0H7PyILFpwQBmDRu15a7aP"
   },
   {
    "id": "maus-bocados",
@@ -1463,8 +1581,9 @@
    "chorusFirstLine": "É que eu também passei",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/maus-bocados.json"
+   "spotifyUrl": "https://open.spotify.com/track/4ksaAZgZ2CInqnk8SgTUAl",
+   "file": "songs/maus-bocados.json",
+   "spotifyTrackId": "4ksaAZgZ2CInqnk8SgTUAl"
   },
   {
    "id": "me-leva-pra-casa",
@@ -1476,8 +1595,9 @@
    "chorusFirstLine": "Hoje eu sei, que achei, quem eu tanto procurava",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/me-leva-pra-casa.json"
+   "spotifyUrl": "https://open.spotify.com/track/5PF0JmHwQLnxLwu64eb7dc",
+   "file": "songs/me-leva-pra-casa.json",
+   "spotifyTrackId": "5PF0JmHwQLnxLwu64eb7dc"
   },
   {
    "id": "menina-veneno",
@@ -1489,8 +1609,9 @@
    "chorusFirstLine": "Menina veneno, o mundo é pequeno demais prá nós dois",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/menina-veneno.json"
+   "spotifyUrl": "https://open.spotify.com/track/4Lqhf4Y2A9juGFSli0HIdC",
+   "file": "songs/menina-veneno.json",
+   "spotifyTrackId": "4Lqhf4Y2A9juGFSli0HIdC"
   },
   {
    "id": "mente-pra-mim",
@@ -1501,8 +1622,9 @@
    "chorusFirstLine": "Mente pra mim é o que eu gosto",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/mente-pra-mim.json"
+   "spotifyUrl": "https://open.spotify.com/track/2p1js8rqskjIJsh9EbX7Xf",
+   "file": "songs/mente-pra-mim.json",
+   "spotifyTrackId": "2p1js8rqskjIJsh9EbX7Xf"
   },
   {
    "id": "mentes-tao-bem",
@@ -1514,8 +1636,9 @@
    "chorusFirstLine": "Mentes tão bem",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/mentes-tao-bem.json"
+   "spotifyUrl": "https://open.spotify.com/track/3DkE4v0ipzLzXlYyXY0AY2",
+   "file": "songs/mentes-tao-bem.json",
+   "spotifyTrackId": "3DkE4v0ipzLzXlYyXY0AY2"
   },
   {
    "id": "meu-disfarce",
@@ -1526,8 +1649,9 @@
    "chorusFirstLine": "Cada vez que eu sinto um beijo seu na minha face",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/meu-disfarce.json"
+   "spotifyUrl": "https://open.spotify.com/track/3Ukj2aK7DRyUzcugR5WwHb",
+   "file": "songs/meu-disfarce.json",
+   "spotifyTrackId": "3Ukj2aK7DRyUzcugR5WwHb"
   },
   {
    "id": "meu-jeito-de-sentir",
@@ -1538,8 +1662,9 @@
    "chorusFirstLine": "Só você,só você que conhece meu jeito de sentir",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/meu-jeito-de-sentir.json"
+   "spotifyUrl": "https://open.spotify.com/track/2ifLFUQk74sab1vYEgJuL7",
+   "file": "songs/meu-jeito-de-sentir.json",
+   "spotifyTrackId": "2ifLFUQk74sab1vYEgJuL7"
   },
   {
    "id": "meu-mel",
@@ -1550,8 +1675,9 @@
    "chorusFirstLine": "Meu mel, não diga adeus",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/meu-mel.json"
+   "spotifyUrl": "https://open.spotify.com/track/4Vg5WGIYdVcfKMvp3ifBAQ",
+   "file": "songs/meu-mel.json",
+   "spotifyTrackId": "4Vg5WGIYdVcfKMvp3ifBAQ"
   },
   {
    "id": "meu-pais",
@@ -1563,8 +1689,9 @@
    "chorusFirstLine": "Aqui não falta sol, aqui não falta chuva",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/meu-pais.json"
+   "spotifyUrl": "https://open.spotify.com/track/5Q66N61agtHB7BZrDN5zt6",
+   "file": "songs/meu-pais.json",
+   "spotifyTrackId": "5Q66N61agtHB7BZrDN5zt6"
   },
   {
    "id": "meu-primeiro-amor",
@@ -1576,7 +1703,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/meu-primeiro-amor.json"
+   "file": "songs/meu-primeiro-amor.json",
+   "spotifyTrackId": null
   },
   {
    "id": "meu-segredo",
@@ -1587,8 +1715,9 @@
    "chorusFirstLine": "Eu vou te jurar, que não há mais sentimento",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/meu-segredo.json"
+   "spotifyUrl": "https://open.spotify.com/track/6jMONg0wZOZOkF1gHPcSE4",
+   "file": "songs/meu-segredo.json",
+   "spotifyTrackId": "6jMONg0wZOZOkF1gHPcSE4"
   },
   {
    "id": "milionario-e-jose-rico-boate-azul",
@@ -1601,7 +1730,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/milionario-e-jose-rico-boate-azul.json"
+   "file": "songs/milionario-e-jose-rico-boate-azul.json",
+   "spotifyTrackId": null
   },
   {
    "id": "misterios",
@@ -1612,8 +1742,9 @@
    "chorusFirstLine": "Seu olhar foi de encontro ao meu",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/misterios.json"
+   "spotifyUrl": "https://open.spotify.com/track/1r7lhRgm3hKLB9w8Zl7LBI",
+   "file": "songs/misterios.json",
+   "spotifyTrackId": "1r7lhRgm3hKLB9w8Zl7LBI"
   },
   {
    "id": "muda-de-vida",
@@ -1625,8 +1756,9 @@
    "chorusFirstLine": "O que é que eu vou fazer pra que eu te esqueça",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/muda-de-vida.json"
+   "spotifyUrl": "https://open.spotify.com/track/34bhiUw0DBkxknOrN2d1X1",
+   "file": "songs/muda-de-vida.json",
+   "spotifyTrackId": "34bhiUw0DBkxknOrN2d1X1"
   },
   {
    "id": "na-conta-da-loucura",
@@ -1637,8 +1769,9 @@
    "chorusFirstLine": "Põe mais uma noite aí na conta da loucura",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/na-conta-da-loucura.json"
+   "spotifyUrl": "https://open.spotify.com/track/4uDtYKBYx6ucXktl0p6vMu",
+   "file": "songs/na-conta-da-loucura.json",
+   "spotifyTrackId": "4uDtYKBYx6ucXktl0p6vMu"
   },
   {
    "id": "na-hora-do-adeus",
@@ -1649,8 +1782,9 @@
    "chorusFirstLine": "Saí da tua vida eu só representava",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/na-hora-do-adeus.json"
+   "spotifyUrl": "https://open.spotify.com/track/6sN5FT0SkjEIysfWo32B4O",
+   "file": "songs/na-hora-do-adeus.json",
+   "spotifyTrackId": "6sN5FT0SkjEIysfWo32B4O"
   },
   {
    "id": "na-hora-h",
@@ -1662,8 +1796,9 @@
    "chorusFirstLine": "Eu preciso de dizer que ainda te quero",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/na-hora-h.json"
+   "spotifyUrl": "https://open.spotify.com/track/4j04igW4li3RwyBJKH1Qdi",
+   "file": "songs/na-hora-h.json",
+   "spotifyTrackId": "4j04igW4li3RwyBJKH1Qdi"
   },
   {
    "id": "nao-aprendi-dizer-adeus",
@@ -1674,8 +1809,9 @@
    "chorusFirstLine": "Não aprendi dizer adeus",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/nao-aprendi-dizer-adeus.json"
+   "spotifyUrl": "https://open.spotify.com/track/7m9iWjnOzYnlNrL9Vl3yUv",
+   "file": "songs/nao-aprendi-dizer-adeus.json",
+   "spotifyTrackId": "7m9iWjnOzYnlNrL9Vl3yUv"
   },
   {
    "id": "nem-dormindo-consigo-te-esquecer-mil-coracoes",
@@ -1686,8 +1822,9 @@
    "chorusFirstLine": "E uma saudade bate forte",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/nem-dormindo-consigo-te-esquecer-mil-coracoes.json"
+   "spotifyUrl": "https://open.spotify.com/track/357k01zd6GQUOIVMMHIUwJ",
+   "file": "songs/nem-dormindo-consigo-te-esquecer-mil-coracoes.json",
+   "spotifyTrackId": "357k01zd6GQUOIVMMHIUwJ"
   },
   {
    "id": "no-dia-em-que-eu-sai-de-casa",
@@ -1699,8 +1836,9 @@
    "chorusFirstLine": "Eu sei que ela nunca compreendeu",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/no-dia-em-que-eu-sai-de-casa.json"
+   "spotifyUrl": "https://open.spotify.com/track/2KtNWj8foPJcF5U1NN3tiX",
+   "file": "songs/no-dia-em-que-eu-sai-de-casa.json",
+   "spotifyTrackId": "2KtNWj8foPJcF5U1NN3tiX"
   },
   {
    "id": "no-rancho-fundo",
@@ -1712,8 +1850,9 @@
    "chorusFirstLine": "No rancho fundo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/no-rancho-fundo.json"
+   "spotifyUrl": "https://open.spotify.com/track/3aZVUvmFesQ6S0sG95wpQQ",
+   "file": "songs/no-rancho-fundo.json",
+   "spotifyTrackId": "3aZVUvmFesQ6S0sG95wpQQ"
   },
   {
    "id": "nocaute",
@@ -1724,8 +1863,9 @@
    "chorusFirstLine": "Ainda sou o mesmo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/nocaute.json"
+   "spotifyUrl": "https://open.spotify.com/track/5CRWM8tdUCXNnTlfPrSY9r",
+   "file": "songs/nocaute.json",
+   "spotifyTrackId": "5CRWM8tdUCXNnTlfPrSY9r"
   },
   {
    "id": "nosso-amor-ouro",
@@ -1737,8 +1877,9 @@
    "chorusFirstLine": "Nosso amor é sangue e coração",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/nosso-amor-ouro.json"
+   "spotifyUrl": "https://open.spotify.com/track/3Z36DCz2id0lpcTUUDWRFW",
+   "file": "songs/nosso-amor-ouro.json",
+   "spotifyTrackId": "3Z36DCz2id0lpcTUUDWRFW"
   },
   {
    "id": "nova-york",
@@ -1749,8 +1890,9 @@
    "chorusFirstLine": "Tinha um sonho ir pra Nova York",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/nova-york.json"
+   "spotifyUrl": "https://open.spotify.com/track/5rdHqRakL2QSrpMVWhos9r",
+   "file": "songs/nova-york.json",
+   "spotifyTrackId": "5rdHqRakL2QSrpMVWhos9r"
   },
   {
    "id": "nuvem-de-lagrimas",
@@ -1762,8 +1904,9 @@
    "chorusFirstLine": "Ah, jeito triste de ter você",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/nuvem-de-lagrimas.json"
+   "spotifyUrl": "https://open.spotify.com/track/5w3MfwN7HoQdsJH2JwQyzK",
+   "file": "songs/nuvem-de-lagrimas.json",
+   "spotifyTrackId": "5w3MfwN7HoQdsJH2JwQyzK"
   },
   {
    "id": "o-que-e-que-tem",
@@ -1774,8 +1917,9 @@
    "chorusFirstLine": "E quando o Sol chegar a gente ama de novo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/o-que-e-que-tem.json"
+   "spotifyUrl": "https://open.spotify.com/track/1JX4f9BjfAHKCJhCG07kdJ",
+   "file": "songs/o-que-e-que-tem.json",
+   "spotifyTrackId": "1JX4f9BjfAHKCJhCG07kdJ"
   },
   {
    "id": "o-seu-astral",
@@ -1786,8 +1930,9 @@
    "chorusFirstLine": "Eu viajei no seu olhar",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/o-seu-astral.json"
+   "spotifyUrl": "https://open.spotify.com/track/52dZKJz3FKnECt0LOxv37x",
+   "file": "songs/o-seu-astral.json",
+   "spotifyTrackId": "52dZKJz3FKnECt0LOxv37x"
   },
   {
    "id": "o-ultimo-julgamento",
@@ -1799,8 +1944,9 @@
    "chorusFirstLine": "Senta aqui neste banco",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/o-ultimo-julgamento.json"
+   "spotifyUrl": "https://open.spotify.com/track/2zDmgL2XM7SXRyW12qZALQ",
+   "file": "songs/o-ultimo-julgamento.json",
+   "spotifyTrackId": "2zDmgL2XM7SXRyW12qZALQ"
   },
   {
    "id": "olha-amor",
@@ -1811,8 +1957,9 @@
    "chorusFirstLine": "Olha amor, tô morrendo de saudade",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/olha-amor.json"
+   "spotifyUrl": "https://open.spotify.com/track/4ArrAQLmDwLI6onK5wNhyX",
+   "file": "songs/olha-amor.json",
+   "spotifyTrackId": "4ArrAQLmDwLI6onK5wNhyX"
   },
   {
    "id": "os-anjos-cantam",
@@ -1823,8 +1970,9 @@
    "chorusFirstLine": "E os anjos cantam nosso amor",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/os-anjos-cantam.json"
+   "spotifyUrl": "https://open.spotify.com/track/2aSJXdxlIC7aodticUQ5Ho",
+   "file": "songs/os-anjos-cantam.json",
+   "spotifyTrackId": "2aSJXdxlIC7aodticUQ5Ho"
   },
   {
    "id": "pagina-de-amigos",
@@ -1836,8 +1984,9 @@
    "chorusFirstLine": "Pediu pra esquecer os beijos",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/pagina-de-amigos.json"
+   "spotifyUrl": "https://open.spotify.com/track/7aea3cFEclFjWehJuz19Te",
+   "file": "songs/pagina-de-amigos.json",
+   "spotifyTrackId": "7aea3cFEclFjWehJuz19Te"
   },
   {
    "id": "pao-de-mel",
@@ -1849,8 +1998,9 @@
    "chorusFirstLine": "Ai, ai, ai, ai, ai, esse amor é bom demais",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/pao-de-mel.json"
+   "spotifyUrl": "https://open.spotify.com/track/4B1xFuF8hMUnVwFkZFJO2z",
+   "file": "songs/pao-de-mel.json",
+   "spotifyTrackId": "4B1xFuF8hMUnVwFkZFJO2z"
   },
   {
    "id": "passou-da-conta",
@@ -1861,8 +2011,9 @@
    "chorusFirstLine": "Vai amanhecer",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/passou-da-conta.json"
+   "spotifyUrl": "https://open.spotify.com/track/3G0t7r9RIsfMAm1ZIKAuV5",
+   "file": "songs/passou-da-conta.json",
+   "spotifyTrackId": "3G0t7r9RIsfMAm1ZIKAuV5"
   },
   {
    "id": "pedras",
@@ -1874,8 +2025,9 @@
    "chorusFirstLine": "Eu e você por aí outra vez",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/pedras.json"
+   "spotifyUrl": "https://open.spotify.com/track/5uUIRd4qRsapqWuWuPnju0",
+   "file": "songs/pedras.json",
+   "spotifyTrackId": "5uUIRd4qRsapqWuWuPnju0"
   },
   {
    "id": "pense-em-mim",
@@ -1887,7 +2039,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/pense-em-mim.json"
+   "file": "songs/pense-em-mim.json",
+   "spotifyTrackId": null
   },
   {
    "id": "pior-te-perder",
@@ -1899,8 +2052,9 @@
    "chorusFirstLine": "Pior que tudo isso é te perder",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/pior-te-perder.json"
+   "spotifyUrl": "https://open.spotify.com/track/5ijIJOuX8GHZQbvmcYFu6T",
+   "file": "songs/pior-te-perder.json",
+   "spotifyTrackId": "5ijIJOuX8GHZQbvmcYFu6T"
   },
   {
    "id": "pode-ir-embora",
@@ -1911,8 +2065,9 @@
    "chorusFirstLine": "Procurei em outros braços sentir seu calor",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/pode-ir-embora.json"
+   "spotifyUrl": "https://open.spotify.com/track/1OgAlHt2cjhKIuM3j3AJjn",
+   "file": "songs/pode-ir-embora.json",
+   "spotifyTrackId": "1OgAlHt2cjhKIuM3j3AJjn"
   },
   {
    "id": "por-amor-te-deixo-ir",
@@ -1924,8 +2079,9 @@
    "chorusFirstLine": "Não se esqueça que eu te amo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/por-amor-te-deixo-ir.json"
+   "spotifyUrl": "https://open.spotify.com/track/2OH9b0Fg1nqMUEdVW1XLWx",
+   "file": "songs/por-amor-te-deixo-ir.json",
+   "spotifyTrackId": "2OH9b0Fg1nqMUEdVW1XLWx"
   },
   {
    "id": "por-um-gole-mais",
@@ -1936,8 +2092,9 @@
    "chorusFirstLine": "Foi nessa hora",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/por-um-gole-mais.json"
+   "spotifyUrl": "https://open.spotify.com/track/6gtz6ZrxOGySZgeNDECih1",
+   "file": "songs/por-um-gole-mais.json",
+   "spotifyTrackId": "6gtz6ZrxOGySZgeNDECih1"
   },
   {
    "id": "por-um-minuto",
@@ -1948,8 +2105,9 @@
    "chorusFirstLine": "E assim enquanto eu te beijo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/por-um-minuto.json"
+   "spotifyUrl": "https://open.spotify.com/track/0Ky1BBFKWuZnLM61F0qPXW",
+   "file": "songs/por-um-minuto.json",
+   "spotifyTrackId": "0Ky1BBFKWuZnLM61F0qPXW"
   },
   {
    "id": "pra-mudar-minha-vida",
@@ -1961,8 +2119,9 @@
    "chorusFirstLine": "Você chegou me deixou sem saída",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/pra-mudar-minha-vida.json"
+   "spotifyUrl": "https://open.spotify.com/track/3pqE6vzdCgfbRya2JWqflD",
+   "file": "songs/pra-mudar-minha-vida.json",
+   "spotifyTrackId": "3pqE6vzdCgfbRya2JWqflD"
   },
   {
    "id": "pra-nao-pensar-em-voce",
@@ -1974,8 +2133,9 @@
    "chorusFirstLine": "Mas eu me engano, me desespero",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/pra-nao-pensar-em-voce.json"
+   "spotifyUrl": "https://open.spotify.com/track/6iQTCGMc9TcBjcgpxXvHSW",
+   "file": "songs/pra-nao-pensar-em-voce.json",
+   "spotifyTrackId": "6iQTCGMc9TcBjcgpxXvHSW"
   },
   {
    "id": "preciso-ser-amado-o-amor-e-eu-pot-pourri",
@@ -1987,7 +2147,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/preciso-ser-amado-o-amor-e-eu-pot-pourri.json"
+   "file": "songs/preciso-ser-amado-o-amor-e-eu-pot-pourri.json",
+   "spotifyTrackId": null
   },
   {
    "id": "preciso-ser-amado",
@@ -1999,8 +2160,9 @@
    "chorusFirstLine": "Eu não faço amor por fazer",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/preciso-ser-amado.json"
+   "spotifyUrl": "https://open.spotify.com/track/2m8bQcatoN79dvryI8RWRT",
+   "file": "songs/preciso-ser-amado.json",
+   "spotifyTrackId": "2m8bQcatoN79dvryI8RWRT"
   },
   {
    "id": "programa-de-fim-de-semana",
@@ -2011,8 +2173,9 @@
    "chorusFirstLine": "Não me deixe fora da sua agenda do fim de semana",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/programa-de-fim-de-semana.json"
+   "spotifyUrl": "https://open.spotify.com/track/2323PZvmbQ4U7PDyHyZlhL",
+   "file": "songs/programa-de-fim-de-semana.json",
+   "spotifyTrackId": "2323PZvmbQ4U7PDyHyZlhL"
   },
   {
    "id": "propaganda",
@@ -2023,8 +2186,9 @@
    "chorusFirstLine": "Tá doido que eu vou",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/propaganda.json"
+   "spotifyUrl": "https://open.spotify.com/track/6tYbHXRDJcSOI5sKxr6ZSB",
+   "file": "songs/propaganda.json",
+   "spotifyTrackId": "6tYbHXRDJcSOI5sKxr6ZSB"
   },
   {
    "id": "quando-houver-razoes",
@@ -2035,8 +2199,9 @@
    "chorusFirstLine": "Eu vou deixar você voar",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/quando-houver-razoes.json"
+   "spotifyUrl": "https://open.spotify.com/track/3vX90gMFvES8uetrMGOEkg",
+   "file": "songs/quando-houver-razoes.json",
+   "spotifyTrackId": "3vX90gMFvES8uetrMGOEkg"
   },
   {
    "id": "que-pescar-que-nada",
@@ -2047,8 +2212,9 @@
    "chorusFirstLine": "Que pescar que nada vou beijar na boca",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/que-pescar-que-nada.json"
+   "spotifyUrl": "https://open.spotify.com/track/1df6wirfrHxLaZD7kNomdK",
+   "file": "songs/que-pescar-que-nada.json",
+   "spotifyTrackId": "1df6wirfrHxLaZD7kNomdK"
   },
   {
    "id": "quer-casar-comigo",
@@ -2059,8 +2225,9 @@
    "chorusFirstLine": "Quer,quer,quer",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/quer-casar-comigo.json"
+   "spotifyUrl": "https://open.spotify.com/track/3wlNYyC3FgS0vlVhcfzNzB",
+   "file": "songs/quer-casar-comigo.json",
+   "spotifyTrackId": "3wlNYyC3FgS0vlVhcfzNzB"
   },
   {
    "id": "raspao",
@@ -2072,7 +2239,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/raspao.json"
+   "file": "songs/raspao.json",
+   "spotifyTrackId": null
   },
   {
    "id": "saudade-bandida",
@@ -2084,8 +2252,9 @@
    "chorusFirstLine": "Preciso",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/saudade-bandida.json"
+   "spotifyUrl": "https://open.spotify.com/track/7alyZtIuMwlSCNxXDf6pPy",
+   "file": "songs/saudade-bandida.json",
+   "spotifyTrackId": "7alyZtIuMwlSCNxXDf6pPy"
   },
   {
    "id": "saudade-estranha",
@@ -2096,8 +2265,9 @@
    "chorusFirstLine": "Mas não vai seguir em frente",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/saudade-estranha.json"
+   "spotifyUrl": "https://open.spotify.com/track/3LZcSnTOCRalXwMXvkZnLZ",
+   "file": "songs/saudade-estranha.json",
+   "spotifyTrackId": "3LZcSnTOCRalXwMXvkZnLZ"
   },
   {
    "id": "saudades-da-minha-terra",
@@ -2109,8 +2279,9 @@
    "chorusFirstLine": "De que me adianta viver na cidade",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/saudades-da-minha-terra.json"
+   "spotifyUrl": "https://open.spotify.com/track/1e87egDKu1LTHLeOzC4FFA",
+   "file": "songs/saudades-da-minha-terra.json",
+   "spotifyTrackId": "1e87egDKu1LTHLeOzC4FFA"
   },
   {
    "id": "se-nao-tivesse-ido",
@@ -2121,8 +2292,9 @@
    "chorusFirstLine": "E nada é mais difícil",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/se-nao-tivesse-ido.json"
+   "spotifyUrl": "https://open.spotify.com/track/3XuuF9C7g40x1eEHUoMAtt",
+   "file": "songs/se-nao-tivesse-ido.json",
+   "spotifyTrackId": "3XuuF9C7g40x1eEHUoMAtt"
   },
   {
    "id": "seja-ex",
@@ -2133,8 +2305,9 @@
    "chorusFirstLine": "Cê foi embora pra ser ex, seja ex",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/seja-ex.json"
+   "spotifyUrl": "https://open.spotify.com/track/6PiAUo2sdOMTwKDDNumXbZ",
+   "file": "songs/seja-ex.json",
+   "spotifyTrackId": "6PiAUo2sdOMTwKDDNumXbZ"
   },
   {
    "id": "sem-medo-de-ser-feliz",
@@ -2146,8 +2319,9 @@
    "chorusFirstLine": "Então viaja no meu corpo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/sem-medo-de-ser-feliz.json"
+   "spotifyUrl": "https://open.spotify.com/track/2zt5QlsgC6ItujlYBoMaJn",
+   "file": "songs/sem-medo-de-ser-feliz.json",
+   "spotifyTrackId": "2zt5QlsgC6ItujlYBoMaJn"
   },
   {
    "id": "sera-que-foi-saudade",
@@ -2159,8 +2333,9 @@
    "chorusFirstLine": "Será que foi saudade",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/sera-que-foi-saudade.json"
+   "spotifyUrl": "https://open.spotify.com/track/5xgdi65DtKdZ5E99KkSKZg",
+   "file": "songs/sera-que-foi-saudade.json",
+   "spotifyTrackId": "5xgdi65DtKdZ5E99KkSKZg"
   },
   {
    "id": "sera",
@@ -2171,8 +2346,9 @@
    "chorusFirstLine": "Sou primeiro homem da lua",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/sera.json"
+   "spotifyUrl": "https://open.spotify.com/track/29XcDmBEnlWxucUhqZ661K",
+   "file": "songs/sera.json",
+   "spotifyTrackId": "29XcDmBEnlWxucUhqZ661K"
   },
   {
    "id": "seu-amor-ainda-tudo",
@@ -2183,8 +2359,9 @@
    "chorusFirstLine": "Daquele momento até hoje esperei você",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/seu-amor-ainda-tudo.json"
+   "spotifyUrl": "https://open.spotify.com/track/0PvbcgACEKgxA6UVIu0GmN",
+   "file": "songs/seu-amor-ainda-tudo.json",
+   "spotifyTrackId": "0PvbcgACEKgxA6UVIu0GmN"
   },
   {
    "id": "sinais",
@@ -2195,8 +2372,9 @@
    "chorusFirstLine": "Sinais, me ajudaram",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/sinais.json"
+   "spotifyUrl": "https://open.spotify.com/track/3BsulxNNCuQHwvr7oRPLZB",
+   "file": "songs/sinais.json",
+   "spotifyTrackId": "3BsulxNNCuQHwvr7oRPLZB"
   },
   {
    "id": "singular-madri-louca-de-saudade",
@@ -2207,8 +2385,9 @@
    "chorusFirstLine": "Vai, sentir saudades assim como eu",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/singular-madri-louca-de-saudade.json"
+   "spotifyUrl": "https://open.spotify.com/track/6Q4ixIaHfgyj0sXBgqQ0Tn",
+   "file": "songs/singular-madri-louca-de-saudade.json",
+   "spotifyTrackId": "6Q4ixIaHfgyj0sXBgqQ0Tn"
   },
   {
    "id": "sinonimos",
@@ -2220,8 +2399,9 @@
    "chorusFirstLine": "O amor é feito de paixões",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/sinonimos.json"
+   "spotifyUrl": "https://open.spotify.com/track/2FIdEZlKbtPvPmmFXVwPpw",
+   "file": "songs/sinonimos.json",
+   "spotifyTrackId": "2FIdEZlKbtPvPmmFXVwPpw"
   },
   {
    "id": "so-com-ela-part-matheus-fernandes",
@@ -2232,8 +2412,9 @@
    "chorusFirstLine": "Agora eu sou safado com ela, cachorro só com ela",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/so-com-ela-part-matheus-fernandes.json"
+   "spotifyUrl": "https://open.spotify.com/track/7xWcfrgPKzAsksWYdiLpy3",
+   "file": "songs/so-com-ela-part-matheus-fernandes.json",
+   "spotifyTrackId": "7xWcfrgPKzAsksWYdiLpy3"
   },
   {
    "id": "so-pro-meu-prazer",
@@ -2244,8 +2425,9 @@
    "chorusFirstLine": "Noite e dia se completam",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/so-pro-meu-prazer.json"
+   "spotifyUrl": "https://open.spotify.com/track/1utWVrkMBimabyfvQQCLlu",
+   "file": "songs/so-pro-meu-prazer.json",
+   "spotifyTrackId": "1utWVrkMBimabyfvQQCLlu"
   },
   {
    "id": "solidao",
@@ -2257,8 +2439,9 @@
    "chorusFirstLine": "Que você me enganou",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/solidao.json"
+   "spotifyUrl": "https://open.spotify.com/track/6B3qr5XbpYZj8rptHaxvgB",
+   "file": "songs/solidao.json",
+   "spotifyTrackId": "6B3qr5XbpYZj8rptHaxvgB"
   },
   {
    "id": "sonhei-com-voce",
@@ -2270,8 +2453,9 @@
    "chorusFirstLine": "De repente, em menos de minuto",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/sonhei-com-voce.json"
+   "spotifyUrl": "https://open.spotify.com/track/73VC3Lky12OEGpcWadQ8cy",
+   "file": "songs/sonhei-com-voce.json",
+   "spotifyTrackId": "73VC3Lky12OEGpcWadQ8cy"
   },
   {
    "id": "sonho-de-amor",
@@ -2283,8 +2467,9 @@
    "chorusFirstLine": "As noites sabem como eu te esperei",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/sonho-de-amor.json"
+   "spotifyUrl": "https://open.spotify.com/track/5B5AyKmjN4cieujx8XrbGH",
+   "file": "songs/sonho-de-amor.json",
+   "spotifyTrackId": "5B5AyKmjN4cieujx8XrbGH"
   },
   {
    "id": "sou-eu",
@@ -2296,7 +2481,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/sou-eu.json"
+   "file": "songs/sou-eu.json",
+   "spotifyTrackId": null
   },
   {
    "id": "suite-14-part-mc-guime",
@@ -2307,8 +2493,9 @@
    "chorusFirstLine": "Suíte 14, banheira de espuma",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/suite-14-part-mc-guime.json"
+   "spotifyUrl": "https://open.spotify.com/track/0CWgLQgXq1owrzIXJMKvgg",
+   "file": "songs/suite-14-part-mc-guime.json",
+   "spotifyTrackId": "0CWgLQgXq1owrzIXJMKvgg"
   },
   {
    "id": "surto-de-amor-jorge-e-mateus",
@@ -2320,7 +2507,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/surto-de-amor-jorge-e-mateus.json"
+   "file": "songs/surto-de-amor-jorge-e-mateus.json",
+   "spotifyTrackId": null
   },
   {
    "id": "talisma",
@@ -2331,8 +2519,9 @@
    "chorusFirstLine": "Sabe, quanto tempo eu não te vejo.",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/talisma.json"
+   "spotifyUrl": "https://open.spotify.com/track/5mRBpqTLmzQqc2zz0aNyFx",
+   "file": "songs/talisma.json",
+   "spotifyTrackId": "5mRBpqTLmzQqc2zz0aNyFx"
   },
   {
    "id": "tarde-demais",
@@ -2344,8 +2533,9 @@
    "chorusFirstLine": "Tarde demais",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/tarde-demais.json"
+   "spotifyUrl": "https://open.spotify.com/track/3NGPfdgiwxPvyGoqVeGFIS",
+   "file": "songs/tarde-demais.json",
+   "spotifyTrackId": "3NGPfdgiwxPvyGoqVeGFIS"
   },
   {
    "id": "te-amar-foi-ilusao",
@@ -2356,8 +2546,9 @@
    "chorusFirstLine": "Vai encontrar",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/te-amar-foi-ilusao.json"
+   "spotifyUrl": "https://open.spotify.com/track/7as7slGr5Y2hHxSll8DXoW",
+   "file": "songs/te-amar-foi-ilusao.json",
+   "spotifyTrackId": "7as7slGr5Y2hHxSll8DXoW"
   },
   {
    "id": "te-amo-demais",
@@ -2368,8 +2559,9 @@
    "chorusFirstLine": "Só sei que eu te amo demais",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/te-amo-demais.json"
+   "spotifyUrl": "https://open.spotify.com/track/5PRwK9bXXhpMBvVDxKx2Zu",
+   "file": "songs/te-amo-demais.json",
+   "spotifyTrackId": "5PRwK9bXXhpMBvVDxKx2Zu"
   },
   {
    "id": "telefone-mudo",
@@ -2380,8 +2572,9 @@
    "chorusFirstLine": "Eu quero que risque meu nome da sua agenda",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/telefone-mudo.json"
+   "spotifyUrl": "https://open.spotify.com/track/3dzsC2AzXPyLpbaxpPakdt",
+   "file": "songs/telefone-mudo.json",
+   "spotifyTrackId": "3dzsC2AzXPyLpbaxpPakdt"
   },
   {
    "id": "tem-nada-ver",
@@ -2392,8 +2585,9 @@
    "chorusFirstLine": "Tem nada a ver",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/tem-nada-ver.json"
+   "spotifyUrl": "https://open.spotify.com/track/7xmVsrwhbVtGVTCOvIWfrV",
+   "file": "songs/tem-nada-ver.json",
+   "spotifyTrackId": "7xmVsrwhbVtGVTCOvIWfrV"
   },
   {
    "id": "tem-que-ser-voce",
@@ -2404,8 +2598,9 @@
    "chorusFirstLine": "Que hoje eu te amo",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/tem-que-ser-voce.json"
+   "spotifyUrl": "https://open.spotify.com/track/6aENzUj0YaGwln4AmsK3nb",
+   "file": "songs/tem-que-ser-voce.json",
+   "spotifyTrackId": "6aENzUj0YaGwln4AmsK3nb"
   },
   {
    "id": "temporal-de-amor",
@@ -2416,8 +2611,9 @@
    "chorusFirstLine": "Quando você chegar",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/temporal-de-amor.json"
+   "spotifyUrl": "https://open.spotify.com/track/6fk294auRBYWJ2Qiji3B2i",
+   "file": "songs/temporal-de-amor.json",
+   "spotifyTrackId": "6fk294auRBYWJ2Qiji3B2i"
   },
   {
    "id": "tentei-te-esquecer",
@@ -2428,8 +2624,9 @@
    "chorusFirstLine": "Tentei te esquecer, não deu",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/tentei-te-esquecer.json"
+   "spotifyUrl": "https://open.spotify.com/track/3iBHQTzsTZYLbPHnQisqrN",
+   "file": "songs/tentei-te-esquecer.json",
+   "spotifyTrackId": "3iBHQTzsTZYLbPHnQisqrN"
   },
   {
    "id": "tristeza-do-jeca",
@@ -2441,8 +2638,9 @@
    "chorusFirstLine": "Nesta viola eu canto",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/tristeza-do-jeca.json"
+   "spotifyUrl": "https://open.spotify.com/track/5pJigZY1K2cfOo6dosYcMp",
+   "file": "songs/tristeza-do-jeca.json",
+   "spotifyTrackId": "5pJigZY1K2cfOo6dosYcMp"
   },
   {
    "id": "tudo-que-voce-quiser",
@@ -2453,8 +2651,9 @@
    "chorusFirstLine": "Eu troco minha paz por um beijo seu",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/tudo-que-voce-quiser.json"
+   "spotifyUrl": "https://open.spotify.com/track/52y6s6zXa709Pmzqe9keqv",
+   "file": "songs/tudo-que-voce-quiser.json",
+   "spotifyTrackId": "52y6s6zXa709Pmzqe9keqv"
   },
   {
    "id": "um-bom-perdedor",
@@ -2465,8 +2664,9 @@
    "chorusFirstLine": "Acho que sei perder",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/um-bom-perdedor.json"
+   "spotifyUrl": "https://open.spotify.com/track/03AAFh0X4W2Fz43dLtXGdW",
+   "file": "songs/um-bom-perdedor.json",
+   "spotifyTrackId": "03AAFh0X4W2Fz43dLtXGdW"
   },
   {
    "id": "um-dia-te-levo-comigo-do-brasil-a-argentina",
@@ -2477,8 +2677,9 @@
    "chorusFirstLine": "Pra todo mal da minha vida, pra curar",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/um-dia-te-levo-comigo-do-brasil-a-argentina.json"
+   "spotifyUrl": "https://open.spotify.com/track/1NPnoibZZyeILxD4mpvfAy",
+   "file": "songs/um-dia-te-levo-comigo-do-brasil-a-argentina.json",
+   "spotifyTrackId": "1NPnoibZZyeILxD4mpvfAy"
   },
   {
    "id": "va-pro-inferno-com-seu-amor",
@@ -2490,8 +2691,9 @@
    "chorusFirstLine": "Não adianta mais",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/va-pro-inferno-com-seu-amor.json"
+   "spotifyUrl": "https://open.spotify.com/track/0oP5G0IPh6wRwmfYchnlXq",
+   "file": "songs/va-pro-inferno-com-seu-amor.json",
+   "spotifyTrackId": "0oP5G0IPh6wRwmfYchnlXq"
   },
   {
    "id": "vai-dar-namoro",
@@ -2502,8 +2704,9 @@
    "chorusFirstLine": "Do jeito que você me olha, vai dar namoro!",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/vai-dar-namoro.json"
+   "spotifyUrl": "https://open.spotify.com/track/2JI2IzjPZM15kELoAhl5ra",
+   "file": "songs/vai-dar-namoro.json",
+   "spotifyTrackId": "2JI2IzjPZM15kELoAhl5ra"
   },
   {
    "id": "vestido-de-seda",
@@ -2515,8 +2718,9 @@
    "chorusFirstLine": "Vestido de seda o seu manequim",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/vestido-de-seda.json"
+   "spotifyUrl": "https://open.spotify.com/track/3oijp5QOKH74hgprPlHVfv",
+   "file": "songs/vestido-de-seda.json",
+   "spotifyTrackId": "3oijp5QOKH74hgprPlHVfv"
   },
   {
    "id": "vida-vazia",
@@ -2527,8 +2731,9 @@
    "chorusFirstLine": "Vida vazia, saudade sua",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/vida-vazia.json"
+   "spotifyUrl": "https://open.spotify.com/track/05jPeUtRcFcSDYHNwDo2bH",
+   "file": "songs/vida-vazia.json",
+   "spotifyTrackId": "05jPeUtRcFcSDYHNwDo2bH"
   },
   {
    "id": "vidro-fume",
@@ -2539,8 +2744,9 @@
    "chorusFirstLine": "No calor de um momento",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/vidro-fume.json"
+   "spotifyUrl": "https://open.spotify.com/track/4GFlNvrLmaMTDHZ7rBA5aV",
+   "file": "songs/vidro-fume.json",
+   "spotifyTrackId": "4GFlNvrLmaMTDHZ7rBA5aV"
   },
   {
    "id": "vivendo-por-viver",
@@ -2552,8 +2758,9 @@
    "chorusFirstLine": "As lembranças",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/vivendo-por-viver.json"
+   "spotifyUrl": "https://open.spotify.com/track/3s9elnmP704FNzQnhxlbsq",
+   "file": "songs/vivendo-por-viver.json",
+   "spotifyTrackId": "3s9elnmP704FNzQnhxlbsq"
   },
   {
    "id": "voce-nao-sabe-amar",
@@ -2565,8 +2772,9 @@
    "chorusFirstLine": "Siga o seu caminho, você tem aonde ir",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/voce-nao-sabe-amar.json"
+   "spotifyUrl": "https://open.spotify.com/track/176A6MQRvAHzR6HW33vnls",
+   "file": "songs/voce-nao-sabe-amar.json",
+   "spotifyTrackId": "176A6MQRvAHzR6HW33vnls"
   },
   {
    "id": "voce-vai-ver",
@@ -2578,8 +2786,9 @@
    "chorusFirstLine": "Eu vou ficar, guardado no seu coração",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/voce-vai-ver.json"
+   "spotifyUrl": "https://open.spotify.com/track/73xcWzmbI48DVR2aaRf6AA",
+   "file": "songs/voce-vai-ver.json",
+   "spotifyTrackId": "73xcWzmbI48DVR2aaRf6AA"
   },
   {
    "id": "vontade-dividida",
@@ -2591,8 +2800,9 @@
    "chorusFirstLine": "Deixe esta vontade dividida",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/vontade-dividida.json"
+   "spotifyUrl": "https://open.spotify.com/track/1q3ofiueLvwOiuygJYWF2x",
+   "file": "songs/vontade-dividida.json",
+   "spotifyTrackId": "1q3ofiueLvwOiuygJYWF2x"
   },
   {
    "id": "vou-te-amar-cigana-mentes-tao-bem-pot-pourri",
@@ -2604,7 +2814,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/vou-te-amar-cigana-mentes-tao-bem-pot-pourri.json"
+   "file": "songs/vou-te-amar-cigana-mentes-tao-bem-pot-pourri.json",
+   "spotifyTrackId": null
   },
   {
    "id": "zeze-di-camargo-e-luciano-alo",
@@ -2617,7 +2828,8 @@
    "placeholder": false,
    "hasChords": true,
    "spotifyUrl": null,
-   "file": "songs/zeze-di-camargo-e-luciano-alo.json"
+   "file": "songs/zeze-di-camargo-e-luciano-alo.json",
+   "spotifyTrackId": null
   },
   {
    "id": "zeze-di-camargo-e-luciano-passou-da-conta",
@@ -2629,8 +2841,9 @@
    "chorusFirstLine": "O beijo não é mais gostoso",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/zeze-di-camargo-e-luciano-passou-da-conta.json"
+   "spotifyUrl": "https://open.spotify.com/track/0EvPctZnUVeId3XNQfbCTU",
+   "file": "songs/zeze-di-camargo-e-luciano-passou-da-conta.json",
+   "spotifyTrackId": "0EvPctZnUVeId3XNQfbCTU"
   },
   {
    "id": "zuar-beber",
@@ -2641,8 +2854,9 @@
    "chorusFirstLine": "Eu vou zuar e beber",
    "placeholder": false,
    "hasChords": true,
-   "spotifyUrl": null,
-   "file": "songs/zuar-beber.json"
+   "spotifyUrl": "https://open.spotify.com/track/7jJ5m4a5LYwgSTXmc3qqO6",
+   "file": "songs/zuar-beber.json",
+   "spotifyTrackId": "7jJ5m4a5LYwgSTXmc3qqO6"
   }
  ]
 }
