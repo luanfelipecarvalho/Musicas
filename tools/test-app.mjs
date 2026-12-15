@@ -584,6 +584,54 @@ await test("spotify: player embutido com track id, link se não houver, some off
   await ctx.close();
 });
 
+async function pageFits(page) {
+  return page.evaluate(() => ({
+    sw: document.documentElement.scrollWidth,
+    iw: window.innerWidth,
+    title: document.querySelector(".row-title, .sh-title h1")?.textContent || "",
+  }));
+}
+for (const [label, vp] of [["390", { width: 390, height: 844 }], ["430", { width: 430, height: 932 }]]) {
+  await test("iPhone " + label + ": sem rolagem horizontal, título legível, cifra alinhada, modal na tela", async () => {
+    const { ctx, page } = await newPage({ viewport: vp });
+    await page.goto(BASE); await waitHome(page);
+    let fit = await pageFits(page);
+    ok(fit.sw <= fit.iw + 1, "home " + fit.sw + "/" + fit.iw);
+    const titlePx = await page.$eval(".row-title", (e) => parseFloat(getComputedStyle(e).fontSize));
+    ok(titlePx <= 20, "título da lista " + titlePx + "px");
+    eq(await page.$eval(".row-title", (e) => getComputedStyle(e).webkitLineClamp), "2");
+    await page.click('[data-menu="filter"].pill-btn');
+    fit = await pageFits(page);
+    ok(fit.sw <= fit.iw + 1, "menu filtro " + fit.sw);
+    await page.click(".menu-scrim", { position: { x: 8, y: Math.min(700, vp.height - 40) } });
+    await openRow(page, "boate-azul");
+    fit = await pageFits(page);
+    ok(fit.sw <= fit.iw + 1, "letra " + fit.sw);
+    const lyric = await page.$eval(".lline", (e) => parseFloat(getComputedStyle(e).fontSize));
+    ok(lyric <= 22, "letra " + lyric + "px");
+    await page.click('[data-action="set-mode"][data-mode="cifra"]');
+    await page.waitForSelector(".cline");
+    fit = await pageFits(page);
+    ok(fit.sw <= fit.iw + 1, "cifra " + fit.sw);
+    const misaligned = await page.$$eval(".cline .seg", (segs) => segs.filter((s) => {
+      const c = s.querySelector(".c"), l = s.querySelector(".l");
+      if (!c || !l || !l.textContent.trim() || !c.textContent.trim()) return false;
+      return Math.abs(c.getBoundingClientRect().left - l.getBoundingClientRect().left) > 1;
+    }).length);
+    eq(misaligned, 0, "acordes alinhados ao texto");
+    await page.selectOption("#tom-select", "Dm");
+    await page.click(".home-logo");
+    await page.waitForSelector("#key-modal");
+    const modal = await page.evaluate(() => {
+      const r = document.querySelector(".key-modal-card").getBoundingClientRect();
+      return { top: r.top, left: r.left, right: r.right, bottom: r.bottom, iw: innerWidth, ih: innerHeight, sw: document.documentElement.scrollWidth };
+    });
+    ok(modal.top >= -1 && modal.left >= -1 && modal.right <= modal.iw + 1 && modal.bottom <= modal.ih + 1, "modal " + JSON.stringify(modal));
+    ok(modal.sw <= modal.iw + 1, "modal não alarga a página");
+    await ctx.close();
+  });
+}
+
 
 /* ------------------------------------------------------------ cabeçalho robusto */
 async function headerReport(page) {
