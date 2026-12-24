@@ -1,5 +1,6 @@
 import { store } from "./store.js";
 import { keyList, semitonesBetween, preferFlats, transposeChord } from "./transpose.js";
+import { alignHeard, splitWords, syllables } from "./karaoke.js";
 
 // Arquivos do app, relativos à pasta do próprio script (funciona em / e em /Musicas/).
 const asset = (p) => new URL("../" + p, import.meta.url).href;
@@ -383,7 +384,27 @@ function songHeader() {
       ${tom}
       ${autoBoxHtml()}
       ${nextBtn}
-    </div>`;
+    </div>
+    ${karaBar()}`;
+}
+
+function songBpm() {
+  const id = state.current?.meta?.id;
+  const n = Number(store.get("bpm." + id, 80));
+  return Math.min(200, Math.max(40, Number.isFinite(n) ? n : 80));
+}
+function karaBar() {
+  if (!kara.on) {
+    return `<div class="kara-bar"><button type="button" class="kara-go" data-action="kara-toggle">Karaokê</button><span class="kara-note">Ouve o canto e marca a letra. Não toca a música.</span></div>`;
+  }
+  return `<div class="kara-bar is-on">
+    <button type="button" class="kara-go is-stop" data-action="kara-toggle">Parar</button>
+    <span class="kara-mic${kara.listening ? " is-live" : ""}" id="kara-mic">${kara.listening ? "Microfone ouvindo" : "Microfone parado"}</span>
+    <label class="kara-bpm">BPM <input id="kara-bpm" type="number" min="40" max="200" inputmode="numeric" value="${songBpm()}" /></label>
+    <button type="button" class="kara-step" data-action="kara-prev">Linha anterior</button>
+    <button type="button" class="kara-step" data-action="kara-next">Próxima linha</button>
+    <span class="kara-note" id="kara-note">${esc(kara.note)}</span>
+  </div>`;
 }
 
 function songFooter() {
@@ -443,6 +464,224 @@ function refreshSong() {
   document.getElementById("song-header").innerHTML = songHeader();
   document.getElementById("song-body").innerHTML = songBody();
   document.getElementById("song-footer").innerHTML = songFooter();
+  if (kara.on) { armLyricWords(); paintKaraoke(false); }
+}
+
+/* Karaokê: microfone quando dá; BPM quando o reconhecimento falta ou perde o fio. */
+const kara = { on: false, listening: false, useMic: false, rec: null, words: [], lines: [], index: 0, note: "", lastMatch: 0, timer: 0, lineStarted: 0, restart: 0 };
+const SpeechRec = () => window.SpeechRecognition || window.webkitSpeechRecognition || null;
+
+function armLyricWords() {
+  const body = document.getElementById("song-body");
+  kara.words = [];
+  kara.lines = [];
+  if (!body) return;
+  const cifra = state.current.mode === "cifra" && state.current.song.hasChords && !state.current.song.placeholder;
+  const lineEls = [...body.querySelectorAll(cifra ? ".cline" : ".lline")];
+  for (const line of lineEls) {
+    const holders = cifra ? [...line.querySelectorAll(".l")] : [line];
+    const text = holders.map((h) => h.textContent).join("");
+    const pieces = splitWords(text);
+    if (!pieces.length) continue;
+    const first = kara.words.length;
+    const spans = pieces.map((p) => {
+      const word = { norm: p.norm, raw: p.raw, els: [], line };
+      kara.words.push(word);
+      return word;
+    });
+    let cursor = 0;
+    let wi = 0;
+    for (const holder of holders) {
+      const chunk = holder.textContent;
+      const start = cursor;
+      const end = cursor + chunk.length;
+      holder.textContent = "";
+      let at = start;
+      while (wi < pieces.length && pieces[wi].end <= start) wi++;
+      let local = wi;
+      while (local < pieces.length && pieces[local].start < end) {
+        const p = pieces[local];
+        if (p.start > at) holder.append(chunk.slice(at - start, Math.min(p.start, end) - start));
+        const a = Math.max(p.start, start);
+        const b = Math.min(p.end, end);
+        if (b > a) {
+          const span = document.createElement("span");
+          span.className = "kw";
+          span.textContent = text.slice(a, b);
+          holder.append(span);
+          spans[local].els.push(span);
+        }
+        at = Math.max(at, b);
+        if (p.end <= end) local++;
+        else break;
+      }
+      if (at < end) holder.append(chunk.slice(at - start));
+      wi = local;
+      cursor = end;
+    }
+    kara.lines.push({ el: line, first, last: kara.words.length - 1 });
+  }
+  if (kara.index >= kara.words.length) kara.index = Math.max(0, kara.words.length - 1);
+}
+
+function lineIndexOf(wordIndex) {
+  const i = kara.lines.findIndex((l) => wordIndex >= l.first && wordIndex <= l.last);
+  return i < 0 ? 0 : i;
+}
+
+function paintKaraoke(scroll) {
+  kara.words.forEach((w, i) => {
+    for (const el of w.els) {
+      el.classList.toggle("sung", i < kara.index);
+      el.classList.toggle("now", i === kara.index);
+    }
+  });
+  const li = lineIndexOf(kara.index);
+  kara.lines.forEach((l, i) => l.el.classList.toggle("kara-line", i === li));
+  const line = kara.lines[li];
+  if (scroll && line) line.el.scrollIntoView({ block: "center", behavior: "smooth" });
+}
+
+function updateKaraUi() {
+  const mic = document.getElementById("kara-mic");
+  if (mic) {
+    mic.textContent = kara.listening ? "Microfone ouvindo" : "Microfone parado";
+    mic.classList.toggle("is-live", kara.listening);
+  }
+  const note = document.getElementById("kara-note");
+  if (note) note.textContent = kara.note;
+}
+
+function stopRec() {
+  const rec = kara.rec;
+  kara.rec = null;
+  kara.listening = false;
+  if (kara.restart) { clearTimeout(kara.restart); kara.restart = 0; }
+  if (rec) { try { rec.onend = null; rec.stop(); } catch { /* já parou */ } }
+}
+
+function startRec() {
+  const Rec = SpeechRec();
+  if (!kara.on || !kara.useMic || !Rec) return;
+  stopRec();
+  const rec = new Rec();
+  rec.lang = "pt-BR";
+  rec.continuous = true;
+  rec.interimResults = true;
+  rec.onresult = (ev) => {
+    let text = "";
+    for (let i = 0; i < ev.results.length; i++) text += ev.results[i][0].transcript + " ";
+    const heard = splitWords(text).map((w) => w.norm);
+    const next = alignHeard(kara.words.map((w) => w.norm), kara.index, heard);
+    if (next == null || next < kara.index) return;
+    const lineChanged = lineIndexOf(next) !== lineIndexOf(kara.index);
+    kara.index = next;
+    kara.lastMatch = Date.now();
+    kara.note = "Acompanhando o canto.";
+    paintKaraoke(lineChanged);
+    updateKaraUi();
+  };
+  rec.onerror = (ev) => {
+    if (ev.error === "not-allowed" || ev.error === "service-not-allowed") {
+      kara.useMic = false;
+      kara.note = "Microfone bloqueado. Seguindo o BPM.";
+      updateKaraUi();
+    }
+  };
+  rec.onend = () => {
+    kara.listening = false;
+    kara.rec = null;
+    updateKaraUi();
+    if (kara.on && kara.useMic) kara.restart = setTimeout(startRec, 280);
+  };
+  kara.rec = rec;
+  try { rec.start(); kara.listening = true; }
+  catch { kara.listening = false; }
+  updateKaraUi();
+}
+
+function lineDurationMs(line) {
+  const bpm = songBpm();
+  let syl = 0;
+  for (let i = line.first; i <= line.last; i++) syl += syllables(kara.words[i].raw);
+  return Math.max(1600, syl * (60000 / bpm));
+}
+
+function karaClock() {
+  if (!kara.on || !kara.lines.length) return;
+  const micFresh = kara.useMic && Date.now() - kara.lastMatch < 4500;
+  if (micFresh) { kara.lineStarted = performance.now(); return; }
+  if (kara.useMic && kara.note !== "Microfone bloqueado. Seguindo o BPM.") {
+    kara.note = "Sem encaixe na letra. Seguindo o BPM.";
+    updateKaraUi();
+  }
+  const li = lineIndexOf(kara.index);
+  const line = kara.lines[li];
+  const dur = lineDurationMs(line);
+  const t = (performance.now() - kara.lineStarted) / dur;
+  if (t >= 1) {
+    if (li >= kara.lines.length - 1) { kara.index = line.last; paintKaraoke(false); return; }
+    kara.index = kara.lines[li + 1].first;
+    kara.lineStarted = performance.now();
+    paintKaraoke(true);
+    return;
+  }
+  const span = line.last - line.first;
+  const next = line.first + Math.min(span, Math.floor(t * (span + 1)));
+  if (next !== kara.index) { kara.index = next; paintKaraoke(false); }
+}
+
+function startBpmClock() {
+  stopBpmClock();
+  kara.lineStarted = performance.now();
+  kara.timer = setInterval(karaClock, 200);
+}
+function stopBpmClock() {
+  if (kara.timer) clearInterval(kara.timer);
+  kara.timer = 0;
+}
+
+function karaStart() {
+  if (!state.current || state.current.meta.placeholder) return;
+  autoStop();
+  kara.on = true;
+  kara.index = 0;
+  kara.lastMatch = 0;
+  kara.note = SpeechRec() ? "Pedindo o microfone…" : "Sem reconhecimento de voz. Seguindo o BPM.";
+  kara.useMic = Boolean(SpeechRec());
+  refreshSong();
+  paintKaraoke(true);
+  startBpmClock();
+  if (kara.useMic) startRec();
+}
+
+function karaStopSoft() {
+  kara.on = false;
+  kara.useMic = false;
+  stopRec();
+  stopBpmClock();
+  kara.words = [];
+  kara.lines = [];
+}
+function karaStop() {
+  karaStopSoft();
+  if (state.current) refreshSong();
+}
+
+function karaStep(dir) {
+  if (!kara.on || !kara.lines.length) return;
+  const li = Math.max(0, Math.min(kara.lines.length - 1, lineIndexOf(kara.index) + dir));
+  kara.index = kara.lines[li].first;
+  kara.lineStarted = performance.now();
+  kara.lastMatch = 0;
+  paintKaraoke(true);
+}
+
+function karaSetBpm(value) {
+  if (!state.current) return;
+  const n = Math.min(200, Math.max(40, Number(value) || 80));
+  store.set("bpm." + state.current.meta.id, n);
+  kara.lineStarted = performance.now();
 }
 
 /* =====================================================================
@@ -559,6 +798,7 @@ async function route() {
   const token = ++routeToken;
   autoStop();
   if (r.view === "home") {
+    karaStopSoft();
     wakeRelease();
     state.current = null;
     state.menu = null;
@@ -572,6 +812,7 @@ async function route() {
   try { song = await loadSong(meta); } catch (e) { app.innerHTML = `<div class="boot">Não foi possível carregar a música (${esc(e.message)}).</div>`; return; }
   if (token !== routeToken) return;
   const prev = state.current && state.current.meta.id === meta.id ? state.current : null;
+  if (!prev) karaStopSoft();
   state.lastOpened = meta.id;
   state.current = {
     meta,
@@ -693,7 +934,7 @@ document.addEventListener("click", (e) => {
   const el = e.target.closest("[data-action]");
   if (!el) {
     if (document.getElementById("key-modal")) return;
-    if (state.current && e.target.closest("#song-body")) autoToggle(); // toque na letra/cifra liga e desliga a rolagem
+    if (state.current && !kara.on && e.target.closest("#song-body")) autoToggle(); // toque na letra/cifra liga e desliga a rolagem
     return;
   }
   switch (el.dataset.action) {
@@ -716,6 +957,9 @@ document.addEventListener("click", (e) => {
     case "set-mode": setMode(el.dataset.mode); break;
     case "toggle-theme": toggleTheme(); break;
     case "auto-toggle": autoToggle(); break;
+    case "kara-toggle": if (kara.on) karaStop(); else karaStart(); break;
+    case "kara-prev": karaStep(-1); break;
+    case "kara-next": karaStep(1); break;
     case "speed-up": setSpeed(state.speed + 1); break;
     case "speed-down": setSpeed(state.speed - 1); break;
     case "reset-key": e.preventDefault(); setKey(state.current.initialDefaultKey || baseKey(state.current.meta)); break;
@@ -750,6 +994,7 @@ app.addEventListener("input", (e) => {
 });
 app.addEventListener("change", (e) => {
   if (e.target.id === "tom-select") { const v = e.target.value; e.target.blur(); setKey(v); }
+  if (e.target.id === "kara-bpm") karaSetBpm(e.target.value);
 });
 
 // Teclado / pedal de virar página (Bluetooth): Espaço, Seta ↓, Page Down, Seta →

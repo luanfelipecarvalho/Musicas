@@ -256,6 +256,21 @@ body.modal-open { overflow: hidden; }
   .key-modal-actions button { flex: 1; white-space: nowrap; }
 }
 
+/* Karaokê: destaca a letra, sem mexer nos acordes. */
+.kara-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.kara-go { min-height: 52px; padding: 0 22px; border: 0; border-radius: 16px; background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 18px; }
+.kara-go.is-stop { background: var(--text); color: var(--bg); }
+.kara-mic { font-size: 15px; font-weight: 700; color: var(--text-3); }
+.kara-mic.is-live { color: var(--spotify); }
+.kara-mic.is-live::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 50%; background: var(--spotify); }
+.kara-bpm { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; color: var(--text-2); }
+.kara-bpm input { width: 72px; height: 44px; border-radius: 12px; border: 1px solid var(--chip-line); background: var(--bg-elev); text-align: center; font-weight: 800; }
+.kara-step { min-height: 44px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--chip-line); background: var(--bg-elev); font-weight: 700; font-size: 14px; }
+.kara-note { flex: 1 1 180px; color: var(--text-3); font-size: 14px; }
+.kw.sung { color: var(--accent); }
+.kw.now { color: var(--accent-ink); background: var(--accent); border-radius: 4px; padding: 0 2px; }
+.kara-line { box-shadow: inset 4px 0 0 var(--accent); border-radius: 8px; }
+
 /* iPhone: o iPad (a partir de ~768) fica com o tamanho atual. Aqui só o telefone. */
 @media (max-width: 699px) {
   .home { --pad-x: 16px; }
@@ -319,4 +334,7 @@ body.modal-open { overflow: hidden; }
   .key-modal-card { padding: 20px 16px 16px; border-radius: 20px; }
   .key-modal-card h2 { font-size: 22px; margin-bottom: 16px; }
   .key-modal-actions button { font-size: 16px; }
+  .kara-go { min-height: 48px; font-size: 16px; padding: 0 16px; }
+  .kara-note { flex-basis: 100%; font-size: 13px; }
+  .kara-step { font-size: 13px; }
 }

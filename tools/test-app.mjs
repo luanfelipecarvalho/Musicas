@@ -633,6 +633,35 @@ for (const [label, vp] of [["390", { width: 390, height: 844 }], ["430", { width
 }
 
 
+await test("karaokê: destaca a letra, anda de linha e guarda o BPM, sem reconhecimento de voz", async () => {
+  const { ctx, page } = await newPage();
+  await page.addInitScript(() => {
+    Object.defineProperty(window, "SpeechRecognition", { configurable: true, value: undefined });
+    Object.defineProperty(window, "webkitSpeechRecognition", { configurable: true, value: undefined });
+  });
+  await page.goto(BASE + "#/song/boate-azul?mode=cifra");
+  await waitSong(page, "Boate Azul");
+  await page.waitForSelector(".cline");
+  ok(await page.$(".kara-go"), "botão karaokê");
+  await page.click("[data-action='kara-toggle']");
+  await page.waitForSelector(".kw.now");
+  ok((await page.$$(".cline .c")).length > 4, "cifras continuam visíveis");
+  const first = await page.$eval(".kw.now", (e) => e.textContent);
+  await page.click("[data-action='kara-next']");
+  const secondLine = await page.$eval(".kara-line .kw", (e) => e.textContent);
+  ok(secondLine !== first || (await page.$$(".kw.sung")).length > 0, "avançou a linha");
+  await page.fill("#kara-bpm", "96");
+  await page.dispatchEvent("#kara-bpm", "change");
+  eq(await page.evaluate(() => JSON.parse(localStorage.getItem("rep.bpm.boate-azul"))), 96);
+  await page.click("[data-action='kara-toggle']");
+  ok(!(await page.$(".kw")), "ao parar a letra volta ao normal");
+  await page.goto(BASE + "#/song/boate-azul?mode=cifra");
+  await waitSong(page, "Boate Azul");
+  await page.click("[data-action='kara-toggle']");
+  eq(await page.$eval("#kara-bpm", (e) => e.value), "96", "BPM salvo");
+  await ctx.close();
+});
+
 /* ------------------------------------------------------------ cabeçalho robusto */
 async function headerReport(page) {
   return page.evaluate(() => {
