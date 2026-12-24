@@ -659,8 +659,6 @@ function paintKaraoke(scroll) {
 function applyKaraTime(scroll) {
   if (!kara.lines.length) return;
   const time = karaNow() + kara.offset;
-  const last = [...kara.lines].reverse().find((l) => l.sync);
-  if (kara.playing && last && time >= (last.sync.end || last.sync.t) && state.current) markSung(state.current.meta.id);
   let li = 0;
   for (let i = 0; i < kara.lines.length; i++) {
     const sync = kara.lines[i].sync;
@@ -948,6 +946,7 @@ async function route() {
   wakeAcquire();
 }
 let pendingLeave = null;
+let leaveCleared = false;
 
 function keyChanged() {
   const c = state.current;
@@ -985,11 +984,62 @@ function showKeyModal() {
   document.body.classList.add("modal-open");
   el.querySelector(".save").focus({ preventScroll: true });
 }
+function leavePromptOpen() {
+  return !!(document.getElementById("key-modal") || document.getElementById("sung-modal"));
+}
+function needsSungAsk() {
+  const c = state.current;
+  return !!(c && openSessionData() && !songSung(c.meta.id));
+}
+function closeSungModal() {
+  document.getElementById("sung-modal")?.remove();
+  if (!document.getElementById("key-modal")) document.body.classList.remove("modal-open");
+}
+function showSungModal() {
+  if (document.getElementById("sung-modal") || !state.current) return;
+  autoStop();
+  const el = document.createElement("div");
+  el.id = "sung-modal";
+  el.className = "key-modal";
+  el.setAttribute("role", "dialog");
+  el.setAttribute("aria-modal", "true");
+  el.setAttribute("aria-labelledby", "sung-modal-title");
+  el.innerHTML = `
+    <div class="key-modal-card">
+      <h2 id="sung-modal-title">Esta música foi cantada?</h2>
+      <div class="key-modal-actions">
+        <button type="button" class="save" data-action="sung-yes">Foi cantada</button>
+        <button type="button" class="keep" data-action="sung-no">Não foi</button>
+      </div>
+    </div>`;
+  document.body.appendChild(el);
+  document.body.classList.add("modal-open");
+  el.querySelector(".save").focus({ preventScroll: true });
+}
+function confirmSungThen(proceed) {
+  if (!needsSungAsk()) { proceed(); return; }
+  if (document.getElementById("sung-modal")) return;
+  pendingLeave = proceed;
+  showSungModal();
+}
+function resolveSungModal(sung) {
+  const proceed = pendingLeave;
+  pendingLeave = null;
+  if (sung && state.current) markSung(state.current.meta.id);
+  closeSungModal();
+  if (proceed) proceed();
+}
 function confirmKeyThen(proceed) {
   if (!keyChanged()) { proceed(); return; }
   if (document.getElementById("key-modal")) return;
   pendingLeave = proceed;
   showKeyModal();
+}
+function confirmLeaveThen(proceed) {
+  confirmSungThen(() => confirmKeyThen(() => {
+    leaveCleared = true;
+    proceed();
+  }));
 }
 function resolveKeyModal(save) {
   const proceed = pendingLeave;
@@ -1007,24 +1057,28 @@ function resolveKeyModal(save) {
   if (proceed) proceed();
 }
 function onNavigate() {
-  if (document.getElementById("key-modal")) {
+  if (leavePromptOpen()) {
     if (state.lastHash && location.hash !== state.lastHash) history.pushState({ fromHome: true, repHold: true }, "", state.lastHash);
+    return;
+  }
+  if (leaveCleared) {
+    leaveCleared = false;
+    route();
     return;
   }
   if (location.hash === state.lastHash) return;
   const dest = parseHash();
   const sameSong = dest.view === "song" && state.current && dest.id === state.current.meta.id;
   // Trocar LETRA/CIFRA não é sair da música. Só pergunta ao ir para outra música ou para a Home.
-  if (!keyChanged() || sameSong) { route(); return; }
+  if (sameSong || (!keyChanged() && !needsSungAsk())) { route(); return; }
   const destHash = location.hash;
   const destState = history.state;
   const songHash = state.lastHash;
   history.pushState({ fromHome: true, repHold: true }, "", songHash || "#/");
-  pendingLeave = () => {
+  confirmLeaveThen(() => {
     history.replaceState(destState, "", destHash || "#/");
     route();
-  };
-  showKeyModal();
+  });
 }
 window.addEventListener("popstate", onNavigate);
 window.addEventListener("hashchange", onNavigate);
@@ -1055,7 +1109,7 @@ function setKey(k) {
 document.addEventListener("click", (e) => {
   const el = e.target.closest("[data-action]");
   if (!el) {
-    if (document.getElementById("key-modal")) return;
+    if (leavePromptOpen()) return;
     const line = e.target.closest(".cline, .lline");
     if (kara.on && line) { karaJumpLine(line); return; }
     if (state.current && !kara.on && e.target.closest("#song-body")) autoToggle(); // toque na letra/cifra liga e desliga a rolagem
@@ -1064,12 +1118,12 @@ document.addEventListener("click", (e) => {
   switch (el.dataset.action) {
     case "open-song": e.preventDefault(); openSong(el.dataset.id); break;
     case "back":
-    case "home": confirmKeyThen(goHome); break;
+    case "home": confirmLeaveThen(goHome); break;
     case "next": {
       // O destino é o da lista agora. Salvar o tom reordena a Home e não pode mudar esta ida.
       const dest = state.current && nextOf(state.current.meta.id);
       const mode = state.current && state.current.mode;
-      confirmKeyThen(() => {
+      confirmLeaveThen(() => {
         if (!dest) return;
         autoStop();
         nav("/song/" + encodeURIComponent(dest.id) + "?mode=" + mode, { replace: true });
@@ -1078,6 +1132,8 @@ document.addEventListener("click", (e) => {
     }
     case "save-default-key": resolveKeyModal(true); break;
     case "keep-default-key": resolveKeyModal(false); break;
+    case "sung-yes": resolveSungModal(true); break;
+    case "sung-no": resolveSungModal(false); break;
     case "set-mode": setMode(el.dataset.mode); break;
     case "toggle-theme": toggleTheme(); break;
     case "auto-toggle": autoToggle(); break;
@@ -1134,7 +1190,7 @@ app.addEventListener("change", (e) => {
 
 // Teclado / pedal de virar página (Bluetooth): Espaço, Seta ↓, Page Down, Seta →
 window.addEventListener("keydown", (e) => {
-  if (document.getElementById("key-modal")) return;
+  if (leavePromptOpen()) return;
   if (!state.current) return;
   if (!(e.key === " " || e.key === "ArrowDown" || e.key === "PageDown" || e.key === "ArrowRight")) return;
   const t = e.target;
