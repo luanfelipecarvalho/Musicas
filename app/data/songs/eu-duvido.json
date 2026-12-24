@@ -1,0 +1,558 @@
+{
+ "id": "eu-duvido",
+ "title": "Eu Duvido",
+ "artist": "Eduardo Costa",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "D",
+ "chorusFirstLine": "Você pode revirar o mundo",
+ "spotifyTrackId": null,
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/eduardo-costa/eu-duvido/",
+  "letras": "https://www.letras.mus.br/eduardo-costa/428437/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-24T23:03:16.517Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "D",
+       "col": 12
+      },
+      {
+       "chord": "A",
+       "col": 15
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Você pode revirar o mundo",
+    "Que não vai achar ninguém melhor que eu",
+    "Coração tá de ponta-cabeça",
+    "Não entende como te perdeu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "Você pode revirar o mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Que não vai achar ninguém melhor que eu"
+    },
+    {
+     "chords": [],
+     "lyric": "Coração tá de ponta-cabeça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Não entende como te perdeu"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Tenho a sensação de estar vivendo",
+    "Uma cena louca em filme de terror",
+    "Sinto que também está sofrendo",
+    "A mesma saudade, o mesmo mal de amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "Tenho a sensação de estar vivendo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "Uma cena louca em filme de terror"
+    },
+    {
+     "chords": [],
+     "lyric": "Sinto que também está sofrendo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "A mesma saudade, o mesmo mal de amor"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Eu duvido",
+    "Que você não me ama, eu duvido",
+    "No calor dessa cama, eu duvido",
+    "Que, em seus sonhos, não chamam por mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "Eu duvido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Que você não me ama, eu duvido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "No calor dessa cama, eu duvido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 13
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "Que, em seus sonhos, não chamam por mim"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Acredito",
+    "Que a paixão não morreu, acredito",
+    "Seu desejo sou eu, acredito",
+    "Toda briga de amor é assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "Acredito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Que a paixão não morreu, acredito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": "Seu desejo sou eu, acredito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Toda briga de amor é assim"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Você pode revirar o mundo",
+    "Que não vai achar ninguém melhor que eu",
+    "Coração tá de ponta-cabeça",
+    "Não entende como te perdeu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 0
+      }
+     ],
+     "lyric": "Você pode revirar o mundo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 26
+      }
+     ],
+     "lyric": "Que não vai achar ninguém melhor que eu"
+    },
+    {
+     "chords": [],
+     "lyric": "Coração tá de ponta-cabeça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 20
+      }
+     ],
+     "lyric": "Não entende como te perdeu"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Tenho a sensação de estar vivendo",
+    "Uma cena louca em filme de terror",
+    "Sinto que também está sofrendo",
+    "A mesma saudade, o mesmo mal de amor"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "Tenho a sensação de estar vivendo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "Uma cena louca em filme de terror"
+    },
+    {
+     "chords": [],
+     "lyric": "Sinto que também está sofrendo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "A mesma saudade, o mesmo mal de amor"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Eu duvido",
+    "Que você não me ama, eu duvido",
+    "No calor dessa cama, eu duvido",
+    "Que, em seus sonhos, não chamam por mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "Eu duvido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Que você não me ama, eu duvido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "No calor dessa cama, eu duvido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 13
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "Que, em seus sonhos, não chamam por mim"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Acredito",
+    "Que a paixão não morreu, acredito",
+    "Seu desejo sou eu, acredito",
+    "Toda briga de amor é assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "Acredito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Que a paixão não morreu, acredito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": "Seu desejo sou eu, acredito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Toda briga de amor é assim"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Eu duvido",
+    "Que você não me ama, eu duvido",
+    "No calor dessa cama, eu duvido",
+    "Que, em seus sonhos, não chamam por mim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "Eu duvido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 24
+      }
+     ],
+     "lyric": "Que você não me ama, eu duvido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "No calor dessa cama, eu duvido"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A7",
+       "col": 13
+      },
+      {
+       "chord": "D",
+       "col": 36
+      }
+     ],
+     "lyric": "Que, em seus sonhos, não chamam por mim"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Acredito",
+    "Que a paixão não morreu, acredito",
+    "Seu desejo sou eu, acredito",
+    "Toda briga de amor é assim",
+    "É assim"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      }
+     ],
+     "lyric": "Acredito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 25
+      }
+     ],
+     "lyric": "Que a paixão não morreu, acredito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": "Seu desejo sou eu, acredito"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 5
+      },
+      {
+       "chord": "A",
+       "col": 14
+      },
+      {
+       "chord": "D",
+       "col": 21
+      }
+     ],
+     "lyric": "Toda briga de amor é assim"
+    },
+    {
+     "chords": [
+      {
+       "chord": "D",
+       "col": 2
+      }
+     ],
+     "lyric": "É assim"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "id": "to-indo-embora",
+ "title": "Tô Indo Embora (part. Di Paullo e Paulino)",
+ "artist": "Eduardo Costa",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "O que eu não tenho em casa",
+ "spotifyTrackId": null,
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/eduardo-costa/to-indo-embora/",
+  "letras": "https://www.letras.mus.br/eduardo-costa/385862/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-24T23:03:26.906Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 6
+      },
+      {
+       "chord": "B7",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      },
+      {
+       "chord": "E",
+       "col": 6
+      },
+      {
+       "chord": "B7",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 13
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "O que eu não tenho em casa",
+    "Ah, eu encontro em outros braços",
+    "Até pareço um menino",
+    "Quando a outra me dá um abraço"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 13
+      },
+      {
+       "chord": "E",
+       "col": 22
+      }
+     ],
+     "lyric": "O que eu não tenho em casa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 26
+      }
+     ],
+     "lyric": "Ah, eu encontro em outros braços"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 14
+      }
+     ],
+     "lyric": "Até pareço um menino"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 24
+      }
+     ],
+     "lyric": "Quando a outra me dá um abraço"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Quem não tem amor em casa",
+    "Vai se ajeitar na rua",
+    "Se você não tem pra dar",
+    "Sei que a culpa não é sua"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "Quem não tem amor em casa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Vai se ajeitar na rua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Se você não tem pra dar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 22
+      }
+     ],
+     "lyric": "Sei que a culpa não é sua"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Mas, por favor, me entenda",
+    "Não estou te traindo",
+    "Eu só quero um carinho",
+    "E você não tem pra dar",
+    "Fui buscar o que eu não tinha",
+    "Em outros braços"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E5/C#",
+       "col": 9
+      },
+      {
+       "chord": "B7",
+       "col": 19
+      }
+     ],
+     "lyric": "Mas, por favor, me entenda"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 13
+      }
+     ],
+     "lyric": "Não estou te traindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 15
+      }
+     ],
+     "lyric": "Eu só quero um carinho"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 11
+      }
+     ],
+     "lyric": "E você não tem pra dar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 24
+      }
+     ],
+     "lyric": "Fui buscar o que eu não tinha"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 10
+      }
+     ],
+     "lyric": "Em outros braços"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Tô indo embora, um abraço",
+    "Tem alguém a me esperar",
+    "Quem não tem amor em casa",
+    "Vai se ajeitar na rua",
+    "Se você não tem pra dar",
+    "Sei que a culpa não é sua"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 8
+      },
+      {
+       "chord": "E",
+       "col": 19
+      }
+     ],
+     "lyric": "Tô indo embora, um abraço"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 4
+      },
+      {
+       "chord": "E",
+       "col": 16
+      }
+     ],
+     "lyric": "Tem alguém a me esperar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 9
+      },
+      {
+       "chord": "E",
+       "col": 21
+      }
+     ],
+     "lyric": "Quem não tem amor em casa"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 7
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Vai se ajeitar na rua"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 20
+      }
+     ],
+     "lyric": "Se você não tem pra dar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B7",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 22
+      }
+     ],
+     "lyric": "Sei que a culpa não é sua"
+    }
+   ]
+  }
+ ]
+}
