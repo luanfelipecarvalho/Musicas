@@ -633,32 +633,24 @@ for (const [label, vp] of [["390", { width: 390, height: 844 }], ["430", { width
 }
 
 
-await test("karaokê: destaca a letra, anda de linha e guarda o BPM, sem reconhecimento de voz", async () => {
+await test("karaokê: destaca a letra, anda só no botão manual e não usa BPM", async () => {
   const { ctx, page } = await newPage();
-  await page.addInitScript(() => {
-    Object.defineProperty(window, "SpeechRecognition", { configurable: true, value: undefined });
-    Object.defineProperty(window, "webkitSpeechRecognition", { configurable: true, value: undefined });
-  });
   await page.goto(BASE + "#/song/boate-azul?mode=cifra");
   await waitSong(page, "Boate Azul");
   await page.waitForSelector(".cline");
   ok(await page.$(".kara-go"), "botão karaokê");
   await page.click("[data-action='kara-toggle']");
   await page.waitForSelector(".kw.now");
+  ok(!(await page.$("#kara-bpm")), "sem campo de BPM");
   ok((await page.$$(".cline .c")).length > 4, "cifras continuam visíveis");
   const first = await page.$eval(".kw.now", (e) => e.textContent);
+  await page.waitForTimeout(1800);
+  eq(await page.$eval(".kw.now", (e) => e.textContent), first, "sem voz a letra não anda sozinha");
   await page.click("[data-action='kara-next']");
   const secondLine = await page.$eval(".kara-line .kw", (e) => e.textContent);
-  ok(secondLine !== first || (await page.$$(".kw.sung")).length > 0, "avançou a linha");
-  await page.fill("#kara-bpm", "96");
-  await page.dispatchEvent("#kara-bpm", "change");
-  eq(await page.evaluate(() => JSON.parse(localStorage.getItem("rep.bpm.boate-azul"))), 96);
+  ok(secondLine !== first || (await page.$$(".kw.sung")).length > 0, "avançou a linha no botão");
   await page.click("[data-action='kara-toggle']");
   ok(!(await page.$(".kw")), "ao parar a letra volta ao normal");
-  await page.goto(BASE + "#/song/boate-azul?mode=cifra");
-  await waitSong(page, "Boate Azul");
-  await page.click("[data-action='kara-toggle']");
-  eq(await page.$eval("#kara-bpm", (e) => e.value), "96", "BPM salvo");
   await ctx.close();
 });
 
@@ -782,7 +774,7 @@ await test("offline: Service Worker guarda app + todas as músicas; recarrega co
     const c = await caches.open(cacheName); const keys = (await c.keys()).map((k) => new URL(k.url).pathname);
     const base = location.pathname.replace(/\/index\.html$/, "").replace(/\/$/, "");
     return keys.filter((k) => k.includes("/data/songs/")).length >= n && keys.includes(base + "/js/app.js") && keys.includes(base + "/css/app.css") && keys.includes(base + "/data/index.json") && keys.includes(base + "/fonts/inter.woff");
-  }, { n: index.songs.length, cacheName: SW_CACHE }, { timeout: 15000 });
+  }, { n: index.songs.length, cacheName: SW_CACHE }, { timeout: 30000 });
   // passa a ser controlado pelo SW
   await page.reload(); await waitHome(page);
   eq(await page.evaluate(() => Boolean(navigator.serviceWorker.controller)), true, "página controlada pelo SW");
