@@ -639,6 +639,7 @@ await test("karaokê: segue o tempo da letra, pausa, atrasa e avisa quando não 
   await waitSong(page, "Boate Azul");
   await page.waitForSelector(".cline");
   await page.click("[data-action='kara-toggle']");
+  await page.click("[data-action='session-open-sing']");
   await page.waitForSelector(".kw.now");
   ok((await page.$$(".cline .c")).length > 4, "cifras continuam visíveis");
   await page.click("[data-action='kara-play']");
@@ -654,6 +655,29 @@ await test("karaokê: segue o tempo da letra, pausa, atrasa e avisa quando não 
   await waitSong(page, "Evidências");
   await page.click("[data-action='kara-toggle']");
   ok((await page.textContent(".kara-note")).includes("Não há letra sincronizada"), "aviso sem letra sincronizada");
+  await ctx.close();
+});
+
+await test("sessão: karaokê pede sessão, marca a música no fim e oculta a já cantada", async () => {
+  const { ctx, page } = await newPage();
+  await page.goto(BASE + "#/song/boate-azul?mode=letra");
+  await waitSong(page, "Boate Azul");
+  await page.click("[data-action='kara-toggle']");
+  ok((await page.textContent(".kara-bar")).includes("abra uma sessão"), "pede sessão");
+  await page.fill("#session-name", "Noite");
+  await page.click("[data-action='session-open-sing']");
+  await page.click("[data-action='kara-play']");
+  await page.waitForFunction(() => (JSON.parse(localStorage.getItem("rep.session.open") || "null")?.sung || []).includes("boate-azul"), null, { timeout: 8000 });
+  await page.click('[data-action="back"]');
+  await waitHome(page);
+  ok(await page.$(".sung-mark"), "marcador na lista");
+  await page.click("[data-action='session-hide']");
+  ok(!(await page.$('.row[data-id="boate-azul"]')), "oculta a já cantada");
+  await page.click("[data-action='session-hide']");
+  await page.click("[data-action='session-end']");
+  ok(!(await page.$(".sung-mark")), "encerrar zera o marcador");
+  const hist = await page.evaluate(() => JSON.parse(localStorage.getItem("rep.session.history") || "[]"));
+  ok(hist[0]?.sung?.includes("boate-azul"), "histórico guarda a música");
   await ctx.close();
 });
 
