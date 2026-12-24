@@ -1,6 +1,7 @@
 import { store } from "./store.js";
 import { keyList, semitonesBetween, preferFlats, transposeChord } from "./transpose.js";
-import { alignHeard, splitWords, syllables } from "./karaoke.js";
+import { alignHeard, splitWords } from "./karaoke.js";
+import { attachMic, ensureModel, makeAudioContext, openRecognizer, requestMic } from "./listen.js";
 
 // Arquivos do app, relativos à pasta do próprio script (funciona em / e em /Musicas/).
 const asset = (p) => new URL("../" + p, import.meta.url).href;
@@ -388,22 +389,26 @@ function songHeader() {
     ${karaBar()}`;
 }
 
-function songBpm() {
-  const id = state.current?.meta?.id;
-  const n = Number(store.get("bpm." + id, 80));
-  return Math.min(200, Math.max(40, Number.isFinite(n) ? n : 80));
+function karaStatus() {
+  if (!kara.on) return "";
+  if (kara.listening && !kara.hearing) return "Não estou ouvindo";
+  if (kara.listening) return "Ouvindo";
+  return kara.note || "Preparando o microfone…";
 }
 function karaBar() {
   if (!kara.on) {
-    return `<div class="kara-bar"><button type="button" class="kara-go" data-action="kara-toggle">Karaokê</button><span class="kara-note">Ouve o canto e marca a letra. Não toca a música.</span></div>`;
+    return `<div class="kara-bar"><button type="button" class="kara-go" data-action="kara-toggle">Karaokê</button><span class="kara-note">Ouve o canto no aparelho e marca a letra. Não toca a música.</span></div>`;
   }
+  const status = karaStatus();
+  const silent = status === "Não estou ouvindo";
   return `<div class="kara-bar is-on">
     <button type="button" class="kara-go is-stop" data-action="kara-toggle">Parar</button>
-    <span class="kara-mic${kara.listening ? " is-live" : ""}" id="kara-mic">${kara.listening ? "Microfone ouvindo" : "Microfone parado"}</span>
-    <label class="kara-bpm">BPM <input id="kara-bpm" type="number" min="40" max="200" inputmode="numeric" value="${songBpm()}" /></label>
+    <span class="kara-mic${kara.listening ? " is-live" : ""}${silent ? " is-silent" : ""}" id="kara-mic">${esc(status)}</span>
+    <span class="kara-meter" id="kara-meter" aria-label="Nível do microfone"><i style="width:${Math.round(Math.min(1, kara.level * 4) * 100)}%"></i></span>
     <button type="button" class="kara-step" data-action="kara-prev">Linha anterior</button>
     <button type="button" class="kara-step" data-action="kara-next">Próxima linha</button>
-    <span class="kara-note" id="kara-note">${esc(kara.note)}</span>
+    <span class="kara-note" id="kara-note">${esc(kara.listening ? "A letra só anda quando reconhece o canto." : kara.note)}</span>
+    ${kara.progress < 1 ? `<span class="kara-progress" id="kara-progress"><i style="width:${Math.round(kara.progress * 100)}%"></i></span>` : ""}
   </div>`;
 }
 
@@ -467,9 +472,12 @@ function refreshSong() {
   if (kara.on) { armLyricWords(); paintKaraoke(false); }
 }
 
-/* Karaokê: microfone quando dá; BPM quando o reconhecimento falta ou perde o fio. */
-const kara = { on: false, listening: false, useMic: false, rec: null, words: [], lines: [], index: 0, note: "", lastMatch: 0, timer: 0, lineStarted: 0, restart: 0 };
-const SpeechRec = () => window.SpeechRecognition || window.webkitSpeechRecognition || null;
+/* Karaokê: a letra só avança quando o reconhecimento no aparelho ouve o canto. */
+const kara = {
+  on: false, listening: false, hearing: false, level: 0, progress: 1,
+  words: [], lines: [], index: 0, note: "", quietSince: 0,
+  stream: null, ctx: null, detach: null, model: null, rec: null, boot: 0,
+};
 
 function armLyricWords() {
   const body = document.getElementById("song-body");
@@ -544,124 +552,136 @@ function paintKaraoke(scroll) {
 
 function updateKaraUi() {
   const mic = document.getElementById("kara-mic");
+  const status = karaStatus();
   if (mic) {
-    mic.textContent = kara.listening ? "Microfone ouvindo" : "Microfone parado";
-    mic.classList.toggle("is-live", kara.listening);
+    mic.textContent = status;
+    mic.classList.toggle("is-live", kara.listening && kara.hearing);
+    mic.classList.toggle("is-silent", status === "Não estou ouvindo");
   }
+  const meter = document.querySelector("#kara-meter i");
+  if (meter) meter.style.width = Math.round(Math.min(1, kara.level * 4) * 100) + "%";
   const note = document.getElementById("kara-note");
-  if (note) note.textContent = kara.note;
+  if (note) note.textContent = kara.listening ? "A letra só anda quando reconhece o canto." : kara.note;
+  const prog = document.getElementById("kara-progress");
+  if (prog) {
+    prog.hidden = kara.progress >= 1;
+    const bar = prog.querySelector("i");
+    if (bar) bar.style.width = Math.round(kara.progress * 100) + "%";
+  }
 }
 
-function stopRec() {
-  const rec = kara.rec;
+function songGrammar() {
+  const song = state.current?.song;
+  const words = new Set();
+  if (!song) return [];
+  const take = (text) => {
+    for (const w of String(text || "").toLowerCase().match(/[a-zà-ÿ0-9]+/g) || []) words.add(w);
+  };
+  for (const p of song.parts || []) {
+    for (const t of p.lyricsLines || []) take(t);
+    for (const l of p.chordLines || []) take(l.lyric);
+  }
+  return [...words];
+}
+
+function onHeard(text) {
+  if (!kara.on || !kara.words.length) return;
+  const heard = splitWords(text).map((w) => w.norm);
+  const next = alignHeard(kara.words.map((w) => w.norm), kara.index, heard);
+  if (next == null || next < kara.index) return;
+  const lineChanged = lineIndexOf(next) !== lineIndexOf(kara.index);
+  kara.index = next;
+  paintKaraoke(lineChanged);
+}
+
+function releaseMic() {
+  if (kara.detach) kara.detach();
+  kara.detach = null;
+  if (kara.rec) { try { kara.rec.remove(); } catch { /* já removido */ } }
   kara.rec = null;
+  if (kara.model) { try { kara.model.terminate(); } catch { /* já parado */ } }
+  kara.model = null;
+  if (kara.stream) kara.stream.getTracks().forEach((t) => t.stop());
+  kara.stream = null;
+  if (kara.ctx) { try { kara.ctx.close(); } catch { /* já fechado */ } }
+  kara.ctx = null;
   kara.listening = false;
-  if (kara.restart) { clearTimeout(kara.restart); kara.restart = 0; }
-  if (rec) { try { rec.onend = null; rec.stop(); } catch { /* já parou */ } }
-}
-
-function startRec() {
-  const Rec = SpeechRec();
-  if (!kara.on || !kara.useMic || !Rec) return;
-  stopRec();
-  const rec = new Rec();
-  rec.lang = "pt-BR";
-  rec.continuous = true;
-  rec.interimResults = true;
-  rec.onresult = (ev) => {
-    let text = "";
-    for (let i = 0; i < ev.results.length; i++) text += ev.results[i][0].transcript + " ";
-    const heard = splitWords(text).map((w) => w.norm);
-    const next = alignHeard(kara.words.map((w) => w.norm), kara.index, heard);
-    if (next == null || next < kara.index) return;
-    const lineChanged = lineIndexOf(next) !== lineIndexOf(kara.index);
-    kara.index = next;
-    kara.lastMatch = Date.now();
-    kara.note = "Acompanhando o canto.";
-    paintKaraoke(lineChanged);
-    updateKaraUi();
-  };
-  rec.onerror = (ev) => {
-    if (ev.error === "not-allowed" || ev.error === "service-not-allowed") {
-      kara.useMic = false;
-      kara.note = "Microfone bloqueado. Seguindo o BPM.";
-      updateKaraUi();
-    }
-  };
-  rec.onend = () => {
-    kara.listening = false;
-    kara.rec = null;
-    updateKaraUi();
-    if (kara.on && kara.useMic) kara.restart = setTimeout(startRec, 280);
-  };
-  kara.rec = rec;
-  try { rec.start(); kara.listening = true; }
-  catch { kara.listening = false; }
-  updateKaraUi();
-}
-
-function lineDurationMs(line) {
-  const bpm = songBpm();
-  let syl = 0;
-  for (let i = line.first; i <= line.last; i++) syl += syllables(kara.words[i].raw);
-  return Math.max(1600, syl * (60000 / bpm));
-}
-
-function karaClock() {
-  if (!kara.on || !kara.lines.length) return;
-  const micFresh = kara.useMic && Date.now() - kara.lastMatch < 4500;
-  if (micFresh) { kara.lineStarted = performance.now(); return; }
-  if (kara.useMic && kara.note !== "Microfone bloqueado. Seguindo o BPM.") {
-    kara.note = "Sem encaixe na letra. Seguindo o BPM.";
-    updateKaraUi();
-  }
-  const li = lineIndexOf(kara.index);
-  const line = kara.lines[li];
-  const dur = lineDurationMs(line);
-  const t = (performance.now() - kara.lineStarted) / dur;
-  if (t >= 1) {
-    if (li >= kara.lines.length - 1) { kara.index = line.last; paintKaraoke(false); return; }
-    kara.index = kara.lines[li + 1].first;
-    kara.lineStarted = performance.now();
-    paintKaraoke(true);
-    return;
-  }
-  const span = line.last - line.first;
-  const next = line.first + Math.min(span, Math.floor(t * (span + 1)));
-  if (next !== kara.index) { kara.index = next; paintKaraoke(false); }
-}
-
-function startBpmClock() {
-  stopBpmClock();
-  kara.lineStarted = performance.now();
-  kara.timer = setInterval(karaClock, 200);
-}
-function stopBpmClock() {
-  if (kara.timer) clearInterval(kara.timer);
-  kara.timer = 0;
+  kara.hearing = false;
+  kara.level = 0;
 }
 
 function karaStart() {
   if (!state.current || state.current.meta.placeholder) return;
   autoStop();
+  // O iPad só libera microfone e áudio se o pedido sair direto do toque.
+  const mic = requestMic();
+  const ctx = makeAudioContext();
+  const resumed = ctx.resume();
   kara.on = true;
   kara.index = 0;
-  kara.lastMatch = 0;
-  kara.note = SpeechRec() ? "Pedindo o microfone…" : "Sem reconhecimento de voz. Seguindo o BPM.";
-  kara.useMic = Boolean(SpeechRec());
+  kara.progress = 0;
+  kara.note = "Pedindo o microfone…";
+  kara.ctx = ctx;
+  const boot = ++kara.boot;
   refreshSong();
   paintKaraoke(true);
-  startBpmClock();
-  if (kara.useMic) startRec();
+  karaBoot(boot, mic, ctx, resumed);
+}
+
+async function karaBoot(boot, mic, ctx, resumed) {
+  try {
+    const stream = await mic;
+    await resumed;
+    if (!kara.on || boot !== kara.boot) { stream.getTracks().forEach((t) => t.stop()); return; }
+    kara.stream = stream;
+    kara.note = "Microfone ligado. Preparando o reconhecimento…";
+    updateKaraUi();
+    const blob = await ensureModel((p) => {
+      if (boot !== kara.boot) return;
+      kara.progress = p;
+      kara.note = p < 1 ? "Baixando o reconhecimento " + Math.round(p * 100) + "%" : "Abrindo o reconhecimento…";
+      updateKaraUi();
+    });
+    if (!kara.on || boot !== kara.boot) return;
+    kara.note = "Abrindo o reconhecimento…";
+    kara.progress = 1;
+    updateKaraUi();
+    const opened = await openRecognizer(blob, songGrammar(), onHeard);
+    if (!kara.on || boot !== kara.boot) { opened.model.terminate(); return; }
+    kara.model = opened.model;
+    kara.rec = opened.rec;
+    kara.detach = await attachMic(ctx, stream, opened.rec, (level) => {
+      if (!kara.on || boot !== kara.boot) return;
+      kara.level = level;
+      if (level >= 0.02) { kara.hearing = true; kara.quietSince = 0; }
+      else {
+        if (!kara.quietSince) kara.quietSince = Date.now();
+        if (Date.now() - kara.quietSince > 700) kara.hearing = false;
+      }
+      updateKaraUi();
+    });
+    kara.listening = true;
+    kara.quietSince = Date.now();
+    kara.hearing = false;
+    updateKaraUi();
+  } catch (err) {
+    if (!kara.on || boot !== kara.boot) return;
+    kara.listening = false;
+    kara.note = err && err.name === "NotAllowedError"
+      ? "Microfone bloqueado. Libere o microfone para este app."
+      : "Não consegui abrir o microfone ou o reconhecimento.";
+    updateKaraUi();
+  }
 }
 
 function karaStopSoft() {
   kara.on = false;
-  kara.useMic = false;
-  stopRec();
-  stopBpmClock();
+  kara.boot++;
+  releaseMic();
   kara.words = [];
   kara.lines = [];
+  kara.progress = 1;
+  kara.note = "";
 }
 function karaStop() {
   karaStopSoft();
@@ -672,16 +692,7 @@ function karaStep(dir) {
   if (!kara.on || !kara.lines.length) return;
   const li = Math.max(0, Math.min(kara.lines.length - 1, lineIndexOf(kara.index) + dir));
   kara.index = kara.lines[li].first;
-  kara.lineStarted = performance.now();
-  kara.lastMatch = 0;
   paintKaraoke(true);
-}
-
-function karaSetBpm(value) {
-  if (!state.current) return;
-  const n = Math.min(200, Math.max(40, Number(value) || 80));
-  store.set("bpm." + state.current.meta.id, n);
-  kara.lineStarted = performance.now();
 }
 
 /* =====================================================================
@@ -994,7 +1005,6 @@ app.addEventListener("input", (e) => {
 });
 app.addEventListener("change", (e) => {
   if (e.target.id === "tom-select") { const v = e.target.value; e.target.blur(); setKey(v); }
-  if (e.target.id === "kara-bpm") karaSetBpm(e.target.value);
 });
 
 // Teclado / pedal de virar página (Bluetooth): Espaço, Seta ↓, Page Down, Seta →

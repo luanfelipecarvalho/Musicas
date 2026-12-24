@@ -1,10 +1,10 @@
 /* Service worker do Repertório: guarda o app e TODAS as músicas para uso 100% offline.
    Mudou algum arquivo do app? Aumente VERSION para os aparelhos pegarem a versão nova. */
-const VERSION = "v11";
+const VERSION = "v12";
 const CACHE = "repertorio-" + VERSION;
 const SHELL = [
   "./", "index.html", "manifest.webmanifest",
-  "css/app.css", "js/app.js", "js/store.js", "js/transpose.js", "js/karaoke.js",
+  "css/app.css", "js/app.js", "js/store.js", "js/transpose.js", "js/karaoke.js", "js/listen.js", "js/vendor/vosk.js",
   "fonts/inter.woff", "fonts/jetbrains-mono.woff",
   "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
 ];
