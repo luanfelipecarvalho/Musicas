@@ -93,13 +93,55 @@ const keyRank = (k) => {
 const byTitle = (a, b) => a.title.localeCompare(b.title, "pt-BR");
 const byKeyTitle = (a, b) => keyRank(listKey(a)) - keyRank(listKey(b)) || byTitle(a, b);
 
+function openSessionData() {
+  const cur = store.get("session.open", null);
+  return cur && Array.isArray(cur.sung) ? cur : null;
+}
+function sessionHistory() {
+  const rows = store.get("session.history", []);
+  return Array.isArray(rows) ? rows : [];
+}
+function songSung(id) {
+  const cur = openSessionData();
+  return Boolean(cur && cur.sung.includes(id));
+}
+function saveOpenSession(cur) { store.set("session.open", cur); }
+function startSession(name) {
+  const cur = { id: String(Date.now()), name: String(name || "").trim(), startedAt: new Date().toISOString(), sung: [] };
+  saveOpenSession(cur);
+  return cur;
+}
+function endSession() {
+  const cur = openSessionData();
+  if (!cur) return;
+  const history = sessionHistory();
+  history.unshift({ ...cur, endedAt: new Date().toISOString() });
+  store.set("session.history", history.slice(0, 40));
+  store.del("session.open");
+}
+function markSung(id) {
+  const cur = openSessionData();
+  if (!cur || cur.sung.includes(id)) return;
+  cur.sung.push(id);
+  saveOpenSession(cur);
+}
+function unmarkSung(id) {
+  const cur = openSessionData();
+  if (!cur) return;
+  cur.sung = cur.sung.filter((x) => x !== id);
+  saveOpenSession(cur);
+}
+function hideSung() { return Boolean(store.get("session.hideSung", false)); }
+
 function filtered() {
   const q = norm(state.query).trim();
   const f = state.filter;
+  const hide = hideSung();
   return state.index.filter((s) => {
     if (f.kind === "cantor" && s.artist !== f.value) return false;
     if (f.kind === "tom" && listKey(s) !== f.value) return false;
     if (STYLE_KINDS.includes(f.kind) && s.style !== f.kind) return false;
+    if (hide && songSung(s.id)) return false;
     if (q && !norm(s.title + " " + s.artist + " " + s.chorusFirstLine).includes(q)) return false;
     return true;
   });
@@ -206,9 +248,9 @@ function renderList() {
       <div class="group-head"><span class="g-k">${g.label}</span><span class="g-v${g.plain ? " plain" : ""}">${esc(g.value)}</span><span class="g-line"></span><span class="g-n">${g.items.length} ${g.items.length === 1 ? "música" : "músicas"}</span></div>
       <div class="rows">
         ${g.items.map((s) => `
-        <a class="row${s.id === state.lastOpened ? " is-last" : ""}" href="#/song/${esc(s.id)}" data-action="open-song" data-id="${esc(s.id)}">
+        <a class="row${s.id === state.lastOpened ? " is-last" : ""}${songSung(s.id) ? " is-sung" : ""}" href="#/song/${esc(s.id)}" data-action="open-song" data-id="${esc(s.id)}">
           <div class="row-main">
-            <div class="row-title">${esc(s.title)}</div>
+            <div class="row-title">${esc(s.title)}${songSung(s.id) ? '<span class="sung-mark">Já cantada</span>' : ""}</div>
             <div class="row-meta"><span class="row-artist">${esc(s.artist)}</span>${listKey(s) ? `<span class="badge">${esc(listKey(s))}</span>` : ""}${tagFor(s)}</div>
           </div>
           <div class="row-chorus${s.placeholder ? " placeholder" : ""}">${s.placeholder ? '<span class="dots">…</span><span class="tag exemplo">exemplo</span>' : s.chorusFirstLine ? "“" + esc(s.chorusFirstLine) + "”" : ""}</div>
@@ -230,6 +272,25 @@ function updateHomeParts() {
   updateCount();
 }
 
+function sessionBar() {
+  const cur = openSessionData();
+  const history = sessionHistory();
+  const when = (iso) => {
+    const d = new Date(iso);
+    return Number.isNaN(d.getTime()) ? "" : d.toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" });
+  };
+  const hist = state.sessionHistoryOpen ? `<div class="session-history">${history.length ? history.map((s) => `<div class="session-item"><b>${esc(s.name || "Sessão")}</b> · ${esc(when(s.startedAt))} · ${s.sung.length} cantada${s.sung.length === 1 ? "" : "s"}<div class="session-songs">${s.sung.map((id) => esc(state.index.find((x) => x.id === id)?.title || id)).join(" · ") || "Nenhuma"}</div></div>`).join("") : "<p>Nenhuma sessão encerrada ainda.</p>"}</div>` : "";
+  if (!cur) {
+    return `<button type="button" class="kara-go" data-action="session-open">Abrir sessão</button>
+      <input id="session-name" type="text" maxlength="40" placeholder="Nome da sessão (opcional)" />
+      <button type="button" class="kara-step" data-action="session-history">Histórico</button>${hist}`;
+  }
+  return `<span class="session-live">Sessão aberta${cur.name ? ": " + esc(cur.name) : ""} · ${esc(when(cur.startedAt))}</span>
+    <button type="button" class="kara-step" data-action="session-hide">${hideSung() ? "Mostrar já cantadas" : "Ocultar já cantadas"}</button>
+    <button type="button" class="kara-step" data-action="session-history">Histórico</button>
+    <button type="button" class="kara-go is-stop" data-action="session-end">Encerrar sessão</button>${hist}`;
+}
+
 function renderHome() {
   document.body.className = "";
   app.innerHTML = `
@@ -244,6 +305,7 @@ function renderHome() {
         </label>
         <button class="icon-btn" data-action="toggle-theme" aria-label="Alternar tema claro/escuro">${themeIcon}</button>
       </header>
+      <div class="session-bar" id="session-bar">${sessionBar()}</div>
       <div class="home-tools" id="home-tools"></div>
       <div id="home-list"></div>
     </main>`;
@@ -373,7 +435,7 @@ function songHeader() {
       <button type="button" class="brand-mark home-logo" data-action="back" aria-label="Voltar para a lista">${ICON.music}</button>
       <div class="sh-title">
         <h1>${esc(meta.title)}</h1>
-        <div class="sh-sub"><span class="sh-artist">${esc(meta.artist)}</span>${meta.originalKey ? `<span class="badge">${esc(key || meta.originalKey)}</span>` : ""}${tagFor(meta)}${meta.placeholder ? '<span class="tag exemplo">exemplo</span>' : ""}</div>
+        <div class="sh-sub"><span class="sh-artist">${esc(meta.artist)}</span>${meta.originalKey ? `<span class="badge">${esc(key || meta.originalKey)}</span>` : ""}${tagFor(meta)}${songSung(meta.id) ? '<span class="sung-mark">Já cantada</span>' : ""}${meta.placeholder ? '<span class="tag exemplo">exemplo</span>' : ""}</div>
       </div>
       <button class="icon-btn" data-action="toggle-theme" aria-label="Alternar tema claro/escuro">${themeIcon}</button>
     </div>
@@ -386,6 +448,7 @@ function songHeader() {
       ${autoBoxHtml()}
       ${nextBtn}
     </div>
+    ${songSung(meta.id) ? '<button type="button" class="kara-step" data-action="session-unmark">Desmarcar já cantada</button>' : ""}
     ${karaBar()}`;
 }
 
@@ -405,6 +468,14 @@ function karaBar() {
   if (!kara.on) {
     const missing = state.current && state.current.sync === null;
     return `<div class="kara-bar"><button type="button" class="kara-go" data-action="kara-toggle">Karaokê</button><span class="kara-note">${missing ? "Não há letra sincronizada para esta música." : "Segue o tempo da letra. Não toca a música."}</span></div>`;
+  }
+  if (kara.askSession) {
+    return `<div class="kara-bar is-on">
+      <span class="kara-note">Para cantar, abra uma sessão.</span>
+      <input id="session-name" type="text" maxlength="40" placeholder="Nome da sessão (opcional)" />
+      <button type="button" class="kara-go" data-action="session-open-sing">Abrir sessão</button>
+      <button type="button" class="kara-go is-stop" data-action="kara-toggle">Cancelar</button>
+    </div>`;
   }
   if (!kara.sync) {
     return `<div class="kara-bar is-on"><button type="button" class="kara-go is-stop" data-action="kara-toggle">Parar</button><span class="kara-note">Não há letra sincronizada para esta música.</span></div>`;
@@ -588,6 +659,8 @@ function paintKaraoke(scroll) {
 function applyKaraTime(scroll) {
   if (!kara.lines.length) return;
   const time = karaNow() + kara.offset;
+  const last = [...kara.lines].reverse().find((l) => l.sync);
+  if (kara.playing && last && time >= (last.sync.end || last.sync.t) && state.current) markSung(state.current.meta.id);
   let li = 0;
   for (let i = 0; i < kara.lines.length; i++) {
     const sync = kara.lines[i].sync;
@@ -694,6 +767,13 @@ async function loadSync(id) {
 
 function karaStart() {
   if (!state.current || state.current.meta.placeholder) return;
+  if (!openSessionData()) {
+    kara.on = true;
+    kara.askSession = true;
+    refreshSong();
+    return;
+  }
+  kara.askSession = false;
   autoStop();
   const prefs = karaPrefs();
   kara.on = true;
@@ -713,6 +793,7 @@ function karaStart() {
 function karaStopSoft() {
   karaPause();
   kara.on = false;
+  kara.askSession = false;
   kara.sync = null;
   kara.words = [];
   kara.lines = [];
@@ -1001,6 +1082,12 @@ document.addEventListener("click", (e) => {
     case "toggle-theme": toggleTheme(); break;
     case "auto-toggle": autoToggle(); break;
     case "kara-toggle": if (kara.on) karaStop(); else karaStart(); break;
+    case "session-open": startSession(document.getElementById("session-name")?.value); renderHome(); break;
+    case "session-open-sing": startSession(document.getElementById("session-name")?.value); kara.askSession = false; kara.on = false; karaStart(); break;
+    case "session-end": endSession(); renderHome(); break;
+    case "session-hide": store.set("session.hideSung", !hideSung()); renderHome(); break;
+    case "session-history": state.sessionHistoryOpen = !state.sessionHistoryOpen; renderHome(); break;
+    case "session-unmark": if (state.current) { unmarkSung(state.current.meta.id); refreshSong(); } break;
     case "kara-play": karaTogglePlay(); break;
     case "kara-skip": karaSkipIntro(); break;
     case "kara-back2": karaNudge(-2); break;
