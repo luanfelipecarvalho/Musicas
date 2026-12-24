@@ -1,0 +1,15 @@
+{
+  "id": "boate-azul",
+  "wordSync": true,
+  "lines": [
+    { "t": 1.0, "end": 2.2, "text": "Doente de amor procurei remédio", "words": [
+      { "t": 1.0, "text": "Doente" }, { "t": 1.2, "text": "de" }, { "t": 1.4, "text": "amor" }, { "t": 1.6, "text": "procurei" }, { "t": 1.9, "text": "remédio" }
+    ] },
+    { "t": 2.2, "end": 3.4, "text": "Na vida noturna", "words": [
+      { "t": 2.2, "text": "Na" }, { "t": 2.5, "text": "vida" }, { "t": 2.9, "text": "noturna" }
+    ] },
+    { "t": 3.4, "end": 4.6, "text": "Com a flor da noite", "words": [
+      { "t": 3.4, "text": "Com" }, { "t": 3.6, "text": "a" }, { "t": 3.8, "text": "flor" }, { "t": 4.1, "text": "da" }, { "t": 4.3, "text": "noite" }
+    ] }
+  ]
+}
