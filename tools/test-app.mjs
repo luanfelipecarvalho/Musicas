@@ -633,24 +633,27 @@ for (const [label, vp] of [["390", { width: 390, height: 844 }], ["430", { width
 }
 
 
-await test("karaokê: destaca a letra, anda só no botão manual e não usa BPM", async () => {
+await test("karaokê: segue o tempo da letra, pausa, atrasa e avisa quando não há sincronia", async () => {
   const { ctx, page } = await newPage();
   await page.goto(BASE + "#/song/boate-azul?mode=cifra");
   await waitSong(page, "Boate Azul");
   await page.waitForSelector(".cline");
-  ok(await page.$(".kara-go"), "botão karaokê");
   await page.click("[data-action='kara-toggle']");
   await page.waitForSelector(".kw.now");
-  ok(!(await page.$("#kara-bpm")), "sem campo de BPM");
   ok((await page.$$(".cline .c")).length > 4, "cifras continuam visíveis");
-  const first = await page.$eval(".kw.now", (e) => e.textContent);
-  await page.waitForTimeout(1800);
-  eq(await page.$eval(".kw.now", (e) => e.textContent), first, "sem voz a letra não anda sozinha");
-  await page.click("[data-action='kara-next']");
-  const secondLine = await page.$eval(".kara-line .kw", (e) => e.textContent);
-  ok(secondLine !== first || (await page.$$(".kw.sung")).length > 0, "avançou a linha no botão");
+  await page.click("[data-action='kara-play']");
+  await page.waitForFunction(() => document.querySelectorAll(".kw.sung").length >= 2, null, { timeout: 5000 });
+  await page.click("[data-action='kara-play']");
+  const paused = await page.$eval(".kw.now", (e) => e.textContent);
+  await page.waitForTimeout(700);
+  eq(await page.$eval(".kw.now", (e) => e.textContent), paused, "pausar segura a palavra");
+  await page.click("[data-action='kara-back2']");
   await page.click("[data-action='kara-toggle']");
   ok(!(await page.$(".kw")), "ao parar a letra volta ao normal");
+  await page.goto(BASE + "#/song/evidencias?mode=letra");
+  await waitSong(page, "Evidências");
+  await page.click("[data-action='kara-toggle']");
+  ok((await page.textContent(".kara-note")).includes("Não há letra sincronizada"), "aviso sem letra sincronizada");
   await ctx.close();
 });
 

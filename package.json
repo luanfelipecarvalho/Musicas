@@ -7,7 +7,7 @@
   "scripts": {
     "serve": "node tools/serve.mjs",
     "import": "node tools/import.mjs",
-    "test": "node tools/test-transpose.mjs && node tools/test-karaoke.mjs && node tools/test-app.mjs && node tools/test-karaoke-voice.mjs"
+    "test": "node tools/test-transpose.mjs && node tools/test-karaoke.mjs && node tools/test-app.mjs"
   },
   "devDependencies": { "playwright-core": "^1.49.0" }
 }
