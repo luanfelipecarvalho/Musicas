@@ -1,0 +1,728 @@
+{
+ "id": "me-apaixonei",
+ "title": "Me Apaixonei (A Primeira Vez Que Eu Te Vi)",
+ "artist": "Eduardo Costa",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "E",
+ "chorusFirstLine": "A primeira vez que eu te vi",
+ "spotifyTrackId": null,
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/eduardo-costa/me-apaixonei/",
+  "letras": "https://www.letras.mus.br/eduardo-costa/502244/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-24T23:03:22.190Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 6
+      },
+      {
+       "chord": "E",
+       "col": 9
+      }
+     ],
+     "lyric": ""
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 4
+      },
+      {
+       "chord": "A",
+       "col": 18
+      },
+      {
+       "chord": "E",
+       "col": 22
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "A primeira vez que eu te vi",
+    "Pensei até que fosse uma miragem",
+    "Ao me aproximar, tentei falar",
+    "Faltou coragem"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": "A primeira vez que eu te vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Pensei até que fosse uma miragem"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Ao me aproximar, tentei falar"
+    },
+    {
+     "chords": [],
+     "lyric": "Faltou coragem"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "A primeira vez que eu te vi",
+    "Gamei, apaixonei, senti que era amor de verdade",
+    "A primeira vez que eu te vi",
+    "Gamei, apaixonei, senti que era amor de verdade"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B/D#",
+       "col": 22
+      }
+     ],
+     "lyric": "A primeira vez que eu te vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      }
+     ],
+     "lyric": "Gamei, apaixonei, senti que era amor de verdade"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B/D#",
+       "col": 22
+      }
+     ],
+     "lyric": "A primeira vez que eu te vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      },
+      {
+       "chord": "A",
+       "col": 53
+      }
+     ],
+     "lyric": "Gamei, apaixonei, senti que era amor de verdade"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Me apaixonei",
+    "Quando vi os teus lindos olhos brilhando",
+    "Em outra direção olhando",
+    "E eu não existia pra você",
+    "Me apavorei (me apavorei)",
+    "Quando vi o seu sorriso lindo se abrindo",
+    "Despedindo e indo, chorei sem querer",
+    "Quando vi o seu sorriso lindo se abrindo",
+    "Despedindo e indo, chorei sem querer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 2
+      },
+      {
+       "chord": "A",
+       "col": 14
+      }
+     ],
+     "lyric": "Me apaixonei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Quando vi os teus lindos olhos brilhando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "Em outra direção olhando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "B",
+       "col": 21
+      }
+     ],
+     "lyric": "E eu não existia pra você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      },
+      {
+       "chord": "E",
+       "col": 13
+      },
+      {
+       "chord": "B",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Me apavorei (me apavorei)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 16
+      },
+      {
+       "chord": "B/D#",
+       "col": 33
+      }
+     ],
+     "lyric": "Quando vi o seu sorriso lindo se abrindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Despedindo e indo, chorei sem querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 6
+      },
+      {
+       "chord": "B/D#",
+       "col": 16
+      },
+      {
+       "chord": "A/C#",
+       "col": 33
+      }
+     ],
+     "lyric": "Quando vi o seu sorriso lindo se abrindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Despedindo e indo, chorei sem querer"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Pensei que nunca mais ia te ver",
+    "Chorei sem querer",
+    "E eu sem uma chance pra dizer",
+    "O quanto estava apaixonado por você"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "Pensei que nunca mais ia te ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Chorei sem querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 12
+      },
+      {
+       "chord": "B",
+       "col": 13
+      },
+      {
+       "chord": "E",
+       "col": 24
+      }
+     ],
+     "lyric": "E eu sem uma chance pra dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 2
+      },
+      {
+       "chord": "E",
+       "col": 27
+      }
+     ],
+     "lyric": "O quanto estava apaixonado por você"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "A primeira vez que eu te vi",
+    "No peito o coração bateu a mil e explodiu",
+    "Ao me aproximar senti no corpo um arrepio"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 19
+      }
+     ],
+     "lyric": "A primeira vez que eu te vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 3
+      },
+      {
+       "chord": "A",
+       "col": 27
+      }
+     ],
+     "lyric": "No peito o coração bateu a mil e explodiu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 25
+      }
+     ],
+     "lyric": "Ao me aproximar senti no corpo um arrepio"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "A primeira vez que eu te vi",
+    "Gamei, apaixonei, sonhei, tentei falar, a voz não saiu",
+    "A primeira vez que eu te vi",
+    "Gamei, apaixonei, sonhei, tentei falar, a voz não saiu"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B/D#",
+       "col": 22
+      }
+     ],
+     "lyric": "A primeira vez que eu te vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      }
+     ],
+     "lyric": "Gamei, apaixonei, sonhei, tentei falar, a voz não saiu"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "B/D#",
+       "col": 24
+      }
+     ],
+     "lyric": "A primeira vez que eu te vi"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 39
+      }
+     ],
+     "lyric": "Gamei, apaixonei, sonhei, tentei falar, a voz não saiu"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Me apaixonei",
+    "Quando vi os seus lindos olhos brilhando",
+    "Em outra direção olhando",
+    "E eu não existia pra você",
+    "Me apavorei (me apavorei)",
+    "Quando vi o seu sorriso lindo se abrindo",
+    "Despedindo e indo, chorei sem querer",
+    "Quando vi o seu sorriso lindo se abrir",
+    "Despedindo e indo, chorei sem querer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 0
+      },
+      {
+       "chord": "A",
+       "col": 3
+      }
+     ],
+     "lyric": "Me apaixonei"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "A",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 18
+      }
+     ],
+     "lyric": "Quando vi os seus lindos olhos brilhando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 0
+      }
+     ],
+     "lyric": "Em outra direção olhando"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 9
+      },
+      {
+       "chord": "B",
+       "col": 21
+      }
+     ],
+     "lyric": "E eu não existia pra você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 2
+      },
+      {
+       "chord": "E",
+       "col": 13
+      },
+      {
+       "chord": "B",
+       "col": 16
+      },
+      {
+       "chord": "A",
+       "col": 24
+      }
+     ],
+     "lyric": "Me apavorei (me apavorei)"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 16
+      },
+      {
+       "chord": "B/D#",
+       "col": 33
+      }
+     ],
+     "lyric": "Quando vi o seu sorriso lindo se abrindo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Despedindo e indo, chorei sem querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      },
+      {
+       "chord": "A",
+       "col": 10
+      },
+      {
+       "chord": "E",
+       "col": 16
+      },
+      {
+       "chord": "B/D#",
+       "col": 33
+      }
+     ],
+     "lyric": "Quando vi o seu sorriso lindo se abrir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 17
+      }
+     ],
+     "lyric": "Despedindo e indo, chorei sem querer"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Pensei que nunca mais ia te ver",
+    "Chorei sem querer",
+    "E eu sem uma chance pra dizer",
+    "O quanto estava apaixonado por você",
+    "Chorei sem querer"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 28
+      }
+     ],
+     "lyric": "Pensei que nunca mais ia te ver"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Chorei sem querer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "A",
+       "col": 0
+      },
+      {
+       "chord": "E",
+       "col": 12
+      },
+      {
+       "chord": "B",
+       "col": 13
+      },
+      {
+       "chord": "E",
+       "col": 24
+      }
+     ],
+     "lyric": "E eu sem uma chance pra dizer"
+    },
+    {
+     "chords": [
+      {
+       "chord": "B",
+       "col": 2
+      },
+      {
+       "chord": "E",
+       "col": 27
+      }
+     ],
+     "lyric": "O quanto estava apaixonado por você"
+    },
+    {
+     "chords": [
+      {
+       "chord": "E",
+       "col": 7
+      }
+     ],
+     "lyric": "Chorei sem querer"
+    }
+   ]
+  }
+ ]
+}

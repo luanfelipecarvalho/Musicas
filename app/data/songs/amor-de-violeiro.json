@@ -1,0 +1,860 @@
+{
+ "id": "amor-de-violeiro",
+ "title": "Amor de Violeiro",
+ "artist": "Eduardo Costa",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "C",
+ "chorusFirstLine": "Moça, eu não sei falar",
+ "spotifyTrackId": null,
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/eduardo-costa/amor-de-violeiro/",
+  "letras": "https://www.letras.mus.br/eduardo-costa/253320/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-24T23:03:00.400Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 3
+      },
+      {
+       "chord": "C",
+       "col": 6
+      },
+      {
+       "chord": "F",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 12
+      },
+      {
+       "chord": "G",
+       "col": 15
+      },
+      {
+       "chord": "C",
+       "col": 18
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Moça, eu não sei falar",
+    "Coisas bonitas pra te conquistar",
+    "Eu tenho só uma viola, moça",
+    "Eu só sei cantar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "Moça, eu não sei falar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 7
+      }
+     ],
+     "lyric": "Coisas bonitas pra te conquistar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 9
+      }
+     ],
+     "lyric": "Eu tenho só uma viola, moça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "F/A",
+       "col": 20
+      },
+      {
+       "chord": "G/B",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu só sei cantar"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Moça, eu não tenho dinheiro",
+    "Minha riqueza eu vou te contar",
+    "É o braço da viola, moça",
+    "Eu só sei cantar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "Moça, eu não tenho dinheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Minha riqueza eu vou te contar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "É o braço da viola, moça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "F/A",
+       "col": 20
+      },
+      {
+       "chord": "G/B",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu só sei cantar"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Moça, se você parar um pouco pra me ouvir",
+    "Em alguns minutos vai me descobrir",
+    "Enxergar o fundo do meu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "Moça, se você parar um pouco pra me ouvir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Em alguns minutos vai me descobrir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 24
+      },
+      {
+       "chord": "Am",
+       "col": 32
+      },
+      {
+       "chord": "G/B",
+       "col": 36
+      }
+     ],
+     "lyric": "Enxergar o fundo do meu coração"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Moça, eu já sei que o papo agora é só ficar",
+    "Mas eu tô querendo mesmo é me casar",
+    "Se me achar careta, eu te peço perdão",
+    "Mas eu quero falar com seus pais, pedir a sua mão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 38
+      }
+     ],
+     "lyric": "Moça, eu já sei que o papo agora é só ficar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Mas eu tô querendo mesmo é me casar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "Se me achar careta, eu te peço perdão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 42
+      },
+      {
+       "chord": "F",
+       "col": 52
+      },
+      {
+       "chord": "C",
+       "col": 62
+      },
+      {
+       "chord": "G/B",
+       "col": 72
+      },
+      {
+       "chord": "Am",
+       "col": 88
+      }
+     ],
+     "lyric": "Mas eu quero falar com seus pais, pedir a sua mão"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "E se você aceitar o amor de um violeiro",
+    "O seu coração vai ser meu paradeiro",
+    "Eu e a viola e uma eterna canção",
+    "Moça, eu não tenho pressa pra te conquistar",
+    "O braço da viola vai me consolar",
+    "Até você abrir de vez seu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "E se você aceitar o amor de um violeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "O seu coração vai ser meu paradeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 26
+      },
+      {
+       "chord": "F",
+       "col": 33
+      },
+      {
+       "chord": "C",
+       "col": 36
+      },
+      {
+       "chord": "F",
+       "col": 39
+      },
+      {
+       "chord": "C",
+       "col": 42
+      },
+      {
+       "chord": "Am",
+       "col": 45
+      }
+     ],
+     "lyric": "Eu e a viola e uma eterna canção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 44
+      }
+     ],
+     "lyric": "Moça, eu não tenho pressa pra te conquistar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 11
+      },
+      {
+       "chord": "F",
+       "col": 24
+      }
+     ],
+     "lyric": "O braço da viola vai me consolar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Até você abrir de vez seu coração"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Moça, eu não tenho dinheiro",
+    "Minha riqueza eu vou te contar",
+    "É o braço da viola, moça",
+    "Eu só sei cantar"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      }
+     ],
+     "lyric": "Moça, eu não tenho dinheiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 6
+      }
+     ],
+     "lyric": "Minha riqueza eu vou te contar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 4
+      }
+     ],
+     "lyric": "É o braço da viola, moça"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 10
+      },
+      {
+       "chord": "G",
+       "col": 17
+      },
+      {
+       "chord": "F/A",
+       "col": 20
+      },
+      {
+       "chord": "G/B",
+       "col": 25
+      }
+     ],
+     "lyric": "Eu só sei cantar"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Moça, se você parar um pouco pra me ouvir",
+    "Em alguns minutos vai me descobrir",
+    "Enxergar o fundo do meu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 14
+      },
+      {
+       "chord": "C",
+       "col": 36
+      }
+     ],
+     "lyric": "Moça, se você parar um pouco pra me ouvir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 25
+      }
+     ],
+     "lyric": "Em alguns minutos vai me descobrir"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 11
+      },
+      {
+       "chord": "C",
+       "col": 24
+      },
+      {
+       "chord": "Am",
+       "col": 32
+      },
+      {
+       "chord": "G/B",
+       "col": 36
+      }
+     ],
+     "lyric": "Enxergar o fundo do meu coração"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Moça, eu já sei que o papo agora é só ficar",
+    "Mas eu tô querendo mesmo é me casar",
+    "Se me achar careta, eu te peço perdão",
+    "Mas eu quero falar com seus pais, pedir a sua mão"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 22
+      },
+      {
+       "chord": "C",
+       "col": 38
+      }
+     ],
+     "lyric": "Moça, eu já sei que o papo agora é só ficar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 30
+      }
+     ],
+     "lyric": "Mas eu tô querendo mesmo é me casar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 12
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "Se me achar careta, eu te peço perdão"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 42
+      },
+      {
+       "chord": "F",
+       "col": 52
+      },
+      {
+       "chord": "C",
+       "col": 62
+      },
+      {
+       "chord": "G/B",
+       "col": 72
+      },
+      {
+       "chord": "Am",
+       "col": 88
+      }
+     ],
+     "lyric": "Mas eu quero falar com seus pais, pedir a sua mão"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "E se você aceitar o amor de um violeiro",
+    "O seu coração vai ser meu paradeiro",
+    "Eu e a viola e uma eterna canção",
+    "Moça, eu não tenho pressa pra te conquistar",
+    "O braço da viola vai me consolar",
+    "Até você abrir de vez seu coração, é"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "E se você aceitar o amor de um violeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "O seu coração vai ser meu paradeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 26
+      },
+      {
+       "chord": "F",
+       "col": 33
+      },
+      {
+       "chord": "C",
+       "col": 36
+      },
+      {
+       "chord": "F",
+       "col": 39
+      },
+      {
+       "chord": "C",
+       "col": 42
+      },
+      {
+       "chord": "Am",
+       "col": 45
+      }
+     ],
+     "lyric": "Eu e a viola e uma eterna canção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 44
+      }
+     ],
+     "lyric": "Moça, eu não tenho pressa pra te conquistar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 11
+      },
+      {
+       "chord": "F",
+       "col": 24
+      }
+     ],
+     "lyric": "O braço da viola vai me consolar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 34
+      }
+     ],
+     "lyric": "Até você abrir de vez seu coração, é"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "E se você aceitar o amor de um violeiro",
+    "O seu coração vai ser meu paradeiro",
+    "Eu e a viola e uma eterna canção",
+    "Moça, eu não tenho pressa pra te conquistar",
+    "O braço da viola vai me consolar",
+    "Até você abrir de vez seu coração",
+    "Seu coração"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 10
+      },
+      {
+       "chord": "C",
+       "col": 31
+      }
+     ],
+     "lyric": "E se você aceitar o amor de um violeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 26
+      }
+     ],
+     "lyric": "O seu coração vai ser meu paradeiro"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 7
+      },
+      {
+       "chord": "C",
+       "col": 26
+      },
+      {
+       "chord": "F",
+       "col": 33
+      },
+      {
+       "chord": "C",
+       "col": 36
+      },
+      {
+       "chord": "F",
+       "col": 39
+      },
+      {
+       "chord": "C",
+       "col": 42
+      },
+      {
+       "chord": "Am",
+       "col": 45
+      }
+     ],
+     "lyric": "Eu e a viola e uma eterna canção"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "F",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 44
+      }
+     ],
+     "lyric": "Moça, eu não tenho pressa pra te conquistar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C7",
+       "col": 11
+      },
+      {
+       "chord": "F",
+       "col": 24
+      }
+     ],
+     "lyric": "O braço da viola vai me consolar"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 26
+      }
+     ],
+     "lyric": "Até você abrir de vez seu coração"
+    },
+    {
+     "chords": [
+      {
+       "chord": "F",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 4
+      }
+     ],
+     "lyric": "Seu coração"
+    }
+   ]
+  }
+ ]
+}

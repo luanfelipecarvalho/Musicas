@@ -1,0 +1,413 @@
+{
+ "id": "saudade",
+ "title": "Saudade",
+ "artist": "Eduardo Costa",
+ "style": "romantico",
+ "styleConfirmed": true,
+ "originalKey": "G",
+ "chorusFirstLine": "Você sempre fez os meus sonhos",
+ "spotifyTrackId": null,
+ "spotifyUrl": null,
+ "sourceUrls": {
+  "cifraclub": "https://www.cifraclub.com.br/eduardo-costa/saudade/",
+  "letras": "https://www.letras.mus.br/eduardo-costa/934408/"
+ },
+ "hasChords": true,
+ "hasLyrics": true,
+ "placeholder": false,
+ "importedAt": "2026-12-24T23:03:10.857Z",
+ "parts": [
+  {
+   "name": "Intro",
+   "lyricsLines": [],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 3
+      },
+      {
+       "chord": "F",
+       "col": 6
+      },
+      {
+       "chord": "C",
+       "col": 9
+      },
+      {
+       "chord": "G",
+       "col": 12
+      }
+     ],
+     "lyric": ""
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Você sempre fez os meus sonhos",
+    "Sempre soube dos meus segredos",
+    "Já faz muito tempo",
+    "Eu nem me lembro quanto tempo faz"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Você sempre fez os meus sonhos"
+    },
+    {
+     "chords": [],
+     "lyric": "Sempre soube dos meus segredos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "F",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": "Já faz muito tempo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu nem me lembro quanto tempo faz"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "O meu coração não sabe contar os dias",
+    "A minha cabeça já está tão vazia",
+    "Mas a primeira vez ainda me lembro bem"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "O meu coração não sabe contar os dias"
+    },
+    {
+     "chords": [],
+     "lyric": "A minha cabeça já está tão vazia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "F",
+       "col": 40
+      },
+      {
+       "chord": "C",
+       "col": 46
+      }
+     ],
+     "lyric": "Mas a primeira vez ainda me lembro bem"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Talvez eu seja do seu passado mais uma página",
+    "Que foi do seu diário arrancada",
+    "Sonho, choro e sinto que resta alguma esperança",
+    "Saudade, quero arrancar essa página da minha vida"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 30
+      }
+     ],
+     "lyric": "Talvez eu seja do seu passado mais uma página"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Que foi do seu diário arrancada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "Sonho, choro e sinto que resta alguma esperança"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 39
+      }
+     ],
+     "lyric": "Saudade, quero arrancar essa página da minha vida"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Você sempre fez os meus sonhos",
+    "Sempre soube dos meus segredos",
+    "Já faz muito tempo",
+    "Eu nem me lembro quanto tempo faz"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      }
+     ],
+     "lyric": "Você sempre fez os meus sonhos"
+    },
+    {
+     "chords": [],
+     "lyric": "Sempre soube dos meus segredos"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 13
+      },
+      {
+       "chord": "F",
+       "col": 19
+      },
+      {
+       "chord": "C",
+       "col": 22
+      }
+     ],
+     "lyric": "Já faz muito tempo"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 24
+      }
+     ],
+     "lyric": "Eu nem me lembro quanto tempo faz"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "O meu coração não sabe contar os dias",
+    "A minha cabeça já está tão vazia",
+    "Mas a primeira vez ainda me lembro bem"
+   ],
+   "chordLines": [
+    {
+     "chords": [],
+     "lyric": "O meu coração não sabe contar os dias"
+    },
+    {
+     "chords": [],
+     "lyric": "A minha cabeça já está tão vazia"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "F",
+       "col": 40
+      },
+      {
+       "chord": "C",
+       "col": 46
+      }
+     ],
+     "lyric": "Mas a primeira vez ainda me lembro bem"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Talvez eu seja do seu passado mais uma página",
+    "Que foi do seu diário arrancada",
+    "Sonho, choro e sinto que resta alguma esperança",
+    "Saudade, quero arrancar essa página da minha vida"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 30
+      }
+     ],
+     "lyric": "Talvez eu seja do seu passado mais uma página"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 11
+      },
+      {
+       "chord": "D",
+       "col": 22
+      }
+     ],
+     "lyric": "Que foi do seu diário arrancada"
+    },
+    {
+     "chords": [
+      {
+       "chord": "C",
+       "col": 0
+      },
+      {
+       "chord": "D",
+       "col": 38
+      }
+     ],
+     "lyric": "Sonho, choro e sinto que resta alguma esperança"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 0
+      },
+      {
+       "chord": "C",
+       "col": 15
+      },
+      {
+       "chord": "D",
+       "col": 39
+      },
+      {
+       "chord": "D/E",
+       "col": 50
+      },
+      {
+       "chord": "D/F#",
+       "col": 57
+      }
+     ],
+     "lyric": "Saudade, quero arrancar essa página da minha vida"
+    }
+   ]
+  },
+  {
+   "name": "",
+   "lyricsLines": [
+    "Da minha vida",
+    "Da minha vida",
+    "Da minha vida"
+   ],
+   "chordLines": [
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Da minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Da minha vida"
+    },
+    {
+     "chords": [
+      {
+       "chord": "G",
+       "col": 9
+      },
+      {
+       "chord": "C",
+       "col": 14
+      }
+     ],
+     "lyric": "Da minha vida"
+    }
+   ]
+  }
+ ]
+}
