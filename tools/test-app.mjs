@@ -652,13 +652,15 @@ await test("karaokê: segue o tempo da letra, pausa, atrasa e avisa quando não 
   await page.click("[data-action='kara-toggle']");
   ok(!(await page.$(".kw")), "ao parar a letra volta ao normal");
   await page.goto(BASE + "#/song/evidencias?mode=letra");
+  await page.waitForSelector("#sung-modal");
+  await page.click("[data-action='sung-no']");
   await waitSong(page, "Evidências");
   await page.click("[data-action='kara-toggle']");
   ok((await page.textContent(".kara-note")).includes("Não há letra sincronizada"), "aviso sem letra sincronizada");
   await ctx.close();
 });
 
-await test("sessão: karaokê pede sessão, marca a música no fim e oculta a já cantada", async () => {
+await test("sessão: karaokê pede sessão, pergunta ao sair e oculta a já cantada", async () => {
   const { ctx, page } = await newPage();
   await page.goto(BASE + "#/song/boate-azul?mode=letra");
   await waitSong(page, "Boate Azul");
@@ -667,10 +669,35 @@ await test("sessão: karaokê pede sessão, marca a música no fim e oculta a j�
   await page.fill("#session-name", "Noite");
   await page.click("[data-action='session-open-sing']");
   await page.click("[data-action='kara-play']");
-  await page.waitForFunction(() => (JSON.parse(localStorage.getItem("rep.session.open") || "null")?.sung || []).includes("boate-azul"), null, { timeout: 8000 });
+  await page.waitForFunction(() => document.querySelectorAll(".kw.sung").length >= 8, null, { timeout: 8000 });
+  await page.waitForTimeout(1200);
+  eq(await page.evaluate(() => JSON.parse(localStorage.getItem("rep.session.open") || "null")?.sung || []), [], "o fim do karaokê não marca sozinho");
   await page.click('[data-action="back"]');
+  await page.waitForSelector("#sung-modal");
+  eq(await page.$eval("#sung-modal-title", (e) => e.textContent), "Esta música foi cantada?");
+  eq(await page.$eval("[data-action='sung-yes']", (e) => e.textContent), "Foi cantada");
+  eq(await page.$eval("[data-action='sung-no']", (e) => e.textContent), "Não foi");
+  eq(await hash(page), "#/song/boate-azul?mode=letra", "ainda na música");
+  const sungBox = await page.evaluate(() => {
+    const yes = document.querySelector("[data-action='sung-yes']").getBoundingClientRect();
+    const no = document.querySelector("[data-action='sung-no']").getBoundingClientRect();
+    return { yh: yes.height, nh: no.height };
+  });
+  ok(sungBox.yh >= 56 && sungBox.nh >= 56, "botões grandes " + JSON.stringify(sungBox));
+  await page.click("[data-action='sung-yes']");
   await waitHome(page);
   ok(await page.$(".sung-mark"), "marcador na lista");
+  await openRow(page, "boate-azul");
+  await page.click('[data-action="back"]');
+  await waitHome(page);
+  ok(!(await page.$("#sung-modal")), "já marcada não pergunta de novo");
+  await openRow(page, "boate-azul");
+  await page.click("[data-action='session-unmark']");
+  ok(!(await page.$(".sung-mark")), "desmarcar tira o selo");
+  await page.click('[data-action="back"]');
+  await page.waitForSelector("#sung-modal");
+  await page.click("[data-action='sung-yes']");
+  await waitHome(page);
   await page.click("[data-action='session-hide']");
   ok(!(await page.$('.row[data-id="boate-azul"]')), "oculta a já cantada");
   await page.click("[data-action='session-hide']");
@@ -678,6 +705,42 @@ await test("sessão: karaokê pede sessão, marca a música no fim e oculta a j�
   ok(!(await page.$(".sung-mark")), "encerrar zera o marcador");
   const hist = await page.evaluate(() => JSON.parse(localStorage.getItem("rep.session.history") || "[]"));
   ok(hist[0]?.sung?.includes("boate-azul"), "histórico guarda a música");
+  await ctx.close();
+});
+
+await test("sessão: Não foi não marca, e o tom alterado pergunta depois", async () => {
+  const { ctx, page } = await newPage({ viewport: { width: 820, height: 1180 } });
+  await page.goto(BASE);
+  await waitHome(page);
+  await page.fill("#session-name", "Ensaio");
+  await page.click("[data-action='session-open']");
+  await openRow(page, "boate-azul");
+  await page.click('[data-action="back"]');
+  await page.waitForSelector("#sung-modal");
+  await page.click("[data-action='sung-no']");
+  await waitHome(page);
+  ok(!(await page.$(".sung-mark")), "não foi não marca");
+  await openRow(page, "boate-azul");
+  await page.click('[data-action="set-mode"][data-mode="cifra"]');
+  await page.waitForSelector("#tom-select");
+  await page.selectOption("#tom-select", "Dm");
+  await page.click('.next-btn[data-action="next"]');
+  await page.waitForSelector("#sung-modal");
+  await page.click("[data-action='sung-yes']");
+  await page.waitForSelector("#key-modal");
+  eq(await page.$eval(".sh-title h1", (e) => e.textContent), "Boate Azul", "tom ainda na música");
+  await page.click("[data-action='keep-default-key']");
+  await waitSong(page, "Chalana");
+  await page.click('[data-action="back"]');
+  await page.waitForSelector("#sung-modal");
+  await page.goBack();
+  await page.waitForSelector("#sung-modal");
+  eq(await page.$eval(".sh-title h1", (e) => e.textContent), "Chalana", "voltar do navegador espera a escolha");
+  await page.click("[data-action='sung-no']");
+  await waitHome(page);
+  ok(await page.$('.row[data-id="boate-azul"] .sung-mark'), "só a marcada fica");
+  ok(!(await page.$('.row[data-id="chalana"] .sung-mark')), "chalana não marcada");
+  await page.click("[data-action='session-end']");
   await ctx.close();
 });
 
